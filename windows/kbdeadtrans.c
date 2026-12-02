@@ -8,7 +8,8 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
-* Remove circumflex accent high surrogate 7.1.0+18.0 Thu 2026-11-26T1155+0100
+* Edit annotations                        7.1.0+22.0 Wed 2026-12-02T1919+0100
+* Remove high surrogate in circumflex     7.1.0+18.0 Thu 2026-11-26T1155+0100
 * Update dead characters                  7.1.0+16.0 Mon 2026-11-24T1539+0100
 * Rule out separate multikey equivalents   6.2.4.0.0 Tue 2026-03-03T0949+0100
 * Support infinite group dead key presses  6.2.1.0.0 Wed 2026-01-28T1105+0100
@@ -46,22 +47,27 @@
 * Move DEADTRANS calls to kbdeadtrans.c    6.0.2.1.0 Tue 2025-08-19T1952+0200
 * Add partial file kbdeadtrans.c           6.0.2.1.0 Tue 2025-08-19T1952+0200
 *
-* By courtesy of respondents to:
-* https://stackoverflow.com/questions/11334371/cant-we-include-c-file
+*
+* File content: DEADTRANS macro calls
 *
 * This file is included in kbcommon-2.c.
 *
 * This file includes the files containing the transpiled dead key data, so as
-* to not exceed the 2MB file size limit of github.com (not github.dev).
+* to not exceed the 2MB file size limit of github.com.
 * See #include "kbdeadtrans-deadkeys.c"
 * See #include "kbdeadtrans-multikey.c"
 *
+* By courtesy of respondents to:
+* https://stackoverflow.com/questions/11334371/cant-we-include-c-file
 *
-* DEADTRANS macro calls
 *
-* The output is directly in C, where an array of DEADTRANS macro calls makes
-* for a flat layout of dead key data, while in KLC format, the data is grouped
-* under DEADKEY headers.
+* ## About the dead key data
+*
+* The bulk of the dead key data is transpiled from ‹linux/compose/Compose.yml›
+* by the script ‹windows/outils/dead-key-convert.pl›. The rationale for not
+* transpiling to the KLC format first is that in C, an array of DEADTRANS macro
+* calls makes for a flat layout of dead key data, while in KLC format, the data
+* is grouped under DEADKEY headers.
 *
 * When KbdUTool transpiles from KLC to C, comments are ignored under the
 * assumption that development happens in KLC only. But this is just not

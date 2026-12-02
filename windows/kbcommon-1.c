@@ -601,6 +601,11 @@ static ALLOC_SECTION_LDATA MODIFIERS CharModifiers = {
 * keys.
 *
 *
+* ### Keyboard layout driver file size bug
+*
+* See kbdeadtrans-multikey.c * ## Keyboard layout driver file size bug
+*
+*
 * ### Dead key bug
 *
 * Status: Resolved in practice, as it seems irrelevant to Windows 11.

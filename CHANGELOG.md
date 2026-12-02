@@ -225,11 +225,13 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Compléter les séquences de "ʤ" U+02A4, "ʧ" U+02A7. ibidem
 	* Redonder "ʥ" U+02A5. ibidem
 	* Redonder "ꭦ" U+AB66, "ꭧ" U+AB67, "𝼀" U+1DF00, "𝼅" U+1DF05, "𝼒" U+1DF12, "𝼗" U+1DF17, "𝼙" U+1DF19, "𝼜" U+1DF1C. compose-1.yml [204af1b](https://github.com/dispoclavier/azerty-dcs/commit/204af1be45c5e0fb3afe300549a9c0e95a08fd00)
-	* Corriger les séquences de "ʤ" U+02A4, "Ʒ" U+01B7, "ʒ" U+0292, "Ƅ" U+0184, "ƅ" U+0185, "Ƨ" U+01A7, "ƨ" U+01A8, "Ƽ" U+01BC, "ƽ" U+01BD, "З" U+0417, "Ч" U+0427, "з" U+0437, "ч" U+0447
-	* Compléter les séquences de "⭶" U+2B76, "↸" U+21B8, "Ꜩ" U+A728, "ꜩ" U+A729 "𝼅" U+1DF05
-	* Supprimer "ɮ" U+026E par « ¦lezh »
-	* Ajouter "𝿞" U+1DFDE, "𝿟" U+1DFDF, "𝿠" U+1DFE0, "𝿡" U+1DFE1
-* Transformations :
+	* Simplifier les séquences de "∖" U+2216, "∩" U+2229, "∪" U+222A, "⊍" U+228D, "⊎" U+228E, "⌀" U+2300, "⦕" U+2995, "⦖" U+2996, "⩀" U+2A40.
+	* Corriger les séquences de "Ƅ" U+0184, "ƅ" U+0185, "Ƨ" U+01A7, "ƨ" U+01A8, "Ʒ" U+01B7, "Ƽ" U+01BC, "ƽ" U+01BD, "ʒ" U+0292, "ʤ" U+02A4, "˥" U+02E5, "˦" U+02E6, "˧" U+02E7, "˨" U+02E8, "˩" U+02E9, "З" U+0417, "Ч" U+0427, "з" U+0437, "ч" U+0447, "⫢" U+2AE2, "⫤" U+2AE4, "⫥" U+2AE5, "꜈" U+A708, "꜉" U+A709, "꜊" U+A70A, "꜋" U+A70B, "꜌" U+A70C, "꜍" U+A70D, "꜎" U+A70E, "꜏" U+A70F, "꜐" U+A710, "꜑" U+A711, "꜒" U+A712, "꜓" U+A713, "꜔" U+A714, "꜕" U+A715, "꜖" U+A716.
+	* Compléter les séquences de "Ð" U+00D0, "ð" U+00F0, "ʨ" U+02A8, "⭶" U+2B76, "↸" U+21B8, "Ꜩ" U+A728, "ꜩ" U+A729, "𐞮" U+107AE, "𝼅" U+1DF05, "𝼗" U+1DF17, "𝼜" U+1DF1C.
+	* Supprimer "ɮ" U+026E par « ¦lezh ».
+	* Ajouter "𝼟" U+1DF1F, "𝼠" U+1DF20, "𝼡" U+1DF21, "𝼢" U+1DF22, "𝼣" U+1DF23, "𝼤" U+1DF24, "𝼬" U+1DF2C, "𝼮" U+1DF2E, "𝼸" U+1DF38, "𝽧" U+1DF67, "𝿞" U+1DFDE, "𝿟" U+1DFDF, "𝿠" U+1DFE0, "𝿡" U+1DFE1, "𝿤" U+1DFE4, "𝿥" U+1DFE5.
+	* Adapter les séquences de "ⅆ" U+2146.
+* Transformations :                                                   
 	* Groupes des lettres :
 		* Redonder "℟" U+211F dans le groupe 1 de "v" à la place de "℣" U+2123, qui est dans le groupe 1 de "V". compose-3.yml [8e82cf0](https://github.com/dispoclavier/azerty-dcs/commit/8e82cf0599e4d9ea370f275899ede237a6eed33c)
 		* Redonder "˞" U+02DE dans le groupe 1 de "R" à la place de "℟" U+211F, qui est dans le groupe 1 de "v". ibidem
@@ -394,15 +396,16 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Virgule souscrite > virgule en chef : Ajouter "᫰" U+1AF0 par "\"". compose-3.yml [5a35ff6](https://github.com/dispoclavier/azerty-dcs/commit/5a35ff6105e9c00847d2f36547fe84c8aed09e82)
 	* Tréma :
 		* Corriger le caractère de base de "᫜" U+1ADC de "^" en "`". ibidem
-	* Sous Windows :
-		* Mouvoir le transpilateur de linux/outils/ à windows/outils/. dead-key-convert.pl [d6924ec](https://github.com/dispoclavier/azerty-dcs/commit/d6924ecc352f0f935ea22d57afd3c63a45dcabeb)
-		* Déboguer le transpilateur. dead-key-convert.pl [9f245c6](https://github.com/dispoclavier/azerty-dcs/commit/9f245c6cf933865afc50f450e99201daa7b46218), [0dc2d32](https://github.com/dispoclavier/azerty-dcs/commit/0dc2d3214afd7c30a0a059926351260a6522646b), [7cfba74](https://github.com/dispoclavier/azerty-dcs/commit/7cfba74c1c560dbe11a5cf169eba8cc5afcff81e), [8267e8d](https://github.com/dispoclavier/azerty-dcs/commit/8267e8d5365262cdfacfa5e131b6445657446f9e)
 * Installation :
 	* Sous Windows :
 		* Corriger les métadonnées dans les pilotes de disposition. kbbrFRs1.RC, kbbrFRs2.RC, kbfrAFs1.RC, kbfrAFs2.RC, kbfrdcs1.RC, kbfrdcs2.RC, kbfrFRr1.RC, kbfrFRr2.RC, kbfrFRs1.RC, kbfrFRs2.RC, kbfrPFs1.RC, kbfrPFs2.RC [c722026](https://github.com/dispoclavier/azerty-dcs/commit/c7220265c0a9197d7b372bc5dfd04c496ca6c454)
 		* Arrêter la distribution des clones de drivers. kbcommon-1.c, creadispo-projet.txt, kbbrFRs.C, kbbrFRs.klc, kbbrFRs.RC, kbbrFRs1.C, kbbrFRs1.klc, kbbrFRs1.RC, kbfrAFs.C, kbfrAFs.klc, kbfrAFs.RC, kbfrAFs1.C, kbfrAFs1.klc, kbfrAFs1.RC, kbfrdcs.C, kbfrdcs.klc, kbfrdcs.RC, kbfrdcs1.C, kbfrdcs1.klc, kbfrdcs1.RC, kbfrFRr.C, kbfrFRr.klc, kbfrFRr.RC, kbfrFRr1.C, kbfrFRr1.klc, kbfrFRr1.RC, kbfrFRr2.C, kbfrFRr2.klc, kbfrFRr2.RC, kbfrFRs.C, kbfrFRs.klc, kbfrFRs.RC, kbfrFRs1.C, kbfrFRs1.klc, kbfrFRs1.RC, kbfrPFs.C, kbfrPFs.klc, kbfrPFs.RC, kbfrPFs1.C, kbfrPFs1.klc, kbfrPFs1.RC [72dfd92](https://github.com/dispoclavier/azerty-dcs/commit/72dfd9257284ca386e2b891f990120447de93037)
 		* Corriger les noms de dossier des pilotes de disposition. creadispo.cmd, creadispo-projet.txt [716a58e](https://github.com/dispoclavier/azerty-dcs/commit/716a58e5bfe7c57918c3466b5516d0e4cc4f6770), [8e82cf0](https://github.com/dispoclavier/azerty-dcs/commit/8e82cf0599e4d9ea370f275899ede237a6eed33c), [c722026](https://github.com/dispoclavier/azerty-dcs/commit/c7220265c0a9197d7b372bc5dfd04c496ca6c454)
 		* Corriger l’en-tête du script de build pilotant KbdUTool. creadispo.cmd [e09fad0](https://github.com/dispoclavier/azerty-dcs/commit/e09fad05957133582a5bafa80d18d86ea01fba72)
+* Développement :
+	* Mouvoir le transpilateur de linux/outils/ à windows/outils/. dead-key-convert.pl [d6924ec](https://github.com/dispoclavier/azerty-dcs/commit/d6924ecc352f0f935ea22d57afd3c63a45dcabeb)
+	* Déboguer le transpilateur. dead-key-convert.pl [9f245c6](https://github.com/dispoclavier/azerty-dcs/commit/9f245c6cf933865afc50f450e99201daa7b46218), [0dc2d32](https://github.com/dispoclavier/azerty-dcs/commit/0dc2d3214afd7c30a0a059926351260a6522646b), [7cfba74](https://github.com/dispoclavier/azerty-dcs/commit/7cfba74c1c560dbe11a5cf169eba8cc5afcff81e), [8267e8d](https://github.com/dispoclavier/azerty-dcs/commit/8267e8d5365262cdfacfa5e131b6445657446f9e)
+	* Déboguer le tri du contenu des touches mortes. outils/settings.json, windows/outils/dead-key-convert.pl
 * Documentation :
 	* Corriger le descripteur de "​" U+200B en "ESPACE INVISIBLE". ressource/Udescripteurs.txt [11f95e7](https://github.com/dispoclavier/azerty-dcs/commit/11f95e755b211d43661cda58cd7176df1c46dd86)
 	* Vues de disposition : ajouter et corriger. azerty-dcs.json, azerty-dcs-verrcap.json, azerty-dcs.png, azerty-dcs-verrcap.png [b610b03](https://github.com/dispoclavier/azerty-dcs/commit/b610b03b7d09860b84d0cdbd988670ce79404b24), [6a43130](https://github.com/dispoclavier/azerty-dcs/commit/6a43130f2167e34efb2e663578f643b4ffbac108), [7d81980](https://github.com/dispoclavier/azerty-dcs/commit/7d819808b8f26b3f254e14fbb57d180169737519), [4a7953a](https://github.com/dispoclavier/azerty-dcs/commit/4a7953a56c19fd59eb7575dfd297efc5b0bb3c69), [d2025ef](https://github.com/dispoclavier/azerty-dcs/commit/d2025ef1e76a85b8e8150792a10e28a311ae7d3d), [8ba2058](https://github.com/dispoclavier/azerty-dcs/commit/8ba205820f45b773e5b7a68d12ae447e32e11f88), [503f5df](https://github.com/dispoclavier/azerty-dcs/commit/503f5dffe57cf26764997a05aa03110fee8bb5d5), [6cf5016](https://github.com/dispoclavier/azerty-dcs/commit/6cf5016a68ffac84f3d874f468f50b9246c2faba), [15cdaee](https://github.com/dispoclavier/azerty-dcs/commit/15cdaee60da8a7e734b802781a955ca53ad871c8), [88fc3ba](https://github.com/dispoclavier/azerty-dcs/commit/88fc3ba569ae06875f905e768cc8e8acb69afba2), [467e4fd](https://github.com/dispoclavier/azerty-dcs/commit/467e4fd3202a000b50828363538d1b34704a9744)

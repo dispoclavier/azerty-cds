@@ -5,7 +5,7 @@
 # 2025-12-23T0450+0100
 # 2025-12-31T1259+0100
 # 2026-03-16T1433+0100
-# 2026-11-28T0954+0100
+# 2026-12-01T1351+0100
 # = last modified
 #
 # This “dead key converter” generates DEADTRANS macro calls for Windows and is
@@ -320,6 +320,7 @@ sub dekeysym {
 	$keysym =~ s/~nbspace/00A0/;
 	$keysym =~ s/~nbthinspace/202F/;
 	$keysym =~ s/%exclam/!/;
+	$keysym =~ s/%excsection/00A7/;
 	$keysym =~ s/%quotedbl/"/;
 	$keysym =~ s/%quotEuroSign/20AC/;
 	$keysym =~ s/%hash/#/;
@@ -338,7 +339,6 @@ sub dekeysym {
 	$keysym =~ s/%slash/\//;
 	$keysym =~ s/%colon/:/;
 	$keysym =~ s/%semicolon/;/;
-	$keysym =~ s/%excsection/00A7/;
 	$keysym =~ s/%less/</;
 	$keysym =~ s/%equal/=/;
 	$keysym =~ s/%greater/>/;
@@ -346,6 +346,7 @@ sub dekeysym {
 	$keysym =~ s/%at/@/;
 	$keysym =~ s/%bracketleft/[/;
 	$keysym =~ s/%backslash/\\\\/;
+	$keysym =~ s/%baperiodcentered/00B7/;
 	$keysym =~ s/%bracketright/]/;
 	$keysym =~ s/%circum/^/;
 	$keysym =~ s/%underscore/_/;
@@ -367,7 +368,6 @@ sub dekeysym {
 	$keysym =~ s/emdash/2014/;
 	$keysym =~ s/Greek_horizbar/2015/;
 	$keysym =~ s/ellipsis/2026/;
-	$keysym =~ s/periodcentered/00B7/;
 	$keysym =~ s/eacute/00E9/;
 	$keysym =~ s/Eacute/00C9/;
 	$keysym =~ s/egrave/00E8/;
@@ -1640,6 +1640,7 @@ while ( my $line = <INPUT> ) {
 			$line =~ s/<EuroSign>/<\%quotEuroSign>/g;
 			$line =~ s/<section>/<\%excsection>/g;
 			$line =~ s/<rightsinglequotemark>/<\%aprightsingquotmark>/g;
+			$line =~ s/<periodcentered>/<\%baperiodcentered>/g;
 			$line =~ s/<ascii(circum|tilde)>/<\%$1>/g;
 			$line =~ s/<numbersign>/<\%hash>/g;
 			$line =~ s/<(ampersand|apostrophe|asterisk|at|backslash|bar|braceleft|braceright|bracketleft|bracketright

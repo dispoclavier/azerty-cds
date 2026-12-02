@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Update sorting                          7.1.0+23.0 Wed 2026-12-02T2309+0100
 * Update double diacritic base character  7.1.0+22.0 Sat 2026-11-28T1001+0100
 * Debug em dash visibilization            7.1.0+21.0 Fri 2026-11-27T2035+0100
 * Visibilize 4 dashes and minus sign      7.1.0+20.0 Fri 2026-11-27T1708+0100
@@ -1725,6 +1726,7 @@
 /*<!acute>                                                         */ DEADTRANS( L'*'	,0x00E1	,0x2022	,0x0000), // "*" ➔ "•" U+2022 BULLET
 /*<!acute>                                                         */ DEADTRANS( L'@'	,0x00E1	,0x25BF	,0x0000), // "@" ➔ "▿" U+25BF WHITE DOWN-POINTING SMALL TRIANGLE
 /*<!acute>                                                         */ DEADTRANS( L'\\'	,0x00E1	,0x27E7	,0x0000), // "\" ➔ "⟧" U+27E7 MATHEMATICAL RIGHT WHITE SQUARE BRACKET
+/*<!acute>                                                         */ DEADTRANS( 0x00B7	,0x00E1	,0x27E7	,0x0000), // "·" ➔ "⟧" U+27E7 MATHEMATICAL RIGHT WHITE SQUARE BRACKET
 /*<!acute>                                                         */ DEADTRANS( L'['	,0x00E1	,0x2752	,0x0000), // "[" ➔ "❒" U+2752 UPPER RIGHT SHADOWED WHITE SQUARE
 /*<!acute>                                                         */ DEADTRANS( L']'	,0x00E1	,0x2750	,0x0000), // "]" ➔ "❐" U+2750 UPPER RIGHT DROP-SHADOWED WHITE SQUARE
 /*<!acute>                                                         */ DEADTRANS( L'^'	,0x00E1	,0x2023	,0x0000), // "^" ➔ "‣" U+2023 TRIANGULAR BULLET
@@ -1786,7 +1788,6 @@
 /*<!acute>                                                         */ DEADTRANS( L'o'	,0x00E1	,0x00F3	,0x0000), // "o" ➔ "ó" U+00F3 LATIN SMALL LETTER O WITH ACUTE
 /*<!acute>                                                         */ DEADTRANS( L'P'	,0x00E1	,0x1E54	,0x0000), // "P" ➔ "Ṕ" U+1E54 LATIN CAPITAL LETTER P WITH ACUTE
 /*<!acute>                                                         */ DEADTRANS( L'p'	,0x00E1	,0x1E55	,0x0000), // "p" ➔ "ṕ" U+1E55 LATIN SMALL LETTER P WITH ACUTE
-/*<!acute>                                                         */ DEADTRANS( 0x00B7	,0x00E1	,0x27E7	,0x0000), // "·" ➔ "⟧" U+27E7 MATHEMATICAL RIGHT WHITE SQUARE BRACKET
 /*<!acute>                                                         */ DEADTRANS( L'Q'	,0x00E1	,0x00A6	,0x0000), // "Q" ➔ "¦" U+00A6 BROKEN BAR repurposed as multikey symbol
 /*<!acute>                                                         */ DEADTRANS( L'q'	,0x00E1	,0x00A6	,0x0000), // "q" ➔ "¦" U+00A6 BROKEN BAR repurposed as multikey symbol
 /*<!acute>                                                         */ DEADTRANS( L'R'	,0x00E1	,0x0154	,0x0000), // "R" ➔ "Ŕ" U+0154 LATIN CAPITAL LETTER R WITH ACUTE
@@ -1984,6 +1985,7 @@
 /*<!bar>                                                           */ DEADTRANS( L'\''	,0x024D	,0x02A1	,0x0000), // "'" ➔ "ʡ" U+02A1 LATIN LETTER GLOTTAL STOP WITH STROKE
 /*<!bar>                                                           */ DEADTRANS( 0x2019	,0x024D	,0x02A1	,0x0000), // "’" ➔ "ʡ" U+02A1 LATIN LETTER GLOTTAL STOP WITH STROKE
 /*<!bar>                                                           */ DEADTRANS( L'\\'	,0x024D	,0x02A2	,0x0000), // "\" ➔ "ʢ" U+02A2 LATIN LETTER REVERSED GLOTTAL STOP WITH STROKE
+/*<!bar>                                                           */ DEADTRANS( 0x00B7	,0x024D	,0x02A2	,0x0000), // "·" ➔ "ʢ" U+02A2 LATIN LETTER REVERSED GLOTTAL STOP WITH STROKE
 /*<!bar>                                                           */ DEADTRANS( L'|'	,0x024D	,0x2E20	,0x0000), // "|" ➔ "⸠" U+2E20 LEFT VERTICAL BAR WITH QUILL
 /*<!bar>                                                           */ DEADTRANS( L'{'	,0x024D	,0x29B5	,0x0000), // "{" ➔ "⦵" U+29B5 CIRCLE WITH HORIZONTAL BAR
 /*<!bar>                                                           */ DEADTRANS( L'['	,0x024D	,0x2E55	,0x0000), // "[" ➔ "⹕" U+2E55 LEFT SQUARE BRACKET WITH STROKE
@@ -2033,7 +2035,6 @@
 /*<!bar>                                                           */ DEADTRANS( L'o'	,0x024D	,0x0275	,0x0000), // "o" ➔ "ɵ" U+0275 LATIN SMALL LETTER BARRED O
 /*<!bar>                                                           */ DEADTRANS( L'p'	,0x024D	,0x1D7D	,0x0000), // "p" ➔ "ᵽ" U+1D7D LATIN SMALL LETTER P WITH STROKE
 /*<!bar>                                                           */ DEADTRANS( L'P'	,0x024D	,0x2C63	,0x0000), // "P" ➔ "Ᵽ" U+2C63 LATIN CAPITAL LETTER P WITH STROKE
-/*<!bar>                                                           */ DEADTRANS( 0x00B7	,0x024D	,0x02A2	,0x0000), // "·" ➔ "ʢ" U+02A2 LATIN LETTER REVERSED GLOTTAL STOP WITH STROKE
 /*<!bar>                                                           */ DEADTRANS( L'Q'	,0x024D	,0x01BE	,0x0000), // "Q" ➔ "ƾ" U+01BE LATIN LETTER INVERTED GLOTTAL STOP WITH STROKE
 /*<!bar>                                                           */ DEADTRANS( L'q'	,0x024D	,0x02A1	,0x0000), // "q" ➔ "ʡ" U+02A1 LATIN LETTER GLOTTAL STOP WITH STROKE
 /*<!bar>                                                           */ DEADTRANS( L'R'	,0x024D	,0x024C	,0x0000), // "R" ➔ "Ɍ" U+024C LATIN CAPITAL LETTER R WITH STROKE
@@ -3255,6 +3256,7 @@
 /*<!circumflex>                                                    */ DEADTRANS( 0x2019	,0x00EA	,0x2018	,0x0000), // "’" ➔ "‘" U+2018 LEFT SINGLE QUOTATION MARK, single turned comma quotation mark
 /*<!circumflex>                                                    */ DEADTRANS( L'*'	,0x00EA	,0x2042	,0x0000), // "*" ➔ "⁂" U+2042 ASTERISM
 /*<!circumflex>                                                    */ DEADTRANS( L'@'	,0x00EA	,0x2A36	,0x0000), // "@" ➔ "⨶" U+2A36 CIRCLED MULTIPLICATION SIGN WITH CIRCUMFLEX ACCENT
+/*<!circumflex>                                                    */ DEADTRANS( 0x00B7	,0x00EA	,0x007C	,0x0000), // "·" ➔ "|" U+007C VERTICAL LINE
 /*<!circumflex>                                                    */ DEADTRANS( L'|'	,0x00EA	,0x2E36	,0x0000), // "|" ➔ "⸶" U+2E36 DAGGER WITH LEFT GUARD
 /*<!circumflex>                                                    */ DEADTRANS( L'{'	,0x00EA	,0x27E8	,0x0000), // "{" ➔ "⟨" U+27E8 MATHEMATICAL LEFT ANGLE BRACKET
 /*<!circumflex>                                                    */ DEADTRANS( L'}'	,0x00EA	,0x27E9	,0x0000), // "}" ➔ "⟩" U+27E9 MATHEMATICAL RIGHT ANGLE BRACKET
@@ -3324,7 +3326,6 @@
 /*<!circumflex>                                                    */ DEADTRANS( 0x00D7	,0x00EA	,0x2A36	,0x0000), // "×" ➔ "⨶" U+2A36 CIRCLED MULTIPLICATION SIGN WITH CIRCUMFLEX ACCENT
 /*<!circumflex>                                                    */ DEADTRANS( L'O'	,0x00EA	,0x00D4	,0x0000), // "O" ➔ "Ô" U+00D4 LATIN CAPITAL LETTER O WITH CIRCUMFLEX
 /*<!circumflex>                                                    */ DEADTRANS( L'o'	,0x00EA	,0x00F4	,0x0000), // "o" ➔ "ô" U+00F4 LATIN SMALL LETTER O WITH CIRCUMFLEX
-/*<!circumflex>                                                    */ DEADTRANS( 0x00B7	,0x00EA	,0x007C	,0x0000), // "·" ➔ "|" U+007C VERTICAL LINE
 /*<!circumflex>                                                    */ DEADTRANS( L'S'	,0x00EA	,0x015C	,0x0000), // "S" ➔ "Ŝ" U+015C LATIN CAPITAL LETTER S WITH CIRCUMFLEX
 /*<!circumflex>                                                    */ DEADTRANS( L's'	,0x00EA	,0x015D	,0x0000), // "s" ➔ "ŝ" U+015D LATIN SMALL LETTER S WITH CIRCUMFLEX
 /*<!circumflex>                                                    */ DEADTRANS( 0x00B3	,0x00EA	,0x2033	,0x0000), // "³" ➔ "″" U+2033 DOUBLE PRIME
@@ -3654,6 +3655,7 @@
 /*<!diaeresis>                                                     */ DEADTRANS( L'*'	,0x00EB	,0x2051	,0x0000), // "*" ➔ "⁑" U+2051 TWO ASTERISKS ALIGNED VERTICALLY
 /*<!diaeresis>                                                     */ DEADTRANS( L'@'	,0x00EB	,0x25BE	,0x0000), // "@" ➔ "▾" U+25BE BLACK DOWN-POINTING SMALL TRIANGLE
 /*<!diaeresis>                                                     */ DEADTRANS( L'\\'	,0x00EB	,0x00A6	,0x0000), // "\" ➔ "¦" U+00A6 BROKEN BAR repurposed as multikey symbol
+/*<!diaeresis>                                                     */ DEADTRANS( 0x00B7	,0x00EB	,0x00A6	,0x0000), // "·" ➔ "¦" U+00A6 BROKEN BAR repurposed as multikey symbol
 /*<!diaeresis>                                                     */ DEADTRANS( L'^'	,0x00EB	,0x1ADC	,0x0000), // "^" ➔ "᫜" U+1ADC COMBINING DIAERESIS WITH RAISED LEFT DOT
 /*<!diaeresis>                                                     */ DEADTRANS( L'$'	,0x00EB	,0x017F	,0x0000), // "$" ➔ "ſ" U+017F LATIN SMALL LETTER LONG S
 /*<!diaeresis>                                                     */ DEADTRANS( L'='	,0x00EB	,0x207C	,0x0000), // "=" ➔ "⁼" U+207C SUPERSCRIPT EQUALS SIGN
@@ -3694,7 +3696,6 @@
 /*<!diaeresis>                                                     */ DEADTRANS( L'i'	,0x00EB	,0x00EF	,0x0000), // "i" ➔ "ï" U+00EF LATIN SMALL LETTER I WITH DIAERESIS
 /*<!diaeresis>                                                     */ DEADTRANS( L'O'	,0x00EB	,0x00D6	,0x0000), // "O" ➔ "Ö" U+00D6 LATIN CAPITAL LETTER O WITH DIAERESIS
 /*<!diaeresis>                                                     */ DEADTRANS( L'o'	,0x00EB	,0x00F6	,0x0000), // "o" ➔ "ö" U+00F6 LATIN SMALL LETTER O WITH DIAERESIS
-/*<!diaeresis>                                                     */ DEADTRANS( 0x00B7	,0x00EB	,0x00A6	,0x0000), // "·" ➔ "¦" U+00A6 BROKEN BAR repurposed as multikey symbol
 /*<!diaeresis>                                                     */ DEADTRANS( L's'	,0x00EB	,0x00DF	,0x0000), // "s" ➔ "ß" U+00DF LATIN SMALL LETTER SHARP S
 /*<!diaeresis>                                                     */ DEADTRANS( L'S'	,0x00EB	,0x1E9E	,0x0000), // "S" ➔ "ẞ" U+1E9E LATIN CAPITAL LETTER SHARP S
 /*<!diaeresis>                                                     */ DEADTRANS( L't'	,0x00EB	,0x1E97	,0x0000), // "t" ➔ "ẗ" U+1E97 LATIN SMALL LETTER T WITH DIAERESIS
@@ -3759,6 +3760,7 @@
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'*'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "*" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'@'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "@" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'\\'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "\" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
+/*<!doubleacute><!reversed>                                        */ DEADTRANS( 0x00B7	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "·" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'|'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "|" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'{'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "{" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'}'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "}" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
@@ -3830,7 +3832,6 @@
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'o'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "o" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'P'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "P" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'p'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "p" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
-/*<!doubleacute><!reversed>                                        */ DEADTRANS( 0x00B7	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "·" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'Q'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "Q" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'q'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "q" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'R'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "R" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
@@ -3929,8 +3930,8 @@
 /*<!flag><!flag><!flag>                                            */ DEADTRANS( L'Z'	,0x003D	,0xDDFF	,0x0000), // High surrogate: D83C; "Z" ➔ "🇿" U+1F1FF REGIONAL INDICATOR SYMBOL LETTER Z
 /*<!flag><!flag><!flag>                                            */ DEADTRANS( L'z'	,0x003D	,0xDDFF	,0x0000), // High surrogate: D83C; "z" ➔ "🇿" U+1F1FF REGIONAL INDICATOR SYMBOL LETTER Z
 /*<!flag><!flag>                                                   */ DEADTRANS( L'\\'	,0x2691	,0xDFF4	,0x0000), // High surrogate: D83C; "\" ➔ "🏴" U+1F3F4 WAVING BLACK FLAG
-/*<!flag><!flag>                                                   */ DEADTRANS( L'/'	,0x2691	,0xDFF3	,0x0000), // High surrogate: D83C; "/" ➔ "🏳" U+1F3F3 WAVING WHITE FLAG
 /*<!flag><!flag>                                                   */ DEADTRANS( 0x00B7	,0x2691	,0xDFF4	,0x0000), // High surrogate: D83C; "·" ➔ "🏴" U+1F3F4 WAVING BLACK FLAG
+/*<!flag><!flag>                                                   */ DEADTRANS( L'/'	,0x2691	,0xDFF3	,0x0000), // High surrogate: D83C; "/" ➔ "🏳" U+1F3F3 WAVING WHITE FLAG
 /*<!flag><!flag>                                                   */ DEADTRANS( 0x00A0	,0x2691	,0x2691	,0x0000), // " " ➔ "⚑" U+2691 BLACK FLAG
 /*<!flag><!flag>                                                   */ DEADTRANS( 0x202F	,0x2691	,0x2690	,0x0000), // " " ➔ "⚐" U+2690 WHITE FLAG
 /*<!flag><!flag>                                                   */ DEADTRANS( L' '	,0x2691	,0x0347	,0x0000), // " " ➔ "͇" U+0347 COMBINING EQUALS SIGN BELOW
@@ -3949,6 +3950,7 @@
 /*<!flag><!group><3>                                               */ DEADTRANS( 0x2019	,0x2287	,0x2287	,0x0000), // "’" ➔ "⊇" U+2287 SUPERSET OF OR EQUAL TO
 /*<!flag><!group><3>                                               */ DEADTRANS( L'`'	,0x2287	,0x22BD	,0x0000), // "`" ➔ "⊽" U+22BD NOR
 /*<!flag>                                                          */ DEADTRANS( L'\\'	,0x2690	,0xDFF4	,0x0000), // High surrogate: D83C; "\" ➔ "🏴" U+1F3F4 WAVING BLACK FLAG
+/*<!flag>                                                          */ DEADTRANS( 0x00B7	,0x2690	,0xDFF4	,0x0000), // High surrogate: D83C; "·" ➔ "🏴" U+1F3F4 WAVING BLACK FLAG
 /*<!flag>                                                          */ DEADTRANS( L'-'	,0x2690	,0x2E40	,0x0000), // "-" ➔ "⹀" U+2E40 DOUBLE HYPHEN
 /*<!flag>                                                          */ DEADTRANS( L'/'	,0x2690	,0xDFF3	,0x0000), // High surrogate: D83C; "/" ➔ "🏳" U+1F3F3 WAVING WHITE FLAG
 /*<!flag>                                                          */ DEADTRANS( L'0'	,0x2690	,0x21D5	,0x0000), // "0" ➔ "⇕" U+21D5 UP DOWN DOUBLE ARROW
@@ -3961,7 +3963,6 @@
 /*<!flag>                                                          */ DEADTRANS( L'7'	,0x2690	,0x21D6	,0x0000), // "7" ➔ "⇖" U+21D6 NORTH WEST DOUBLE ARROW
 /*<!flag>                                                          */ DEADTRANS( L'8'	,0x2690	,0x21D1	,0x0000), // "8" ➔ "⇑" U+21D1 UPWARDS DOUBLE ARROW
 /*<!flag>                                                          */ DEADTRANS( L'9'	,0x2690	,0x21D7	,0x0000), // "9" ➔ "⇗" U+21D7 NORTH EAST DOUBLE ARROW
-/*<!flag>                                                          */ DEADTRANS( 0x00B7	,0x2690	,0xDFF4	,0x0000), // High surrogate: D83C; "·" ➔ "🏴" U+1F3F4 WAVING BLACK FLAG
 /*<!flag>                                                          */ DEADTRANS( 0x00A0	,0x2690	,0x02ED	,0x0000), // " " ➔ "˭" U+02ED MODIFIER LETTER UNASPIRATED
 /*<!flag>                                                          */ DEADTRANS( 0x202F	,0x2690	,0x02ED	,0x0000), // " " ➔ "˭" U+02ED MODIFIER LETTER UNASPIRATED
 /*<!flag>                                                          */ DEADTRANS( L' '	,0x2690	,0x1AE8	,0x0000), // " " ➔ "᫨" U+1AE8 COMBINING EQUALS SIGN ABOVE
@@ -4713,6 +4714,7 @@
 /*<!greek><!greek>                                                 */ DEADTRANS( 0x26AA	,0x229A	,0x26AA	,0x0000), // "⚪" ➔ "⚪" U+26AA MEDIUM WHITE CIRCLE
 /*<!greek><!greek>                                                 */ DEADTRANS( L'*'	,0x229A	,0x229B	,0x0000), // "*" ➔ "⊛" U+229B CIRCLED ASTERISK OPERATOR
 /*<!greek><!greek>                                                 */ DEADTRANS( L'\\'	,0x229A	,0x29B8	,0x0000), // "\" ➔ "⦸" U+29B8 CIRCLED REVERSE SOLIDUS
+/*<!greek><!greek>                                                 */ DEADTRANS( 0x00B7	,0x229A	,0x29B8	,0x0000), // "·" ➔ "⦸" U+29B8 CIRCLED REVERSE SOLIDUS
 /*<!greek><!greek>                                                 */ DEADTRANS( L':'	,0x229A	,0x2A38	,0x0000), // ":" ➔ "⨸" U+2A38 CIRCLED DIVISION SIGN
 /*<!greek><!greek>                                                 */ DEADTRANS( L'='	,0x229A	,0x229C	,0x0000), // "=" ➔ "⊜" U+229C CIRCLED EQUALS
 /*<!greek><!greek>                                                 */ DEADTRANS( L'>'	,0x229A	,0x29C1	,0x0000), // ">" ➔ "⧁" U+29C1 CIRCLED GREATER-THAN
@@ -4772,7 +4774,6 @@
 /*<!greek><!greek>                                                 */ DEADTRANS( L'o'	,0x229A	,0x24DE	,0x0000), // "o" ➔ "ⓞ" U+24DE CIRCLED LATIN SMALL LETTER O
 /*<!greek><!greek>                                                 */ DEADTRANS( L'P'	,0x229A	,0x24C5	,0x0000), // "P" ➔ "Ⓟ" U+24C5 CIRCLED LATIN CAPITAL LETTER P
 /*<!greek><!greek>                                                 */ DEADTRANS( L'p'	,0x229A	,0x24DF	,0x0000), // "p" ➔ "ⓟ" U+24DF CIRCLED LATIN SMALL LETTER P
-/*<!greek><!greek>                                                 */ DEADTRANS( 0x00B7	,0x229A	,0x29B8	,0x0000), // "·" ➔ "⦸" U+29B8 CIRCLED REVERSE SOLIDUS
 /*<!greek><!greek>                                                 */ DEADTRANS( L'Q'	,0x229A	,0x24C6	,0x0000), // "Q" ➔ "Ⓠ" U+24C6 CIRCLED LATIN CAPITAL LETTER Q
 /*<!greek><!greek>                                                 */ DEADTRANS( L'q'	,0x229A	,0x24E0	,0x0000), // "q" ➔ "ⓠ" U+24E0 CIRCLED LATIN SMALL LETTER Q
 /*<!greek><!greek>                                                 */ DEADTRANS( L'R'	,0x229A	,0x24C7	,0x0000), // "R" ➔ "Ⓡ" U+24C7 CIRCLED LATIN CAPITAL LETTER R
@@ -5232,6 +5233,7 @@
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'*'	,0x2463	,0x274C	,0x0000), // "*" ➔ "❌" U+274C CROSS MARK emoji
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'@'	,0x2463	,0x25CF	,0x0000), // "@" ➔ "●" U+25CF BLACK CIRCLE math
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'\\'	,0x2463	,0x267B	,0x0000), // "\" ➔ "♻" U+267B BLACK UNIVERSAL RECYCLING SYMBOL emoji
+/*<!group><!group><!group><!group>                                 */ DEADTRANS( 0x00B7	,0x2463	,0x267B	,0x0000), // "·" ➔ "♻" U+267B BLACK UNIVERSAL RECYCLING SYMBOL emoji
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'|'	,0x2463	,0x2051	,0x0000), // "|" ➔ "⁑" U+2051 TWO ASTERISKS ALIGNED VERTICALLY
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'{'	,0x2463	,0x2B55	,0x0000), // "{" ➔ "⭕" U+2B55 HEAVY LARGE CIRCLE emoji, hollow red circle
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'}'	,0x2463	,0x26F1	,0x0000), // "}" ➔ "⛱" U+26F1 UMBRELLA ON GROUND emoji
@@ -5302,7 +5304,6 @@
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'o'	,0x2463	,0x2C77	,0x0000), // "o" ➔ "ⱷ" U+2C77 LATIN SMALL LETTER TAILLESS PHI
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'P'	,0x2463	,0xA754	,0x0000), // "P" ➔ "Ꝕ" U+A754 LATIN CAPITAL LETTER P WITH SQUIRREL TAIL
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'p'	,0x2463	,0xA755	,0x0000), // "p" ➔ "ꝕ" U+A755 LATIN SMALL LETTER P WITH SQUIRREL TAIL
-/*<!group><!group><!group><!group>                                 */ DEADTRANS( 0x00B7	,0x2463	,0x267B	,0x0000), // "·" ➔ "♻" U+267B BLACK UNIVERSAL RECYCLING SYMBOL emoji
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'q'	,0x2463	,0x1D25	,0x0000), // "q" ➔ "ᴥ" U+1D25 LATIN LETTER AIN
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'Q'	,0x2463	,0x1D5C	,0x0000), // "Q" ➔ "ᵜ" U+1D5C MODIFIER LETTER SMALL AIN
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'R'	,0x2463	,0xAB45	,0x0000), // "R" ➔ "ꭅ" U+AB45 LATIN SMALL LETTER STIRRUP R
@@ -5331,6 +5332,7 @@
 /*<!group><!group><!group>                                         */ DEADTRANS( L'*'	,0x2462	,0x00D7	,0x0000), // "*" ➔ "×" U+00D7 MULTIPLICATION SIGN math
 /*<!group><!group><!group>                                         */ DEADTRANS( L'@'	,0x2462	,0x26AA	,0x0000), // "@" ➔ "⚪" U+26AA MEDIUM WHITE CIRCLE emoji
 /*<!group><!group><!group>                                         */ DEADTRANS( L'\\'	,0x2462	,0x221C	,0x0000), // "\" ➔ "∜" U+221C FOURTH ROOT math
+/*<!group><!group><!group>                                         */ DEADTRANS( 0x00B7	,0x2462	,0x221C	,0x0000), // "·" ➔ "∜" U+221C FOURTH ROOT math
 /*<!group><!group><!group>                                         */ DEADTRANS( L'|'	,0x2462	,0x2042	,0x0000), // "|" ➔ "⁂" U+2042 ASTERISM
 /*<!group><!group><!group>                                         */ DEADTRANS( L'{'	,0x2462	,0x2210	,0x0000), // "{" ➔ "∐" U+2210 N-ARY COPRODUCT math
 /*<!group><!group><!group>                                         */ DEADTRANS( L'}'	,0x2462	,0x220F	,0x0000), // "}" ➔ "∏" U+220F N-ARY PRODUCT math
@@ -5404,7 +5406,6 @@
 /*<!group><!group><!group>                                         */ DEADTRANS( L'o'	,0x2462	,0x0223	,0x0000), // "o" ➔ "ȣ" U+0223 LATIN SMALL LETTER OU
 /*<!group><!group><!group>                                         */ DEADTRANS( L'P'	,0x2462	,0xA752	,0x0000), // "P" ➔ "Ꝓ" U+A752 LATIN CAPITAL LETTER P WITH FLOURISH
 /*<!group><!group><!group>                                         */ DEADTRANS( L'p'	,0x2462	,0xA753	,0x0000), // "p" ➔ "ꝓ" U+A753 LATIN SMALL LETTER P WITH FLOURISH
-/*<!group><!group><!group>                                         */ DEADTRANS( 0x00B7	,0x2462	,0x221C	,0x0000), // "·" ➔ "∜" U+221C FOURTH ROOT math
 /*<!group><!group><!group>                                         */ DEADTRANS( L'Q'	,0x2462	,0xA78B	,0x0000), // "Q" ➔ "Ꞌ" U+A78B LATIN CAPITAL LETTER SALTILLO
 /*<!group><!group><!group>                                         */ DEADTRANS( L'q'	,0x2462	,0xA78C	,0x0000), // "q" ➔ "ꞌ" U+A78C LATIN SMALL LETTER SALTILLO
 /*<!group><!group><!group>                                         */ DEADTRANS( L'R'	,0x2462	,0xA75A	,0x0000), // "R" ➔ "Ꝛ" U+A75A LATIN CAPITAL LETTER R ROTUNDA
@@ -5433,6 +5434,7 @@
 /*<!group><!group>                                                 */ DEADTRANS( L'*'	,0x2461	,0x2716	,0x0000), // "*" ➔ "✖" U+2716 HEAVY MULTIPLICATION X emoji
 /*<!group><!group>                                                 */ DEADTRANS( L'@'	,0x2461	,0x26AB	,0x0000), // "@" ➔ "⚫" U+26AB MEDIUM BLACK CIRCLE emoji
 /*<!group><!group>                                                 */ DEADTRANS( L'\\'	,0x2461	,0x221B	,0x0000), // "\" ➔ "∛" U+221B CUBE ROOT math
+/*<!group><!group>                                                 */ DEADTRANS( 0x00B7	,0x2461	,0x221B	,0x0000), // "·" ➔ "∛" U+221B CUBE ROOT math
 /*<!group><!group>                                                 */ DEADTRANS( L'|'	,0x2461	,0x2021	,0x0000), // "|" ➔ "‡" U+2021 DOUBLE DAGGER
 /*<!group><!group>                                                 */ DEADTRANS( L'{'	,0x2461	,0x2205	,0x0000), // "{" ➔ "∅" U+2205 EMPTY SET math
 /*<!group><!group>                                                 */ DEADTRANS( L'}'	,0x2461	,0x262E	,0x0000), // "}" ➔ "☮" U+262E PEACE SYMBOL emoji
@@ -5508,7 +5510,6 @@
 /*<!group><!group>                                                 */ DEADTRANS( L'o'	,0x2461	,0x0254	,0x0000), // "o" ➔ "ɔ" U+0254 LATIN SMALL LETTER OPEN O
 /*<!group><!group>                                                 */ DEADTRANS( L'P'	,0x2461	,0x01A4	,0x0000), // "P" ➔ "Ƥ" U+01A4 LATIN CAPITAL LETTER P WITH HOOK
 /*<!group><!group>                                                 */ DEADTRANS( L'p'	,0x2461	,0x01A5	,0x0000), // "p" ➔ "ƥ" U+01A5 LATIN SMALL LETTER P WITH HOOK
-/*<!group><!group>                                                 */ DEADTRANS( 0x00B7	,0x2461	,0x221B	,0x0000), // "·" ➔ "∛" U+221B CUBE ROOT math
 /*<!group><!group>                                                 */ DEADTRANS( L'Q'	,0x2461	,0x0294	,0x0000), // "Q" ➔ "ʔ" U+0294 LATIN LETTER GLOTTAL STOP
 /*<!group><!group>                                                 */ DEADTRANS( L'q'	,0x2461	,0x0294	,0x0000), // "q" ➔ "ʔ" U+0294 LATIN LETTER GLOTTAL STOP
 /*<!group><!group>                                                 */ DEADTRANS( L'r'	,0x2461	,0x025D	,0x0000), // "r" ➔ "ɝ" U+025D LATIN SMALL LETTER REVERSED OPEN E WITH HOOK
@@ -5540,6 +5541,7 @@
 /*<!group>                                                         */ DEADTRANS( L'*'	,0x2460	,0x2717	,0x0000), // "*" ➔ "✗" U+2717 BALLOT X
 /*<!group>                                                         */ DEADTRANS( L'@'	,0x2460	,0x25CC	,0x0000), // "@" ➔ "◌" U+25CC DOTTED CIRCLE, generic base character for combining diacritics
 /*<!group>                                                         */ DEADTRANS( L'\\'	,0x2460	,0x221A	,0x0000), // "\" ➔ "√" U+221A SQUARE ROOT math
+/*<!group>                                                         */ DEADTRANS( 0x00B7	,0x2460	,0x221A	,0x0000), // "·" ➔ "√" U+221A SQUARE ROOT math
 /*<!group>                                                         */ DEADTRANS( L'|'	,0x2460	,0x2020	,0x0000), // "|" ➔ "†" U+2020 DAGGER
 /*<!group>                                                         */ DEADTRANS( L'{'	,0x2460	,0x03A9	,0x0000), // "{" ➔ "Ω" U+03A9 GREEK CAPITAL LETTER OMEGA
 /*<!group>                                                         */ DEADTRANS( L'}'	,0x2460	,0x03C0	,0x0000), // "}" ➔ "π" U+03C0 GREEK SMALL LETTER PI math
@@ -5576,6 +5578,7 @@
 /*<!group><0>                                                      */ DEADTRANS( L'*'	,0x2469	,0x274E	,0x0000), // "*" ➔ "❎" U+274E NEGATIVE SQUARED CROSS MARK emoji, cross mark button
 /*<!group><0>                                                      */ DEADTRANS( L'@'	,0x2469	,0x23FA	,0x0000), // "@" ➔ "⏺" U+23FA BLACK CIRCLE FOR RECORD emoji, record button
 /*<!group><0>                                                      */ DEADTRANS( L'\\'	,0x2469	,0x232B	,0x0000), // "\" ➔ "⌫" U+232B ERASE TO THE LEFT
+/*<!group><0>                                                      */ DEADTRANS( 0x00B7	,0x2469	,0x232B	,0x0000), // "·" ➔ "⌫" U+232B ERASE TO THE LEFT
 /*<!group><0>                                                      */ DEADTRANS( L'|'	,0x2469	,0x2659	,0x0000), // "|" ➔ "♙" U+2659 WHITE CHESS PAWN
 /*<!group><0>                                                      */ DEADTRANS( L'{'	,0x2469	,0x2742	,0x0000), // "{" ➔ "❂" U+2742 CIRCLED OPEN CENTRE EIGHT POINTED STAR
 /*<!group><0>                                                      */ DEADTRANS( L'}'	,0x2469	,0x2E3F	,0x0000), // "}" ➔ "⸿" U+2E3F CAPITULUM
@@ -5863,7 +5866,6 @@
 /*<!group><0>                                                      */ DEADTRANS( L'o'	,0x2469	,0xDDC8	,0x0000), // High surrogate: D835; "o" ➔ "𝗈" U+1D5C8 MATHEMATICAL SANS-SERIF SMALL O
 /*<!group><0>                                                      */ DEADTRANS( L'P'	,0x2469	,0xDDAF	,0x0000), // High surrogate: D835; "P" ➔ "𝖯" U+1D5AF MATHEMATICAL SANS-SERIF CAPITAL P
 /*<!group><0>                                                      */ DEADTRANS( L'p'	,0x2469	,0xDDC9	,0x0000), // High surrogate: D835; "p" ➔ "𝗉" U+1D5C9 MATHEMATICAL SANS-SERIF SMALL P
-/*<!group><0>                                                      */ DEADTRANS( 0x00B7	,0x2469	,0x232B	,0x0000), // "·" ➔ "⌫" U+232B ERASE TO THE LEFT
 /*<!group><0>                                                      */ DEADTRANS( L'Q'	,0x2469	,0xDDB0	,0x0000), // High surrogate: D835; "Q" ➔ "𝖰" U+1D5B0 MATHEMATICAL SANS-SERIF CAPITAL Q
 /*<!group><0>                                                      */ DEADTRANS( L'q'	,0x2469	,0xDDCA	,0x0000), // High surrogate: D835; "q" ➔ "𝗊" U+1D5CA MATHEMATICAL SANS-SERIF SMALL Q
 /*<!group><0>                                                      */ DEADTRANS( L'R'	,0x2469	,0xDDB1	,0x0000), // High surrogate: D835; "R" ➔ "𝖱" U+1D5B1 MATHEMATICAL SANS-SERIF CAPITAL R
@@ -5893,6 +5895,7 @@
 /*<!group><1>                                                      */ DEADTRANS( L'*'	,0x246A	,0x2627	,0x0000), // "*" ➔ "☧" U+2627 CHI RHO
 /*<!group><1>                                                      */ DEADTRANS( L'@'	,0x246A	,0x2041	,0x0000), // "@" ➔ "⁁" U+2041 CARET INSERTION POINT
 /*<!group><1>                                                      */ DEADTRANS( L'\\'	,0x246A	,0x00AE	,0x0000), // "\" ➔ "®" U+00AE REGISTERED SIGN emoji
+/*<!group><1>                                                      */ DEADTRANS( 0x00B7	,0x246A	,0x00AE	,0x0000), // "·" ➔ "®" U+00AE REGISTERED SIGN emoji
 /*<!group><1>                                                      */ DEADTRANS( L'|'	,0x246A	,0x2223	,0x0000), // "|" ➔ "∣" U+2223 DIVIDES math
 /*<!group><1>                                                      */ DEADTRANS( L'{'	,0x246A	,0x2692	,0x0000), // "{" ➔ "⚒" U+2692 HAMMER AND PICK emoji
 /*<!group><1>                                                      */ DEADTRANS( L'}'	,0x246A	,0x00B6	,0x0000), // "}" ➔ "¶" U+00B6 PILCROW SIGN
@@ -5960,7 +5963,6 @@
 /*<!group><1>                                                      */ DEADTRANS( L'o'	,0x246A	,0xA79D	,0x0000), // "o" ➔ "ꞝ" U+A79D LATIN SMALL LETTER VOLAPUK OE
 /*<!group><1>                                                      */ DEADTRANS( L'p'	,0x246A	,0x033A	,0x0000), // "p" ➔ "̺" U+033A COMBINING INVERTED BRIDGE BELOW
 /*<!group><1>                                                      */ DEADTRANS( L'P'	,0x246A	,0x20E9	,0x0000), // "P" ➔ "⃩" U+20E9 COMBINING WIDE BRIDGE ABOVE
-/*<!group><1>                                                      */ DEADTRANS( 0x00B7	,0x246A	,0x00AE	,0x0000), // "·" ➔ "®" U+00AE REGISTERED SIGN emoji
 /*<!group><1>                                                      */ DEADTRANS( L'Q'	,0x246A	,0xA72A	,0x0000), // "Q" ➔ "Ꜫ" U+A72A LATIN CAPITAL LETTER TRESILLO
 /*<!group><1>                                                      */ DEADTRANS( L'q'	,0x246A	,0xA72B	,0x0000), // "q" ➔ "ꜫ" U+A72B LATIN SMALL LETTER TRESILLO
 /*<!group><1>                                                      */ DEADTRANS( L'R'	,0x246A	,0x01A6	,0x0000), // "R" ➔ "Ʀ" U+01A6 LATIN LETTER YR
@@ -5987,6 +5989,7 @@
 /*<!group><2>                                                      */ DEADTRANS( L'*'	,0x246B	,0x2217	,0x0000), // "*" ➔ "∗" U+2217 ASTERISK OPERATOR math
 /*<!group><2>                                                      */ DEADTRANS( L'@'	,0x246B	,0x2756	,0x0000), // "@" ➔ "❖" U+2756 BLACK DIAMOND MINUS WHITE X
 /*<!group><2>                                                      */ DEADTRANS( L'\\'	,0x246B	,0x2216	,0x0000), // "\" ➔ "∖" U+2216 SET MINUS math
+/*<!group><2>                                                      */ DEADTRANS( 0x00B7	,0x246B	,0x2216	,0x0000), // "·" ➔ "∖" U+2216 SET MINUS math
 /*<!group><2>                                                      */ DEADTRANS( L'|'	,0x246B	,0x2225	,0x0000), // "|" ➔ "∥" U+2225 PARALLEL TO math
 /*<!group><2>                                                      */ DEADTRANS( L'{'	,0x246B	,0x00BA	,0x0000), // "{" ➔ "º" U+00BA MASCULINE ORDINAL INDICATOR
 /*<!group><2>                                                      */ DEADTRANS( L'}'	,0x246B	,0x26CF	,0x0000), // "}" ➔ "⛏" U+26CF PICK emoji
@@ -6058,7 +6061,6 @@
 /*<!group><2>                                                      */ DEADTRANS( L'o'	,0x246B	,0xAB3D	,0x0000), // "o" ➔ "ꬽ" U+AB3D LATIN SMALL LETTER BLACKLETTER O
 /*<!group><2>                                                      */ DEADTRANS( L'p'	,0x246B	,0x02B9	,0x0000), // "p" ➔ "ʹ" U+02B9 MODIFIER LETTER PRIME
 /*<!group><2>                                                      */ DEADTRANS( L'P'	,0x246B	,0x02BA	,0x0000), // "P" ➔ "ʺ" U+02BA MODIFIER LETTER DOUBLE PRIME
-/*<!group><2>                                                      */ DEADTRANS( 0x00B7	,0x246B	,0x2216	,0x0000), // "·" ➔ "∖" U+2216 SET MINUS math
 /*<!group><2>                                                      */ DEADTRANS( L'q'	,0x246B	,0x02BC	,0x0000), // "q" ➔ "ʼ" U+02BC MODIFIER LETTER APOSTROPHE
 /*<!group><2>                                                      */ DEADTRANS( L'Q'	,0x246B	,0x02EE	,0x0000), // "Q" ➔ "ˮ" U+02EE MODIFIER LETTER DOUBLE APOSTROPHE
 /*<!group><2>                                                      */ DEADTRANS( L'R'	,0x246B	,0xA782	,0x0000), // "R" ➔ "Ꞃ" U+A782 LATIN CAPITAL LETTER INSULAR R
@@ -6088,6 +6090,7 @@
 /*<!group><3>                                                      */ DEADTRANS( L'*'	,0x2462	,0x00D7	,0x0000), // "*" ➔ "×" U+00D7 MULTIPLICATION SIGN math
 /*<!group><3>                                                      */ DEADTRANS( L'@'	,0x2462	,0x26AA	,0x0000), // "@" ➔ "⚪" U+26AA MEDIUM WHITE CIRCLE emoji
 /*<!group><3>                                                      */ DEADTRANS( L'\\'	,0x2462	,0x221C	,0x0000), // "\" ➔ "∜" U+221C FOURTH ROOT math
+/*<!group><3>                                                      */ DEADTRANS( 0x00B7	,0x2462	,0x221C	,0x0000), // "·" ➔ "∜" U+221C FOURTH ROOT math
 /*<!group><3>                                                      */ DEADTRANS( L'|'	,0x2462	,0x2042	,0x0000), // "|" ➔ "⁂" U+2042 ASTERISM
 /*<!group><3>                                                      */ DEADTRANS( L'{'	,0x2462	,0x2210	,0x0000), // "{" ➔ "∐" U+2210 N-ARY COPRODUCT math
 /*<!group><3>                                                      */ DEADTRANS( L'}'	,0x2462	,0x220F	,0x0000), // "}" ➔ "∏" U+220F N-ARY PRODUCT math
@@ -6161,7 +6164,6 @@
 /*<!group><3>                                                      */ DEADTRANS( L'o'	,0x2462	,0x0223	,0x0000), // "o" ➔ "ȣ" U+0223 LATIN SMALL LETTER OU
 /*<!group><3>                                                      */ DEADTRANS( L'P'	,0x2462	,0xA752	,0x0000), // "P" ➔ "Ꝓ" U+A752 LATIN CAPITAL LETTER P WITH FLOURISH
 /*<!group><3>                                                      */ DEADTRANS( L'p'	,0x2462	,0xA753	,0x0000), // "p" ➔ "ꝓ" U+A753 LATIN SMALL LETTER P WITH FLOURISH
-/*<!group><3>                                                      */ DEADTRANS( 0x00B7	,0x2462	,0x221C	,0x0000), // "·" ➔ "∜" U+221C FOURTH ROOT math
 /*<!group><3>                                                      */ DEADTRANS( L'Q'	,0x2462	,0xA78B	,0x0000), // "Q" ➔ "Ꞌ" U+A78B LATIN CAPITAL LETTER SALTILLO
 /*<!group><3>                                                      */ DEADTRANS( L'q'	,0x2462	,0xA78C	,0x0000), // "q" ➔ "ꞌ" U+A78C LATIN SMALL LETTER SALTILLO
 /*<!group><3>                                                      */ DEADTRANS( L'R'	,0x2462	,0xA75A	,0x0000), // "R" ➔ "Ꝛ" U+A75A LATIN CAPITAL LETTER R ROTUNDA
@@ -6191,6 +6193,7 @@
 /*<!group><4>                                                      */ DEADTRANS( L'*'	,0x2463	,0x274C	,0x0000), // "*" ➔ "❌" U+274C CROSS MARK emoji
 /*<!group><4>                                                      */ DEADTRANS( L'@'	,0x2463	,0x25CF	,0x0000), // "@" ➔ "●" U+25CF BLACK CIRCLE math
 /*<!group><4>                                                      */ DEADTRANS( L'\\'	,0x2463	,0x267B	,0x0000), // "\" ➔ "♻" U+267B BLACK UNIVERSAL RECYCLING SYMBOL emoji
+/*<!group><4>                                                      */ DEADTRANS( 0x00B7	,0x2463	,0x267B	,0x0000), // "·" ➔ "♻" U+267B BLACK UNIVERSAL RECYCLING SYMBOL emoji
 /*<!group><4>                                                      */ DEADTRANS( L'|'	,0x2463	,0x2051	,0x0000), // "|" ➔ "⁑" U+2051 TWO ASTERISKS ALIGNED VERTICALLY
 /*<!group><4>                                                      */ DEADTRANS( L'{'	,0x2463	,0x2B55	,0x0000), // "{" ➔ "⭕" U+2B55 HEAVY LARGE CIRCLE emoji, hollow red circle
 /*<!group><4>                                                      */ DEADTRANS( L'}'	,0x2463	,0x26F1	,0x0000), // "}" ➔ "⛱" U+26F1 UMBRELLA ON GROUND emoji
@@ -6261,7 +6264,6 @@
 /*<!group><4>                                                      */ DEADTRANS( L'o'	,0x2463	,0x2C77	,0x0000), // "o" ➔ "ⱷ" U+2C77 LATIN SMALL LETTER TAILLESS PHI
 /*<!group><4>                                                      */ DEADTRANS( L'P'	,0x2463	,0xA754	,0x0000), // "P" ➔ "Ꝕ" U+A754 LATIN CAPITAL LETTER P WITH SQUIRREL TAIL
 /*<!group><4>                                                      */ DEADTRANS( L'p'	,0x2463	,0xA755	,0x0000), // "p" ➔ "ꝕ" U+A755 LATIN SMALL LETTER P WITH SQUIRREL TAIL
-/*<!group><4>                                                      */ DEADTRANS( 0x00B7	,0x2463	,0x267B	,0x0000), // "·" ➔ "♻" U+267B BLACK UNIVERSAL RECYCLING SYMBOL emoji
 /*<!group><4>                                                      */ DEADTRANS( L'q'	,0x2463	,0x1D25	,0x0000), // "q" ➔ "ᴥ" U+1D25 LATIN LETTER AIN
 /*<!group><4>                                                      */ DEADTRANS( L'Q'	,0x2463	,0x1D5C	,0x0000), // "Q" ➔ "ᵜ" U+1D5C MODIFIER LETTER SMALL AIN
 /*<!group><4>                                                      */ DEADTRANS( L'R'	,0x2463	,0xAB45	,0x0000), // "R" ➔ "ꭅ" U+AB45 LATIN SMALL LETTER STIRRUP R
@@ -6291,6 +6293,7 @@
 /*<!group><5>                                                      */ DEADTRANS( L'*'	,0x2464	,0x2B50	,0x0000), // "*" ➔ "⭐" U+2B50 WHITE MEDIUM STAR emoji
 /*<!group><5>                                                      */ DEADTRANS( L'@'	,0x2464	,0x25CB	,0x0000), // "@" ➔ "○" U+25CB WHITE CIRCLE math
 /*<!group><5>                                                      */ DEADTRANS( L'\\'	,0x2464	,0x2622	,0x0000), // "\" ➔ "☢" U+2622 RADIOACTIVE SIGN emoji
+/*<!group><5>                                                      */ DEADTRANS( 0x00B7	,0x2464	,0x2622	,0x0000), // "·" ➔ "☢" U+2622 RADIOACTIVE SIGN emoji
 /*<!group><5>                                                      */ DEADTRANS( L'|'	,0x2464	,0x2654	,0x0000), // "|" ➔ "♔" U+2654 WHITE CHESS KING
 /*<!group><5>                                                      */ DEADTRANS( L'{'	,0x2464	,0x26C8	,0x0000), // "{" ➔ "⛈" U+26C8 THUNDER CLOUD AND RAIN emoji
 /*<!group><5>                                                      */ DEADTRANS( L'}'	,0x2464	,0x2614	,0x0000), // "}" ➔ "☔" U+2614 UMBRELLA WITH RAIN DROPS emoji
@@ -6361,7 +6364,6 @@
 /*<!group><5>                                                      */ DEADTRANS( L'o'	,0x2464	,0xA7C1	,0x0000), // "o" ➔ "ꟁ" U+A7C1 LATIN SMALL LETTER OLD POLISH O
 /*<!group><5>                                                      */ DEADTRANS( L'p'	,0x2464	,0x032A	,0x0000), // "p" ➔ "̪" U+032A COMBINING BRIDGE BELOW
 /*<!group><5>                                                      */ DEADTRANS( L'P'	,0x2464	,0x0346	,0x0000), // "P" ➔ "͆" U+0346 COMBINING BRIDGE ABOVE
-/*<!group><5>                                                      */ DEADTRANS( 0x00B7	,0x2464	,0x2622	,0x0000), // "·" ➔ "☢" U+2622 RADIOACTIVE SIGN emoji
 /*<!group><5>                                                      */ DEADTRANS( L'Q'	,0x2464	,0xA724	,0x0000), // "Q" ➔ "Ꜥ" U+A724 LATIN CAPITAL LETTER EGYPTOLOGICAL AIN
 /*<!group><5>                                                      */ DEADTRANS( L'q'	,0x2464	,0xA725	,0x0000), // "q" ➔ "ꜥ" U+A725 LATIN SMALL LETTER EGYPTOLOGICAL AIN
 /*<!group><5>                                                      */ DEADTRANS( L'r'	,0x2464	,0xAB4B	,0x0000), // "r" ➔ "ꭋ" U+AB4B LATIN SMALL LETTER SCRIPT R
@@ -6389,6 +6391,7 @@
 /*<!group><6>                                                      */ DEADTRANS( L'*'	,0x2465	,0x2747	,0x0000), // "*" ➔ "❇" U+2747 SPARKLE emoji
 /*<!group><6>                                                      */ DEADTRANS( L'@'	,0x2465	,0x274D	,0x0000), // "@" ➔ "❍" U+274D SHADOWED WHITE CIRCLE
 /*<!group><6>                                                      */ DEADTRANS( L'\\'	,0x2465	,0x267C	,0x0000), // "\" ➔ "♼" U+267C RECYCLED PAPER SYMBOL
+/*<!group><6>                                                      */ DEADTRANS( 0x00B7	,0x2465	,0x267C	,0x0000), // "·" ➔ "♼" U+267C RECYCLED PAPER SYMBOL
 /*<!group><6>                                                      */ DEADTRANS( L'|'	,0x2465	,0x2655	,0x0000), // "|" ➔ "♕" U+2655 WHITE CHESS QUEEN
 /*<!group><6>                                                      */ DEADTRANS( L'{'	,0x2465	,0x25A2	,0x0000), // "{" ➔ "▢" U+25A2 WHITE SQUARE WITH ROUNDED CORNERS
 /*<!group><6>                                                      */ DEADTRANS( L'}'	,0x2465	,0x2602	,0x0000), // "}" ➔ "☂" U+2602 UMBRELLA emoji
@@ -6874,7 +6877,6 @@
 /*<!group><6>                                                      */ DEADTRANS( L'o'	,0x2465	,0x03BF	,0x0000), // "o" ➔ "ο" U+03BF GREEK SMALL LETTER OMICRON
 /*<!group><6>                                                      */ DEADTRANS( L'P'	,0x2465	,0x03A0	,0x0000), // "P" ➔ "Π" U+03A0 GREEK CAPITAL LETTER PI
 /*<!group><6>                                                      */ DEADTRANS( L'p'	,0x2465	,0x03C0	,0x0000), // "p" ➔ "π" U+03C0 GREEK SMALL LETTER PI
-/*<!group><6>                                                      */ DEADTRANS( 0x00B7	,0x2465	,0x267C	,0x0000), // "·" ➔ "♼" U+267C RECYCLED PAPER SYMBOL
 /*<!group><6>                                                      */ DEADTRANS( L'Q'	,0x2465	,0x03F4	,0x0000), // "Q" ➔ "ϴ" U+03F4 GREEK CAPITAL THETA SYMBOL
 /*<!group><6>                                                      */ DEADTRANS( L'q'	,0x2465	,0x03D1	,0x0000), // "q" ➔ "ϑ" U+03D1 GREEK THETA SYMBOL
 /*<!group><6>                                                      */ DEADTRANS( L'R'	,0x2465	,0x03A1	,0x0000), // "R" ➔ "Ρ" U+03A1 GREEK CAPITAL LETTER RHO
@@ -6904,6 +6906,7 @@
 /*<!group><7>                                                      */ DEADTRANS( L'*'	,0x2466	,0x2728	,0x0000), // "*" ➔ "✨" U+2728 SPARKLES emoji
 /*<!group><7>                                                      */ DEADTRANS( L'@'	,0x2466	,0x26AC	,0x0000), // "@" ➔ "⚬" U+26AC MEDIUM SMALL WHITE CIRCLE, engaged, betrothed, wedding ring
 /*<!group><7>                                                      */ DEADTRANS( L'\\'	,0x2466	,0x267D	,0x0000), // "\" ➔ "♽" U+267D PARTIALLY-RECYCLED PAPER SYMBOL
+/*<!group><7>                                                      */ DEADTRANS( 0x00B7	,0x2466	,0x267D	,0x0000), // "·" ➔ "♽" U+267D PARTIALLY-RECYCLED PAPER SYMBOL
 /*<!group><7>                                                      */ DEADTRANS( L'|'	,0x2466	,0x2656	,0x0000), // "|" ➔ "♖" U+2656 WHITE CHESS ROOK
 /*<!group><7>                                                      */ DEADTRANS( L'{'	,0x2466	,0x26AF	,0x0000), // "{" ➔ "⚯" U+26AF UNMARRIED PARTNERSHIP SYMBOL
 /*<!group><7>                                                      */ DEADTRANS( L'}'	,0x2466	,0x26F8	,0x0000), // "}" ➔ "⛸" U+26F8 ICE SKATE emoji
@@ -7077,7 +7080,6 @@
 /*<!group><7>                                                      */ DEADTRANS( L'O'	,0x2466	,0xDCAA	,0x0000), // High surrogate: D835; "O" ➔ "𝒪" U+1D4AA MATHEMATICAL SCRIPT CAPITAL O
 /*<!group><7>                                                      */ DEADTRANS( L'P'	,0x2466	,0xDCAB	,0x0000), // High surrogate: D835; "P" ➔ "𝒫" U+1D4AB MATHEMATICAL SCRIPT CAPITAL P
 /*<!group><7>                                                      */ DEADTRANS( L'p'	,0x2466	,0xDCC5	,0x0000), // High surrogate: D835; "p" ➔ "𝓅" U+1D4C5 MATHEMATICAL SCRIPT SMALL P
-/*<!group><7>                                                      */ DEADTRANS( 0x00B7	,0x2466	,0x267D	,0x0000), // "·" ➔ "♽" U+267D PARTIALLY-RECYCLED PAPER SYMBOL
 /*<!group><7>                                                      */ DEADTRANS( L'Q'	,0x2466	,0xDCAC	,0x0000), // High surrogate: D835; "Q" ➔ "𝒬" U+1D4AC MATHEMATICAL SCRIPT CAPITAL Q
 /*<!group><7>                                                      */ DEADTRANS( L'q'	,0x2466	,0xDCC6	,0x0000), // High surrogate: D835; "q" ➔ "𝓆" U+1D4C6 MATHEMATICAL SCRIPT SMALL Q
 /*<!group><7>                                                      */ DEADTRANS( L'R'	,0x2466	,0x211B	,0x0000), // "R" ➔ "ℛ" U+211B SCRIPT CAPITAL R
@@ -7107,6 +7109,7 @@
 /*<!group><8>                                                      */ DEADTRANS( L'*'	,0x2467	,0x2734	,0x0000), // "*" ➔ "✴" U+2734 EIGHT POINTED BLACK STAR emoji
 /*<!group><8>                                                      */ DEADTRANS( L'@'	,0x2467	,0x262F	,0x0000), // "@" ➔ "☯" U+262F YIN YANG emoji
 /*<!group><8>                                                      */ DEADTRANS( L'\\'	,0x2467	,0x26EF	,0x0000), // "\" ➔ "⛯" U+26EF MAP SYMBOL FOR LIGHTHOUSE
+/*<!group><8>                                                      */ DEADTRANS( 0x00B7	,0x2467	,0x26EF	,0x0000), // "·" ➔ "⛯" U+26EF MAP SYMBOL FOR LIGHTHOUSE
 /*<!group><8>                                                      */ DEADTRANS( L'|'	,0x2467	,0x2657	,0x0000), // "|" ➔ "♗" U+2657 WHITE CHESS BISHOP
 /*<!group><8>                                                      */ DEADTRANS( L'{'	,0x2467	,0x2626	,0x0000), // "{" ➔ "☦" U+2626 ORTHODOX CROSS emoji
 /*<!group><8>                                                      */ DEADTRANS( L'}'	,0x2467	,0x26FD	,0x0000), // "}" ➔ "⛽" U+26FD FUEL PUMP emoji
@@ -7394,7 +7397,6 @@
 /*<!group><8>                                                      */ DEADTRANS( L'o'	,0x2467	,0xDD60	,0x0000), // High surrogate: D835; "o" ➔ "𝕠" U+1D560 MATHEMATICAL DOUBLE-STRUCK SMALL O
 /*<!group><8>                                                      */ DEADTRANS( L'P'	,0x2467	,0x2119	,0x0000), // "P" ➔ "ℙ" U+2119 DOUBLE-STRUCK CAPITAL P
 /*<!group><8>                                                      */ DEADTRANS( L'p'	,0x2467	,0xDD61	,0x0000), // High surrogate: D835; "p" ➔ "𝕡" U+1D561 MATHEMATICAL DOUBLE-STRUCK SMALL P
-/*<!group><8>                                                      */ DEADTRANS( 0x00B7	,0x2467	,0x26EF	,0x0000), // "·" ➔ "⛯" U+26EF MAP SYMBOL FOR LIGHTHOUSE
 /*<!group><8>                                                      */ DEADTRANS( L'Q'	,0x2467	,0x211A	,0x0000), // "Q" ➔ "ℚ" U+211A DOUBLE-STRUCK CAPITAL Q
 /*<!group><8>                                                      */ DEADTRANS( L'q'	,0x2467	,0xDD62	,0x0000), // High surrogate: D835; "q" ➔ "𝕢" U+1D562 MATHEMATICAL DOUBLE-STRUCK SMALL Q
 /*<!group><8>                                                      */ DEADTRANS( L'R'	,0x2467	,0x211D	,0x0000), // "R" ➔ "ℝ" U+211D DOUBLE-STRUCK CAPITAL R
@@ -7424,6 +7426,7 @@
 /*<!group><9>                                                      */ DEADTRANS( L'*'	,0x2468	,0x2733	,0x0000), // "*" ➔ "✳" U+2733 EIGHT SPOKED ASTERISK emoji
 /*<!group><9>                                                      */ DEADTRANS( L'@'	,0x2468	,0x264D	,0x0000), // "@" ➔ "♍" U+264D VIRGO emoji
 /*<!group><9>                                                      */ DEADTRANS( L'\\'	,0x2468	,0x264B	,0x0000), // "\" ➔ "♋" U+264B CANCER emoji
+/*<!group><9>                                                      */ DEADTRANS( 0x00B7	,0x2468	,0x264B	,0x0000), // "·" ➔ "♋" U+264B CANCER emoji
 /*<!group><9>                                                      */ DEADTRANS( L'|'	,0x2468	,0x2658	,0x0000), // "|" ➔ "♘" U+2658 WHITE CHESS KNIGHT
 /*<!group><9>                                                      */ DEADTRANS( L'{'	,0x2468	,0x2650	,0x0000), // "{" ➔ "♐" U+2650 SAGITTARIUS emoji
 /*<!group><9>                                                      */ DEADTRANS( L'}'	,0x2468	,0x2651	,0x0000), // "}" ➔ "♑" U+2651 CAPRICORN emoji
@@ -7608,7 +7611,6 @@
 /*<!group><9>                                                      */ DEADTRANS( L'o'	,0x2468	,0xDD2C	,0x0000), // High surrogate: D835; "o" ➔ "𝔬" U+1D52C MATHEMATICAL FRAKTUR SMALL O
 /*<!group><9>                                                      */ DEADTRANS( L'P'	,0x2468	,0xDD13	,0x0000), // High surrogate: D835; "P" ➔ "𝔓" U+1D513 MATHEMATICAL FRAKTUR CAPITAL P
 /*<!group><9>                                                      */ DEADTRANS( L'p'	,0x2468	,0xDD2D	,0x0000), // High surrogate: D835; "p" ➔ "𝔭" U+1D52D MATHEMATICAL FRAKTUR SMALL P
-/*<!group><9>                                                      */ DEADTRANS( 0x00B7	,0x2468	,0x264B	,0x0000), // "·" ➔ "♋" U+264B CANCER emoji
 /*<!group><9>                                                      */ DEADTRANS( L'Q'	,0x2468	,0xDD14	,0x0000), // High surrogate: D835; "Q" ➔ "𝔔" U+1D514 MATHEMATICAL FRAKTUR CAPITAL Q
 /*<!group><9>                                                      */ DEADTRANS( L'q'	,0x2468	,0xDD2E	,0x0000), // High surrogate: D835; "q" ➔ "𝔮" U+1D52E MATHEMATICAL FRAKTUR SMALL Q
 /*<!group><9>                                                      */ DEADTRANS( L'R'	,0x2468	,0x211C	,0x0000), // "R" ➔ "ℜ" U+211C BLACK-LETTER CAPITAL R
@@ -7684,7 +7686,6 @@
 /*<!group>                                                         */ DEADTRANS( 0x0186	,0x2460	,0x2015	,0x0000), // "Ɔ" ➔ "―" U+2015 HORIZONTAL BAR
 /*<!group>                                                         */ DEADTRANS( L'P'	,0x2460	,0x00B7	,0x0000), // "P" ➔ "·" U+00B7 MIDDLE DOT
 /*<!group>                                                         */ DEADTRANS( L'p'	,0x2460	,0x00B7	,0x0000), // "p" ➔ "·" U+00B7 MIDDLE DOT
-/*<!group>                                                         */ DEADTRANS( 0x00B7	,0x2460	,0x221A	,0x0000), // "·" ➔ "√" U+221A SQUARE ROOT math
 /*<!group>                                                         */ DEADTRANS( L'Q'	,0x2460	,0x0241	,0x0000), // "Q" ➔ "Ɂ" U+0241 LATIN CAPITAL LETTER GLOTTAL STOP
 /*<!group>                                                         */ DEADTRANS( L'q'	,0x2460	,0x0242	,0x0000), // "q" ➔ "ɂ" U+0242 LATIN SMALL LETTER GLOTTAL STOP
 /*<!group>                                                         */ DEADTRANS( L'r'	,0x2460	,0x025A	,0x0000), // "r" ➔ "ɚ" U+025A LATIN SMALL LETTER SCHWA WITH HOOK
@@ -8077,6 +8078,7 @@
 /*<!horn><!horn>                                                   */ DEADTRANS( L'\''	,0x29FA	,0x20D3	,0x0000), // "'" ➔ "⃓" U+20D3 COMBINING SHORT VERTICAL LINE OVERLAY
 /*<!horn><!horn>                                                   */ DEADTRANS( 0x2019	,0x29FA	,0x20D3	,0x0000), // "’" ➔ "⃓" U+20D3 COMBINING SHORT VERTICAL LINE OVERLAY
 /*<!horn><!horn>                                                   */ DEADTRANS( L'\\'	,0x29FA	,0x20E5	,0x0000), // "\" ➔ "⃥" U+20E5 COMBINING REVERSE SOLIDUS OVERLAY
+/*<!horn><!horn>                                                   */ DEADTRANS( 0x00B7	,0x29FA	,0x20E5	,0x0000), // "·" ➔ "⃥" U+20E5 COMBINING REVERSE SOLIDUS OVERLAY
 /*<!horn><!horn>                                                   */ DEADTRANS( L'|'	,0x29FA	,0x20D2	,0x0000), // "|" ➔ "⃒" U+20D2 COMBINING LONG VERTICAL LINE OVERLAY
 /*<!horn><!horn>                                                   */ DEADTRANS( L'}'	,0x29FA	,0x20E0	,0x0000), // "}" ➔ "⃠" U+20E0 COMBINING ENCLOSING CIRCLE BACKSLASH
 /*<!horn><!horn>                                                   */ DEADTRANS( L'['	,0x29FA	,0x20DE	,0x0000), // "[" ➔ "⃞" U+20DE COMBINING ENCLOSING SQUARE
@@ -8101,7 +8103,6 @@
 /*<!horn><!horn>                                                   */ DEADTRANS( L'k'	,0x29FA	,0x20E3	,0x0000), // "k" ➔ "⃣" U+20E3 COMBINING ENCLOSING KEYCAP
 /*<!horn><!horn>                                                   */ DEADTRANS( L'o'	,0x29FA	,0x20D8	,0x0000), // "o" ➔ "⃘" U+20D8 COMBINING RING OVERLAY
 /*<!horn><!horn>                                                   */ DEADTRANS( L'O'	,0x29FA	,0x20D9	,0x0000), // "O" ➔ "⃙" U+20D9 COMBINING CLOCKWISE RING OVERLAY
-/*<!horn><!horn>                                                   */ DEADTRANS( 0x00B7	,0x29FA	,0x20E5	,0x0000), // "·" ➔ "⃥" U+20E5 COMBINING REVERSE SOLIDUS OVERLAY
 /*<!horn><!horn>                                                   */ DEADTRANS( L'Q'	,0x29FA	,0x20DA	,0x0000), // "Q" ➔ "⃚" U+20DA COMBINING ANTICLOCKWISE RING OVERLAY
 /*<!horn><!horn>                                                   */ DEADTRANS( L'T'	,0x29FA	,0x20E3	,0x0000), // "T" ➔ "⃣" U+20E3 COMBINING ENCLOSING KEYCAP
 /*<!horn><!horn>                                                   */ DEADTRANS( L't'	,0x29FA	,0x20E3	,0x0000), // "t" ➔ "⃣" U+20E3 COMBINING ENCLOSING KEYCAP
@@ -8572,6 +8573,7 @@
 /*<!macron><!macron><!macron>                                      */ DEADTRANS( 0x200B	,0x2A60	,0x0332	,0x0000), // "​" ➔ "̲" U+0332 COMBINING LOW LINE
 /*<!macron><!macron>                                               */ DEADTRANS( L'&'	,0x1E07	,0xFE2D	,0x0000), // "&" ➔ "︭" U+FE2D COMBINING CONJOINING MACRON BELOW
 /*<!macron><!macron>                                               */ DEADTRANS( L'\\'	,0x1E07	,0x29A5	,0x0000), // "\" ➔ "⦥" U+29A5 REVERSED ANGLE WITH UNDERBAR
+/*<!macron><!macron>                                               */ DEADTRANS( 0x00B7	,0x1E07	,0x29A5	,0x0000), // "·" ➔ "⦥" U+29A5 REVERSED ANGLE WITH UNDERBAR
 /*<!macron><!macron>                                               */ DEADTRANS( L'|'	,0x1E07	,0x2AE8	,0x0000), // "|" ➔ "⫨" U+2AE8 SHORT UP TACK WITH UNDERBAR
 /*<!macron><!macron>                                               */ DEADTRANS( L'['	,0x1E07	,0x298B	,0x0000), // "[" ➔ "⦋" U+298B LEFT SQUARE BRACKET WITH UNDERBAR
 /*<!macron><!macron>                                               */ DEADTRANS( L']'	,0x1E07	,0x298C	,0x0000), // "]" ➔ "⦌" U+298C RIGHT SQUARE BRACKET WITH UNDERBAR
@@ -8617,7 +8619,6 @@
 /*<!macron><!macron>                                               */ DEADTRANS( L'o'	,0x1E07	,0xFE2C	,0x0000), // "o" ➔ "︬" U+FE2C COMBINING MACRON RIGHT HALF BELOW
 /*<!macron><!macron>                                               */ DEADTRANS( L'P'	,0x1E07	,0xFE2B	,0x0000), // "P" ➔ "︫" U+FE2B COMBINING MACRON LEFT HALF BELOW
 /*<!macron><!macron>                                               */ DEADTRANS( L'p'	,0x1E07	,0xFE2C	,0x0000), // "p" ➔ "︬" U+FE2C COMBINING MACRON RIGHT HALF BELOW
-/*<!macron><!macron>                                               */ DEADTRANS( 0x00B7	,0x1E07	,0x29A5	,0x0000), // "·" ➔ "⦥" U+29A5 REVERSED ANGLE WITH UNDERBAR
 /*<!macron><!macron>                                               */ DEADTRANS( L'Q'	,0x1E07	,0xFE2B	,0x0000), // "Q" ➔ "︫" U+FE2B COMBINING MACRON LEFT HALF BELOW
 /*<!macron><!macron>                                               */ DEADTRANS( L'q'	,0x1E07	,0xFE2C	,0x0000), // "q" ➔ "︬" U+FE2C COMBINING MACRON RIGHT HALF BELOW
 /*<!macron><!macron>                                               */ DEADTRANS( L'R'	,0x1E07	,0x1E5E	,0x0000), // "R" ➔ "Ṟ" U+1E5E LATIN CAPITAL LETTER R WITH LINE BELOW
@@ -9079,6 +9080,7 @@
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'*'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "*" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'@'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "@" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'\\'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "\" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
+/*<!reversed><!doubleacute>                                        */ DEADTRANS( 0x00B7	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "·" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'|'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "|" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'{'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "{" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'}'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "}" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
@@ -9150,7 +9152,6 @@
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'o'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "o" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'P'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "P" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'p'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "p" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
-/*<!reversed><!doubleacute>                                        */ DEADTRANS( 0x00B7	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "·" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'Q'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "Q" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'q'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "q" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'R'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "R" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
@@ -10429,6 +10430,7 @@
 /*<!tilde>                                                         */ DEADTRANS( L'*'	,0x00F5	,0x2051	,0x0000), // "*" ➔ "⁑" U+2051 TWO ASTERISKS ALIGNED VERTICALLY
 /*<!tilde>                                                         */ DEADTRANS( L'\\'	,0x00F5	,0xFE00	,0x0000), // "\" ➔ "︀" U+FE00 VARIATION SELECTOR-1
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'\\'	,0x25B3	,0x20E0	,0x0000), // "\" ➔ "⃠" U+20E0 COMBINING ENCLOSING CIRCLE BACKSLASH
+/*<!tilde><%braceright>                                            */ DEADTRANS( 0x00B7	,0x25B3	,0x20E0	,0x0000), // "·" ➔ "⃠" U+20E0 COMBINING ENCLOSING CIRCLE BACKSLASH
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'['	,0x25B3	,0x20DE	,0x0000), // "[" ➔ "⃞" U+20DE COMBINING ENCLOSING SQUARE
 /*<!tilde><%braceright>                                            */ DEADTRANS( L']'	,0x25B3	,0x20E3	,0x0000), // "]" ➔ "⃣" U+20E3 COMBINING ENCLOSING KEYCAP
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'^'	,0x25B3	,0x20E4	,0x0000), // "^" ➔ "⃤" U+20E4 COMBINING ENCLOSING UPWARD POINTING TRIANGLE
@@ -10458,7 +10460,6 @@
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'o'	,0x25B3	,0x0298	,0x0000), // "o" ➔ "ʘ" U+0298 LATIN LETTER BILABIAL CLICK
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'P'	,0x25B3	,0xFE20	,0x0000), // "P" ➔ "︠" U+FE20 COMBINING LIGATURE LEFT HALF
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'p'	,0x25B3	,0xFE21	,0x0000), // "p" ➔ "︡" U+FE21 COMBINING LIGATURE RIGHT HALF
-/*<!tilde><%braceright>                                            */ DEADTRANS( 0x00B7	,0x25B3	,0x20E0	,0x0000), // "·" ➔ "⃠" U+20E0 COMBINING ENCLOSING CIRCLE BACKSLASH
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'q'	,0x25B3	,0x01C3	,0x0000), // "q" ➔ "ǃ" U+01C3 LATIN LETTER RETROFLEX CLICK
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'Q'	,0x25B3	,0xDFB9	,0x0000), // High surrogate: D801; "Q" ➔ "𐞹" U+107B9 MODIFIER LETTER RETROFLEX CLICK WITH RETROFLEX HOOK
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'T'	,0x25B3	,0xFE22	,0x0000), // "T" ➔ "︢" U+FE22 COMBINING DOUBLE TILDE LEFT HALF

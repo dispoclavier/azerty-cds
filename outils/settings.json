@@ -90,18 +90,22 @@
 		},
 		"sortEuroSign": {
 			"find": "<(EuroSign)",
-			"replace": "<quot$1"
+			"replace": "<%quot$1"
 		},
 		"sortSectionSign": {
 			"find": "<(section)",
-			"replace": "<exc$1"
+			"replace": "<%exc$1"
 		},
 		"sortRightSingleQuotationMark": {
 			"find": "<rightsinglequotemark",
-			"replace": "<aprightsingquotmark"
+			"replace": "<%aprightsingquotmark"
+		},
+		"sortPeriodCentered": {
+			"find": "<periodcentered",
+			"replace": "<%baperiodcentered"
 		},
 		"prefixAsciiAndAliases": {
-			"find": "<(ampersand|apostrophe|aprightsingquotmark|asciicircum|asciitilde|asterisk|at|backslash|bar|braceleft|braceright|bracketleft|bracketright|colon|comma|dollar|equal|exclam|grave|greater|less|minus|numbersign|parenleft|parenright|percent|period|plus|question|quotEuroSign|quotedbl|semicolon|excsection|slash|underscore)>",
+			"find": "<(ampersand|apostrophe|asciicircum|asciitilde|asterisk|at|backslash|bar|braceleft|braceright|bracketleft|bracketright|colon|comma|dollar|equal|exclam|grave|greater|less|minus|numbersign|parenleft|parenright|percent|period|plus|question|quotedbl|semicolon|slash|underscore)>",
 			"replace": "<%$1>"
 		},
 		"sortSpaces": {
@@ -235,6 +239,7 @@
 				"sortSectionSign",
 				"sortAtSign",
 				"sortRightSingleQuotationMark",
+				"sortPeriodCentered",
 				"prefixAsciiAndAliases",
 				"sortSpaces",
 				"decodeNoBreakThinSpace",

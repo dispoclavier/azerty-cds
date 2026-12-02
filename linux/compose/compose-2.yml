@@ -5,7 +5,7 @@
 #                Description: Multicharacter, multikey and dead key definitions
 #                   Platform: Linux using XKB with XCompose
 #     Syntactic highlighting: YAML
-#               Installation: Please see in the all-in-one file Compose.yml.
+#               Installation: Please see the all-in-one Compose.yml file.
 #
 #
 #   START_PART_2
@@ -879,7 +879,7 @@
 #   single press dead characters as a matter of enhancing the user experience
 #   by providing a handy identifier on hitting any dead key a variable number
 #   of times (2–4). This feature is cross-platform compatible.
-#   See #^# COMPOSE_DK_ID
+#   See #^# MULTIKEY_DK_ID
 #   See #^# SUPERSCRIPT_DK_ID
 #   See #^# TURNED_DK_ID
 #   See #^# DOUBLE_ACUTE_DK_ID
@@ -9180,74 +9180,74 @@
 # # SUBSCRIPT&INVERTED&RETROFLEX_HOOK
 #   Lenient dead key press
 #
-<UEFD2><UEFD5><UEFD5><UEFD4>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><underscore><percent><percent><braceright>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD2><UEFD5><UEFD4><UEFD5>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><underscore><percent><braceright><percent>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD2><UEFD4><UEFD5><UEFD5>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><underscore><braceright><percent><percent>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD2><UEFD5><UEFD4>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><underscore><percent><braceright>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD2><UEFD4><UEFD5>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><underscore><braceright><percent>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD5><UEFD2><UEFD4>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><percent><underscore><braceright>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD5><UEFD4><UEFD2>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><percent><braceright><underscore>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD4><UEFD2><UEFD5>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><braceright><underscore><percent>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD4><UEFD5><UEFD2>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><braceright><percent><underscore>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD4><UEFD2><UEFD5><UEFD5>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><braceright><underscore><percent><percent>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD4><UEFD5><UEFD2><UEFD5>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><braceright><percent><underscore><percent>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD4><UEFD5><UEFD5><UEFD2>                                                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><braceright><percent><percent><underscore>                                                 <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD2><UEFD5><UEFD5><UEFD4>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><underscore><percent><percent><braceright>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD2><UEFD5><UEFD4><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><underscore><percent><braceright><percent>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD2><UEFD4><UEFD5><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><underscore><braceright><percent><percent>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD2><UEFD5><UEFD4>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><underscore><percent><braceright>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD2><UEFD4><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><underscore><braceright><percent>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD5><UEFD2><UEFD4>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><percent><underscore><braceright>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD5><UEFD4><UEFD2>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><percent><braceright><underscore>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD4><UEFD2><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><braceright><underscore><percent>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD4><UEFD5><UEFD2>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><braceright><percent><underscore>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD4><UEFD2><UEFD5><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><braceright><underscore><percent><percent>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD4><UEFD5><UEFD2><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><braceright><percent><underscore><percent>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD4><UEFD5><UEFD5><UEFD2>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><braceright><percent><percent><underscore>                                          <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
 #
 #
 # # SUBSCRIPT&INVERTED&PALATAL_HOOK
 #
-<UEFD2><UEFD5><UEFD5><UEFD4><UEFD4>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><underscore><percent><percent><braceright><braceright>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD2><UEFD5><UEFD4><UEFD5><UEFD4>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><underscore><percent><braceright><percent><braceright>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD2><UEFD4><UEFD5><UEFD4><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><underscore><braceright><percent><braceright><percent>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD2><UEFD4><UEFD4><UEFD5><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><underscore><braceright><braceright><percent><percent>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD2><UEFD5><UEFD4><UEFD4>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><underscore><percent><braceright><braceright>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD2><UEFD4><UEFD5><UEFD4>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><underscore><braceright><percent><braceright>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD4><UEFD2><UEFD5><UEFD4><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><braceright><underscore><percent><braceright><percent>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD4><UEFD2><UEFD4><UEFD5><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><braceright><underscore><braceright><percent><percent>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD5><UEFD2><UEFD4><UEFD4>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><percent><underscore><braceright><braceright>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD4><UEFD2><UEFD5><UEFD4>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><braceright><underscore><percent><braceright>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD4><UEFD5><UEFD2><UEFD4><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><braceright><percent><underscore><braceright><percent>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD4><UEFD4><UEFD2><UEFD5><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><braceright><braceright><underscore><percent><percent>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD5><UEFD4><UEFD2><UEFD4>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><percent><braceright><underscore><braceright>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD4><UEFD5><UEFD2><UEFD4>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><braceright><percent><underscore><braceright>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD4><UEFD5><UEFD4><UEFD2><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><braceright><percent><braceright><underscore><percent>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD4><UEFD4><UEFD5><UEFD2><UEFD5>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><braceright><braceright><percent><underscore><percent>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD5><UEFD4><UEFD4><UEFD2>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><percent><braceright><braceright><underscore>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD5><UEFD4><UEFD5><UEFD4><UEFD2>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><percent><braceright><percent><braceright><underscore>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD4><UEFD5><UEFD4><UEFD5><UEFD2>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><braceright><percent><braceright><percent><underscore>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<UEFD4><UEFD4><UEFD5><UEFD5><UEFD2>                                                                   <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
-<Multi_key><braceright><braceright><percent><percent><underscore>                                     <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD2><UEFD5><UEFD5><UEFD4><UEFD4>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><underscore><percent><percent><braceright><braceright>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD2><UEFD5><UEFD4><UEFD5><UEFD4>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><underscore><percent><braceright><percent><braceright>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD2><UEFD4><UEFD5><UEFD4><UEFD5>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><underscore><braceright><percent><braceright><percent>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD2><UEFD4><UEFD4><UEFD5><UEFD5>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><underscore><braceright><braceright><percent><percent>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD2><UEFD5><UEFD4><UEFD4>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><underscore><percent><braceright><braceright>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD2><UEFD4><UEFD5><UEFD4>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><underscore><braceright><percent><braceright>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD4><UEFD2><UEFD5><UEFD4><UEFD5>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><braceright><underscore><percent><braceright><percent>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD4><UEFD2><UEFD4><UEFD5><UEFD5>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><braceright><underscore><braceright><percent><percent>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD5><UEFD2><UEFD4><UEFD4>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><percent><underscore><braceright><braceright>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD4><UEFD2><UEFD5><UEFD4>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><braceright><underscore><percent><braceright>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD4><UEFD5><UEFD2><UEFD4><UEFD5>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><braceright><percent><underscore><braceright><percent>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD4><UEFD4><UEFD2><UEFD5><UEFD5>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><braceright><braceright><underscore><percent><percent>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD5><UEFD4><UEFD2><UEFD4>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><percent><braceright><underscore><braceright>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD4><UEFD5><UEFD2><UEFD4>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><braceright><percent><underscore><braceright>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD4><UEFD5><UEFD4><UEFD2><UEFD5>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><braceright><percent><braceright><underscore><percent>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD4><UEFD4><UEFD5><UEFD2><UEFD5>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><braceright><braceright><percent><underscore><percent>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD5><UEFD4><UEFD4><UEFD2>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><percent><braceright><braceright><underscore>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD5><UEFD4><UEFD5><UEFD4><UEFD2>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><percent><braceright><percent><braceright><underscore>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD4><UEFD5><UEFD4><UEFD5><UEFD2>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><braceright><percent><braceright><percent><underscore>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<UEFD4><UEFD4><UEFD5><UEFD5><UEFD2>                                                            <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
+<Multi_key><braceright><braceright><percent><percent><underscore>                              <R> : "𝼶" U1DF36 # LATIN LETTER SMALL CAPITAL INVERTED R WITH PALATAL HOOK
 #
 #
 # # SUBSCRIPT&REVERSED
@@ -10333,7 +10333,7 @@
 <dead_hook>                                                                                    <k> : "ƙ" U0199 # LATIN SMALL LETTER K WITH HOOK
 <Multi_key><braceleft>                                                                         <k> : "ƙ" U0199 # LATIN SMALL LETTER K WITH HOOK
 <dead_hook>                                                                                    <l> : "𝼑" U1DF11 # LATIN SMALL LETTER L WITH FISHHOOK
-<Multi_key><braceleft>                                                                         <l> : "𝼑" U1DF11 # LATIN SMALL LETTER L WITH FISHHOOK
+#   Multikey conflicts with "𝽧" U1DF67.                                                        <l> : "𝼑" U1DF11 # LATIN SMALL LETTER L WITH FISHHOOK
 <dead_hook>                                                                                    <M> : "Ɱ" U2C6E # LATIN CAPITAL LETTER M WITH HOOK
 <Multi_key><braceleft>                                                                         <M> : "Ɱ" U2C6E # LATIN CAPITAL LETTER M WITH HOOK
 <dead_hook>                                                                                    <m> : "ɱ" U0271 # LATIN SMALL LETTER M WITH HOOK
@@ -10357,7 +10357,7 @@
 <dead_hook>                                                                                    <T> : "Ƭ" U01AC # LATIN CAPITAL LETTER T WITH HOOK
 <Multi_key><braceleft>                                                                         <T> : "Ƭ" U01AC # LATIN CAPITAL LETTER T WITH HOOK
 <dead_hook>                                                                                    <t> : "ƭ" U01AD # LATIN SMALL LETTER T WITH HOOK
-<Multi_key><braceleft>                                                                         <t> : "ƭ" U01AD # LATIN SMALL LETTER T WITH HOOK
+#   Multikey conflicts with "ʨ" U02A8.                                                         <t> : "ƭ" U01AD # LATIN SMALL LETTER T WITH HOOK
 <dead_hook>                                                                                    <u> : "ꭒ" UAB52 # LATIN SMALL LETTER U WITH LEFT HOOK
 <Multi_key><braceleft>                                                                         <u> : "ꭒ" UAB52 # LATIN SMALL LETTER U WITH LEFT HOOK
 <dead_hook>                                                                                    <V> : "Ʋ" U01B2 # LATIN CAPITAL LETTER V WITH HOOK
@@ -10627,7 +10627,7 @@
 <dead_hook><dead_hook>                                                                         <j> : "ʝ" U029D # LATIN SMALL LETTER J WITH CROSSED-TAIL
 <Multi_key><braceleft><braceleft>                                                              <j> : "ʝ" U029D # LATIN SMALL LETTER J WITH CROSSED-TAIL
 <dead_hook><dead_hook>                                                                         <l> : "ȴ" U0234 # LATIN SMALL LETTER L WITH CURL
-<Multi_key><braceleft><braceleft>                                                              <l> : "ȴ" U0234 # LATIN SMALL LETTER L WITH CURL
+#   Multikey conflicts with "𝽧" U1DF67.                                                        <l> : "ȴ" U0234 # LATIN SMALL LETTER L WITH CURL
 <dead_hook><dead_hook>                                                                         <m> : "ꬺ" UAB3A # LATIN SMALL LETTER M WITH CROSSED-TAIL
 <Multi_key><braceleft><braceleft>                                                              <m> : "ꬺ" UAB3A # LATIN SMALL LETTER M WITH CROSSED-TAIL
 <dead_hook><dead_hook>                                                                         <N> : "ȵ" U0235 # LATIN SMALL LETTER N WITH CURL
@@ -10655,7 +10655,7 @@
 <dead_hook><dead_hook>                                                                         <T> : "ʨ" U02A8 # LATIN SMALL LETTER TC DIGRAPH WITH CURL
 <Multi_key><braceleft><braceleft>                                                              <T> : "ʨ" U02A8 # LATIN SMALL LETTER TC DIGRAPH WITH CURL
 <dead_hook><dead_hook>                                                                         <t> : "ȶ" U0236 # LATIN SMALL LETTER T WITH CURL
-<Multi_key><braceleft><braceleft>                                                              <t> : "ȶ" U0236 # LATIN SMALL LETTER T WITH CURL
+#   Multikey conflicts with "ʨ" U02A8.                                                         <t> : "ȶ" U0236 # LATIN SMALL LETTER T WITH CURL
 <dead_hook><dead_hook>                                                                         <v> : "ⱴ" U2C74 # LATIN SMALL LETTER V WITH CURL
 <Multi_key><braceleft><braceleft>                                                              <v> : "ⱴ" U2C74 # LATIN SMALL LETTER V WITH CURL
 <dead_hook><dead_hook>                                                                         <Y> : "Ỿ" U1EFE # LATIN CAPITAL LETTER Y WITH LOOP
@@ -11355,7 +11355,7 @@
 <UEFD4><UEFD4>                                                                                 <s> : "ᶊ" U1D8A # LATIN SMALL LETTER S WITH PALATAL HOOK
 <Multi_key><braceright><braceright>                                                            <s> : "ᶊ" U1D8A # LATIN SMALL LETTER S WITH PALATAL HOOK
 <UEFD4><UEFD4>                                                                                 <t> : "ƫ" U01AB # LATIN SMALL LETTER T WITH PALATAL HOOK
-<Multi_key><braceright><braceright>                                                            <t> : "ƫ" U01AB # LATIN SMALL LETTER T WITH PALATAL HOOK
+#   Multikey conflicts with "𝼸" U1DF38.                                                        <t> : "ƫ" U01AB # LATIN SMALL LETTER T WITH PALATAL HOOK
 <UEFD4><UEFD4>                                                                                 <u> : "𝼼" U1DF3C # LATIN SMALL LETTER THETA WITH PALATAL HOOK
 <Multi_key><braceright><braceright>                                                            <u> : "𝼼" U1DF3C # LATIN SMALL LETTER THETA WITH PALATAL HOOK
 <UEFD4><UEFD4>                                                                                 <v> : "ᶌ" U1D8C # LATIN SMALL LETTER V WITH PALATAL HOOK

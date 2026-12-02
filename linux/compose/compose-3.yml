@@ -5,7 +5,7 @@
 #                Description: Multicharacter, multikey and dead key definitions
 #                   Platform: Linux using XKB with XCompose
 #     Syntactic highlighting: YAML
-#               Installation: Please see in the all-in-one file Compose.yml.
+#               Installation: Please see the all-in-one Compose.yml file.
 #
 #
 #   START_PART_3
@@ -38,7 +38,7 @@
 #
 #   "Ê" key emulation
 #
-#   The polygrams "êk", "êl", "êm", "ên", "êp", "êqu", "êr", "êt", "êv", "êch"
+#   The polygraphs "êk", "êl", "êm", "ên", "êp", "êqu", "êr", "êt", "êv", "êch"
 #   make ‹dead_circumflex› behave like an Ê key in most cases by using the fact
 #   that the letters k, l, m, n, p, q, r, t, v, x do not exist as precomposed
 #   letters with circumflex accent, and most of these are not in usage either
@@ -3688,7 +3688,7 @@
 #
 #   "Ç" key emulation
 #
-#   The polygrams with "a", "o" and "u" make the dead_cedilla key behave like a
+#   The polygraphs with "a", "o" and "u" make the dead_cedilla key behave like a
 #   "Ç" key in all relevant cases, along the lines of the "Ê" key emulation,
 #   for the Canadian French QWERTY variant.
 #   See #*# CIRCUMFLEX
@@ -8787,7 +8787,7 @@
 #   See #^# Abbreviations, Units and Legal Symbols
 #
 #
-#   Shortcut
+#   Shortcut to a subset of group 1
 #
 #   As "Œ" U0152, "œ" U0153 is heavily used in French, and "Æ" U00C6, "æ" U00E6
 #   is also used in French, these are also in ‹dead_circumflex› double press.
