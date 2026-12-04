@@ -27,10 +27,23 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 	* Supprimer "ɮ" U+026E par « ¦lezh ». ibidem
 	* Ajouter "𝼟" U+1DF1F, "𝼠" U+1DF20, "𝼡" U+1DF21, "𝼢" U+1DF22, "𝼣" U+1DF23, "𝼤" U+1DF24, "𝼬" U+1DF2C, "𝼮" U+1DF2E, "𝼸" U+1DF38, "𝽧" U+1DF67, "𝿞" U+1DFDE, "𝿟" U+1DFDF, "𝿠" U+1DFE0, "𝿡" U+1DFE1, "𝿤" U+1DFE4, "𝿥" U+1DFE5. ibidem
 	* Adapter les séquences de "ⅆ" U+2146. ibidem
+	* Ajouter "₏" U+208F, "𝚦" U+1D6A6, "𝽛" U+1DF5B, "𝽜" U+1DF5C, "𝽝" U+1DF5D, "𝽞" U+1DF5E, "𝽟" U+1DF5F, "𝽢" U+1DF62, "𝽣" U+1DF63, "𝽤" U+1DF64, "𝽥" U+1DF65, "𝽮" U+1DF6E, "𝽯" U+1DF6F, "𝽸" U+1DF78, "𝽹" U+1DF79, "𝾕" U+1DF95. compose-1.yml [33606a6](https://github.com/dispoclavier/azerty-dcs/commit/33606a68356d688007d18f16c3435c6ebe89454a)
+	* Adapter les séquences de "ᴖ" U+1D16, "ᴗ" U+1D17, "ⅇ" U+2147, "⧜" U+29DC, "⫯" U+2AEF, "ꭡ" U+AB61. ibidem
+* Transformations :
+	* Symbole monétaire :
+		* Ajouter "⹠" U+2E60 par "!". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-dcs/commit/33606a68356d688007d18f16c3435c6ebe89454a)
+		* Symbole monétaire étendu :
+			* Changer la sortie par défaut de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort. ibidem
+			* Ajouter "⹡" U+2E61 par "!". ibidem
+	* Rond en chef :
+		* Ajouter "꭭" U+AB6D. compose-2.yml [dd95946](https://github.com/dispoclavier/azerty-dcs/commit/dd95946c3292615e56863b0bf482df1a959d0b5e)
+		* Ajouter "⹢" U+2E62 par "(" à la place de "͑" U+0351, qui va par "'". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-dcs/commit/33606a68356d688007d18f16c3435c6ebe89454a)
+		* Ajouter "⹣" U+2E63 par ")" à la place de "͗" U+0357, qui va par "`". ibidem
 * Développement :
 	* Déboguer le tri du contenu des touches mortes. outils/settings.json, windows/outils/dead-key-convert.pl [1a5de26](https://github.com/dispoclavier/azerty-dcs/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
 * Documentation :
 	* Corriger les en-têtes des fichiers Compose.yml, compose-1.yml, compose-2.yml, compose-3.yml [1a5de26](https://github.com/dispoclavier/azerty-dcs/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
+* Build : 7.1.0+23 [33606a6](https://github.com/dispoclavier/azerty-dcs/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 
 ## 7.1.0-beta.11 (2026-11-28)
 
@@ -245,8 +258,8 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Supprimer "ɮ" U+026E par « ¦lezh ». ibidem
 	* Ajouter "𝼟" U+1DF1F, "𝼠" U+1DF20, "𝼡" U+1DF21, "𝼢" U+1DF22, "𝼣" U+1DF23, "𝼤" U+1DF24, "𝼬" U+1DF2C, "𝼮" U+1DF2E, "𝼸" U+1DF38, "𝽧" U+1DF67, "𝿞" U+1DFDE, "𝿟" U+1DFDF, "𝿠" U+1DFE0, "𝿡" U+1DFE1, "𝿤" U+1DFE4, "𝿥" U+1DFE5. ibidem
 	* Adapter les séquences de "ⅆ" U+2146. ibidem
-	* Ajouter "₏" U+208F, "𝚦" U+1D6A6, "𝽛" U+1DF5B, "𝽜" U+1DF5C, "𝽝" U+1DF5D, "𝽞" U+1DF5E, "𝽟" U+1DF5F, "𝽢" U+1DF62, "𝽣" U+1DF63, "𝽤" U+1DF64, "𝽥" U+1DF65, "𝽮" U+1DF6E, "𝽯" U+1DF6F, "𝽸" U+1DF78, "𝽹" U+1DF79, "𝾕" U+1DF95.
-	* Adapter les séquences de "ᴖ" U+1D16, "ᴗ" U+1D17, "ⅇ" U+2147, "⧜" U+29DC, "⫯" U+2AEF, "ꭡ" U+AB61.
+	* Ajouter "₏" U+208F, "𝚦" U+1D6A6, "𝽛" U+1DF5B, "𝽜" U+1DF5C, "𝽝" U+1DF5D, "𝽞" U+1DF5E, "𝽟" U+1DF5F, "𝽢" U+1DF62, "𝽣" U+1DF63, "𝽤" U+1DF64, "𝽥" U+1DF65, "𝽮" U+1DF6E, "𝽯" U+1DF6F, "𝽸" U+1DF78, "𝽹" U+1DF79, "𝾕" U+1DF95. compose-1.yml [33606a6](https://github.com/dispoclavier/azerty-dcs/commit/33606a68356d688007d18f16c3435c6ebe89454a)
+	* Adapter les séquences de "ᴖ" U+1D16, "ᴗ" U+1D17, "ⅇ" U+2147, "⧜" U+29DC, "⫯" U+2AEF, "ꭡ" U+AB61. ibidem
 * Transformations :
 	* Groupes des lettres :
 		* Redonder "℟" U+211F dans le groupe 1 de "v" à la place de "℣" U+2123, qui est dans le groupe 1 de "V". compose-3.yml [8e82cf0](https://github.com/dispoclavier/azerty-dcs/commit/8e82cf0599e4d9ea370f275899ede237a6eed33c)
@@ -347,10 +360,10 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 			* Supprimer "ʄ" U+0284, qui est dans crosse. ibidem
 		* Paraphe : Ajouter "𝼷" U+1DF37. compose-2.yml [38d1e63](https://github.com/dispoclavier/azerty-dcs/commit/38d1e630ac6eeaa7d888a02d30b1aa48dda22dc6)
 	* Symbole monétaire :
-		* Ajouter "⹠" U+2E60 par "!".
+		* Ajouter "⹠" U+2E60 par "!". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-dcs/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 		* Symbole monétaire étendu :
-			* Changer la sortie par défaut de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort.
-			* Ajouter "⹡" U+2E61 par "!".
+			* Changer la sortie par défaut de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort. ibidem
+			* Ajouter "⹡" U+2E61 par "!". ibidem
 			* Mouvoir "⃁" U+20C1 par "s" à la place de "₷" U+20B7, qui va par "S" à la place laissée par "⃁" U+20C1. compose-2.yml [4bafcb8](https://github.com/dispoclavier/azerty-dcs/commit/4bafcb85dda96a66aee32d34d4fe873f2214425e)
 			* Ajouter "⃂" U+20C2 par "R" à la place de "₹" U+20B9, qui va par "i" à la place de "₶" U+20B6, qui est par "I". ibidem
 			* Ajouter "⃃" U+20C3 par "D" à la place de "֏" U+058F, qui est par "d". ibidem
@@ -391,8 +404,8 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 		* Ajouter "𝾐" U+1DF90 (dans le groupe 1). compose-2.yml [b96a178](https://github.com/dispoclavier/azerty-dcs/commit/b96a178ca9f4e57ce3a8199815f3a2a8930e3206)
 	* Rond en chef :
 		* Ajouter "꭭" U+AB6D. compose-2.yml [dd95946](https://github.com/dispoclavier/azerty-dcs/commit/dd95946c3292615e56863b0bf482df1a959d0b5e)
-		* Ajouter "⹢" U+2E62 par "(" à la place de "͑" U+0351, qui va par "'".
-		* Ajouter "⹣" U+2E63 par ")" à la place de "͗" U+0357, qui va par "`".
+		* Ajouter "⹢" U+2E62 par "(" à la place de "͑" U+0351, qui va par "'". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-dcs/commit/33606a68356d688007d18f16c3435c6ebe89454a)
+		* Ajouter "⹣" U+2E63 par ")" à la place de "͗" U+0357, qui va par "`". ibidem
 	* Accent circonflexe :
 		* Supprimer "—" U+2014 comme caractère de base de "᷍" U+1DCD, qui est par "$". compose-3.yml [e70aacd](https://github.com/dispoclavier/azerty-dcs/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
 		* Visibilisation :
@@ -471,6 +484,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* 7.1.0+20 [d7b0730](https://github.com/dispoclavier/azerty-dcs/commit/d7b0730c8d6005686b649c806d155ebe03b82b7c)
 	* 7.1.0+21 [e81d7dc](https://github.com/dispoclavier/azerty-dcs/commit/e81d7dcfd7bdd1c4d2a5213a68d969b43d83de5b)
 	* 7.1.0+22 [e70aacd](https://github.com/dispoclavier/azerty-dcs/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
+	* 7.1.0+23 [33606a6](https://github.com/dispoclavier/azerty-dcs/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 
 ## 7.0.1 (projet)
 
