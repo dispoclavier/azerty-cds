@@ -18,7 +18,7 @@ Prise en charge par touches mortes pour Linux et macOS, des émojis additionnels
 
 Mise à jour pour macOS des dispositions développées pour Windows, portées sous macOS puis sous Linux, rétroportées sous Windows et complétées pour Windows et pour Linux
 
-## 7.1.0-beta.12 (projet)
+## 7.1.0-beta.12 (2026-12-04)
 
 * Composition :
 	* Déboguer "Þ" U+00DE par « ¦Th », désormais « ¦Th␣ » comme déjà « ¦TH␣ ». compose-1.yml [cc5e062](https://github.com/dispoclavier/azerty-dcs/commit/cc5e0627db9c11b306e22c8f6bbe908bbc56a0e1)
@@ -43,7 +43,7 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 * Développement :
 	* Déboguer le tri du contenu des touches mortes. outils/settings.json, windows/outils/dead-key-convert.pl [1a5de26](https://github.com/dispoclavier/azerty-dcs/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
 * Documentation :
-	* Mettre à jour la prise en charge d’Unicode. compose-2.yml [cc5e062](https://github.com/dispoclavier/azerty-dcs/commit/cc5e0627db9c11b306e22c8f6bbe908bbc56a0e1)
+	* Mettre à jour la note de prise en charge d’Unicode. compose-2.yml [cc5e062](https://github.com/dispoclavier/azerty-dcs/commit/cc5e0627db9c11b306e22c8f6bbe908bbc56a0e1)
 	* Corriger les en-têtes des fichiers Compose.yml, compose-1.yml, compose-2.yml, compose-3.yml [1a5de26](https://github.com/dispoclavier/azerty-dcs/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
 * Build : 7.1.0+24 [cc5e062](https://github.com/dispoclavier/azerty-dcs/commit/cc5e0627db9c11b306e22c8f6bbe908bbc56a0e1)
 
@@ -447,7 +447,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Déboguer le tri du contenu des touches mortes. outils/settings.json, windows/outils/dead-key-convert.pl [1a5de26](https://github.com/dispoclavier/azerty-dcs/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
 * Documentation :
 	* Corriger le descripteur de "​" U+200B en "ESPACE INVISIBLE". ressource/Udescripteurs.txt [11f95e7](https://github.com/dispoclavier/azerty-dcs/commit/11f95e755b211d43661cda58cd7176df1c46dd86)
-	* Mettre à jour la prise en charge d’Unicode. compose-2.yml [cc5e062](https://github.com/dispoclavier/azerty-dcs/commit/cc5e0627db9c11b306e22c8f6bbe908bbc56a0e1)
+	* Mettre à jour la note de prise en charge d’Unicode. compose-2.yml [cc5e062](https://github.com/dispoclavier/azerty-dcs/commit/cc5e0627db9c11b306e22c8f6bbe908bbc56a0e1)
 	* Vues de disposition : ajouter et corriger. azerty-dcs.json, azerty-dcs-verrcap.json, azerty-dcs.png, azerty-dcs-verrcap.png [b610b03](https://github.com/dispoclavier/azerty-dcs/commit/b610b03b7d09860b84d0cdbd988670ce79404b24), [6a43130](https://github.com/dispoclavier/azerty-dcs/commit/6a43130f2167e34efb2e663578f643b4ffbac108), [7d81980](https://github.com/dispoclavier/azerty-dcs/commit/7d819808b8f26b3f254e14fbb57d180169737519), [4a7953a](https://github.com/dispoclavier/azerty-dcs/commit/4a7953a56c19fd59eb7575dfd297efc5b0bb3c69), [d2025ef](https://github.com/dispoclavier/azerty-dcs/commit/d2025ef1e76a85b8e8150792a10e28a311ae7d3d), [8ba2058](https://github.com/dispoclavier/azerty-dcs/commit/8ba205820f45b773e5b7a68d12ae447e32e11f88), [503f5df](https://github.com/dispoclavier/azerty-dcs/commit/503f5dffe57cf26764997a05aa03110fee8bb5d5), [6cf5016](https://github.com/dispoclavier/azerty-dcs/commit/6cf5016a68ffac84f3d874f468f50b9246c2faba), [15cdaee](https://github.com/dispoclavier/azerty-dcs/commit/15cdaee60da8a7e734b802781a955ca53ad871c8), [88fc3ba](https://github.com/dispoclavier/azerty-dcs/commit/88fc3ba569ae06875f905e768cc8e8acb69afba2), [467e4fd](https://github.com/dispoclavier/azerty-dcs/commit/467e4fd3202a000b50828363538d1b34704a9744)
 	* Tableau synoptique :
 		* Mouvoir dans un sous-dossier vues/dispositions/ [1e43a79](https://github.com/dispoclavier/azerty-dcs/commit/1e43a79853e376ae2a1e9235aac67940f690473f)
