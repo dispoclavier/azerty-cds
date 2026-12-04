@@ -1,7 +1,7 @@
 # START_additions_XCompose_Dispoclavier (please do not delete this keyword - ne pas effacer ce mot-clé s.v.p.)
-#                       Date: 2026-12-04T0331+0100
+#                       Date: 2026-12-04T1042+0100
 #                    Version: See # # Output of version number
-<UEFA0>                     : "version 7.1.0+23" # See #   End of line comments
+<UEFA0>                     : "version 7.1.0+24" # See #   End of line comments
 #       Operating file name*: .XCompose or Compose
 #                   Encoding: UTF-8
 #                Description: Multicharacter, multikey and dead key definitions
@@ -2080,7 +2080,7 @@
 <Multi_key><braceright><parenright><t><l>                                                          : "𝼣" U1DF23 # LATIN SMALL LETTER TL DIGRAPH WITH RETROFLEX HOOK AND BELT
 <Multi_key><braceright><parenright><parenright><t><l>                                              : "𝼣" U1DF23 # LATIN SMALL LETTER TL DIGRAPH WITH RETROFLEX HOOK AND BELT
 <Multi_key><T><H><space>                                                                           : "Þ" U00DE # LATIN CAPITAL LETTER THORN
-<Multi_key><T><h>                                                                                  : "Þ" U00DE # LATIN CAPITAL LETTER THORN
+<Multi_key><T><h><space>                                                                           : "Þ" U00DE # LATIN CAPITAL LETTER THORN
 <Multi_key><t><h><space>                                                                           : "þ" U00FE # LATIN SMALL LETTER THORN
 <Multi_key><t><h><slash>                                                                           : "ᵺ" U1D7A # LATIN SMALL LETTER TH WITH STRIKETHROUGH
 <Multi_key><t><h><bar>                                                                             : "𝽣" U1DF63 # LATIN SMALL LETTER STRETCHED T-H DIGRAPH
@@ -15882,9 +15882,9 @@
 #
 # # Notes on Unicode support
 #
-#   Support of the Latin script is up-to-date as of Unicode 17.0 (2025-09-09).
-#   https://www.unicode.org/versions/Unicode17.0.0/
-#   https://github.com/dispoclavier/azerty-dcs/releases/tag/6.0.4
+#   Starting with version 7.1.0-beta.12 (2026-12-04), the Latin script is fully
+#   supported as of Unicode 18.0 (released on 2025-09-16).
+#   https://www.unicode.org/versions/Unicode18.0.0/
 #
 #   The extended Latin F & G blocks in the SMP started being supported on
 #   2023-05-25.
@@ -32213,7 +32213,7 @@
 <dead_abovering>                                                                      <parenright> : "⹣" U2E63 # RIGHT PARENTHESIS WITH MIDDLE RING
 <Multi_key><asterisk>                                                                 <parenright> : "⹣" U2E63 # RIGHT PARENTHESIS WITH MIDDLE RING
 <dead_abovering>                                                                      <apostrophe> : "͑" U0351 # COMBINING LEFT HALF RING ABOVE
-<Multi_key><asterisk>                                                                 <apostrophe> : "͑" U0351 # COMBINING LEFT HALF RING ABOVE
+#   Multikey conflicts with "Ǻ" U01FA, "ǻ" U01FB.                                     <apostrophe> : "͑" U0351 # COMBINING LEFT HALF RING ABOVE
 <dead_abovering>                                                                           <grave> : "͗" U0357 # COMBINING RIGHT HALF RING ABOVE
 <Multi_key><asterisk>                                                                      <grave> : "͗" U0357 # COMBINING RIGHT HALF RING ABOVE
 <dead_abovering>                                                                            <plus> : "⨢" U2A22 # PLUS SIGN WITH SMALL CIRCLE ABOVE

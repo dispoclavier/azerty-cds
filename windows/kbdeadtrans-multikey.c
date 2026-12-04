@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Debug "Þ" U+00DE by « ¦Th » → « ¦Th␣ »  7.1.0+24.0 Thu 2026-12-04T1106+0100
 * Update                                  7.1.0+23.2 Thu 2026-12-04T0339+0100
 * Update sorting and content              7.1.0+23.0 Wed 2026-12-02T2308+0100
 * Update delimiters                       7.1.0+16.0 Mon 2026-11-24T2017+0100
@@ -6797,26 +6798,26 @@
 /*<!M><t><e><l>                                                    */ DEADTRANS( L'l'	,0xEC13	,0x2121	,0x0000), // "l" ➔ "℡" U+2121 TELEPHONE SIGN
 /*<!M><t><e><s>                                                    */ DEADTRANS( L's'	,0xEC13	,0x02A7	,0x0000), // "s" ➔ "ʧ" U+02A7 LATIN SMALL LETTER TESH DIGRAPH
 /*<!M><T><H>                                                       */ DEADTRANS( L'H'	,0xEC04	,0xEC14	,0x0001), // Intermediate multikey chain link
-/*<!M><t><h>                                                       */ DEADTRANS( L'h'	,0xEC05	,0xEC15	,0x0001), // Intermediate multikey chain link
-/*<!M><T><h>                                                       */ DEADTRANS( L'h'	,0xEC04	,0xEC16	,0x0001), // Intermediate multikey chain link
-/*<!M><T><h>                                                       */ DEADTRANS( L'h'	,0xEC04	,0x00DE	,0x0000), // "h" ➔ "Þ" U+00DE LATIN CAPITAL LETTER THORN
-/*<!M><t><h><%backslash>                                           */ DEADTRANS( L'\\'	,0xEC15	,0xDF64	,0x0000), // High surrogate: D837; "\" ➔ "𝽤" U+1DF64 LATIN SMALL LETTER REVERSED T-H DIGRAPH
-/*<!M><t><h><%bar>                                                 */ DEADTRANS( L'|'	,0xEC15	,0xDF63	,0x0000), // High surrogate: D837; "|" ➔ "𝽣" U+1DF63 LATIN SMALL LETTER STRETCHED T-H DIGRAPH
+/*<!M><T><h>                                                       */ DEADTRANS( L'h'	,0xEC04	,0xEC15	,0x0001), // Intermediate multikey chain link
+/*<!M><t><h>                                                       */ DEADTRANS( L'h'	,0xEC05	,0xEC16	,0x0001), // Intermediate multikey chain link
+/*<!M><t><h><%backslash>                                           */ DEADTRANS( L'\\'	,0xEC16	,0xDF64	,0x0000), // High surrogate: D837; "\" ➔ "𝽤" U+1DF64 LATIN SMALL LETTER REVERSED T-H DIGRAPH
+/*<!M><t><h><%bar>                                                 */ DEADTRANS( L'|'	,0xEC16	,0xDF63	,0x0000), // High surrogate: D837; "|" ➔ "𝽣" U+1DF63 LATIN SMALL LETTER STRETCHED T-H DIGRAPH
 /*<!M><T><H><%period>                                              */ DEADTRANS( L'.'	,0xEC14	,0xDF78	,0x0000), // High surrogate: D837; "." ➔ "𝽸" U+1DF78 LATIN CAPITAL LETTER PHONOTYPIC TH
-/*<!M><T><h><%period>                                              */ DEADTRANS( L'.'	,0xEC16	,0xDF78	,0x0000), // High surrogate: D837; "." ➔ "𝽸" U+1DF78 LATIN CAPITAL LETTER PHONOTYPIC TH
-/*<!M><t><h><%period>                                              */ DEADTRANS( L'.'	,0xEC15	,0xDF79	,0x0000), // High surrogate: D837; "." ➔ "𝽹" U+1DF79 LATIN SMALL LETTER PHONOTYPIC TH
-/*<!M><t><h><%slash>                                               */ DEADTRANS( L'/'	,0xEC15	,0x1D7A	,0x0000), // "/" ➔ "ᵺ" U+1D7A LATIN SMALL LETTER TH WITH STRIKETHROUGH
+/*<!M><T><h><%period>                                              */ DEADTRANS( L'.'	,0xEC15	,0xDF78	,0x0000), // High surrogate: D837; "." ➔ "𝽸" U+1DF78 LATIN CAPITAL LETTER PHONOTYPIC TH
+/*<!M><t><h><%period>                                              */ DEADTRANS( L'.'	,0xEC16	,0xDF79	,0x0000), // High surrogate: D837; "." ➔ "𝽹" U+1DF79 LATIN SMALL LETTER PHONOTYPIC TH
+/*<!M><t><h><%slash>                                               */ DEADTRANS( L'/'	,0xEC16	,0x1D7A	,0x0000), // "/" ➔ "ᵺ" U+1D7A LATIN SMALL LETTER TH WITH STRIKETHROUGH
 /*<!M><T><H><%underscore>                                          */ DEADTRANS( L'_'	,0xEC14	,0xDF78	,0x0000), // High surrogate: D837; "_" ➔ "𝽸" U+1DF78 LATIN CAPITAL LETTER PHONOTYPIC TH
-/*<!M><T><h><%underscore>                                          */ DEADTRANS( L'_'	,0xEC16	,0xDF78	,0x0000), // High surrogate: D837; "_" ➔ "𝽸" U+1DF78 LATIN CAPITAL LETTER PHONOTYPIC TH
-/*<!M><t><h><%underscore>                                          */ DEADTRANS( L'_'	,0xEC15	,0xDF79	,0x0000), // High surrogate: D837; "_" ➔ "𝽹" U+1DF79 LATIN SMALL LETTER PHONOTYPIC TH
-/*<!M><t><h><b>                                                    */ DEADTRANS( L'b'	,0xEC15	,0x0E3F	,0x0000), // "b" ➔ "฿" U+0E3F THAI CURRENCY SYMBOL BAHT, Baht THAILAND
+/*<!M><T><h><%underscore>                                          */ DEADTRANS( L'_'	,0xEC15	,0xDF78	,0x0000), // High surrogate: D837; "_" ➔ "𝽸" U+1DF78 LATIN CAPITAL LETTER PHONOTYPIC TH
+/*<!M><t><h><%underscore>                                          */ DEADTRANS( L'_'	,0xEC16	,0xDF79	,0x0000), // High surrogate: D837; "_" ➔ "𝽹" U+1DF79 LATIN SMALL LETTER PHONOTYPIC TH
+/*<!M><t><h><b>                                                    */ DEADTRANS( L'b'	,0xEC16	,0x0E3F	,0x0000), // "b" ➔ "฿" U+0E3F THAI CURRENCY SYMBOL BAHT, Baht THAILAND
 /*<!M><T><H><B>                                                    */ DEADTRANS( L'B'	,0xEC14	,0x0E3F	,0x0000), // "B" ➔ "฿" U+0E3F THAI CURRENCY SYMBOL BAHT, Baht THAILAND
 /*<!M><T><H><P>                                                    */ DEADTRANS( L'P'	,0xEC14	,0xDF78	,0x0000), // High surrogate: D837; "P" ➔ "𝽸" U+1DF78 LATIN CAPITAL LETTER PHONOTYPIC TH
 /*<!M><T><H><p>                                                    */ DEADTRANS( L'p'	,0xEC14	,0xDF78	,0x0000), // High surrogate: D837; "p" ➔ "𝽸" U+1DF78 LATIN CAPITAL LETTER PHONOTYPIC TH
-/*<!M><T><h><p>                                                    */ DEADTRANS( L'p'	,0xEC16	,0xDF78	,0x0000), // High surrogate: D837; "p" ➔ "𝽸" U+1DF78 LATIN CAPITAL LETTER PHONOTYPIC TH
-/*<!M><t><h><p>                                                    */ DEADTRANS( L'p'	,0xEC15	,0xDF79	,0x0000), // High surrogate: D837; "p" ➔ "𝽹" U+1DF79 LATIN SMALL LETTER PHONOTYPIC TH
+/*<!M><T><h><p>                                                    */ DEADTRANS( L'p'	,0xEC15	,0xDF78	,0x0000), // High surrogate: D837; "p" ➔ "𝽸" U+1DF78 LATIN CAPITAL LETTER PHONOTYPIC TH
+/*<!M><t><h><p>                                                    */ DEADTRANS( L'p'	,0xEC16	,0xDF79	,0x0000), // High surrogate: D837; "p" ➔ "𝽹" U+1DF79 LATIN SMALL LETTER PHONOTYPIC TH
 /*<!M><T><H><~space>                                               */ DEADTRANS( L' '	,0xEC14	,0x00DE	,0x0000), // " " ➔ "Þ" U+00DE LATIN CAPITAL LETTER THORN
-/*<!M><t><h><~space>                                               */ DEADTRANS( L' '	,0xEC15	,0x00FE	,0x0000), // " " ➔ "þ" U+00FE LATIN SMALL LETTER THORN
+/*<!M><T><h><~space>                                               */ DEADTRANS( L' '	,0xEC15	,0x00DE	,0x0000), // " " ➔ "Þ" U+00DE LATIN CAPITAL LETTER THORN
+/*<!M><t><h><~space>                                               */ DEADTRANS( L' '	,0xEC16	,0x00FE	,0x0000), // " " ➔ "þ" U+00FE LATIN SMALL LETTER THORN
 /*<!M><t><l>                                                       */ DEADTRANS( L'l'	,0xEC05	,0xDF22	,0x0000), // High surrogate: D837; "l" ➔ "𝼢" U+1DF22 LATIN SMALL LETTER TL DIGRAPH WITH BELT
 /*<!M><t><m>                                                       */ DEADTRANS( L'm'	,0xEC05	,0x2122	,0x0000), // "m" ➔ "™" U+2122 TRADE MARK SIGN emoji
 /*<!M><T><M>                                                       */ DEADTRANS( L'M'	,0xEC04	,0x2122	,0x0000), // "M" ➔ "™" U+2122 TRADE MARK SIGN emoji

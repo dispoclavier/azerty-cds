@@ -33,7 +33,7 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 	* Symbole monétaire :
 		* Ajouter "⹠" U+2E60 par "!". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-dcs/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 		* Symbole monétaire étendu :
-			* Changer la sortie par défaut de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort. ibidem
+			* Changer la sortie par espace de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort. ibidem
 			* Ajouter "⹡" U+2E61 par "!". ibidem
 	* Rond en chef :
 		* Ajouter "꭭" U+AB6D. compose-2.yml [dd95946](https://github.com/dispoclavier/azerty-dcs/commit/dd95946c3292615e56863b0bf482df1a959d0b5e)
@@ -258,6 +258,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Supprimer "ɮ" U+026E par « ¦lezh ». ibidem
 	* Ajouter "𝼟" U+1DF1F, "𝼠" U+1DF20, "𝼡" U+1DF21, "𝼢" U+1DF22, "𝼣" U+1DF23, "𝼤" U+1DF24, "𝼬" U+1DF2C, "𝼮" U+1DF2E, "𝼸" U+1DF38, "𝽧" U+1DF67, "𝿞" U+1DFDE, "𝿟" U+1DFDF, "𝿠" U+1DFE0, "𝿡" U+1DFE1, "𝿤" U+1DFE4, "𝿥" U+1DFE5. ibidem
 	* Adapter les séquences de "ⅆ" U+2146. ibidem
+	* Déboguer "Þ" U+00DE par « ¦Th », désormais « ¦Th␣ » comme déjà « ¦TH␣ ».
 	* Ajouter "₏" U+208F, "𝚦" U+1D6A6, "𝽛" U+1DF5B, "𝽜" U+1DF5C, "𝽝" U+1DF5D, "𝽞" U+1DF5E, "𝽟" U+1DF5F, "𝽢" U+1DF62, "𝽣" U+1DF63, "𝽤" U+1DF64, "𝽥" U+1DF65, "𝽮" U+1DF6E, "𝽯" U+1DF6F, "𝽸" U+1DF78, "𝽹" U+1DF79, "𝾕" U+1DF95. compose-1.yml [33606a6](https://github.com/dispoclavier/azerty-dcs/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 	* Adapter les séquences de "ᴖ" U+1D16, "ᴗ" U+1D17, "ⅇ" U+2147, "⧜" U+29DC, "⫯" U+2AEF, "ꭡ" U+AB61. ibidem
 * Transformations :
@@ -362,7 +363,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Symbole monétaire :
 		* Ajouter "⹠" U+2E60 par "!". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-dcs/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 		* Symbole monétaire étendu :
-			* Changer la sortie par défaut de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort. ibidem
+			* Changer la sortie par espace de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort. ibidem
 			* Ajouter "⹡" U+2E61 par "!". ibidem
 			* Mouvoir "⃁" U+20C1 par "s" à la place de "₷" U+20B7, qui va par "S" à la place laissée par "⃁" U+20C1. compose-2.yml [4bafcb8](https://github.com/dispoclavier/azerty-dcs/commit/4bafcb85dda96a66aee32d34d4fe873f2214425e)
 			* Ajouter "⃂" U+20C2 par "R" à la place de "₹" U+20B9, qui va par "i" à la place de "₶" U+20B6, qui est par "I". ibidem
@@ -444,6 +445,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Déboguer le tri du contenu des touches mortes. outils/settings.json, windows/outils/dead-key-convert.pl [1a5de26](https://github.com/dispoclavier/azerty-dcs/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
 * Documentation :
 	* Corriger le descripteur de "​" U+200B en "ESPACE INVISIBLE". ressource/Udescripteurs.txt [11f95e7](https://github.com/dispoclavier/azerty-dcs/commit/11f95e755b211d43661cda58cd7176df1c46dd86)
+	* Mettre à jour la prise en charge d’Unicode.
 	* Vues de disposition : ajouter et corriger. azerty-dcs.json, azerty-dcs-verrcap.json, azerty-dcs.png, azerty-dcs-verrcap.png [b610b03](https://github.com/dispoclavier/azerty-dcs/commit/b610b03b7d09860b84d0cdbd988670ce79404b24), [6a43130](https://github.com/dispoclavier/azerty-dcs/commit/6a43130f2167e34efb2e663578f643b4ffbac108), [7d81980](https://github.com/dispoclavier/azerty-dcs/commit/7d819808b8f26b3f254e14fbb57d180169737519), [4a7953a](https://github.com/dispoclavier/azerty-dcs/commit/4a7953a56c19fd59eb7575dfd297efc5b0bb3c69), [d2025ef](https://github.com/dispoclavier/azerty-dcs/commit/d2025ef1e76a85b8e8150792a10e28a311ae7d3d), [8ba2058](https://github.com/dispoclavier/azerty-dcs/commit/8ba205820f45b773e5b7a68d12ae447e32e11f88), [503f5df](https://github.com/dispoclavier/azerty-dcs/commit/503f5dffe57cf26764997a05aa03110fee8bb5d5), [6cf5016](https://github.com/dispoclavier/azerty-dcs/commit/6cf5016a68ffac84f3d874f468f50b9246c2faba), [15cdaee](https://github.com/dispoclavier/azerty-dcs/commit/15cdaee60da8a7e734b802781a955ca53ad871c8), [88fc3ba](https://github.com/dispoclavier/azerty-dcs/commit/88fc3ba569ae06875f905e768cc8e8acb69afba2), [467e4fd](https://github.com/dispoclavier/azerty-dcs/commit/467e4fd3202a000b50828363538d1b34704a9744)
 	* Tableau synoptique :
 		* Mouvoir dans un sous-dossier vues/dispositions/ [1e43a79](https://github.com/dispoclavier/azerty-dcs/commit/1e43a79853e376ae2a1e9235aac67940f690473f)

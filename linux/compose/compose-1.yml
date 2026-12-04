@@ -1,7 +1,7 @@
 #                      Scope: Part 1 of Compose.yml
 #                       Date: See Compose.yml
 #                    Version: See # # Output of version number
-<UEFA0>                     : "version 7.1.0+23" # See #   End of line comments
+<UEFA0>                     : "version 7.1.0+24" # See #   End of line comments
 #                   Encoding: UTF-8
 #                Description: Multicharacter, multikey and dead key definitions
 #                   Platform: Linux using XKB with XCompose**
@@ -2079,7 +2079,7 @@
 <Multi_key><braceright><parenright><t><l>                                                          : "𝼣" U1DF23 # LATIN SMALL LETTER TL DIGRAPH WITH RETROFLEX HOOK AND BELT
 <Multi_key><braceright><parenright><parenright><t><l>                                              : "𝼣" U1DF23 # LATIN SMALL LETTER TL DIGRAPH WITH RETROFLEX HOOK AND BELT
 <Multi_key><T><H><space>                                                                           : "Þ" U00DE # LATIN CAPITAL LETTER THORN
-<Multi_key><T><h>                                                                                  : "Þ" U00DE # LATIN CAPITAL LETTER THORN
+<Multi_key><T><h><space>                                                                           : "Þ" U00DE # LATIN CAPITAL LETTER THORN
 <Multi_key><t><h><space>                                                                           : "þ" U00FE # LATIN SMALL LETTER THORN
 <Multi_key><t><h><slash>                                                                           : "ᵺ" U1D7A # LATIN SMALL LETTER TH WITH STRIKETHROUGH
 <Multi_key><t><h><bar>                                                                             : "𝽣" U1DF63 # LATIN SMALL LETTER STRETCHED T-H DIGRAPH
