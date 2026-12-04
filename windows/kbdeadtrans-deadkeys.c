@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Update                                  7.1.0+23.2 Thu 2026-12-04T0333+0100
 * Update sorting                          7.1.0+23.0 Wed 2026-12-02T2309+0100
 * Update double diacritic base character  7.1.0+22.0 Sat 2026-11-28T1001+0100
 * Debug em dash visibilization            7.1.0+21.0 Fri 2026-11-27T2035+0100
@@ -1444,11 +1445,13 @@
 /*<!abovering><!group>                                             */ DEADTRANS( L'a'	,0xAB4C	,0x212B	,0x0000), // "a" ➔ "Å" U+212B ANGSTROM SIGN
 /*<!abovering><!group>                                             */ DEADTRANS( L'r'	,0xAB4C	,0xAB4C	,0x0000), // "r" ➔ "ꭌ" U+AB4C LATIN SMALL LETTER SCRIPT R WITH RING
 /*<!abovering><!group>                                             */ DEADTRANS( L'R'	,0xAB4C	,0xAB6D	,0x0000), // "R" ➔ "꭭" U+AB6D LATIN CAPITAL LETTER SCRIPT R WITH RING
+/*<!abovering>                                                     */ DEADTRANS( L'\''	,0x00E5	,0x0351	,0x0000), // "'" ➔ "͑" U+0351 COMBINING LEFT HALF RING ABOVE
 /*<!abovering>                                                     */ DEADTRANS( L'|'	,0x00E5	,0x2AEF	,0x0000), // "|" ➔ "⫯" U+2AEF VERTICAL LINE WITH CIRCLE ABOVE
 /*<!abovering>                                                     */ DEADTRANS( L'{'	,0x00E5	,0x29B2	,0x0000), // "{" ➔ "⦲" U+29B2 EMPTY SET WITH SMALL CIRCLE ABOVE
 /*<!abovering>                                                     */ DEADTRANS( L'='	,0x00E5	,0x2A6E	,0x0000), // "=" ➔ "⩮" U+2A6E EQUALS WITH ASTERISK
-/*<!abovering>                                                     */ DEADTRANS( L'('	,0x00E5	,0x0351	,0x0000), // "(" ➔ "͑" U+0351 COMBINING LEFT HALF RING ABOVE
-/*<!abovering>                                                     */ DEADTRANS( L')'	,0x00E5	,0x0357	,0x0000), // ")" ➔ "͗" U+0357 COMBINING RIGHT HALF RING ABOVE
+/*<!abovering>                                                     */ DEADTRANS( L'`'	,0x00E5	,0x0357	,0x0000), // "`" ➔ "͗" U+0357 COMBINING RIGHT HALF RING ABOVE
+/*<!abovering>                                                     */ DEADTRANS( L'('	,0x00E5	,0x2E62	,0x0000), // "(" ➔ "⹢" U+2E62 LEFT PARENTHESIS WITH MIDDLE RING
+/*<!abovering>                                                     */ DEADTRANS( L')'	,0x00E5	,0x2E63	,0x0000), // ")" ➔ "⹣" U+2E63 RIGHT PARENTHESIS WITH MIDDLE RING
 /*<!abovering>                                                     */ DEADTRANS( L'.'	,0x00E5	,0x2E30	,0x0000), // "." ➔ "⸰" U+2E30 RING POINT
 /*<!abovering>                                                     */ DEADTRANS( L'+'	,0x00E5	,0x2A22	,0x0000), // "+" ➔ "⨢" U+2A22 PLUS SIGN WITH SMALL CIRCLE ABOVE
 /*<!abovering>                                                     */ DEADTRANS( L'0'	,0x00E5	,0x00B0	,0x0000), // "0" ➔ "°" U+00B0 DEGREE SIGN
@@ -3360,6 +3363,7 @@
 /*<!currency><!cedilla>                                            */ DEADTRANS( L'C'	,0x20B5	,0x20B5	,0x0000), // "C" ➔ "₵" U+20B5 CEDI SIGN
 /*<!currency><!cedilla>                                            */ DEADTRANS( L'c'	,0x20B5	,0x20B5	,0x0000), // "c" ➔ "₵" U+20B5 CEDI SIGN
 /*<!currency><!currency>                                           */ DEADTRANS( 0x00A4	,0x09F2	,0x00A4	,0x0000), // "¤" ➔ "¤" U+00A4 CURRENCY SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'!'	,0x09F2	,0x2E61	,0x0000), // "!" ➔ "⹡" U+2E61 INVERTED WIGGLY EXCLAMATION MARK
 /*<!currency><!currency>                                           */ DEADTRANS( L'b'	,0x09F2	,0x09F2	,0x0000), // "b" ➔ "৲" U+09F2 BENGALI RUPEE MARK
 /*<!currency><!currency>                                           */ DEADTRANS( L'B'	,0x09F2	,0x20BF	,0x0000), // "B" ➔ "₿" U+20BF BITCOIN SIGN
 /*<!currency><!currency>                                           */ DEADTRANS( L'C'	,0x09F2	,0x20A2	,0x0000), // "C" ➔ "₢" U+20A2 CRUZEIRO SIGN
@@ -3382,10 +3386,11 @@
 /*<!currency><!currency>                                           */ DEADTRANS( L's'	,0x09F2	,0x20C1	,0x0000), // "s" ➔ "⃁" U+20C1 SAUDI RIYAL SIGN
 /*<!currency><!currency>                                           */ DEADTRANS( L't'	,0x09F2	,0x0BF9	,0x0000), // "t" ➔ "௹" U+0BF9 TAMIL RUPEE SIGN
 /*<!currency><!currency>                                           */ DEADTRANS( L'T'	,0x09F2	,0x20B8	,0x0000), // "T" ➔ "₸" U+20B8 TENGE SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( 0x00A0	,0x09F2	,0x00A4	,0x0000), // " " ➔ "¤" U+00A4 CURRENCY SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( 0x202F	,0x09F2	,0x00A4	,0x0000), // " " ➔ "¤" U+00A4 CURRENCY SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L' '	,0x09F2	,0x00A4	,0x0000), // " " ➔ "¤" U+00A4 CURRENCY SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( 0x200B	,0x09F2	,0x00A4	,0x0000), // "​" ➔ "¤" U+00A4 CURRENCY SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( 0x00A0	,0x09F2	,0x09F2	,0x0000), // " " ➔ "৲" U+09F2 BENGALI RUPEE MARK
+/*<!currency><!currency>                                           */ DEADTRANS( 0x202F	,0x09F2	,0x09F2	,0x0000), // " " ➔ "৲" U+09F2 BENGALI RUPEE MARK
+/*<!currency><!currency>                                           */ DEADTRANS( L' '	,0x09F2	,0x09F2	,0x0000), // " " ➔ "৲" U+09F2 BENGALI RUPEE MARK
+/*<!currency><!currency>                                           */ DEADTRANS( 0x200B	,0x09F2	,0x09F2	,0x0000), // "​" ➔ "৲" U+09F2 BENGALI RUPEE MARK
+/*<!currency>                                                      */ DEADTRANS( L'!'	,0x00A4	,0x2E60	,0x0000), // "!" ➔ "⹠" U+2E60 WIGGLY EXCLAMATION MARK
 /*<!currency>                                                      */ DEADTRANS( L'0'	,0x00A4	,0x2231	,0x0000), // "0" ➔ "∱" U+2231 CLOCKWISE INTEGRAL
 /*<!currency>                                                      */ DEADTRANS( L'1'	,0x00A4	,0x222B	,0x0000), // "1" ➔ "∫" U+222B INTEGRAL
 /*<!currency>                                                      */ DEADTRANS( L'2'	,0x00A4	,0x222C	,0x0000), // "2" ➔ "∬" U+222C DOUBLE INTEGRAL

@@ -103,19 +103,19 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 * The number of required high surrogates amounts to eight:
 *
 *     D801, D807,
-*     D835, D837, D83C, D83D, D83E,
-*     DB40.
+*     D833, D835, D837,
+*     D83C, D83D, D83E.
 *
 * These are dispatched among dead keys:
 *
 *     D801 dead_superscript (modifier letters)
 *     D807 dead_turned [dead_turned] (U+11FB0 "𑾰" LISU LETTER YHA)
+*     D833 
 *     D835 dead_group (mathematical alphanumeric symbols)
 *     D837 dead_bar, dead_breve, dead_hook, dead_retroflexhook, others (Latin)
 *     D83C dead_flag, dead_greek (flag letters, squared letters)
 *     D83D dead_doubleacute, dead_acute, others (ornamental quotation marks)
 *     D83E dead_stroke, dead_group 11 and 12 as built-in (wide-headed arrows)
-*     DB40 dead_flag as built-in (tag characters)
 *
 \*****************************************************************************/
 

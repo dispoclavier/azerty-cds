@@ -11532,11 +11532,11 @@
 #   double press, used to activate the CURRENCY_EXTENDED dead key, rather than
 #   to yield the generic currency sign "¤" U00A4, output on triple press as of
 #   multipress support.
-#   See #^# SUPERSCRIPT_DK_ID
+#   See #^# CURRENCY_DK_ID
 #
 #   This generic currency symbol "¤" U00A4 is extensively supported, with both
-#   the two breaking and the two no-break spaces as base characters, both after
-#   single and double press.
+#   the two breaking and the two no-break spaces as base characters, after
+#   single press, whereas after double press, the Bengali "৲" U09F2 is output.
 #   See #^# CURRENCY_EXTENDED
 #   See #^# Currency symbols
 #
@@ -11581,6 +11581,20 @@
 #   with en_US.UTF-8/Compose.
 #
 #
+#   Punctuation in dead_currency
+#
+#   The wiggly exclamation marks "⹠" U2E60, "⹡" U2E61 used with the English
+#   Phonotypic Alphabet new for Unicode 18.0 are supported here for the
+#   "S"-based mnemonic carried both by the Latin base letter "S" this dead key
+#   may be mapped on, and the ASCII currency symbol "$" memonically mapped
+#   there at level 3.
+#
+#   Given that the wiggly exclamation marks come the Spanish way as an upright
+#   and a turned mark, both single and double press are used, with the inverted
+#   (turned) "⹡" U2E61 in the double press virtual dead key.
+#   See #^# CURRENCY_EXTENDED
+#
+#
 #   Math symbols in dead_currency
 #
 #   Integral symbols are also supported, based on "S" mnemonic, with the
@@ -11596,6 +11610,8 @@
 <Multi_key><dollar>                                                                 <nobreakspace> : "¤" U00A4 # CURRENCY SIGN
 <dead_currency>                                                                            <U202F> : "¤" U00A4 # CURRENCY SIGN
 <Multi_key><dollar>                                                                        <U202F> : "¤" U00A4 # CURRENCY SIGN
+<dead_currency>                                                                           <exclam> : "⹠" U2E60 # WIGGLY EXCLAMATION MARK
+<Multi_key><dollar>                                                                       <exclam> : "⹠" U2E60 # WIGGLY EXCLAMATION MARK
 <dead_currency>                                                                                <0> : "∱" U2231 # CLOCKWISE INTEGRAL
 <Multi_key><dollar>                                                                            <0> : "∱" U2231 # CLOCKWISE INTEGRAL
 <dead_currency>                                                                             <KP_0> : "∱" U2231 # CLOCKWISE INTEGRAL
@@ -11754,14 +11770,16 @@
 #   dead_currency double press
 #   Multikey: ¦$$
 #
-<dead_currency><dead_currency>                                                             <space> : "¤" U00A4 # CURRENCY SIGN
-<Multi_key><dollar><dollar>                                                                <space> : "¤" U00A4 # CURRENCY SIGN
-<dead_currency><dead_currency>                                                             <U200B> : "¤" U00A4 # CURRENCY SIGN
-<Multi_key><dollar><dollar>                                                                <U200B> : "¤" U00A4 # CURRENCY SIGN
-<dead_currency><dead_currency>                                                      <nobreakspace> : "¤" U00A4 # CURRENCY SIGN
-<Multi_key><dollar><dollar>                                                         <nobreakspace> : "¤" U00A4 # CURRENCY SIGN
-<dead_currency><dead_currency>                                                             <U202F> : "¤" U00A4 # CURRENCY SIGN
-<Multi_key><dollar><dollar>                                                                <U202F> : "¤" U00A4 # CURRENCY SIGN
+<dead_currency><dead_currency>                                                             <space> : "৲" U09F2 # BENGALI RUPEE MARK
+<Multi_key><dollar><dollar>                                                                <space> : "৲" U09F2 # BENGALI RUPEE MARK
+<dead_currency><dead_currency>                                                             <U200B> : "৲" U09F2 # BENGALI RUPEE MARK
+<Multi_key><dollar><dollar>                                                                <U200B> : "৲" U09F2 # BENGALI RUPEE MARK
+<dead_currency><dead_currency>                                                      <nobreakspace> : "৲" U09F2 # BENGALI RUPEE MARK
+<Multi_key><dollar><dollar>                                                         <nobreakspace> : "৲" U09F2 # BENGALI RUPEE MARK
+<dead_currency><dead_currency>                                                             <U202F> : "৲" U09F2 # BENGALI RUPEE MARK
+<Multi_key><dollar><dollar>                                                                <U202F> : "৲" U09F2 # BENGALI RUPEE MARK
+<dead_currency><dead_currency>                                                            <exclam> : "⹡" U2E61 # INVERTED WIGGLY EXCLAMATION MARK
+<Multi_key><dollar><dollar>                                                               <exclam> : "⹡" U2E61 # INVERTED WIGGLY EXCLAMATION MARK
 <dead_currency><dead_currency>                                                                 <B> : "₿" U20BF # BITCOIN SIGN
 <Multi_key><dollar><dollar>                                                                    <B> : "₿" U20BF # BITCOIN SIGN
 <dead_currency><dead_currency>                                                                 <b> : "৲" U09F2 # BENGALI RUPEE MARK
@@ -16297,7 +16315,7 @@
 #   Half rings in dead_abovering
 #
 #   This also supports combining half rings "͑" U0351, "͗" U0357 with matching
-#   parentheses as base characters.
+#   ‹apostrophe› (for acute accent) and ‹grave› as base characters.
 #
 #   So as to extensively support half rings, spacing half rings are also
 #   included. As these are either right, left, raised or centered, digits are
@@ -16333,6 +16351,13 @@
 #   See #^# Abbreviations, Units and Legal Symbols
 #
 #
+#   Ring parentheses in dead_abovering
+#
+#   The parentheses with middle ring "⹢" U2E62, "⹣" U2E63 used with the English
+#   Phonotypic Alphabet new for Unicode 18.0 are in this dead key as the most
+#   straightforward input method.
+#
+#
 #   Math symbols in dead_abovering
 #
 #   Consistently with other dead keys supporting diacriticized math symbols,
@@ -16352,10 +16377,14 @@
 <Multi_key><asterisk>                                                                      <U202F> : "˚" U02DA # RING ABOVE
 <dead_abovering>                                                                       <braceleft> : "⦲" U29B2 # EMPTY SET WITH SMALL CIRCLE ABOVE
 <Multi_key><asterisk>                                                                  <braceleft> : "⦲" U29B2 # EMPTY SET WITH SMALL CIRCLE ABOVE
-<dead_abovering>                                                                       <parenleft> : "͑" U0351 # COMBINING LEFT HALF RING ABOVE
-<Multi_key><asterisk>                                                                  <parenleft> : "͑" U0351 # COMBINING LEFT HALF RING ABOVE
-<dead_abovering>                                                                      <parenright> : "͗" U0357 # COMBINING RIGHT HALF RING ABOVE
-<Multi_key><asterisk>                                                                 <parenright> : "͗" U0357 # COMBINING RIGHT HALF RING ABOVE
+<dead_abovering>                                                                       <parenleft> : "⹢" U2E62 # LEFT PARENTHESIS WITH MIDDLE RING
+<Multi_key><asterisk>                                                                  <parenleft> : "⹢" U2E62 # LEFT PARENTHESIS WITH MIDDLE RING
+<dead_abovering>                                                                      <parenright> : "⹣" U2E63 # RIGHT PARENTHESIS WITH MIDDLE RING
+<Multi_key><asterisk>                                                                 <parenright> : "⹣" U2E63 # RIGHT PARENTHESIS WITH MIDDLE RING
+<dead_abovering>                                                                      <apostrophe> : "͑" U0351 # COMBINING LEFT HALF RING ABOVE
+<Multi_key><asterisk>                                                                 <apostrophe> : "͑" U0351 # COMBINING LEFT HALF RING ABOVE
+<dead_abovering>                                                                           <grave> : "͗" U0357 # COMBINING RIGHT HALF RING ABOVE
+<Multi_key><asterisk>                                                                      <grave> : "͗" U0357 # COMBINING RIGHT HALF RING ABOVE
 <dead_abovering>                                                                            <plus> : "⨢" U2A22 # PLUS SIGN WITH SMALL CIRCLE ABOVE
 #   Multikey is supported as part of math symbols.                                          <plus> : "⨢" U2A22 # PLUS SIGN WITH SMALL CIRCLE ABOVE
 <dead_abovering>                                                                             <bar> : "⫯" U2AEF # VERTICAL LINE WITH CIRCLE ABOVE

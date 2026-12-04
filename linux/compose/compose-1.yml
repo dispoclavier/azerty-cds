@@ -1811,10 +1811,9 @@
 #   See "ǳ" U01F3
 #   See "ʤ" U02A4
 #
-#   Likewise, the letter ESH is represented both by letter X based on phonetic
-#   and orthographic conventions, and by letter W based on its group-1 base
-#   character using its capital letter "Ʃ" U01A9 shape for mnemonics, given
-#   that both "S" and ESH occur as part of polygraphs.
+#   Likewise, the letter ESH is represented by letter X based on phonetic and
+#   orthographic conventions, given that both "S" and ESH occur as part of
+#   polygraphs.
 #   See "ʦ" U02A6
 #   See "ʧ" U02A7
 #
@@ -1849,6 +1848,12 @@
 #   See #   Trailing space
 #   See #   Leading space
 #
+#   The math symbol "𝚦" U1D6A6 MATHEMATICAL ITALIC SMALL LIGATURE LONG S WITH
+#   DESCENDER S is supported in the math section.
+#   See # # Ligature in Mathematical Alphanumeric Symbols block U1D400
+#
+<Multi_key><bar><apostrophe><comma>                                                                : "₏" U208F # MODIFIER LETTER HIGH AND LOW VERTICAL LINE
+<Multi_key><bar><comma><apostrophe>                                                                : "₏" U208F # MODIFIER LETTER HIGH AND LOW VERTICAL LINE
 <Multi_key><A><A>                                                                                  : "Ꜳ" UA732 # LATIN CAPITAL LETTER AA
 <Multi_key><A><a>                                                                                  : "Ꜳ" UA732 # LATIN CAPITAL LETTER AA
 <Multi_key><a><a>                                                                                  : "ꜳ" UA733 # LATIN SMALL LETTER AA
@@ -1856,6 +1861,9 @@
 <Multi_key><A><e>                                                                                  : "Æ" U00C6 # LATIN CAPITAL LETTER AE
 <Multi_key><a><e><space>                                                                           : "æ" U00E6 # LATIN SMALL LETTER AE
 <Multi_key><a><percent><e>                                                                         : "ꬱ" UAB31 # LATIN SMALL LETTER A REVERSED-SCHWA
+<Multi_key><A><I>                                                                                  : "𝽮" U1DF6E # LATIN CAPITAL LETTER PHONOTYPIC DIPHTHONG AI
+<Multi_key><A><i>                                                                                  : "𝽮" U1DF6E # LATIN CAPITAL LETTER PHONOTYPIC DIPHTHONG AI
+<Multi_key><a><i>                                                                                  : "𝽯" U1DF6F # LATIN SMALL LETTER PHONOTYPIC DIPHTHONG AI
 <Multi_key><A><O>                                                                                  : "Ꜵ" UA734 # LATIN CAPITAL LETTER AO
 <Multi_key><A><o>                                                                                  : "Ꜵ" UA734 # LATIN CAPITAL LETTER AO
 <Multi_key><a><o>                                                                                  : "ꜵ" UA735 # LATIN SMALL LETTER AO
@@ -1879,6 +1887,7 @@
 <Multi_key><c><KP_9>                                                                               : "ꝯ" UA76F # LATIN SMALL LETTER CON
 <Multi_key><9><c>                                                                                  : "ꝯ" UA76F # LATIN SMALL LETTER CON
 <Multi_key><KP_9><c>                                                                               : "ꝯ" UA76F # LATIN SMALL LETTER CON
+<Multi_key><c><h>                                                                                  : "𝽛" U1DF5B # LATIN SMALL LETTER STRETCHED C-H DIGRAPH
 <Multi_key><d><b>                                                                                  : "ȸ" U0238 # LATIN SMALL LETTER DB DIGRAPH
 <Multi_key><d><3>                                                                                  : "ʤ" U02A4 # LATIN SMALL LETTER DEZH DIGRAPH
 <Multi_key><d><KP_3>                                                                               : "ʤ" U02A4 # LATIN SMALL LETTER DEZH DIGRAPH
@@ -1921,6 +1930,7 @@
 <Multi_key><nobreakspace><space><d>                                                                : "ǳ" U01F3 # LATIN SMALL LETTER DZ
 <Multi_key><nobreakspace><nobreakspace><d>                                                         : "ǳ" U01F3 # LATIN SMALL LETTER DZ
 <Multi_key><d><z><space>                                                                           : "ʣ" U02A3 # LATIN SMALL LETTER DZ DIGRAPH
+<Multi_key><e><e><parenleft>                                                                       : "𝽜" U1DF5C # LATIN SMALL LETTER LUNATE EE
 <Multi_key><e><t>                                                                                  : "ꝫ" UA76B # LATIN SMALL LETTER ET
 <Multi_key><f><n>                                                                                  : "ʩ" U02A9 # LATIN SMALL LETTER FENG DIGRAPH
 <Multi_key><f><g>                                                                                  : "ʩ" U02A9 # LATIN SMALL LETTER FENG DIGRAPH
@@ -1952,7 +1962,12 @@
 <Multi_key><H><V>                                                                                  : "Ƕ" U01F6 # LATIN CAPITAL LETTER HWAIR
 <Multi_key><H><v>                                                                                  : "Ƕ" U01F6 # LATIN CAPITAL LETTER HWAIR
 <Multi_key><h><v>                                                                                  : "ƕ" U0195 # LATIN SMALL LETTER HV
-<Multi_key><i><e>                                                                                  : "ꭡ" UAB61 # LATIN SMALL LETTER IOTIFIED E
+#
+#   The Cyrillic-style iota in "ꭡ" UAB61 justifies switching its sequence from
+#   « ¦ie » to « ¦Ie » as Unicode 18.0 introduces the "ie" digraph "𝽝" U1DF5D.
+#
+<Multi_key><I><e>                                                                                  : "ꭡ" UAB61 # LATIN SMALL LETTER IOTIFIED E
+<Multi_key><i><e>                                                                                  : "𝽝" U1DF5D # LATIN SMALL LETTER IE
 <Multi_key><I><J>                                                                                  : "Ĳ" U0132 # LATIN CAPITAL LIGATURE IJ
 <Multi_key><I><j>                                                                                  : "Ĳ" U0132 # LATIN CAPITAL LIGATURE IJ
 <Multi_key><i><j>                                                                                  : "ĳ" U0133 # LATIN SMALL LIGATURE IJ
@@ -1960,6 +1975,7 @@
 <Multi_key><I><s>                                                                                  : "Ꝭ" UA76C # LATIN CAPITAL LETTER IS
 <Multi_key><i><s>                                                                                  : "ꝭ" UA76D # LATIN SMALL LETTER IS
 <Multi_key><j><a>                                                                                  : "ꭠ" UAB60 # LATIN SMALL LETTER SAKHA YAT
+<Multi_key><j><s><s>                                                                               : "𝾕" U1DF95 # LATIN SMALL LIGATURE LONG S WITH DESCENDER S
 <Multi_key><L><period>                                                                             : "Ŀ" U013F # LATIN CAPITAL LETTER L WITH MIDDLE DOT
 <Multi_key><l><period>                                                                             : "ŀ" U0140 # LATIN SMALL LETTER L WITH MIDDLE DOT
 <Multi_key><l><3>                                                                                  : "ɮ" U026E # LATIN SMALL LETTER LEZH
@@ -1992,8 +2008,9 @@
 <Multi_key><o><e>                                                                                  : "œ" U0153 # LATIN SMALL LIGATURE OE
 <Multi_key><o><numbersign><e>                                                                      : "ꭢ" UAB62 # LATIN SMALL LETTER OPEN OE
 <Multi_key><c><percent><e>                                                                         : "ꭢ" UAB62 # LATIN SMALL LETTER OPEN OE
-<Multi_key><o><s><u><p>                                                                            : "ᴖ" U1D16 # LATIN SMALL LETTER TOP HALF O
-<Multi_key><o><i><n><f>                                                                            : "ᴗ" U1D17 # LATIN SMALL LETTER BOTTOM HALF O
+<Multi_key><o><parenleft>                                                                          : "ᴖ" U1D16 # LATIN SMALL LETTER TOP HALF O
+<Multi_key><o><parenright>                                                                         : "ᴗ" U1D17 # LATIN SMALL LETTER BOTTOM HALF O
+<Multi_key><o><i>                                                                                  : "𝽞" U1DF5E # LATIN SMALL LETTER OI DIGRAPH
 #
 #   "Ꝏ" UA74E LATIN CAPITAL LETTER OO is not supported with a titlecase alias,
 #   because « ¦Oo » is used for "⊚" U229A CIRCLED RING OPERATOR.
@@ -2003,6 +2020,8 @@
 <Multi_key><O><U>                                                                                  : "Ȣ" U0222 # LATIN CAPITAL LETTER OU
 <Multi_key><O><u>                                                                                  : "Ȣ" U0222 # LATIN CAPITAL LETTER OU
 <Multi_key><o><u>                                                                                  : "ȣ" U0223 # LATIN SMALL LETTER OU
+<Multi_key><space><o><u>                                                                           : "𝽟" U1DF5F # LATIN SMALL LETTER OU DIGRAPH
+<Multi_key><nobreakspace><o><u>                                                                    : "𝽟" U1DF5F # LATIN SMALL LETTER OU DIGRAPH
 <Multi_key><q><p>                                                                                  : "ȹ" U0239 # LATIN SMALL LETTER QP DIGRAPH
 #
 #   As a small letter, the stirrup r "ꭅ" UAB45 is only in an uppercase position
@@ -2063,27 +2082,34 @@
 <Multi_key><T><h>                                                                                  : "Þ" U00DE # LATIN CAPITAL LETTER THORN
 <Multi_key><t><h><space>                                                                           : "þ" U00FE # LATIN SMALL LETTER THORN
 <Multi_key><t><h><slash>                                                                           : "ᵺ" U1D7A # LATIN SMALL LETTER TH WITH STRIKETHROUGH
+<Multi_key><t><h><bar>                                                                             : "𝽣" U1DF63 # LATIN SMALL LETTER STRETCHED T-H DIGRAPH
+<Multi_key><t><h><backslash>                                                                       : "𝽤" U1DF64 # LATIN SMALL LETTER REVERSED T-H DIGRAPH
+<Multi_key><T><H><P>                                                                               : "𝽸" U1DF78 # LATIN CAPITAL LETTER PHONOTYPIC TH
+<Multi_key><T><H><p>                                                                               : "𝽸" U1DF78 # LATIN CAPITAL LETTER PHONOTYPIC TH
+<Multi_key><T><h><p>                                                                               : "𝽸" U1DF78 # LATIN CAPITAL LETTER PHONOTYPIC TH
+<Multi_key><t><h><p>                                                                               : "𝽹" U1DF79 # LATIN SMALL LETTER PHONOTYPIC TH
+<Multi_key><T><H><period>                                                                          : "𝽸" U1DF78 # LATIN CAPITAL LETTER PHONOTYPIC TH
+<Multi_key><T><h><period>                                                                          : "𝽸" U1DF78 # LATIN CAPITAL LETTER PHONOTYPIC TH
+<Multi_key><t><h><period>                                                                          : "𝽹" U1DF79 # LATIN SMALL LETTER PHONOTYPIC TH
+<Multi_key><T><H><underscore>                                                                      : "𝽸" U1DF78 # LATIN CAPITAL LETTER PHONOTYPIC TH
+<Multi_key><T><h><underscore>                                                                      : "𝽸" U1DF78 # LATIN CAPITAL LETTER PHONOTYPIC TH
+<Multi_key><t><h><underscore>                                                                      : "𝽹" U1DF79 # LATIN SMALL LETTER PHONOTYPIC TH
 <Multi_key><t><s>                                                                                  : "ʦ" U02A6 # LATIN SMALL LETTER TS DIGRAPH
 <Multi_key><braceright><t><s>                                                                      : "ꭧ" UAB67 # LATIN SMALL LETTER TS DIGRAPH WITH RETROFLEX HOOK
 <Multi_key><braceright><braceright><t><s>                                                          : "𝼸" U1DF38 # LATIN SMALL LETTER TS DIGRAPH WITH PALATAL HOOK
 <Multi_key><t><t><h>                                                                               : "𝼤" U1DF24 # LATIN SMALL LETTER T-THETA DIGRAPH
 <Multi_key><t><u>                                                                                  : "ꝷ" UA777 # LATIN SMALL LETTER TUM
 <Multi_key><t><x>                                                                                  : "ʧ" U02A7 # LATIN SMALL LETTER TESH DIGRAPH
-<Multi_key><t><w>                                                                                  : "ʧ" U02A7 # LATIN SMALL LETTER TESH DIGRAPH
 <Multi_key><space><t><s>                                                                           : "ʧ" U02A7 # LATIN SMALL LETTER TESH DIGRAPH
 <Multi_key><nobreakspace><t><s>                                                                    : "ʧ" U02A7 # LATIN SMALL LETTER TESH DIGRAPH
 <Multi_key><t><e><c>                                                                               : "ʧ" U02A7 # LATIN SMALL LETTER TESH DIGRAPH
 <Multi_key><t><e><s>                                                                               : "ʧ" U02A7 # LATIN SMALL LETTER TESH DIGRAPH
 <Multi_key><braceleft><t><x>                                                                       : "𝼬" U1DF2C # LATIN SMALL LETTER TESH DIGRAPH WITH CURL
-<Multi_key><braceleft><t><w>                                                                       : "𝼬" U1DF2C # LATIN SMALL LETTER TESH DIGRAPH WITH CURL
 <Multi_key><braceleft><braceleft><t><x>                                                            : "𝼬" U1DF2C # LATIN SMALL LETTER TESH DIGRAPH WITH CURL
-<Multi_key><braceleft><braceleft><t><w>                                                            : "𝼬" U1DF2C # LATIN SMALL LETTER TESH DIGRAPH WITH CURL
 <Multi_key><braceright><t><x>                                                                      : "𝼜" U1DF1C # LATIN SMALL LETTER TESH DIGRAPH WITH RETROFLEX HOOK
-<Multi_key><braceright><t><w>                                                                      : "𝼜" U1DF1C # LATIN SMALL LETTER TESH DIGRAPH WITH RETROFLEX HOOK
 <Multi_key><space><braceright><t><s>                                                               : "𝼜" U1DF1C # LATIN SMALL LETTER TESH DIGRAPH WITH RETROFLEX HOOK
 <Multi_key><nobreakspace><braceright><t><s>                                                        : "𝼜" U1DF1C # LATIN SMALL LETTER TESH DIGRAPH WITH RETROFLEX HOOK
 <Multi_key><braceright><braceright><t><x>                                                          : "𝼗" U1DF17 # LATIN SMALL LETTER TESH DIGRAPH WITH PALATAL HOOK
-<Multi_key><braceright><braceright><t><w>                                                          : "𝼗" U1DF17 # LATIN SMALL LETTER TESH DIGRAPH WITH PALATAL HOOK
 <Multi_key><space><braceright><braceright><t><s>                                                   : "𝼗" U1DF17 # LATIN SMALL LETTER TESH DIGRAPH WITH PALATAL HOOK
 <Multi_key><nobreakspace><braceright><braceright><t><s>                                            : "𝼗" U1DF17 # LATIN SMALL LETTER TESH DIGRAPH WITH PALATAL HOOK
 <Multi_key><T><3>                                                                                  : "Ꜩ" UA728 # LATIN CAPITAL LETTER TZ
@@ -2099,7 +2125,8 @@
 <Multi_key><u><o>                                                                                  : "ꭣ" UAB63 # LATIN SMALL LETTER UO
 <Multi_key><V><Y>                                                                                  : "Ꝡ" UA760 # LATIN CAPITAL LETTER VY
 <Multi_key><V><y>                                                                                  : "Ꝡ" UA760 # LATIN CAPITAL LETTER VY
-<Multi_key><v><y>                                                                                  : "ꝡ" UA761 # LATIN SMALL LETTER VY
+<Multi_key><w><h>                                                                                  : "𝽥" U1DF65 # LATIN SMALL LETTER WH DIGRAPH
+<Multi_key><x><h>                                                                                  : "𝽢" U1DF62 # LATIN SMALL LETTER ESH-H DIGRAPH
 <Multi_key><3><Z>                                                                                  : "Ʒ" U01B7 # LATIN CAPITAL LETTER EZH
 <Multi_key><KP_3><Z>                                                                               : "Ʒ" U01B7 # LATIN CAPITAL LETTER EZH
 <Multi_key><Z><3>                                                                                  : "Ʒ" U01B7 # LATIN CAPITAL LETTER EZH
@@ -2156,13 +2183,9 @@
 <Multi_key><asciicircum><ampersand><t><s>                                                          : "𐞬" U107AC # MODIFIER LETTER SMALL TS DIGRAPH
 <Multi_key><asciicircum><ampersand><braceright><t><s>                                              : "𐞭" U107AD # MODIFIER LETTER SMALL TS DIGRAPH WITH RETROFLEX HOOK
 <Multi_key><asciicircum><ampersand><t><x>                                                          : "𐞮" U107AE # MODIFIER LETTER SMALL TESH DIGRAPH
-<Multi_key><asciicircum><ampersand><t><w>                                                          : "𐞮" U107AE # MODIFIER LETTER SMALL TESH DIGRAPH
 <Multi_key><asciicircum><ampersand><braceleft><t><x>                                               : "𝿤" U1DFE4 # MODIFIER LETTER SMALL TESH DIGRAPH WITH CURL
-<Multi_key><asciicircum><ampersand><braceleft><t><w>                                               : "𝿤" U1DFE4 # MODIFIER LETTER SMALL TESH DIGRAPH WITH CURL
 <Multi_key><asciicircum><ampersand><braceleft><braceleft><t><x>                                    : "𝿤" U1DFE4 # MODIFIER LETTER SMALL TESH DIGRAPH WITH CURL
-<Multi_key><asciicircum><ampersand><braceleft><braceleft><t><w>                                    : "𝿤" U1DFE4 # MODIFIER LETTER SMALL TESH DIGRAPH WITH CURL
 <Multi_key><asciicircum><ampersand><braceright><t><x>                                              : "𝿥" U1DFE5 # MODIFIER LETTER SMALL TESH DIGRAPH WITH RETROFLEX HOOK
-<Multi_key><asciicircum><ampersand><braceright><t><w>                                              : "𝿥" U1DFE5 # MODIFIER LETTER SMALL TESH DIGRAPH WITH RETROFLEX HOOK
 <Multi_key><asciicircum><ampersand><t><S>                                                          : "𐞮" U107AE # MODIFIER LETTER SMALL TESH DIGRAPH
 <Multi_key><asciicircum><ampersand><t><e>                                                          : "𐞮" U107AE # MODIFIER LETTER SMALL TESH DIGRAPH
 <Multi_key><asciicircum><ampersand><u>                                                             : "ꝰ" UA770 # MODIFIER LETTER US
@@ -5664,9 +5687,11 @@
 #
 #
 # # Count of math symbols
+#       
+#       2384 total characters with Derived Property Math
+#            https://www.unicode.org/Public/18.0.0/ucd/DerivedCoreProperties.txt
 #
-#       2322 total characters with Derived Property Math
-#            https://www.unicode.org/Public/17.0.0/ucd/DerivedCoreProperties.txt
+#        −61 Historic symbols new for Unicode 18.0
 #
 #         −7 ASCII + < = > ^ | ~ fully supported on live keys
 #         +1 Quadruple prime included in TeX math packages
@@ -5675,7 +5700,7 @@
 #         +2 Triangles "◣" U25E3, "◥" U25E5 included in TeX math packages
 #            https://tug.ctan.org/fonts/xcharter-math/unimath-xcharter.pdf
 #       ――――
-#       2326 total characters set out for use in math
+#       2327 total characters set out for use in math
 #
 #       −996 SMP alphanumeric math symbols in groups 6..10
 #            See # # Mathematical Latin alphabets and digits
@@ -5688,7 +5713,7 @@
 #         −8 vertical symbols
 #            See # # Mathematical symbols in Miscellaneous Technical block U2300
 #       ――――
-#       1125 horizontal full math symbols and diacritics in this section
+#       1126 horizontal full math symbols and diacritics in this section
 #
 #
 # # Layout of math symbols
@@ -5733,9 +5758,10 @@
 #     29  # # Miscellaneous Symbols and Arrows in block U2B00 used in mathematics
 #      1  # # Hebrew presentation form in block FB00 used in mathematics
 #      1  # # Symbol in Miscellaneous Symbols Supplement block U1CEC0 used in mathematics
+#      1  # # Ligature in Mathematical Alphanumeric Symbols block U1D400
 #      9  # # Supplemental Arrows-C in block U1F800 used in chemistry
 #   ――――
-#   1125
+#   1126
 #
 #
 # # Design of math sequences
@@ -6644,8 +6670,7 @@
 #Multi_key><D><D><slash>                                                                           : "ⅅ" U2145 # DOUBLE-STRUCK ITALIC CAPITAL D
 <Multi_key><D><D>                                                                                  : "ⅅ" U2145 # DOUBLE-STRUCK ITALIC CAPITAL D
 <Multi_key><d><d><slash>                                                                           : "ⅆ" U2146 # DOUBLE-STRUCK ITALIC SMALL D
-#Multi_key><e><e><slash>                                                                           : "ⅇ" U2147 # DOUBLE-STRUCK ITALIC SMALL E
-<Multi_key><e><e>                                                                                  : "ⅇ" U2147 # DOUBLE-STRUCK ITALIC SMALL E
+<Multi_key><e><e><slash>                                                                           : "ⅇ" U2147 # DOUBLE-STRUCK ITALIC SMALL E
 <Multi_key><i><i><slash>                                                                           : "ⅈ" U2148 # DOUBLE-STRUCK ITALIC SMALL I
 #Multi_key><j><j><slash>                                                                           : "ⅉ" U2149 # DOUBLE-STRUCK ITALIC SMALL J
 <Multi_key><j><j>                                                                                  : "ⅉ" U2149 # DOUBLE-STRUCK ITALIC SMALL J
@@ -9311,8 +9336,7 @@
 <Multi_key><W><W><bracketright>                                                                    : "⧛" U29DB # RIGHT DOUBLE WIGGLY FENCE
 <Multi_key><bracketright><bracketright><w>                                                         : "⧛" U29DB # RIGHT DOUBLE WIGGLY FENCE
 <Multi_key><bracketright><bracketright><W>                                                         : "⧛" U29DB # RIGHT DOUBLE WIGGLY FENCE
-<Multi_key><o><parenright>                                                                         : "⧜" U29DC # INCOMPLETE INFINITY
-<Multi_key><O><parenright>                                                                         : "⧜" U29DC # INCOMPLETE INFINITY
+<Multi_key><8><3>                                                                                  : "⧜" U29DC # INCOMPLETE INFINITY
 <Multi_key><space><space><8>                                                                       : "⧜" U29DC # INCOMPLETE INFINITY
 <Multi_key><space><space><KP_8>                                                                    : "⧜" U29DC # INCOMPLETE INFINITY
 <Multi_key><nobreakspace><space><8>                                                                : "⧜" U29DC # INCOMPLETE INFINITY
@@ -10314,9 +10338,6 @@
 <Multi_key><bar><periodcentered>                                                           <space> : "⫮" U2AEE # DOES NOT DIVIDE WITH REVERSED NEGATION SLASH
 <Multi_key><bar><periodcentered>                                                    <nobreakspace> : "⫮" U2AEE # DOES NOT DIVIDE WITH REVERSED NEGATION SLASH
 <Multi_key><asterisk><bar>                                                                         : "⫯" U2AEF # VERTICAL LINE WITH CIRCLE ABOVE
-<Multi_key><o><i>                                                                          <space> : "⫯" U2AEF # VERTICAL LINE WITH CIRCLE ABOVE
-<Multi_key><o><i>                                                                   <nobreakspace> : "⫯" U2AEF # VERTICAL LINE WITH CIRCLE ABOVE
-<Multi_key><o><I>                                                                                  : "⫯" U2AEF # VERTICAL LINE WITH CIRCLE ABOVE
 <Multi_key><o><bar>                                                                        <space> : "⫯" U2AEF # VERTICAL LINE WITH CIRCLE ABOVE
 <Multi_key><o><bar>                                                                 <nobreakspace> : "⫯" U2AEF # VERTICAL LINE WITH CIRCLE ABOVE
 <Multi_key><bar><asterisk>                                                                         : "⫰" U2AF0 # VERTICAL LINE WITH CIRCLE BELOW
@@ -10596,6 +10617,20 @@
 <Multi_key><nobreakspace><space><space><O>                                                         : "𜻰" U1CEF0 # MEDIUM SMALL WHITE CIRCLE WITH HORIZONTAL BAR
 <Multi_key><nobreakspace><nobreakspace><space><O>                                                  : "𜻰" U1CEF0 # MEDIUM SMALL WHITE CIRCLE WITH HORIZONTAL BAR
 <Multi_key><nobreakspace><nobreakspace><nobreakspace><O>                                           : "𜻰" U1CEF0 # MEDIUM SMALL WHITE CIRCLE WITH HORIZONTAL BAR
+#
+#
+# # Ligature in Mathematical Alphanumeric Symbols block U1D400
+#
+#   https://www.unicode.org/charts/PDF/U1D400.pdf
+#   https://www.unicode.org/charts/nameslist/n_1D400.html
+#
+#   This is new for Unicode 18.0.
+#   https://www.unicode.org/charts/PDF/Unicode-18.0/U180-1D400.pdf
+#
+#   "𝾕" U1DF95 LATIN SMALL LIGATURE LONG S WITH DESCENDER S has the similar
+#   sequence « ¦jss ».
+#
+<Multi_key><j><s><slash>                                                                           : "𝚦" U1D6A6 # MATHEMATICAL ITALIC SMALL LIGATURE LONG S WITH DESCENDER S
 #
 #
 # # Supplemental Arrows-C in block U1F800 used in chemistry
