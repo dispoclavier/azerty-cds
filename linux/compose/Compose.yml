@@ -1,7 +1,7 @@
 # START_additions_XCompose_Dispoclavier (please do not delete this keyword - ne pas effacer ce mot-clé s.v.p.)
 #                       Date: 2026-12-04T1042+0100
 #                    Version: See # # Output of version number
-<UEFA0>                     : "version 7.1.0+24" # See #   End of line comments
+<UEFA0>                     : "version 7.1.0+25" # See #   End of line comments
 #       Operating file name*: .XCompose or Compose
 #                   Encoding: UTF-8
 #                Description: Multicharacter, multikey and dead key definitions
@@ -5692,7 +5692,10 @@
 #       2384 total characters with Derived Property Math
 #            https://www.unicode.org/Public/18.0.0/ucd/DerivedCoreProperties.txt
 #
-#        −61 Historic symbols new for Unicode 18.0
+#        −29 Historic symbols new for Unicode 18.0
+#            https://www.unicode.org/charts/PDF/Unicode-18.0/U180-1DB00.pdf
+#        −16 Geometric shapes new for Unicode 18.0
+#            https://www.unicode.org/charts/PDF/Unicode-18.0/U180-1F780.pdf
 #
 #         −7 ASCII + < = > ^ | ~ fully supported on live keys
 #         +1 Quadruple prime included in TeX math packages
@@ -5701,7 +5704,7 @@
 #         +2 Triangles "◣" U25E3, "◥" U25E5 included in TeX math packages
 #            https://tug.ctan.org/fonts/xcharter-math/unimath-xcharter.pdf
 #       ――――
-#       2327 total characters set out for use in math
+#       2343 total characters set out for use in math
 #
 #       −996 SMP alphanumeric math symbols in groups 6..10
 #            See # # Mathematical Latin alphabets and digits
@@ -5714,15 +5717,15 @@
 #         −8 vertical symbols
 #            See # # Mathematical symbols in Miscellaneous Technical block U2300
 #       ――――
-#       1126 horizontal full math symbols and diacritics in this section
+#       1142 horizontal full math symbols and diacritics in this section
 #
 #
 # # Layout of math symbols
 #
 #   For maintainability, the symbols are ordered by ascending code point.
 #
-#   Some symbols also have easy access in groups or by other dead keys.
-#   Alternative input methods are hinted in comment lines.
+#   Some symbols also have easy access in groups or by other dead keys as
+#   hinted in comments.
 #
 #   In the headings, the preposition "of" is used if the block is entirely
 #   dedicated to mathematics. If the mathematical symbols are a subset only,
@@ -5758,11 +5761,11 @@
 #    256  # # Supplemental Mathematical Operators of block U2A00
 #     29  # # Miscellaneous Symbols and Arrows in block U2B00 used in mathematics
 #      1  # # Hebrew presentation form in block FB00 used in mathematics
-#      1  # # Symbol in Miscellaneous Symbols Supplement block U1CEC0 used in mathematics
+#     17  # # Symbols in Miscellaneous Symbols Supplement block U1CEC0 used in mathematics
 #      1  # # Ligature in Mathematical Alphanumeric Symbols block U1D400
 #      9  # # Supplemental Arrows-C in block U1F800 used in chemistry
 #   ――――
-#   1126
+#   1142
 #
 #
 # # Design of math sequences
@@ -10593,23 +10596,37 @@
 <Multi_key><plus><periodcentered>                                                                  : "﬩" UFB29 # HEBREW LETTER ALTERNATIVE PLUS SIGN
 #
 #
-# # Symbol in Miscellaneous Symbols Supplement block U1CEC0 used in mathematics
+# # Symbols in Miscellaneous Symbols Supplement block U1CEC0 used in mathematics
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Characters_in_other_blocks
 #   https://en.wikipedia.org/wiki/Miscellaneous_Symbols_Supplement
 #   https://www.unicode.org/charts/PDF/U1CEC0.pdf
 #   https://www.unicode.org/charts/nameslist/n_1CEC0.html
 #
-#   This is new for Unicode 17.0.
+#   These are new for Unicode 17.0 and 18.0.
 #   https://www.unicode.org/charts/PDF/Unicode-17.0/U170-1CEC0.pdf
+#   https://www.unicode.org/charts/PDF/Unicode-18.0/U180-1CEC0.pdf
 #
-#   Although the circle is small, the letter may also be uppercase, so as to
-#   streamline the user experience by not requiring pointless precision, given
-#   that the full casing pair is available with a triple leading space.
+#   The Unicode 17.0 addition "𜻰" U1CEF0 features a relatively small circle.
+#   Nevertheless, the letter in the multikey sequence is case insensitive for a
+#   streamlined user experience by not requiring pointless precision, while the
+#   sequence already has triple leading space.
 #   See #   Leading space
 #   See #   Streamlining
 #
-#Multi_key><space><space><space><o><minus>                            (literal removed for syntax color) U1CEF0 # MEDIUM SMALL WHITE CIRCLE WITH HORIZONTAL BAR
+<Multi_key><2><v><2>                                                                               : "𜻝" U1CEDD # SQUARE ROOT OF SQUARE ROOT
+<Multi_key><KP_2><v><KP_2>                                                                         : "𜻝" U1CEDD # SQUARE ROOT OF SQUARE ROOT
+<Multi_key><2><V><2>                                                                               : "𜻝" U1CEDD # SQUARE ROOT OF SQUARE ROOT
+<Multi_key><KP_2><V><KP_2>                                                                         : "𜻝" U1CEDD # SQUARE ROOT OF SQUARE ROOT
+<Multi_key><2><v><3>                                                                               : "𜻞" U1CEDE # SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT
+<Multi_key><KP_2><v><KP_3>                                                                         : "𜻞" U1CEDE # SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT
+<Multi_key><2><V><3>                                                                               : "𜻞" U1CEDE # SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT
+<Multi_key><KP_2><V><KP_3>                                                                         : "𜻞" U1CEDE # SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT
+<Multi_key><2><v><4>                                                                               : "𜻟" U1CEDF # SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT
+<Multi_key><KP_2><v><KP_4>                                                                         : "𜻟" U1CEDF # SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT
+<Multi_key><2><V><4>                                                                               : "𜻟" U1CEDF # SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT
+<Multi_key><KP_2><V><KP_4>                                                                         : "𜻟" U1CEDF # SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT OF SQUARE ROOT
+#Multi_key><space><space><space><o><minus>                                                         : "𜻰" U1CEF0 # MEDIUM SMALL WHITE CIRCLE WITH HORIZONTAL BAR
 <Multi_key><space><space><space><o>                                                                : "𜻰" U1CEF0 # MEDIUM SMALL WHITE CIRCLE WITH HORIZONTAL BAR
 <Multi_key><nobreakspace><space><space><o>                                                         : "𜻰" U1CEF0 # MEDIUM SMALL WHITE CIRCLE WITH HORIZONTAL BAR
 <Multi_key><nobreakspace><nobreakspace><space><o>                                                  : "𜻰" U1CEF0 # MEDIUM SMALL WHITE CIRCLE WITH HORIZONTAL BAR
@@ -10618,6 +10635,45 @@
 <Multi_key><nobreakspace><space><space><O>                                                         : "𜻰" U1CEF0 # MEDIUM SMALL WHITE CIRCLE WITH HORIZONTAL BAR
 <Multi_key><nobreakspace><nobreakspace><space><O>                                                  : "𜻰" U1CEF0 # MEDIUM SMALL WHITE CIRCLE WITH HORIZONTAL BAR
 <Multi_key><nobreakspace><nobreakspace><nobreakspace><O>                                           : "𜻰" U1CEF0 # MEDIUM SMALL WHITE CIRCLE WITH HORIZONTAL BAR
+<Multi_key><space><parenright>                                                             <space> : "𜻱" U1CEF1 # LEIBNIZIAN DIVISION SIGN
+<Multi_key><space><parenright>                                                      <nobreakspace> : "𜻱" U1CEF1 # LEIBNIZIAN DIVISION SIGN
+<Multi_key><nobreakspace><parenright>                                                      <space> : "𜻱" U1CEF1 # LEIBNIZIAN DIVISION SIGN
+<Multi_key><nobreakspace><parenright>                                               <nobreakspace> : "𜻱" U1CEF1 # LEIBNIZIAN DIVISION SIGN
+<Multi_key><space><parenleft>                                                              <space> : "𜻲" U1CEF2 # LEIBNIZIAN MULTIPLICATION SIGN
+<Multi_key><space><parenleft>                                                       <nobreakspace> : "𜻲" U1CEF2 # LEIBNIZIAN MULTIPLICATION SIGN
+<Multi_key><nobreakspace><parenleft>                                                       <space> : "𜻲" U1CEF2 # LEIBNIZIAN MULTIPLICATION SIGN
+<Multi_key><nobreakspace><parenleft>                                                <nobreakspace> : "𜻲" U1CEF2 # LEIBNIZIAN MULTIPLICATION SIGN
+<Multi_key><space><parenleft><parenright>                                                          : "𜻳" U1CEF3 # LEIBNIZIAN MULTIPLICATION-DIVISION SIGN
+<Multi_key><nobreakspace><parenleft><parenright>                                                   : "𜻳" U1CEF3 # LEIBNIZIAN MULTIPLICATION-DIVISION SIGN
+<Multi_key><space><parenright><parenleft>                                                          : "𜻳" U1CEF3 # LEIBNIZIAN MULTIPLICATION-DIVISION SIGN
+<Multi_key><nobreakspace><parenright><parenleft>                                                   : "𜻳" U1CEF3 # LEIBNIZIAN MULTIPLICATION-DIVISION SIGN
+<Multi_key><space><space><bar><parenright>                                                         : "𜻴" U1CEF4 # LEIBNIZIAN FRACTION REDUCTION SIGN-1
+<Multi_key><nobreakspace><space><bar><parenright>                                                  : "𜻴" U1CEF4 # LEIBNIZIAN FRACTION REDUCTION SIGN-1
+<Multi_key><nobreakspace><nobreakspace><bar><parenright>                                           : "𜻴" U1CEF4 # LEIBNIZIAN FRACTION REDUCTION SIGN-1
+<Multi_key><space><parenleft><bar>                                                                 : "𜻵" U1CEF5 # LEIBNIZIAN FRACTION REDUCTION SIGN-2
+<Multi_key><nobreakspace><parenleft><bar>                                                          : "𜻵" U1CEF5 # LEIBNIZIAN FRACTION REDUCTION SIGN-2
+#Multi_key><space><parenleft><minus><greater>                                                      : "𜻶" U1CEF6 # SECTOR WITH CHORD
+<Multi_key><space><parenleft><minus>                                                               : "𜻶" U1CEF6 # SECTOR WITH CHORD
+<Multi_key><nobreakspace><parenleft><minus>                                                        : "𜻶" U1CEF6 # SECTOR WITH CHORD
+#Multi_key><space><parenleft><parenleft><greater>                                                  : "𜻷" U1CEF7 # SECTOR WITH DOUBLE ARC
+<Multi_key><space><parenleft><parenleft>                                                           : "𜻷" U1CEF7 # SECTOR WITH DOUBLE ARC
+<Multi_key><nobreakspace><parenleft><parenleft>                                                    : "𜻷" U1CEF7 # SECTOR WITH DOUBLE ARC
+#Multi_key><period><parenleft><minus><greater>                                                     : "𜻸" U1CEF8 # SECTOR WITH CHORD AND DOTTED ARC
+<Multi_key><period><parenleft>                                                                     : "𜻸" U1CEF8 # SECTOR WITH CHORD AND DOTTED ARC
+#Multi_key><parenleft><period><minus><greater>                                                     : "𜻸" U1CEF8 # SECTOR WITH CHORD AND DOTTED ARC
+<Multi_key><parenleft><period>                                                                     : "𜻸" U1CEF8 # SECTOR WITH CHORD AND DOTTED ARC
+#Multi_key><minus><parenright><parenright><slash>                                                  : "𜻹" U1CEF9 # MEASURED ANGLE WITH DOUBLE ARC
+<Multi_key><minus><parenright><parenright>                                                         : "𜻹" U1CEF9 # MEASURED ANGLE WITH DOUBLE ARC
+<Multi_key><minus><parenleft><slash>                                                               : "𜻺" U1CEFA # MEASURED ANGLE WITH CONCAVE ARC
+#Multi_key><minus><parenleft><parenleft><slash>                                                    : "𜻻" U1CEFB # MEASURED ANGLE WITH DOUBLE CONCAVE ARC
+<Multi_key><minus><parenleft><parenleft>                                                           : "𜻻" U1CEFB # MEASURED ANGLE WITH DOUBLE CONCAVE ARC
+<Multi_key><space><space><v>                                                                       : "𜻼" U1CEFC # ANGLE OPENING UP
+<Multi_key><nobreakspace><space><v>                                                                : "𜻼" U1CEFC # ANGLE OPENING UP
+<Multi_key><nobreakspace><nobreakspace><v>                                                         : "𜻼" U1CEFC # ANGLE OPENING UP
+<Multi_key><space><space><V>                                                                       : "𜻼" U1CEFC # ANGLE OPENING UP
+<Multi_key><nobreakspace><space><V>                                                                : "𜻼" U1CEFC # ANGLE OPENING UP
+<Multi_key><nobreakspace><nobreakspace><V>                                                         : "𜻼" U1CEFC # ANGLE OPENING UP
+<Multi_key><h><y>                                                                                  : "𜻽" U1CEFD # HYPERBOLA
 #
 #
 # # Ligature in Mathematical Alphanumeric Symbols block U1D400
@@ -10651,42 +10707,42 @@
 #   with the separating semantics based on CSV and discontinuous arrows, unless
 #   the arrowheads are sufficient for the purpose.
 #
-#Multi_key><minus><minus><greater><less><minus><minus>                (literal removed for syntax color) U1F8D0 # LONG RIGHTWARDS ARROW OVER LONG LEFTWARDS ARROW
+#Multi_key><minus><minus><greater><less><minus><minus>                                             : "🣐" U1F8D0 # LONG RIGHTWARDS ARROW OVER LONG LEFTWARDS ARROW
 <Multi_key><minus><minus><greater><less>                                                           : "🣐" U1F8D0 # LONG RIGHTWARDS ARROW OVER LONG LEFTWARDS ARROW
-#Multi_key><minus><minus><minus><greater><less><minus><minus><minus>  (literal removed for syntax color) U1F8D0 # LONG RIGHTWARDS ARROW OVER LONG LEFTWARDS ARROW
+#Multi_key><minus><minus><minus><greater><less><minus><minus><minus>                               : "🣐" U1F8D0 # LONG RIGHTWARDS ARROW OVER LONG LEFTWARDS ARROW
 <Multi_key><minus><minus><minus><greater><less>                                                    : "🣐" U1F8D0 # LONG RIGHTWARDS ARROW OVER LONG LEFTWARDS ARROW
 <Multi_key><minus><minus><grave><grave><minus><minus>                                              : "🣑" U1F8D1 # LONG RIGHTWARDS HARPOON OVER LONG LEFTWARDS HARPOON
-#Multi_key><minus><minus><minus><grave><grave><minus><minus><minus>   (literal removed for syntax color) U1F8D1 # LONG RIGHTWARDS HARPOON OVER LONG LEFTWARDS HARPOON
+#Multi_key><minus><minus><minus><grave><grave><minus><minus><minus>                                : "🣑" U1F8D1 # LONG RIGHTWARDS HARPOON OVER LONG LEFTWARDS HARPOON
 <Multi_key><minus><minus><minus><grave><grave><minus><minus>                                       : "🣑" U1F8D1 # LONG RIGHTWARDS HARPOON OVER LONG LEFTWARDS HARPOON
 <Multi_key><minus><minus><grave><grave><minus>                                             <space> : "🣒" U1F8D2 # LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
 <Multi_key><minus><minus><grave><grave><minus>                                      <nobreakspace> : "🣒" U1F8D2 # LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
 <Multi_key><minus><minus><minus><grave><grave><minus>                                      <space> : "🣒" U1F8D2 # LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
 <Multi_key><minus><minus><minus><grave><grave><minus>                               <nobreakspace> : "🣒" U1F8D2 # LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
 <Multi_key><minus><grave><grave><minus><minus>                                                     : "🣓" U1F8D3 # SHORT RIGHTWARDS HARPOON ABOVE LONG LEFTWARDS HARPOON
-#Multi_key><apostrophe><minus><minus><0><minus><apostrophe>           (literal removed for syntax color) U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
+#Multi_key><apostrophe><minus><minus><0><minus><apostrophe>                                        : "🣔" U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
 <Multi_key><apostrophe><minus><minus><0>                                                           : "🣔" U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
 <Multi_key><apostrophe><minus><minus><KP_0>                                                        : "🣔" U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
 <Multi_key><apostrophe><minus><minus><comma>                                                       : "🣔" U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
 <Multi_key><rightsinglequotemark><minus><minus><0>                                                 : "🣔" U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
 <Multi_key><rightsinglequotemark><minus><minus><KP_0>                                              : "🣔" U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
 <Multi_key><rightsinglequotemark><minus><minus><comma>                                             : "🣔" U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
-#Multi_key><apostrophe><minus><minus><minus><0><minus><apostrophe>    (literal removed for syntax color) U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
+#Multi_key><apostrophe><minus><minus><minus><0><minus><apostrophe>                                 : "🣔" U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
 <Multi_key><apostrophe><minus><minus><minus>                                                       : "🣔" U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
 <Multi_key><rightsinglequotemark><minus><minus><minus>                                             : "🣔" U1F8D4 # LONG LEFTWARDS HARPOON ABOVE SHORT RIGHTWARDS HARPOON
-#Multi_key><apostrophe><minus><0><minus><minus><apostrophe>           (literal removed for syntax color) U1F8D5 # SHORT LEFTWARDS HARPOON ABOVE LONG RIGHTWARDS HARPOON
+#Multi_key><apostrophe><minus><0><minus><minus><apostrophe>                                        : "🣕" U1F8D5 # SHORT LEFTWARDS HARPOON ABOVE LONG RIGHTWARDS HARPOON
 <Multi_key><apostrophe><minus><0>                                                                  : "🣕" U1F8D5 # SHORT LEFTWARDS HARPOON ABOVE LONG RIGHTWARDS HARPOON
 <Multi_key><apostrophe><minus><KP_0>                                                               : "🣕" U1F8D5 # SHORT LEFTWARDS HARPOON ABOVE LONG RIGHTWARDS HARPOON
 <Multi_key><apostrophe><minus><comma>                                                              : "🣕" U1F8D5 # SHORT LEFTWARDS HARPOON ABOVE LONG RIGHTWARDS HARPOON
-#Multi_key><apostrophe><minus><0><minus><minus><minus><apostrophe>    (literal removed for syntax color) U1F8D5 # SHORT LEFTWARDS HARPOON ABOVE LONG RIGHTWARDS HARPOON
+#Multi_key><apostrophe><minus><0><minus><minus><minus><apostrophe>                                 : "🣕" U1F8D5 # SHORT LEFTWARDS HARPOON ABOVE LONG RIGHTWARDS HARPOON
 <Multi_key><rightsinglequotemark><minus><0>                                                        : "🣕" U1F8D5 # SHORT LEFTWARDS HARPOON ABOVE LONG RIGHTWARDS HARPOON
 <Multi_key><rightsinglequotemark><minus><KP_0>                                                     : "🣕" U1F8D5 # SHORT LEFTWARDS HARPOON ABOVE LONG RIGHTWARDS HARPOON
 <Multi_key><rightsinglequotemark><minus><comma>                                                    : "🣕" U1F8D5 # SHORT LEFTWARDS HARPOON ABOVE LONG RIGHTWARDS HARPOON
-#Multi_key><minus><x><minus><greater>                                 (literal removed for syntax color) U1F8D6 # LONG RIGHTWARDS ARROW THROUGH X
+#Multi_key><minus><x><minus><greater>                                                              : "🣖" U1F8D6 # LONG RIGHTWARDS ARROW THROUGH X
 <Multi_key><minus><x><minus>                                                                       : "🣖" U1F8D6 # LONG RIGHTWARDS ARROW THROUGH X
 <Multi_key><minus><X><minus>                                                                       : "🣖" U1F8D6 # LONG RIGHTWARDS ARROW THROUGH X
-#Multi_key><minus><slash><slash><minus><greater>                      (literal removed for syntax color) U1F8D7 # LONG RIGHTWARDS ARROW WITH DOUBLE SLASH
+#Multi_key><minus><slash><slash><minus><greater>                                                   : "🣗" U1F8D7 # LONG RIGHTWARDS ARROW WITH DOUBLE SLASH
 <Multi_key><minus><slash><slash>                                                                   : "🣗" U1F8D7 # LONG RIGHTWARDS ARROW WITH DOUBLE SLASH
-#Multi_key><less><minus><O><minus><greater>                           (literal removed for syntax color) U1F8D8 # LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
+#Multi_key><less><minus><O><minus><greater>                                                        : "🣘" U1F8D8 # LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
 <Multi_key><less><minus><O><minus>                                                                 : "🣘" U1F8D8 # LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
 <Multi_key><less><minus><0><minus><greater>                                                        : "🣘" U1F8D8 # LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
 <Multi_key><less><minus><KP_0><minus><greater>                                                     : "🣘" U1F8D8 # LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE

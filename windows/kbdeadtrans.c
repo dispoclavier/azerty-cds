@@ -109,8 +109,8 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 * These are dispatched among dead keys:
 *
 *     D801 dead_superscript (modifier letters)
-*     D807 dead_turned [dead_turned] (U+11FB0 "𑾰" LISU LETTER YHA)
-*     D833 
+*     D807 dead_turned (U+11FB0 "𑾰" LISU LETTER YHA)
+*     D833 Multi_key (historic mathematical symbols)
 *     D835 dead_group (mathematical alphanumeric symbols)
 *     D837 dead_bar, dead_breve, dead_hook, dead_retroflexhook, others (Latin)
 *     D83C dead_flag, dead_greek (flag letters, squared letters)
@@ -149,6 +149,7 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 /*<!dead_superscript>  */ DEADTRANS( 0x200B ,0x2191 ,0xD801 ,0x0000 ), // High surrogate for modifier letters
 /*<!dead_tilde>        */ DEADTRANS( 0x200B ,0x00F5 ,0xD837 ,0x0000 ), // High surrogate for Latin
 /*<!dead_turned>       */ DEADTRANS( 0x200B ,0x0250 ,0xD807 ,0x0000 ), // High surrogate for U+11FB0 "𑾰" LISU LETTER YHA
+/*<!M>                 */ DEADTRANS( 0x200B ,0x00A6 ,0xD833 ,0x0000 ), // High surrogate for historic math by multikey
 
 /*****************************************************************************\
 * Diacriticized letter key emulations

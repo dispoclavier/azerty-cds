@@ -5,12 +5,12 @@
 # 2025-12-23T0450+0100
 # 2025-12-31T1259+0100
 # 2026-03-16T1433+0100
-# 2026-12-01T1351+0100
+# 2026-12-05T1943+0100
 # = last modified
 #
 # This “dead key converter” generates DEADTRANS macro calls for Windows and is
-# therefore part of the toolset for Windows, although it runs on the dead key
-# configuration file for Linux, Compose.yml, like a couple of other scripts.
+# therefore part of the toolset for Windows, although like the HTML table
+# generation script it runs on the dead key definitions for Linux, Compose.yml.
 #
 # This script executes the two replace rulesets included in settings.json and
 # documented in Compose.yml, and sorting is improved.
@@ -31,7 +31,7 @@
 #
 # Lines parsed for single character output by dead keys or by multikey must
 # contain the output as a literal followed by a code point and at least a
-# trailing "#" even when there is no character name or anything else as a
+# trailing "#", even when there is no character name or anything else as a
 # comment. This is consistent with what the XCompose parser seems to expect,
 # most notably the trailing hash, as documented in Compose.yml.
 #
@@ -1947,21 +1947,21 @@ print( "  $full fully functional dead key sequences in $deadkey_path.\n" );
 print CONSOLE ( "  $full fully functional dead key sequences in $deadkey_path.\n" );
 print( "  $half other sequences in the same file output only a low surrogate.\n" );
 print CONSOLE ( "  $half other sequences in the same file output only a low surrogate.\n" );
-print( "  The " . @high_surrogates . " required high surrogates are @high_surrogates.\n" );
-print CONSOLE ( "  The " . @high_surrogates . " required high surrogates are @high_surrogates.\n" );
-print( "  Their relationship to the dead keys is logged in $log_path.\n" );
-print CONSOLE ( "  Their relationship to the dead keys is logged in $log_path.\n" );
 print( "  $multichar unsupported multicharacter input/output dead key sequences not processed.\n" );
 print CONSOLE ( "  $multichar unsupported multicharacter input/output dead key sequences not processed.\n" );
 print( "  $multikey_count fully functional multikey sequences in $multikey_path.\n" );
 print CONSOLE ( "  $multikey_count fully functional multikey sequences in $multikey_path.\n" );
+print( "  The " . @high_surrogates . " required high surrogates are @high_surrogates.\n" );
+print CONSOLE ( "  The " . @high_surrogates . " required high surrogates are @high_surrogates.\n" );
+print( "  Their relationship to the dead keys including multikey is logged in $log_path.\n" );
+print CONSOLE ( "  Their relationship to the dead keys including multikey is logged in $log_path.\n" );
 unless ( @unsupported == 0 ) {
 	if ( @unsupported == 1 ) {
-		print( "  The unsupported chain is formatted in $report_path for\n     addition to \@virtual_dead_characters under \"Intermediate dead key chains\".\n" );
-		print CONSOLE ( "  The unsupported chain is formatted in $report_path for\n     addition to \@virtual_dead_characters under \"Intermediate dead key chains\".\n" );
+		print( "  The unsupported dead key chain is formatted in $report_path for\n     addition to \@virtual_dead_characters under \"Intermediate dead key chains\".\n" );
+		print CONSOLE ( "  The unsupported dead key chain is formatted in $report_path for\n     addition to \@virtual_dead_characters under \"Intermediate dead key chains\".\n" );
 	} else {
-		print( "  The " . @unsupported . " unsupported chains are listed in $report_path, formatted for\n     addition to \@virtual_dead_characters under \"Intermediate dead key chains\".\n" );
-		print CONSOLE ( "  The " . @unsupported . " unsupported chains are listed in $report_path, formatted for\n     addition to \@virtual_dead_characters under \"Intermediate dead key chains\".\n" );
+		print( "  The " . @unsupported . " unsupported dead key chains are listed in $report_path, formatted for\n     addition to \@virtual_dead_characters under \"Intermediate dead key chains\".\n" );
+		print CONSOLE ( "  The " . @unsupported . " unsupported dead key chains are listed in $report_path, formatted for\n     addition to \@virtual_dead_characters under \"Intermediate dead key chains\".\n" );
 	}
 }
 unless ( $overlong == 0 ) {
