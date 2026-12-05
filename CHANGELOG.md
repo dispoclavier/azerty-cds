@@ -266,13 +266,15 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Ajouter "𜻝" U+1CEDD, "𜻞" U+1CEDE, "𜻟" U+1CEDF, "𜻱" U+1CEF1, "𜻲" U+1CEF2, "𜻳" U+1CEF3, "𜻴" U+1CEF4, "𜻵" U+1CEF5, "𜻶" U+1CEF6, "𜻷" U+1CEF7, "𜻸" U+1CEF8, "𜻹" U+1CEF9, "𜻺" U+1CEFA, "𜻻" U+1CEFB, "𜻼" U+1CEFC, "𜻽" U+1CEFD. compose-1.yml [cd6a96e](https://github.com/dispoclavier/azerty-dcs/commit/cd6a96e09d1b9488036f167e489647a0097692fd)
 * Transformations :
 	* Groupes des lettres :
-		* "℟" U+211F dans le groupe 1 de "v" à la place de "℣" U+2123, qui est dans le groupe 1 de "V". compose-3.yml [8e82cf0](https://github.com/dispoclavier/azerty-dcs/commit/8e82cf0599e4d9ea370f275899ede237a6eed33c)
-		* Redonder "˞" U+02DE dans le groupe 1 de "R" à la place de "℟" U+211F, qui est dans le groupe 1 de "v". ibidem
-		* Redonder "ɚ" U+025A dans le groupe 1 de "r" à la place de "℟" U+211F, qui est dans le groupe 1 de "v". ibidem
+		* Redonder "℟" U+211F dans le groupe 1 de "v" à la place de "℣" U+2123, qui est dans le groupe 1 de "V". compose-3.yml [8e82cf0](https://github.com/dispoclavier/azerty-dcs/commit/8e82cf0599e4d9ea370f275899ede237a6eed33c)
+		* Redonder "˞" U+02DE dans le groupe 1 de "R" à la place de "℟" U+211F, qui va dans le groupe 1 de "v". ibidem
+		* Redonder "ɚ" U+025A dans le groupe 1 de "r" à la place de "℟" U+211F, qui va dans le groupe 1 de "v". ibidem
 		* Redonder "ɝ" U+025D dans le groupe 2 de "r" à la place de "˞" U+02DE, qui est dans le groupe 1 de "R". ibidem
 		* Ajouter "꟝" U+A7DD dans le groupe 4 de "V" à la place de "℣" U+2123, qui va dans le groupe 4 de "U" à la place de "Ɯ" U+019C, qui est dans le groupe 2 de "M". compose-3.yml [dd95946](https://github.com/dispoclavier/azerty-dcs/commit/dd95946c3292615e56863b0bf482df1a959d0b5e)
 		* Ajouter "꭬" U+AB6C dans le groupe 5 de "R" à la place de "ꭅ" U+AB45, qui va dans le groupe 4 de "R" à la place de "℟" U+211F, qui va dans le groupe 4 de "I" à la place de "ℹ" U+2139, qui est dans le groupe 4 de "i". ibidem
-	* Groupes des symboles : Groupes de "_" : Groupe 1 : Redonder "⧸" U+29F8 à la place de "∕" U+2215. compose-3.yml [8b28bc6](https://github.com/dispoclavier/azerty-dcs/commit/8b28bc6f90eab5954f5068bb47f60fd57fc7daff)
+	* Groupes des symboles :
+		* Groupes de "_" :
+			* Groupe 1 : Redonder "⧸" U+29F8 à la place de "∕" U+2215. compose-3.yml [8b28bc6](https://github.com/dispoclavier/azerty-dcs/commit/8b28bc6f90eab5954f5068bb47f60fd57fc7daff)
 	* Exposant :
 		* Changer le caractère mort de "^" en "↑" U+2191. compose-2 [9ec559c](https://github.com/dispoclavier/azerty-dcs/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4)
 		* Redonder "⁄" U+2044. compose-2.yml [b96a178](https://github.com/dispoclavier/azerty-dcs/commit/b96a178ca9f4e57ce3a8199815f3a2a8930e3206)
