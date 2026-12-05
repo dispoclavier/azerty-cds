@@ -2,12 +2,20 @@
 
 ## AZERTY DCS
 
-L’AZERTY zéro prise de tête est disponible en préversion. Les pilotes sont pleinement fonctionnels, mais la documentation est encore en cours de rédaction, d’où ce statut de version beta (build 7.1.0+24).
+L’AZERTY zéro prise de tête est disponible en préversion : les pilotes sont pleinement fonctionnels, mais la documentation est encore en cours de rédaction, d’où ce statut de version beta (build 7.1.0+24).
 
 DCS, c’est *débogué, complété, semi-automatique.*
 
 * Ce qui est « débogué » :
-  * C’est tout d’abord le verrouillage en Majuscule, qui ne met plus en accès direct ni le point d’interrogation, ni le symbole livre, ni le symbole micro, ni la touche morte tréma, mais qui met en Majuscule les capitales des minuscules diacritées, et sur la barre d’espace, l’espace fine insécable qui sert de séparateur des milliers.
+  * C’est tout d’abord le verrouillage en Majuscule :
+    * Il ne met plus en accès direct :
+      * le point d’interrogation (moins utile que la virgule, autant avec les chiffres qu’avec les lettres)
+      * le symbole livre (pour "$" et "£" c’est comme pour "<" et ">")
+      * le symbole micro (moins utile que l’astérisque, même avec les chiffres)
+      * la touche morte tréma (pour faciliter les accents circonflexes sur le tout-en-capitales)
+    * Il met en Majuscule :
+      * les capitales des minuscules diacritées
+      * l’espace fine insécable sur la barre d’espace, car en français, c’est le séparateur des milliers (exemple : 1 234 567,89 ; point de code : U+202F)
   * C’est ensuite le fonctionnement des touches mortes, à commencer par la touche morte accent circonflexe.
     * La touche morte accent circonflexe sert de touche "ê" devant "k", "l", "m", "n", "p", "q", "r", "t" et "v".
     * Sa double frappe suivie de "a" ou "o" insère "æ" ou "œ" ; suivie de "c", "d", "e", "g", "k", "l", "n", "r", "s", "t" ou "z", c’est "č", "ď", "ě", "ǧ", "ǩ", "ľ", "ň", "ř", "š", "ť" ou "ž" ; et suivie d’une autre lettre, "Ɖ" (B), "ɖ" (b), "Ƒ" (F), "ƒ" (f), "Ə" (H), "ə" (h), "Ɩ" (I), "ɩ" (i), "Ĳ" (J), "ĳ" (j), "ʿ" (M), "ʾ" (m), "Ɂ" (Q), "ɂ" (q), "Ʋ" (U), "ʋ" (u), "Ɔ" (V), "ɔ" (v), "Ʃ" (W), "ʃ" (w), "Ɛ" (X), "ɛ" (x), "Ʊ" (Y), ou "ʊ" (y), "ʔ" (?), "℣" (ç), "℟" (à).
@@ -40,7 +48,7 @@ DCS, c’est *débogué, complété, semi-automatique.*
   * "+" : le signe plus invisible sur Maj + AltGr + T, entre la partie entière et le numérateur, suivi de la barre de fraction sur Maj + AltGr + Y et du dénominateur
   * "☺" : le sélecteur de variante émoji sur Maj + AltGr + I, après un symbole au format texte pour en faire un émoji
   * "A" : le sélecteur de variante texte sur Maj + AltGr + A, après un émoji pour en faire un symbole au format texte
-  * "␣" : l’espace invisible sur Maj + AltGr + K, pour ajouter une possibilité de coupure de ligne sans trait d’union, ou pour insérer les demi-codets hauts qui vont avec, au cas où : "𐞥" ⇐ AltGr + A (touche morte exposant), Maj + AltGr + K (espace invisible), AltGr + A (touche morte exposant), Q (minuscule q)
+  * "␣" : l’espace invisible sur Maj + AltGr + K, pour ajouter une possibilité de coupure de ligne sans trait d’union — ou, au besoin, pour insérer un demi-codet haut : "𐞥" ⇐ AltGr + ⟦A⟧ [touche morte exposant], Maj + AltGr + ⟦K⟧ [espace invisible], AltGr + ⟦A⟧ [touche morte exposant], ⟦Q⟧ [minuscule q]
   * "|" : l’antiliant sur AltGr + W, entre deux lettres pour éviter une ligature
   * "|" : le point médian "·" U+00B7 sur AltGr + R, pour le catalan
   * "-" : le point d’hyphénation "‧" U+2027 sur AltGr + Z, pour marquer les syllabes
@@ -53,6 +61,6 @@ DCS, c’est *débogué, complété, semi-automatique.*
 
 Une [vue d’ensemble en 2 tableaux synoptiques](https://dispoclavier.com/doc/azerty-dcs/) à base du classeur [azerty-dcs.ods](https://github.com/dispoclavier/azerty-dcs/tree/main/vues/dispositions) est plus facile à consulter que les [vues de disposition](https://github.com/dispoclavier/azerty-dcs/blob/main/vues/readme.md), d’autant plus que le marquage des touches est 100 % respecté. Ces images et feuilles de calcul ne sont pas incluses dans les paquets d’installateurs afin de ne pas les alourdir, car avec les 5 074 séquences de composition et les 7 023 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
 
-L’AZERTY DCS, rétrocompatible, a des variantes retouchées et une variante redisposée, encore plus faciles à utiliser. Certes au prix de quelques disruptions, mais au moins, la virgule et toutes les lettres du français restent à leurs places, et les grandes ponctuations, sur leurs touches (⟦?,⟧, ⟦.;⟧, ⟦/:⟧, ⟦§!⟧), ou elles sont ajoutées à la place de "%" ("« "), "µ" (" »"), "£" (" ›") et de la touche morte tréma ("‹ "), qui prend la place de "(", qui va sur AltGr + D comme *début.*
+L’AZERTY DCS, rétrocompatible, a des variantes retouchées et une variante redisposée, encore plus faciles à utiliser. Certes au prix de quelques disruptions ; mais au moins, la virgule et toutes les lettres du français restent à leurs places, et les grandes ponctuations, sur leurs touches (⟦?,⟧, ⟦.;⟧, ⟦/:⟧, ⟦§!⟧), ou alors elles sont ajoutées à la place de "%" ("« "), "µ" (" »"), "£" (" ›"), et à la place de la touche morte tréma ("‹ "), qui prend la place de "(", qui va sur AltGr + D comme *début,* à côté de ")" sur AltGr + F comme *fin,* laissant sa place sur ⟦°)]⟧ à l’arobase, ainsi encore plus facile à saisir que sur le Mac, et aussi facile que la perluète sur l’AZERTY PC traditionnel et l’AZERTY DCS.
 
 
