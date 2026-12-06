@@ -1187,7 +1187,7 @@
 #   https://www.unicode.org/notes/tn24/
 #
 #
-#   Subscripts
+#   Subscripts in ‹dead_caron›
 #
 #   The hacek dead key supports subscript digits, for the sake of conformance
 #   with NF Z71-300:2019, 6.3.3 p24, that E DIN 2137-1:2020-11 has been synced
@@ -1205,21 +1205,21 @@
 #   symbols, that would require leading space.
 #
 #
-#   Turned letter apostrophe
+#   Turned letter apostrophe in ‹dead_caron›
 #
 #   Followed by comma, dead_caron provides an additional input method for
 #   "ʻ" U02BB MODIFIER LETTER TURNED COMMA.
 #   See # # B06 grave
 #
 #
-#   Dagger
+#   Dagger in ‹dead_caron›
 #
 #   Followed by bar, dead_caron yields the right-guard dagger "⸷" U2E37,
 #   consistently with dead_circumflex yielding its left-guard couterpart.
 #   See #*# CIRCUMFLEX
 #
 #
-#   Diacritic
+#   Diacritic in ‹dead_caron›
 #
 #   The doubled diacritic "᫏" U1ACF COMBINING DOUBLE CARON (since Unicode 17.0)
 #   is the hacek counterpart of "᪰" U1AB0 COMBINING DOUBLED CIRCUMFLEX ACCENT.
@@ -1229,24 +1229,59 @@
 #   See "᪰" U1AB0
 #
 #
-#   Shortcut
+#   Shortcuts by ‹dead_circumflex› double press
 #
 #   For ease of access, and in an attempt to meet potential user expectations,
-#   a subset of the hacek dead key output is also supported by dead_circumflex
+#   a subset of the hacek dead key output is supported by ‹dead_circumflex›
 #   double press, extending the logic that multiple dead key presses shift
 #   diacritics around, to consider that they may also turn them.
 #
-#   By contrast, "a", "A" and "o", "O" as well as other base letters are used
-#   to duplicate the letter group 1, where a number of other shortcuts using
-#   ‹dead_circumflex› double press in ‹dead_caron› are documented.
-#   See #+# GROUP_1
+#   Dead key chains involving ‹dead_caron›, however, are supported only with
+#   the group dead key.
 #
-#   Chaining is supported only with the group dead key.
+#   By contrast, "a", "A" and "o", "O" as well as other base letters are used
+#   to duplicate the letter group 1 by ‹dead_circumflex› double press.
+#   See #+# GROUP_1
 #
 #   For the same purpose, "’" U2019 and "”" U201D supported in ‹dead_acute› are
 #   also supported in ‹dead_caron› so as to get them into ‹dead_circumflex›
 #   double press for a consistent quotation mark input method also on keyboard
 #   layouts where ‹dead_acute› is at level 3.
+#   See #*# ACUTE
+#
+#   Likewise, "″" U2033 is supported by "²" U00B2 ‹twosuperior›, so that both
+#   PRIME and DOUBLE PRIME are in ‹dead_circumflex› single and double press.
+#   See #*# CIRCUMFLEX
+#
+#   As group 1 of ‹M› supports "ʔ" U0294 as a group-1 alternative to group 2 of
+#   ‹q› and ‹Q›, ‹dead_circumflex› double press supports it by ‹period› as
+#   part of the ‹dead_caron› content.
+#   See #+# GROUP_1
+#
+#   The rationale for supporting "℣" U2123 and "℟" U211F by ‹ccedilla› and
+#   ‹agrave› is that ‹dead_circumflex› double press uses "V", "v" instead of
+#   "X", "x" as base characters for "Ɔ" U0186, "ɔ" U0254. The two remaining
+#   similar slots are used for "➔" U2794 by ‹egrave› and its round-tipped
+#   counterpart "➜" U279C by ‹eacute› with a shape-based mnemonic using the
+#   sharp edge of digit 7 (‹egrave›), and the round head of digit 2 (‹eacute›).
+#   See #+# GROUP_1
+#
+#   Consistently, this feature is extended to support the symbol group 1 where
+#   the base symbols are at levels 1 or 2 of the backward-compatible DCS AZERTY
+#   lacking the level-1 instance of the group dead key.
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#   See # # D02 percent
+#   See # # D07 underscore
+#   See # # D08 ampersand
+#   See # # C02 dollar
+#   See # # B01 slash
+#   See # # B02 asterisk
+#   See # # B03 less
+#   See # # B04 greater
+#   See # # B07_3 question
+#   See # # B08_3 semicolon
+#   See # # B09 colon
+#   See # # B10 exclam, section
 #
 #   For portability, the full dead key content is supported, as well as
 #   multikey, even though multikey does not make sense in these instances.
@@ -1311,10 +1346,14 @@
 <Multi_key><greater>                                                                       <comma> : "ʻ" U02BB # MODIFIER LETTER TURNED COMMA
 <dead_circumflex><dead_circumflex>                                                         <comma> : "ʻ" U02BB # MODIFIER LETTER TURNED COMMA
 <Multi_key><less><less>                                                                    <comma> : "ʻ" U02BB # MODIFIER LETTER TURNED COMMA
-<dead_caron>                                                                            <question> : "ʔ" U0294 # LATIN LETTER GLOTTAL STOP
-<Multi_key><greater>                                                                    <question> : "ʔ" U0294 # LATIN LETTER GLOTTAL STOP
-<dead_circumflex><dead_circumflex>                                                      <question> : "ʔ" U0294 # LATIN LETTER GLOTTAL STOP
-<Multi_key><less><less>                                                                 <question> : "ʔ" U0294 # LATIN LETTER GLOTTAL STOP
+<dead_caron>                                                                              <period> : "ʔ" U0294 # LATIN LETTER GLOTTAL STOP
+#   Multikey conflicts with "Ṧ" U1E66, "ṧ" U1E67, "⋗" U22D7, "⪂" U2A82.                   <period> : "ʔ" U0294 # LATIN LETTER GLOTTAL STOP
+<dead_circumflex><dead_circumflex>                                                        <period> : "ʔ" U0294 # LATIN LETTER GLOTTAL STOP
+<Multi_key><less><less>                                                                   <period> : "ʔ" U0294 # LATIN LETTER GLOTTAL STOP
+<dead_caron>                                                                         <twosuperior> : "″" U2033 # DOUBLE PRIME
+<Multi_key><greater>                                                                 <twosuperior> : "″" U2033 # DOUBLE PRIME
+<dead_circumflex><dead_circumflex>                                                   <twosuperior> : "″" U2033 # DOUBLE PRIME
+<Multi_key><less><less>                                                              <twosuperior> : "″" U2033 # DOUBLE PRIME
 <dead_caron>                                                                                   <0> : "₀" U2080 # SUBSCRIPT ZERO
 <Multi_key><greater>                                                                           <0> : "₀" U2080 # SUBSCRIPT ZERO
 <dead_circumflex><dead_circumflex>                                                             <0> : "₀" U2080 # SUBSCRIPT ZERO
@@ -1537,10 +1576,34 @@
 <Multi_key><greater>                                                                    <ccedilla> : "℣" U2123 # VERSICLE
 <dead_circumflex><dead_circumflex>                                                      <ccedilla> : "℣" U2123 # VERSICLE
 <Multi_key><less><less>                                                                 <ccedilla> : "℣" U2123 # VERSICLE
+<dead_caron>                                                                            <Ccedilla> : "℣" U2123 # VERSICLE
+<Multi_key><greater>                                                                    <Ccedilla> : "℣" U2123 # VERSICLE
+<dead_circumflex><dead_circumflex>                                                      <Ccedilla> : "℣" U2123 # VERSICLE
+<Multi_key><less><less>                                                                 <Ccedilla> : "℣" U2123 # VERSICLE
 <dead_caron>                                                                              <agrave> : "℟" U211F # RESPONSE
 <Multi_key><greater>                                                                      <agrave> : "℟" U211F # RESPONSE
 <dead_circumflex><dead_circumflex>                                                        <agrave> : "℟" U211F # RESPONSE
 <Multi_key><less><less>                                                                   <agrave> : "℟" U211F # RESPONSE
+<dead_caron>                                                                              <Agrave> : "℟" U211F # RESPONSE
+<Multi_key><greater>                                                                      <Agrave> : "℟" U211F # RESPONSE
+<dead_circumflex><dead_circumflex>                                                        <Agrave> : "℟" U211F # RESPONSE
+<Multi_key><less><less>                                                                   <Agrave> : "℟" U211F # RESPONSE
+<dead_caron>                                                                              <egrave> : "➔" U2794 # HEAVY WIDE-HEADED RIGHTWARDS ARROW
+<Multi_key><greater>                                                                      <egrave> : "➔" U2794 # HEAVY WIDE-HEADED RIGHTWARDS ARROW
+<dead_circumflex><dead_circumflex>                                                        <egrave> : "➔" U2794 # HEAVY WIDE-HEADED RIGHTWARDS ARROW
+<Multi_key><less><less>                                                                   <egrave> : "➔" U2794 # HEAVY WIDE-HEADED RIGHTWARDS ARROW
+<dead_caron>                                                                              <Egrave> : "➔" U2794 # HEAVY WIDE-HEADED RIGHTWARDS ARROW
+<Multi_key><greater>                                                                      <Egrave> : "➔" U2794 # HEAVY WIDE-HEADED RIGHTWARDS ARROW
+<dead_circumflex><dead_circumflex>                                                        <Egrave> : "➔" U2794 # HEAVY WIDE-HEADED RIGHTWARDS ARROW
+<Multi_key><less><less>                                                                   <Egrave> : "➔" U2794 # HEAVY WIDE-HEADED RIGHTWARDS ARROW
+<dead_caron>                                                                              <eacute> : "➜" U279C # HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+<Multi_key><greater>                                                                      <eacute> : "➜" U279C # HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+<dead_circumflex><dead_circumflex>                                                        <eacute> : "➜" U279C # HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+<Multi_key><less><less>                                                                   <eacute> : "➜" U279C # HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+<dead_caron>                                                                              <Eacute> : "➜" U279C # HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+<Multi_key><greater>                                                                      <Eacute> : "➜" U279C # HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+<dead_circumflex><dead_circumflex>                                                        <Eacute> : "➜" U279C # HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+<Multi_key><less><less>                                                                   <Eacute> : "➜" U279C # HEAVY ROUND-TIPPED RIGHTWARDS ARROW
 #
 #
 # # HACEK&GROUP_1
@@ -6190,6 +6253,15 @@
 #   https://www.futurity.org/emoji-countries-1328712-2-2/
 #
 #
+# # Shortcuts by ‹dead_circumflex› double press
+#
+#   For the backward-compatible DCS AZERTY (lacking the level-1 instance of the
+#   group dead key) ‹dead_circumflex› double press supports the base symbols at
+#   levels 1 and 2 of that keyboard layout (not those at level 3, in synergy
+#   with its level-3 instance of the group dead key).
+#   See #*# HACEK
+#
+#
 # # Extra symbol group
 #
 #   Three symbols, namely dollar, asciitilde and grave, have an extra group for
@@ -6332,8 +6404,12 @@
 #   See #*# ACUTE
 #   See #*# DIAERESIS
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                  <percent> : "☆" U2606 # WHITE STAR math
 <Multi_key><numbersign>                                                                  <percent> : "☆" U2606 # WHITE STAR math
+<dead_circumflex><dead_circumflex>                                                       <percent> : "☆" U2606 # WHITE STAR math
+<Multi_key><less><less>                                                                  <percent> : "☆" U2606 # WHITE STAR math
 <UEFD0><UEFD0>                                                                           <percent> : "⚡" U26A1 # HIGH VOLTAGE SIGN emoji, lightning
 <Multi_key><numbersign><numbersign>                                                      <percent> : "⚡" U26A1 # HIGH VOLTAGE SIGN emoji, lightning
 <UEFD0><3>                                                                               <percent> : "↯" U21AF # DOWNWARDS ZIGZAG ARROW math
@@ -6801,8 +6877,12 @@
 #   negative kerning in Segoe UI fonts, whereas "⧸" U29F8 looks better and is
 #   therefore picked to prevent widespread disappointment.
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                               <underscore> : "⧸" U29F8 # BIG SOLIDUS math
 <Multi_key><numbersign>                                                               <underscore> : "⧸" U29F8 # BIG SOLIDUS math
+<dead_circumflex><dead_circumflex>                                                    <underscore> : "⧸" U29F8 # BIG SOLIDUS math
+#   Multikey conflicts with "⪣" U2AA3.                                                <underscore> : "⧸" U29F8 # BIG SOLIDUS math
 <UEFD0><UEFD0>                                                                        <underscore> : "⊂" U2282 # SUBSET OF math
 <Multi_key><numbersign><numbersign>                                                   <underscore> : "⊂" U2282 # SUBSET OF math
 <UEFD0><3>                                                                            <underscore> : "⊃" U2283 # SUPERSET OF math
@@ -6882,8 +6962,12 @@
 #   This adds to the support of bullets by multikey.
 #   See #^# Bullets
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                <ampersand> : "•" U2022 # BULLET
 <Multi_key><numbersign>                                                                <ampersand> : "•" U2022 # BULLET
+<dead_circumflex><dead_circumflex>                                                     <ampersand> : "•" U2022 # BULLET
+<Multi_key><less><less>                                                                <ampersand> : "•" U2022 # BULLET
 <UEFD0><UEFD0>                                                                         <ampersand> : "◦" U25E6 # WHITE BULLET
 <Multi_key><numbersign><numbersign>                                                    <ampersand> : "◦" U25E6 # WHITE BULLET
 <UEFD0><3>                                                                             <ampersand> : "‣" U2023 # TRIANGULAR BULLET
@@ -7150,8 +7234,12 @@
 #   See # # Sun emoji
 #   See # # Extra symbol group
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                   <dollar> : "␣" U2423 # OPEN BOX, space character
 <Multi_key><numbersign>                                                                   <dollar> : "␣" U2423 # OPEN BOX, space character
+<dead_circumflex><dead_circumflex>                                                        <dollar> : "␣" U2423 # OPEN BOX, space character
+<Multi_key><less><less>                                                                   <dollar> : "␣" U2423 # OPEN BOX, space character
 <UEFD0>                                                                       <dead_tilde><dollar> : "☼" U263C # WHITE SUN WITH RAYS
 #   Multikey conflicts with "≃" U2243.                                        <asciitilde><dollar> : "☼" U263C # WHITE SUN WITH RAYS
 <UEFD0><UEFD0>                                                                            <dollar> : "⍽" U237D # SHOULDERED OPEN BOX, no-break space
@@ -7748,8 +7836,12 @@
 #   See # # C01 numbersign
 #   See # # Square emoji
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                    <slash> : "✘" U2718 # HEAVY BALLOT X
 <Multi_key><numbersign>                                                                    <slash> : "✘" U2718 # HEAVY BALLOT X
+<dead_circumflex><dead_circumflex>                                                         <slash> : "✘" U2718 # HEAVY BALLOT X
+<Multi_key><less><less>                                                                    <slash> : "✘" U2718 # HEAVY BALLOT X
 <UEFD0><UEFD0>                                                                             <slash> : "➗" U2797 # HEAVY DIVISION SIGN emoji
 <Multi_key><numbersign><numbersign>                                                        <slash> : "➗" U2797 # HEAVY DIVISION SIGN emoji
 <UEFD0><3>                                                                                 <slash> : "÷" U00F7 # DIVISION SIGN math
@@ -7808,8 +7900,12 @@
 #   See # # B01 slash
 #   See dispocla.cpp ## Level-5 numpad
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                 <asterisk> : "✗" U2717 # BALLOT X
 <Multi_key><numbersign>                                                                 <asterisk> : "✗" U2717 # BALLOT X
+<dead_circumflex><dead_circumflex>                                                      <asterisk> : "✗" U2717 # BALLOT X
+<Multi_key><less><less>                                                                 <asterisk> : "✗" U2717 # BALLOT X
 <UEFD0><UEFD0>                                                                          <asterisk> : "✖" U2716 # HEAVY MULTIPLICATION X emoji
 <Multi_key><numbersign><numbersign>                                                     <asterisk> : "✖" U2716 # HEAVY MULTIPLICATION X emoji
 <UEFD0><3>                                                                              <asterisk> : "×" U00D7 # MULTIPLICATION SIGN math
@@ -7867,8 +7963,12 @@
 #   Scissors "✂" U2702, "✀" U2700 are more extensively supported by multikey.
 #   See # # Scissors
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                     <less> : "✓" U2713 # CHECK MARK
 <Multi_key><numbersign>                                                                     <less> : "✓" U2713 # CHECK MARK
+<dead_circumflex><dead_circumflex>                                                          <less> : "✓" U2713 # CHECK MARK
+#   Multikey conflicts with "A̭", "C̭", "Ḓ" U1E12, "Ḙ" U1E18, "˿" U02FF, "H̭", "I̭", "K̭", […]   <less> : "✓" U2713 # CHECK MARK
 <UEFD0><UEFD0>                                                                              <less> : "⩽" U2A7D # LESS-THAN OR SLANTED EQUAL TO math
 <Multi_key><numbersign><numbersign>                                                         <less> : "⩽" U2A7D # LESS-THAN OR SLANTED EQUAL TO math
 <UEFD0><3>                                                                                  <less> : "✂" U2702 # BLACK SCISSORS emoji
@@ -7919,8 +8019,12 @@
 #
 # # B04 greater
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                  <greater> : "✔" U2714 # HEAVY CHECK MARK emoji
 <Multi_key><numbersign>                                                                  <greater> : "✔" U2714 # HEAVY CHECK MARK emoji
+<dead_circumflex><dead_circumflex>                                                       <greater> : "✔" U2714 # HEAVY CHECK MARK emoji
+<Multi_key><less><less>                                                                  <greater> : "✔" U2714 # HEAVY CHECK MARK emoji
 <UEFD0><UEFD0>                                                                           <greater> : "⩾" U2A7E # GREATER-THAN OR SLANTED EQUAL TO math
 <Multi_key><numbersign><numbersign>                                                      <greater> : "⩾" U2A7E # GREATER-THAN OR SLANTED EQUAL TO math
 <UEFD0><3>                                                                               <greater> : "✅" U2705 # WHITE HEAVY CHECK MARK emoji, check mark button
@@ -8162,8 +8266,12 @@
 #
 # # B07_3 question
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                 <question> : "¿" U00BF # INVERTED QUESTION MARK
 <Multi_key><numbersign>                                                                 <question> : "¿" U00BF # INVERTED QUESTION MARK
+<dead_circumflex><dead_circumflex>                                                      <question> : "¿" U00BF # INVERTED QUESTION MARK
+<Multi_key><less><less>                                                                 <question> : "¿" U00BF # INVERTED QUESTION MARK
 <UEFD0><UEFD0>                                                                          <question> : "⁇" U2047 # DOUBLE QUESTION MARK
 <Multi_key><numbersign><numbersign>                                                     <question> : "⁇" U2047 # DOUBLE QUESTION MARK
 <UEFD0><3>                                                                              <question> : "❔" U2754 # WHITE QUESTION MARK ORNAMENT emoji
@@ -8230,6 +8338,8 @@
 #   "⋅" U22C5 DOT OPERATOR is also more conveniently in group 1 of colon.
 #   See # # B09 colon
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                   <period> : "‧" U2027 # HYPHENATION POINT
 <Multi_key><numbersign>                                                                   <period> : "‧" U2027 # HYPHENATION POINT
 <UEFD0><UEFD0>                                                                            <period> : "∙" U2219 # BULLET OPERATOR math
@@ -8290,8 +8400,12 @@
 #   "⁛" U205B FOUR DOT MARK is a highlighter mark used by scribes in the margin
 #   and is annotated as such in the Unicode Code Charts.
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                <semicolon> : "ː" U02D0 # MODIFIER LETTER TRIANGULAR COLON
 <Multi_key><numbersign>                                                                <semicolon> : "ː" U02D0 # MODIFIER LETTER TRIANGULAR COLON
+<dead_circumflex><dead_circumflex>                                                     <semicolon> : "ː" U02D0 # MODIFIER LETTER TRIANGULAR COLON
+<Multi_key><less><less>                                                                <semicolon> : "ː" U02D0 # MODIFIER LETTER TRIANGULAR COLON
 <UEFD0><UEFD0>                                                                         <semicolon> : "ˑ" U02D1 # MODIFIER LETTER HALF TRIANGULAR COLON
 <Multi_key><numbersign><numbersign>                                                    <semicolon> : "ˑ" U02D1 # MODIFIER LETTER HALF TRIANGULAR COLON
 <UEFD0><3>                                                                             <semicolon> : "⋯" U22EF # MIDLINE HORIZONTAL ELLIPSIS math
@@ -8360,8 +8474,12 @@
 #   See #*# DIAERESIS
 #   See # # Symbols for multikey
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                    <colon> : "⋅" U22C5 # DOT OPERATOR math
 <Multi_key><numbersign>                                                                    <colon> : "⋅" U22C5 # DOT OPERATOR math
+<dead_circumflex><dead_circumflex>                                                         <colon> : "⋅" U22C5 # DOT OPERATOR math
+<Multi_key><less><less>                                                                    <colon> : "⋅" U22C5 # DOT OPERATOR math
 <UEFD0><UEFD0>                                                                             <colon> : "꞉" UA789 # MODIFIER LETTER COLON
 <Multi_key><numbersign><numbersign>                                                        <colon> : "꞉" UA789 # MODIFIER LETTER COLON
 <UEFD0><3>                                                                                 <colon> : "⋮" U22EE # VERTICAL ELLIPSIS math
@@ -8424,10 +8542,16 @@
 #   here in ASCII mode since v6.0.0. As a consequence, for the symbol groups,
 #   section works as an alias base character.
 #
+#   See # # Shortcuts by ‹dead_circumflex› double press
+#
 <UEFD0>                                                                                   <exclam> : "¡" U00A1 # INVERTED EXCLAMATION MARK
 <Multi_key><numbersign>                                                                   <exclam> : "¡" U00A1 # INVERTED EXCLAMATION MARK
+<dead_circumflex><dead_circumflex>                                                        <exclam> : "¡" U00A1 # INVERTED EXCLAMATION MARK
+#   Multikey conflicts with "↟" U219F, "⥉" U2949.                                         <exclam> : "¡" U00A1 # INVERTED EXCLAMATION MARK
 <UEFD0>                                                                                  <section> : "¡" U00A1 # INVERTED EXCLAMATION MARK
 <Multi_key><numbersign>                                                                  <section> : "¡" U00A1 # INVERTED EXCLAMATION MARK
+<dead_circumflex><dead_circumflex>                                                       <section> : "¡" U00A1 # INVERTED EXCLAMATION MARK
+#   Multikey conflicts with "↟" U219F, "⥉" U2949.                                        <section> : "¡" U00A1 # INVERTED EXCLAMATION MARK
 <UEFD0><UEFD0>                                                                            <exclam> : "‼" U203C # DOUBLE EXCLAMATION MARK emoji
 <Multi_key><numbersign><numbersign>                                                       <exclam> : "‼" U203C # DOUBLE EXCLAMATION MARK emoji
 <UEFD0><UEFD0>                                                                           <section> : "‼" U203C # DOUBLE EXCLAMATION MARK emoji
@@ -8778,6 +8902,10 @@
 #   See : Languages in Togo
 #   See # # Composed letters for languages in Togo
 #
+#   "X", "x" are the base characters of "Ɛ" U0190, "ɛ" U025B, not "Ʃ" U01A9,
+#   "ʃ" U0283, for the sake of proximity to "C" and "V" supporting "Ɔ" U0186, 
+#   "ɔ" U0254, while "W" is moved around between row B (AZERTY) and row D.
+#
 #
 #   VERSICLE and RESPONSE
 #
@@ -8794,9 +8922,9 @@
 #   Consistently, this feature is extended to all base letters except "c", "d",
 #   "e", "g", "k", "l", "n", "r", "s", "t", "z".
 #
-#   As a consequence, because "ʿ" U02BF is supported in group 1 of ‹l› without
-#   the ‹dead_circumflex› double press alternative, it is in ‹dead_circumflex›
-#   double press by ‹M›, where "ʾ" U02BE is by ‹m›, while group 1 of ‹M› keeps
+#   As a consequence, "ʿ" U02BF in group 1 of ‹l› lacks the ‹dead_circumflex›
+#   double press alternative, provided by ‹M› instead, consistently with its
+#   symmetric counterpart "ʾ" U02BE by ‹m›. By contrast, group 1 of ‹M› keeps
 #   supporting "ʔ" U0294 as a group-1 alternative to group 2 of ‹q› and ‹Q›,
 #   while ‹dead_circumflex› double press supports it by ‹question› as part of
 #   the ‹dead_caron› content.
@@ -8804,7 +8932,7 @@
 #
 #   This scheme supporting "Ɛ" U0190, "ɛ" U025B by its regular group-1 base
 #   characters "X", "x" is unbalanced because "Ɔ" U0186, "ɔ" U0254 is by "C",
-#   "c". Therefore, ‹dead_circumflex double press uses "V", "v" instead and
+#   "c". Therefore, ‹dead_circumflex› double press uses "V", "v" instead and
 #   moves "℣" U2123 and "℟" U211F to ‹ccedilla› and ‹agrave›.
 #   See #*# HACEK
 #
@@ -8835,8 +8963,6 @@
 #       ‹u› : "ʋ" U028B
 #       ‹V› : "Ɔ" U0186
 #       ‹v› : "ɔ" U0254
-#       ‹W› : "Ʃ" U01A9
-#       ‹w› : "ʃ" U0283
 #       ‹X› : "Ɛ" U0190
 #       ‹x› : "ɛ" U025B
 #       ‹Y› : "Ʊ" U01B1
@@ -8982,12 +9108,8 @@
 <Multi_key><less><less>                                                                        <v> : "ɔ" U0254 # LATIN SMALL LETTER OPEN O
 <UEFD0>                                                                                        <W> : "Ʃ" U01A9 # LATIN CAPITAL LETTER ESH
 <Multi_key><numbersign>                                                                        <W> : "Ʃ" U01A9 # LATIN CAPITAL LETTER ESH
-<dead_circumflex><dead_circumflex>                                                             <W> : "Ʃ" U01A9 # LATIN CAPITAL LETTER ESH
-<Multi_key><less><less>                                                                        <W> : "Ʃ" U01A9 # LATIN CAPITAL LETTER ESH
 <UEFD0>                                                                                        <w> : "ʃ" U0283 # LATIN SMALL LETTER ESH
 <Multi_key><numbersign>                                                                        <w> : "ʃ" U0283 # LATIN SMALL LETTER ESH
-<dead_circumflex><dead_circumflex>                                                             <w> : "ʃ" U0283 # LATIN SMALL LETTER ESH
-<Multi_key><less><less>                                                                        <w> : "ʃ" U0283 # LATIN SMALL LETTER ESH
 <UEFD0>                                                                                        <X> : "Ɛ" U0190 # LATIN CAPITAL LETTER OPEN E
 <Multi_key><numbersign>                                                                        <X> : "Ɛ" U0190 # LATIN CAPITAL LETTER OPEN E
 <dead_circumflex><dead_circumflex>                                                             <X> : "Ɛ" U0190 # LATIN CAPITAL LETTER OPEN E

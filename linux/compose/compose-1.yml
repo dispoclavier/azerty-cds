@@ -194,10 +194,10 @@
 #   Provided that the X Input Method (XIM) is enabled, XCompose can output
 #   multiple characters at once, by dead keys and multikey but also on live
 #   keys, without any intrinsic string length upper limit, outperforming the
-#   Win32/kernel-mode keyboard layout driver architecture that cannot do so by
-#   dead keys due to a defective DEADTRANS macro lacking the required array
-#   columns, supported for live keys only and limited to 16 UTF-16 code units.
-#   (At the Shift + Ctrl + Alt level [modifier byte 0x07], it is limited to 4.)
+#   Win32/kernel-mode keyboard layout driver architecture, which cannot do so
+#   by dead keys due to a defective DEADTRANS macro lacking the required array
+#   columns, and supports multiunit output for live keys only, up to 16 UTF-16
+#   code units, or even only four at the Shift + Ctrl + Alt level [0x07].
 #   https://www.x.org/archive/X11R7.6/doc/man/man5/Compose.5.xhtml
 #   https://www.x.org/releases/X11R7.5/doc/man/man5/Compose.5.html
 #   https://manpages.ubuntu.com/manpages/cosmic/man5/Compose.5.html
@@ -226,8 +226,8 @@
 #   Both formats may be used concurrently. Therefore, single character output
 #   is defined both as a string, which is mandatory, and as a keysym providing
 #   a redundant convenience. However, on the result side, the preferred keysyms
-#   are Unicode scalars rather than X11 keysyms, that have limited coverage and
-#   are not directly interoperable.
+#   are Unicode scalars rather than X11 keysyms, which have limited coverage
+#   and are not directly interoperable.
 #
 #   Definition format in allocation tables (Symbols directory):
 #   Single character output in any UCS plane may be defined in several formats:
@@ -270,7 +270,7 @@
 #   https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt
 #   https://github.com/dispoclavier/azerty-dcs/blob/main/linux/outils/format-UnicodeData-txt.pl
 #
-#   The URL scheme used for the Unicode Code Charts is consistent with tbe
+#   The URL scheme used for the Unicode Code Charts is consistent with the
 #   omission of the plus sign in X11 keysyms.
 #   https://www.unicode.org/charts/PDF/
 #   https://www.unicode.org/charts/PDF/U0000.pdf
@@ -279,9 +279,10 @@
 #   End of line comments
 #
 #   All lines containing a compose sequence also contain a comment before the
-#   end of line, for safety, as it happened that sequences without a trailing
-#   numbersign were ignored, and appending a hash fixed the bug. However, EOL
-#   comments are specified as optional.
+#   end of line, for safety, because sequences without a trailing numbersign
+#   have been ignored, and appending a hash fixed the bug.
+#
+#   However, EOL comments are specified as optional.
 #   https://www.x.org/releases/X11R7.5/doc/man/man5/Compose.5.html
 #
 #
@@ -291,14 +292,9 @@
 #   of subsection levels with or without special markup depending on importance
 #   and functionality as follows.
 #
-#   Parsing the multikey section, the generate-multikey-tables.pl script needs
-#   a caret between the leading hashes of a subsection heading to start a new
-#   subsection partial table file.
-#   See # # Notes about documentation
-#
-#   Parsing the deadkey section, the generate-deadkey-tables.pl script needs
-#   an asterisk between the leading hashes of a subsection heading to start a
-#   new subsection partial table file.
+#   When the script generate-html-tables.pl parses the multikey section, it
+#   starts a new subsection partial table file at each leading `#^# `, while in
+#   the deadkey section, it goes `#*# `.
 #   See # # Notes about documentation
 #
 #   Annotations feature subsection headings marked up by two leading hashes,
@@ -342,9 +338,9 @@
 #
 # # Breton trigraph
 #
-#   Breton using "c" only as part of the two polygraphs "cʼh" and "ch" is
-#   prone to being supported by a keyboard layout featuring these as all-in-one
-#   strings in lowercase, titlecase (Shift) and uppercase (Caps Lock).
+#   As Breton uses "c" only as part of the polygraphs "cʼh" and "ch", keyboard
+#   layouts for Breton may feature these as all-in-one strings in lowercase,
+#   titlecase (Shift) and uppercase (Caps Lock).
 #
 #   The Brezhoneg keyboard layout from An drouizig has its key D01 featuring
 #   the Breton trigraph.
@@ -354,17 +350,17 @@
 #   https://bugs.freedesktop.org/show_bug.cgi?id=25349
 #   https://dominiko.livejournal.com/22848.html
 #
-#   The reason why supporting the Breton trigraph as an all-in-one string makes
-#   much sense is the required medial letter apostrophe "ʼ" U02BC. Alongside,
-#   Breton requires the usual punctuation apostrophe "’" U2019.
+#   The reason why the Breton trigraph is a good fit for all-in-one strings is
+#   the required medial letter apostrophe "ʼ" U02BC. Alongside, Breton requires
+#   the usual punctuation apostrophe "’" U2019.
 #
 #   In 2011, James Cloos reported, and Denis Jacquerye confirmed citing CLDR,
 #   that the apostrophe in the Breton trigraph is the letter apostrophe U02BC.
 #   https://bugs.freedesktop.org/show_bug.cgi?id=19506#c15
 #   https://bugs.freedesktop.org/show_bug.cgi?id=19506#c16
 #
-#   The Public Office of the Breton language OPLB/OPAB has requested the letter
-#   apostrophe to be featured on the NF Z71-300 standard keyboard layouts.
+#   The Public Office of the Breton language OPLB/OPAB has requested that the
+#   letter apostrophe be featured on the NF Z71-300 standard keyboard layouts.
 #   https://listengine.tuxfamily.org/ergodis.org/discussions/2018/10/msg00007.html
 #   https://web.archive.org/web/20250123020930/https://listengine.tuxfamily.org/ergodis.org/discussions/2018/10/msg00007.html
 #   https://www.fr.brezhoneg.bzh/uploads/Document/c8/4004_900_Geriaoueg-al-levraouegou-2021.pdf#page=6&zoom=100,0,800
@@ -442,11 +438,13 @@
 #   school.
 #   https://forums.macg.co/threads/typo-caracteres-capitales-accentues.25739/page-5#post-3151119
 #
-#   Imprimerie nationale, France does not formally categorize punctuation marks
-#   into big punctuation and small punctuation or double punctuation and simple
-#   punctuation, nor does it support all punctuation marks: The em dash and the
-#   en dash are merged, and the single angle quotation marks U2039 and U203A go
-#   unmentioned. Part of the punctuation is spaced out using either of:
+#   Imprimerie nationale, France, does not formally categorize punctuation
+#   marks into big punctuation and small punctuation or double punctuation and
+#   simple punctuation, nor does it support all punctuation marks, as the em
+#   dash and the en dash are merged, and the single angle quotation marks U2039
+#   and U203A go unmentioned.
+#
+#   Part of the punctuation is spaced out using either of:
 #
 #       * No-break justifying space, behaving like Unicode’s NBSP U00A0;
 #       * No-break thin space, behaving like Unicode’s NBTSP U202F.
@@ -456,7 +454,7 @@
 #   The semicolon and the question and exclamation marks are typeset exactly as
 #   stated in the style guide with a no-break thin space. The colon too, with a
 #   no-break justifying space. The double angle quotation marks are ruled like
-#   colon but typeset like semicolon.
+#   the colon but typeset like the semicolon.
 #
 #   The no-break thin space is the “espace fine insécable” mentioned in the
 #   Unicode Standard, a no-break clone of Unicode’s thin space TSP U2009. The
@@ -468,16 +466,18 @@
 #   Indeed, U202F NARROW NO-BREAK SPACE (NNBSP), also known as "no-break thin
 #   space", is a character that despite being initially encoded for Mongolian
 #   with specific handling intended, was moved out of the projected Mongolian
-#   block starting at U1800, into the General Punctuation block, with the
-#   rationale that it is useful to other scripts as well. Those scripts that
+#   block starting at U1800, and into the General Punctuation block, with the
+#   rationale that it is useful to other scripts as well — scripts that
 #   require a no-break thin space but were deprived of it since Unicode 1.0.0
-#   (1991) until Unicode 3.0.0 (1999). Consistently, no-break thin space was
-#   readily adopted for use in French, Philippe Verdy reported.
+#   (1991) until Unicode 3.0.0 (1999).
+#
+#   Consistently, no-break thin space was readily adopted for use in French,
+#   Philippe Verdy reported.
 #   https://www.unicode.org/mail-arch/unicode-ml/y2019-m01/0146.html
 #
-#   Ultimately, it was a special requirement of the Mongolian script, that
+#   Ultimately, it was a special requirement of the Mongolian script that
 #   brought the long-missing no-break thin space into the UCS, in the block
-#   that it actually belongs to, and where it had been available since the
+#   that it actually belonged to, and where it had been available since the
 #   beginning if there had been no desire to keep the working-as-intended U2009
 #   proprietary.
 #
@@ -485,15 +485,16 @@
 #   be used to represent the narrow space occurring around punctuation
 #   characters in French typography, which is called an ‘espace fine
 #   insécable.’” (TUS) and “When NARROW NO-BREAK SPACE occurs in French text,
-#   it should be interpreted as an ‘espace fine insécable’.” (UAX #14) are
-#   stemming from.
+#   it should be interpreted as an ‘espace fine insécable’.” (UAX #14) stem
+#   from.
 #   https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/#G26915
 #   https://www.unicode.org/reports/tr14/tr14-57.html#NNBSPdoc
 #
-#   The underlying meaning is like: “The no-break thin space is usually a
-#   vendor-specific layout control in DTP applications; it’s also available via
-#   a TeX command. However, if you are interested in an interoperable
-#   representation, here’s a Unicode character you can use instead.”
+#   The underlying meaning is approximately: “The no-break thin space is
+#   usually a vendor-specific layout control in DTP applications; it’s also
+#   available via a TeX command. However, if you are interested in an
+#   interoperable representation, here’s a Unicode character you can use
+#   instead.”
 #
 #   Unicode was supposed to encode SI/BIPM number typesetting as well as French
 #   punctuation typesetting, and for that purpose encoded THIN SPACE along with
@@ -510,20 +511,22 @@
 #   But that design goal was ultimately compromised. To cover up the vandalism,
 #   U2007 FIGURE SPACE was left no-break with the allegation that this space is
 #   used “in” numbers, and even stating that it is digit-wide, defeating the
-#   point in advertising U2007 for use as a group separator, that is required
+#   point in advertising U2007 for use as a group separator, which is required
 #   to be narrower than a digit. Indeed, U2007 was encoded as the tabular space
 #   to be used before numbers when typesetting tables the old way, alongside
 #   indentation by the width of a decimal dot or comma, using U2008 PUNCTUATION
-#   SPACE. The misleading statement still reads in Unicode 18.0.0 (2026):
+#   SPACE. The misleading statement is still in Unicode 18.0.0 (2026):
 #
 #       This is the preferred space to use in numbers. It has the same width as
 #       a digit and keeps the number together for the purpose of line breaking.
 #
 #   https://www.unicode.org/reports/tr14/tr14-57.html
 #
-#   Unlike FIGURE SPACE, that currently can be safely ignored as useless if it
-#   were not for completeness (in the ‹space› group 7), the no-break thin space
-#   is actively maintained and benefits from some substantial improvements.
+#   Unlike FIGURE SPACE, which currently could be safely ignored as useless
+#   were it not for completeness (in the ‹space› group 7), the no-break thin
+#   space is actively maintained and benefits from some substantial
+#   improvements.
+#
 #   The corrected Unicode position is found in UAX #14 since 2008, in TUS
 #   since 2014: The Unicode Standard, version 7.0.0, 2014, p. 265, section 6.2,
 #   heading “Space Characters” (see subheading “Narrow No-Break Space”).
@@ -552,9 +555,9 @@
 #   Unicode Line Breaking Algorithm, Unicode 18.0.0, the text is still there.
 #   https://www.unicode.org/reports/tr14/tr14-57.html#NNBSPdoc
 #
-#   The Unicode position reflects also in a Script Ad Hoc Group (since 2024-03:
-#   Script Encoding Working Group) recommendation made on 2019-07-22 for the
-#   Unicode Technical Committee meeting #160.
+#   The Unicode position is also reflected in a Script Ad Hoc Group
+#   (since 2024-03: Script Encoding Working Group) recommendation made
+#   on 2019-07-22 for the Unicode Technical Committee meeting #160.
 #   https://www.unicode.org/L2/topical/scriptadhoc/
 #   Recommendations to UTC #160 July 2019 on Script Proposals — Script Ad Hoc group
 #   https://www.unicode.org/L2/L2019/19286-script-recs.pdf#page=14
@@ -564,9 +567,9 @@
 #      a word joiner, or tailored line-breaking to prevent line-breaking.
 #      Alternatively, NNBSP can be used to force no-break behavior.
 #
-#   However, higher level protocols and tailoring are inacceptable options when
-#   considered for the purpose of digitally representing natural languages, the
-#   more as the Unicode Standard specifies that it encodes plain text.
+#   However, higher level protocols and tailoring are unacceptable options when
+#   considered for the purpose of digitally representing natural languages.
+#   The Unicode Standard specifies that it encodes plain text.
 #   https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/#G642
 #   https://www.unicode.org/versions/Unicode15.0.0/UnicodeStandard-15.0.pdf#page=45
 #

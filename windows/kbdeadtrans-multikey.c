@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Update                                  7.1.0+25.3 Sun 2026-12-06T2319+0100
 * Update                                  7.1.0+25.0 Sat 2026-12-05T1947+0100
 * Debug "Þ" U+00DE by « ¦Th » → « ¦Th␣ »  7.1.0+24.0 Thu 2026-12-04T1106+0100
 * Update                                  7.1.0+23.2 Thu 2026-12-04T0339+0100
