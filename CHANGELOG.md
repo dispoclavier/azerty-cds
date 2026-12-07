@@ -231,12 +231,12 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 
 ## 7.1.0 (projet)
 
-### Extension de la double frappe d’accent circonflexe
+### Amélioration de la double frappe d’accent circonflexe
 
 * "Œ" U+0152, "œ" U+0153, "Æ" U+00C6, "æ" U+00E6 (aussi dans la touche morte groupe)
-* guillemets fermants "”" U+201D, "’" U+2019 (aussi sur touche vive AltGr + K)
+* guillemets fermants "”" U+201D, "’" U+2019 (ce dernier aussi sur touche vive AltGr + K)
 * Ɖ, ɖ, Ƒ, ƒ, Ə, ə, Ɩ, ɩ, Ĳ, ĳ, ʿ, ʾ, Ɂ, ɂ, Ʋ, ʋ, Ɔ, ɔ, Ʃ, ʃ, Ɛ, ɛ, Ʊ, ʊ, ʔ, ℣, ℟ du groupe 1 des lettres
-* ☆ (%), ⧸ (_), • (&), ␣ ($), ✘ (/), ✗ (*), ✓ (<), ✔ (>), ¿ (?), ː (;), ⋅ (:), ¡ (§), ➜ (é), ➔ (è) du groupe 1 des symboles
+* ☆, ⧸, •, ␣, ✘, ✗, ✓, ✔, ¿, ː, ⋅, ¡, ➜, ➔ du groupe 1 des symboles
 * hatchek des langues d’Europe (préexistant)
 
 ### Retouche de la disposition de l’AZERTY DCS
