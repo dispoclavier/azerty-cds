@@ -4,7 +4,16 @@
 
 L’AZERTY zéro prise de tête est disponible en préversion : les pilotes sont pleinement fonctionnels, mais la documentation est encore en cours de rédaction, d’où ce statut de version beta (build 7.1.0+25).
 
-DCS, c’est *débogué, complété, semi-automatique.*
+### L’essentiel en quatre points
+
+1. Quatre **majuscules diacritées** sont en Maj + AltGr sur les touches de leurs minuscules.
+2. Pour le **tout-en-capitales diacrité,** toutes les capitales diacritées sont en Maj.
+3. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et "k", "l", "m", "n", "p", "q", "r", "t" ou "v".
+4. **Aide-mémoire visuel :** En plus des deux [vues de disposition](https://dispoclavier.com/azerty-dcs/#azerty-dcs-png), un [tableau synoptique](https://dispoclavier.com/doc/azerty-dcs/) est à votre disposition.
+
+### Pourquoi l’AZERTY DCS ?
+
+DCS, c’est *débogué, complété, semi-automatique ;* mais à part cela, c’est 100 % rétrocompatible (sauf les variantes retouchées ou redisposées), c’est-à-dire pour vous, “rien” ne change — ou plutôt : tout fonctionne enfin mieux.
 
 * Ce qui est « débogué » :
   * C’est tout d’abord le verrouillage en Majuscule :
@@ -13,20 +22,40 @@ DCS, c’est *débogué, complété, semi-automatique.*
       * le symbole livre (pour "$" et "£" c’est comme pour "<" et ">")
       * le symbole micro (moins utile que l’astérisque, même avec les chiffres)
       * la touche morte tréma (pour faciliter les accents circonflexes sur le tout-en-capitales)
+    * Il met en accès direct, en plus des capitales de l’alphabet de base :
+      * les chiffres, pour des ordinateurs sans pavé numérique et d’autres claviers compacts
+      * l’indicateur ordinal "ᵉ" sur la touche E00 à gauche du ⟦1&⟧
+      * le point, ainsi au même niveau que la virgule et les chiffres
+      * le signe plus et la barre oblique, ainsi au même niveau que l’astérisque
+      * les symboles degré, pour cent et paragraphe, très utiles avec les chiffres.
     * Il met en Majuscule :
-      * les capitales des minuscules diacritées
-      * l’espace fine insécable sur la barre d’espace, car en français, c’est le séparateur des milliers (exemple : 1 234 567,89 ; point de code : U+202F)
+      * les capitales des minuscules diacritées (assorties aux capitales de l’alphabet de base)
+      * l’espace fine insécable sur la barre d’espace (le séparateur des milliers en français et dans une cinquantaine d’autres langues ; exemple : 1 234 567,89 ; point de code : U+202F)
   * C’est ensuite le fonctionnement des touches mortes, à commencer par la touche morte accent circonflexe.
-    * La touche morte accent circonflexe sert de touche "ê" devant "k", "l", "m", "n", "p", "q", "r", "t" et "v".
-    * Sa double frappe suivie de "a" ou "o" insère "æ" ou "œ" ; suivie de "c", "d", "e", "g", "k", "l", "n", "r", "s", "t" ou "z", c’est "č", "ď", "ě", "ǧ", "ǩ", "ľ", "ň", "ř", "š", "ť" ou "ž" ; suivie d’une autre lettre, "Ɖ" (B), "ɖ" (b), "Ƒ" (F), "ƒ" (f), "Ə" (H), "ə" (h), "Ɩ" (I), "ɩ" (i), "Ĳ" (J), "ĳ" (j), "ʿ" (M), "ʾ" (m), "Ɂ" (Q), "ɂ" (q), "Ʋ" (U), "ʋ" (u), "Ɔ" (V), "ɔ" (v), "Ɛ" (X), "ɛ" (x), "Ʊ" (Y), ou "ʊ" (y), "ʔ" (?), "℣" (ç), "℟" (à) ; et suivie d’un symbole, "☆" (%), "⧸" (_), "•" (&), "␣" ($), "✘" (/), "✗" (*), "✓" (<), "✔" (>), "¿" (?), "ː" (;), "⋅" (:), "¡" (!), "➜" (é), "➔" (è).
-    * Le point médian s’obtient lui aussi par double frappe d’accent circonflexe suivie de "p" ou "P", même s’il est bien plus pratique sur AltGr + R.
-    * Le chapeau "^" est déjà sur AltGr + ⟦9ç^⟧. Désormais, le tilde ASCII "~" à son tour a sa touche vive : AltGr + T. Tout comme le grave ASCII "`" : AltGr + G.
-    * Ainsi, appuyer sur la barre d’espace après une touche morte devient le moyen d’insérer le diacritique.
-  * La touche AltGr est elle aussi déboguée, en ce qu’elle n’est plus un raccourci de Ctrl + Alt (sous Windows). Fini les interférences avec des raccourcis clavier d’applications.
-  * Enfin (et ce n’est pas le moins utile des débogages), la touche ⟦²⟧ insère "ᵉ" en Majuscule, "³" en AltGr, et "ʳ" en Maj + AltGr, et elle est sensible au verrouillage en Majuscule afin que l’indicateur ordinal "ᵉ" reste en synergie avec les chiffres. ("ᵈ" et "ˢ" sont dans la touche morte exposant sur AltGr + A.)
-* « Complété » par la prise en charge de l’écriture latine, de symboles mathématiques et de quelques autres symboles.
+    * La touche morte accent circonflexe sert de touche "ê" devant "k", "l", "m", "n", "p", "q", "r", "t" ou "v" : pour écrire "être", le "e" après la touche morte accent circonflexe devient facultatif.
+    * Sa double frappe insère :
+      * "œ" ou "Œ" quand elle est suivie de "o" ou "O"
+      * "æ" ou "Æ" quand elle est suivie de "a" ou "A"
+      * "č", "ď", "ě", "ǧ", "ǩ", "ľ", "ň", "ř", "š", "ť" ou "ž" quand elle est suivie de "c", "d", "e", "g", "k", "l", "n", "r", "s", "t" ou "z"
+      * Quand elle est suivie d’une autre lettre ou d’une ponctuation (ici entre parenthèses), c’est "Ɖ" (B), "ɖ" (b), "Ƒ" (F), "ƒ" (f), "Ə" (H), "ə" (h), "Ɩ" (I), "ɩ" (i), "Ĳ" (J), "ĳ" (j), "ʿ" (M), "ʾ" (m), "Ɂ" (Q), "ɂ" (q), "Ʋ" (U), "ʋ" (u), "Ɔ" (V), "ɔ" (v), "Ɛ" (X), "ɛ" (x), "Ʊ" (Y), "ʊ" (y), "ʔ" (.), "℣" (ç), "℟" (à), "➜" (é), "➔" (è), "¿" (?), "¡" (!), "ː" (;), "☆" (%), "•" (&), "␣" ($), "✗" (*), "✘" (/), "✓" (<), "✔" (>).
+      * Le point médian "·" s’obtient lui aussi par double frappe d’accent circonflexe, suivie de "p" ou "P", même s’il est bien plus pratique sur AltGr + R.
+      * L’opérateur point "⋅", aussi (suivie du deux-points), même s’il est bien plus pratique sur AltGr + C.
+      * Suivie du tiret du 8 "_", la double frappe d’accent circonflexe insère la grande oblique "⧸" U+29F8, utile dans les noms de fichier tout en s’affichant souvent comme un slash ordinaire "/".
+    * Le chapeau "^" est déjà sur AltGr + ⟦9ç^⟧. Désormais :
+      * le tilde ASCII "~" à son tour a sa touche vive : AltGr + T
+      * tout comme le grave ASCII "`" : AltGr + G
+      * Ainsi, appuyer sur la barre d’espace après une touche morte devient le moyen d’insérer le diacritique. Les diacritiques combinants ont le pouvoir de diacriter beaucoup plus de lettres que les touches mortes qui, elles, ne peuvent contenir (sous Windows) que les seules lettres précomposées (pourvu qu’elles se trouvent dans le plan multilingue de base).
+    * La touche ⟦²⟧ insère :
+      * "ᵉ" en Majuscule
+      * "³" en AltGr
+      * "ʳ" en Maj + AltGr
+      * et elle est sensible au verrouillage en Majuscule afin que l’indicateur ordinal "ᵉ" reste en synergie avec les chiffres.
+      * Les deux autres indicateurs ordinaux français "ᵈ" et "ˢ" sont dans la touche morte exposant sur AltGr + A.
+  * La touche AltGr est elle-même déboguée (sous Windows) : elle a cessé d’être un raccourci de Ctrl + Alt.
+    * 👍 Fini les interférences avec des raccourcis clavier d’applications.
+* « Complété » par la prise en charge de l’écriture latine, de symboles mathématiques et de quelques autres symboles :
   * L’écriture latine est au niveau d’Unicode 18.0.
-  * Les 1 142 symboles mathématiques pris en charge sont tous dans la touche morte de composition sur AltGr + ⟦+=}⟧, et certains sont aussi dans d’autres touches mortes.
+  * Les 1 142 symboles mathématiques pris en charge sont tous dans la touche morte de composition sur AltGr + ⟦+=}⟧, et certains sont aussi les groupes des symboles et dans d’autres touches mortes.
   * Parmi les autres symboles se trouvent 155 émojis, soit la plupart de ceux codés sur moins de 4 octets.
   * Les 26 lettres émojis (pour les sites et navigateurs qui affichent les drapeaux) sont en AltEm, la modificatrice ajoutée sur la touche de verrouillage en Majuscule :
     * Gardez VerrMaj enfoncée en saisissant le code ISO à 2 lettres en minuscules.
@@ -36,13 +65,19 @@ DCS, c’est *débogué, complété, semi-automatique.*
       * le drapeau de la France sur Maj + VerrMaj + ⟦.;⟧
       * le drapeau de l’Europe sur Maj + VerrMaj + ⟦/:⟧
       * le drapeau des Nations Unies sur Maj + VerrMaj + ⟦§!⟧
-* « Semi‑automatique » au sens où, en AltGr sur leurs touches, les grandes ponctuations "?", ";", ":" et "!" sont espacées par la fine insécable, et les guillemets "«", "»", "‹" et "›" le sont – ou pas – en AltGr ou Maj + AltGr sur les six touches qui restent à droite. 
+* « Semi‑automatique » au sens où :
+  * en AltGr sur leurs touches, les grandes ponctuations "?", ";", ":" et "!" sont espacées par la fine insécable
+  * les guillemets "«", "»", "‹" et "›" le sont – ou pas – en AltGr ou Maj + AltGr sur les six touches qui restent à droite :
+    * les guillemets espacés "« " et " »" sur AltGr + ⟦%ù⟧ et AltGr + ⟦µ*⟧
+    * les guillemets isolés "«" et "»" sur Maj + AltGr + ⟦%ù⟧ et Maj + AltGr + ⟦µ*⟧
+    * les guillemets simples espacés "‹ " et " ›" sur Maj + AltGr + ⟦¨^⟧ et Maj + AltGr + ⟦£$¤⟧
+    * les guillemets simples isolés "‹" et "›" sur Maj + AltGr + ⟦°)]⟧ et Maj + AltGr + ⟦+=}⟧
 
-« Zéro prise de tête » parce que :
+« Zéro prise de tête » est une grande promesse… qui pourtant ne reste pas sans se réaliser, car :
 
 * Ce qui est marqué sur les touches reste là où c’est marqué.
 * Sur 30 des 31 touches mortes, on appuie plusieurs (2, 3 ou 4) fois pour voir le caractère mort de base.
-* La touche morte groupe, en AltGr sur accent circonflexe/tréma et sur Maj + AltGr + Q (pour la synergie avec les touches mortes en Maj + AltGr), sous Windows, parcourt les 12 groupes indéfiniment, mais la faire suivre d’un chiffre de 0 à 9 permet d’abréger, avec 0 à 2 pour les groupes 10 à 12.
+* La touche morte groupe, en AltGr sur accent circonflexe/tréma et sur Maj + AltGr + Q (en synergie avec les touches mortes en Maj + AltGr), sous Windows, parcourt les 12 groupes indéfiniment, mais la faire suivre d’un chiffre de 0 à 9 permet d’abréger, avec 0 à 2 pour les groupes 10 à 12.
 * Les caractères invisibles ou homoglyphes sont rendus visibles ou distinguibles quand ils sont précédés de la touche morte accent circonflexe :
   * "-" : le trait d’union conditionnel sur Maj + AltGr + 5, pour ajouter une possibilité de coupure de ligne
   * "+" : le signe plus invisible sur Maj + AltGr + T, entre la partie entière et le numérateur, suivi de la barre de fraction sur Maj + AltGr + Y et du dénominateur
@@ -61,6 +96,27 @@ DCS, c’est *débogué, complété, semi-automatique.*
 
 Une [vue d’ensemble en 2 tableaux synoptiques](https://dispoclavier.com/doc/azerty-dcs/) à base du classeur [azerty-dcs.ods](https://github.com/dispoclavier/azerty-dcs/tree/main/vues/dispositions) est plus facile à consulter que les [vues de disposition](https://github.com/dispoclavier/azerty-dcs/blob/main/vues/readme.md), d’autant plus que le marquage des touches est 100 % respecté. Ces images et feuilles de calcul ne sont pas incluses dans les paquets d’installateurs afin de ne pas les alourdir, car avec les 5 113 séquences de composition et les 7 048 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
 
+Le jour où vous déciderez de découvrir les nouvelles fonctionnalités, vous vous rendrez compte que ça change la vie. Et tout est 100 % gratuit à vie, parce que d’autres – même l’État français, donc vous aussi – ont déjà payé pour cela.
+
 L’AZERTY DCS, rétrocompatible, a des variantes retouchées et une variante redisposée, encore plus faciles à utiliser. Certes au prix de quelques disruptions ; mais au moins, la virgule et toutes les lettres du français restent à leurs places, et les grandes ponctuations, sur leurs touches (⟦?,⟧, ⟦.;⟧, ⟦/:⟧, ⟦§!⟧), ou alors elles sont ajoutées à la place de "%" ("« "), "µ" (" »"), "£" (" ›"), et à la place de la touche morte tréma ("‹ "), qui prend la place de "(", qui va sur AltGr + D comme *début,* à côté de ")" sur AltGr + F comme *fin,* laissant sa place sur ⟦°)]⟧ à l’arobase, ainsi encore plus facile à saisir que sur le Mac, et aussi facile que la perluète sur l’AZERTY PC traditionnel et l’AZERTY DCS.
+
+### Comment installer l’AZERTY DCS ?
+
+1. Installer le [MSKLC](https://www.microsoft.com/en-us/download/details.aspx?id=102134) et faire compiler les drivers à partir du code source téléchargeable ci-dessous, ou télécharger un paquet ci-dessous :
+
+| Variante        | Paquet téléchargeable                                         |
+|:----------------|:--------------------------------------------------------------|
+| Rétrocompatible | kbfrdcs_AZERTY-DCS_[version+build]_installation.zip           |
+| Retouchée       | kbfrFRs_AZERTY-DCS-retouché_[version+build]_installation.zip  |
+| Bretonne        | kbbrFRs_Breton-AZERTY-DCS_[version+build]_installation.zip    |
+| Africaine       | kbfrAFs_Afrique-AZERTY-DCS_[version+build]_installation.zip   |
+| Polynésienne    | kbfrPFs_Polynésie-AZERTY-DCS_[version+build]_installation.zip |
+| Redisposée      | kbfrFRr_AZERTY-DCS-redisposé_[version+build]_installation.zip |
+
+2. Soumettre à l’antivirus puis extraire tout.
+3. Ouvrir les propriétés du `setup.exe`, cocher la case « ☐ Débloquer » en bas à droite, puis valider « OK ».
+4. Lancer le `setup.exe`, approuver dans le contrôle de compte d’utilisateur, fermer le message de confirmation.
+
+Après le prochain démarrage, l’AZERTY DCS peut être choisi comme disposition de clavier par défaut dans « Plus de paramètres de clavier » qui s’ouvrent depuis la « barre de langues » dans l’icône de langue « FRA » près de l’horloge dans la barre des tâches. Retourner dans « Heure et langue » puis aller dans « Saisie » → « Paramètres avancés de clavier » pour choisir la disposition de clavier destinée à « Remplacer la méthode d’entrée par défaut ».
 
 

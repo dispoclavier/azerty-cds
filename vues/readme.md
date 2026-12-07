@@ -1,14 +1,16 @@
 # Vues de disposition
 
 AZERTY DCS
-![AZERTY DCS](https://dispoclavier.com/img/azerty-dcs.png?v=3)
+![AZERTY DCS](https://dispoclavier.com/img/azerty-dcs.png)
 
 AZERTY DCS à capitales verrouillées
-![AZERTY DCS à capitales verrouillées](https://dispoclavier.com/img/azerty-dcs-verrcap.png?v=3)
+![AZERTY DCS à capitales verrouillées](https://dispoclavier.com/img/azerty-dcs-verrmaj.png)
 
 Plus explicite et plus facile à consulter, le [tableau de l’AZERTY DCS](https://dispoclavier.com/doc/azerty-dcs/) est issu de [2 feuilles de calcul](https://github.com/dispoclavier/azerty-dcs/tree/main/vues/dispositions).
 
 ## Variante retouchée de base
+
+Ces vues en instance de mise à jour sont à l’état de la version 6.2.8 (2026-03-24).
 
 AZERTY DCS retouché en mode français
 ![AZERTY DCS retouché en mode français](https://dispoclavier.com/img/azerty-dcs-retouche.png)
@@ -26,7 +28,9 @@ Ces vues sont en ligne [avec infobulles et bascules cliquables](https://dispocla
 
 ## Variante redisposée de base
 
+Cette vue en instance de mise à jour est à l’état de la version 6.2.8 (2026-03-24).
+
 AZERTY DCS redisposé en mode français
 ![AZERTY DCS redisposé en mode français](https://dispoclavier.com/img/azerty-dcs-redispose.png)
 
-Ces fichiers servent de code source dans le [Keyboard Layout Editor](https://keyboard-layout-editor.com) de [Ian Prest](https://github.com/ijprest).
+Le code source sert dans le [Keyboard Layout Editor](https://keyboard-layout-editor.com) de [Ian Prest](https://github.com/ijprest).
