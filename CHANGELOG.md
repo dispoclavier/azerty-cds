@@ -18,6 +18,14 @@ Prise en charge par touches mortes pour Linux et macOS, des émojis additionnels
 
 Mise à jour pour macOS des dispositions développées pour Windows, portées sous macOS puis sous Linux, rétroportées sous Windows et complétées pour Windows et pour Linux
 
+## 7.1.0-beta.14 (projet)
+
+* Développement :
+	* Renommer l’AZERTY DCS en AZERTY CDS. [bf2adcf](https://github.com/dispoclavier/azerty-cds/commit/bf2adcf9396e3e51f6d7a1147c4807b5ba364608)
+* Documentation :
+		* Renommer ‹ azerty-dcs-verrcap.* › en ‹ azerty-cds-verrmaj.* ›. azerty-cds-verrmaj.json, azerty-cds-verrmaj.png [da4e153](https://github.com/dispoclavier/azerty-cds/commit/da4e15394dee3d25c7d813a29d03509b52dc3dcb), [bf2adcf](https://github.com/dispoclavier/azerty-cds/commit/bf2adcf9396e3e51f6d7a1147c4807b5ba364608)
+* Build : 7.1.0+26 [bf2adcf](https://github.com/dispoclavier/azerty-cds/commit/bf2adcf9396e3e51f6d7a1147c4807b5ba364608)
+
 ## 7.1.0-beta.13 (2026-12-06)
 
 * Composition :
@@ -495,16 +503,16 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 		* Corriger les noms de dossier des pilotes de disposition. creadispo.cmd, creadispo-projet.txt [716a58e](https://github.com/dispoclavier/azerty-cds/commit/716a58e5bfe7c57918c3466b5516d0e4cc4f6770), [8e82cf0](https://github.com/dispoclavier/azerty-cds/commit/8e82cf0599e4d9ea370f275899ede237a6eed33c), [c722026](https://github.com/dispoclavier/azerty-cds/commit/c7220265c0a9197d7b372bc5dfd04c496ca6c454)
 		* Corriger l’en-tête du script de build pilotant KbdUTool. creadispo.cmd [e09fad0](https://github.com/dispoclavier/azerty-cds/commit/e09fad05957133582a5bafa80d18d86ea01fba72)
 * Développement :
+	* Renommer l’AZERTY DCS en AZERTY CDS. [bf2adcf](https://github.com/dispoclavier/azerty-cds/commit/bf2adcf9396e3e51f6d7a1147c4807b5ba364608)
 	* Mouvoir le transpilateur de linux/outils/ à windows/outils/. dead-key-convert.pl [d6924ec](https://github.com/dispoclavier/azerty-cds/commit/d6924ecc352f0f935ea22d57afd3c63a45dcabeb)
 	* Déboguer le transpilateur. dead-key-convert.pl [9f245c6](https://github.com/dispoclavier/azerty-cds/commit/9f245c6cf933865afc50f450e99201daa7b46218), [0dc2d32](https://github.com/dispoclavier/azerty-cds/commit/0dc2d3214afd7c30a0a059926351260a6522646b), [7cfba74](https://github.com/dispoclavier/azerty-cds/commit/7cfba74c1c560dbe11a5cf169eba8cc5afcff81e), [8267e8d](https://github.com/dispoclavier/azerty-cds/commit/8267e8d5365262cdfacfa5e131b6445657446f9e)
 	* Déboguer le tri du contenu des touches mortes. outils/settings.json, windows/outils/dead-key-convert.pl [1a5de26](https://github.com/dispoclavier/azerty-cds/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
 * Documentation :
-	* Renommer l’AZERTY DCS en AZERTY CDS.
 	* Corriger le descripteur de "​" U+200B en "ESPACE INVISIBLE". ressource/Udescripteurs.txt [11f95e7](https://github.com/dispoclavier/azerty-cds/commit/11f95e755b211d43661cda58cd7176df1c46dd86)
 	* Mettre à jour la note de prise en charge d’Unicode. compose-2.yml [cc5e062](https://github.com/dispoclavier/azerty-cds/commit/cc5e0627db9c11b306e22c8f6bbe908bbc56a0e1)
 	* Vues de disposition :
 		* Ajouter et corriger. azerty-dcs.json, azerty-dcs-verrcap.json, azerty-dcs.png, azerty-dcs-verrcap.png [b610b03](https://github.com/dispoclavier/azerty-cds/commit/b610b03b7d09860b84d0cdbd988670ce79404b24), [6a43130](https://github.com/dispoclavier/azerty-cds/commit/6a43130f2167e34efb2e663578f643b4ffbac108), [7d81980](https://github.com/dispoclavier/azerty-cds/commit/7d819808b8f26b3f254e14fbb57d180169737519), [4a7953a](https://github.com/dispoclavier/azerty-cds/commit/4a7953a56c19fd59eb7575dfd297efc5b0bb3c69), [d2025ef](https://github.com/dispoclavier/azerty-cds/commit/d2025ef1e76a85b8e8150792a10e28a311ae7d3d), [8ba2058](https://github.com/dispoclavier/azerty-cds/commit/8ba205820f45b773e5b7a68d12ae447e32e11f88), [503f5df](https://github.com/dispoclavier/azerty-cds/commit/503f5dffe57cf26764997a05aa03110fee8bb5d5), [6cf5016](https://github.com/dispoclavier/azerty-cds/commit/6cf5016a68ffac84f3d874f468f50b9246c2faba), [15cdaee](https://github.com/dispoclavier/azerty-cds/commit/15cdaee60da8a7e734b802781a955ca53ad871c8), [88fc3ba](https://github.com/dispoclavier/azerty-cds/commit/88fc3ba569ae06875f905e768cc8e8acb69afba2), [467e4fd](https://github.com/dispoclavier/azerty-cds/commit/467e4fd3202a000b50828363538d1b34704a9744)
-		* Renommer ‹ azerty-dcs-verrcap.* › en ‹ azerty-cds-verrmaj.* ›. azerty-cds-verrmaj.json, azerty-cds-verrmaj.png [da4e153](https://github.com/dispoclavier/azerty-cds/commit/da4e15394dee3d25c7d813a29d03509b52dc3dcb)
+		* Renommer ‹ azerty-dcs-verrcap.* › en ‹ azerty-cds-verrmaj.* ›. azerty-cds-verrmaj.json, azerty-cds-verrmaj.png [da4e153](https://github.com/dispoclavier/azerty-cds/commit/da4e15394dee3d25c7d813a29d03509b52dc3dcb), [bf2adcf](https://github.com/dispoclavier/azerty-cds/commit/bf2adcf9396e3e51f6d7a1147c4807b5ba364608)
 	* Tableau synoptique :
 		* Mouvoir dans un sous-dossier ‹ vues/dispositions/ › [1e43a79](https://github.com/dispoclavier/azerty-cds/commit/1e43a79853e376ae2a1e9235aac67940f690473f)
 		* Corriger et mettre en ligne azerty-dcs.ods, azerty-dcs.xhtml [36b74f7](https://github.com/dispoclavier/azerty-cds/commit/36b74f7c3128aba2f8fc47e165380a39e4090f9c), [a1f887e](https://github.com/dispoclavier/azerty-cds/commit/a1f887efba497f39725e8681027821ec221d9fd1), [47d2656](https://github.com/dispoclavier/azerty-cds/commit/47d2656403b47bc541ab0a8357374af12c9fa9c5), [cc51c6d](https://github.com/dispoclavier/azerty-cds/commit/cc51c6dc29841305ac14cb2805714e0f6d6ea728), [1aef752](https://github.com/dispoclavier/azerty-cds/commit/1aef752c322ec498d95add8026f5e77fcc30e5a1), [0445f82](https://github.com/dispoclavier/azerty-cds/commit/0445f82f150d224b089b35af6293f28144e17643), [15cdaee](https://github.com/dispoclavier/azerty-cds/commit/15cdaee60da8a7e734b802781a955ca53ad871c8), [890a3e2](https://github.com/dispoclavier/azerty-cds/commit/890a3e20dd6f57a0f56a257e4767a659c19990e1), [4656368](https://github.com/dispoclavier/azerty-cds/commit/465636878d83fc8db1def38900e9cdd4e2f0236a)
@@ -549,6 +557,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* 7.1.0+23 [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 	* 7.1.0+24 [cc5e062](https://github.com/dispoclavier/azerty-cds/commit/cc5e0627db9c11b306e22c8f6bbe908bbc56a0e1)
 	* 7.1.0+25 [5da376c](https://github.com/dispoclavier/azerty-cds/commit/5da376c1ff61c17bf051388871c19f4972c9f720)
+	* 7.1.0+26 [bf2adcf](https://github.com/dispoclavier/azerty-cds/commit/bf2adcf9396e3e51f6d7a1147c4807b5ba364608)
 
 ## 7.0.1 (projet)
 
