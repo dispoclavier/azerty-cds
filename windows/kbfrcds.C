@@ -1,5 +1,5 @@
 /*****************************************************************************\
-* Module Name: kbfrdcs.C
+* Module Name: kbfrcds.C
 *
 * Keyboard layout C source.
 *
@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Rename from kbfrdcs.C to kbfrcds.C      7.1.0+26.0 Wed 2026-12-09T0105+0100
 * Rename kbfrdcs1.C to kbfrdcs.C          7.1.0+12.1 Wed 2026-11-18T1136+0100
 * Edit ID string output                    7.0.0.2.0 Sun 2026-09-06T0908+0200
 * Adapt to kbfrdcs1.C                      7.0.0.0.0 Tue 2026-08-25T1954+0200
@@ -17,7 +18,7 @@
 
 #include <windows.h>
 #include "kbcommon.h"
-#include "kbfrdcs.h"
+#include "kbfrcds.h"
 
 #if defined(_M_IA64)
 #pragma section(".data")
@@ -27,14 +28,14 @@
 #define ALLOC_SECTION_LDATA
 #endif
 
-#include "kbfrdcs-allo.c"
+#include "kbfrcds-allo.c"
 
 static ALLOC_SECTION_LDATA LIGATURE16 aLigature[] = {
 
-  {VK_ESCAPE ,3 ,' ' ,'f' ,'r' ,'F' ,'R' ,'_' ,'A' ,'Z' ,'E' ,'R' ,'T' ,'Y' ,'_' ,'D' ,'C' ,'S' },
+  {VK_ESCAPE ,3 ,' ' ,'f' ,'r' ,'F' ,'R' ,'_' ,'A' ,'Z' ,'E' ,'R' ,'T' ,'Y' ,'_' ,'C' ,'D' ,'S' },
                  // The first code unit of long multiunit ligatures may not be output, hence the leading space.
 
-  #include "kbfrdcs-ligatures.c"
+  #include "kbfrcds-ligatures.c"
   #include "kbligatures.c"
 
   {0         ,0 ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   }
@@ -50,16 +51,16 @@ static ALLOC_SECTION_LDATA LIGATURE16 aLigature[] = {
 #include "kbcommon-3.c"
 
 /*****************************************************************************\
-* Note on kbfrdcs.DEF
+* Note on kbfrcds.DEF
 *
 * The .DEF file is not provided. The Keyboard Table Generation Tool (Unicode)
 * generates a .DEF file on the fly while transpiling kbfrdcs.klc right before
 * giving the sources to the compiler. So, no need to support the .DEF file as
 * a part of the source code.
 *
-* For reference, this is the content of kbfrdcs.DEF:
+* For reference, this is the content of kbfrcds.DEF:
 
-LIBRARY kbfrdcs
+LIBRARY kbfrcds
  
  EXPORTS 
     KbdLayerDescriptor @1

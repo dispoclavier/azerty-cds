@@ -163,12 +163,12 @@
 #   points, as it is straightforward when manually configuring the dead keys
 #   on Windows.
 #   See windows/outils/dead-key-convert.pl # Multikey
-#   https://github.com/dispoclavier/azerty-dcs/blob/main/windows/outils/dead-key-convert.pl
+#   https://github.com/dispoclavier/azerty-cds/blob/main/windows/outils/dead-key-convert.pl
 #
 #   Most multikey equivalents below the dead key sequences have been added by
 #   the script generate-multikey.pl.
 #   See linux-chromeos/outils/generate-multikey.pl
-#   https://github.com/dispoclavier/azerty-dcs/blob/main/linux/outils/generate-multikey.pl
+#   https://github.com/dispoclavier/azerty-cds/blob/main/linux/outils/generate-multikey.pl
 #
 #
 # # X11 dead keysyms
@@ -1200,7 +1200,7 @@
 #   https://unicode.org/mail-arch/unicode-ml/y2016-m02/0071.html
 #
 #   Sequences with "Ɛ" U0190, "ɛ" U025B, "Ɔ" U0186, "ɔ" U0254 keysyms are for
-#   use on the Francophone Africa AZERTY DCS "kbfrAFs" and
+#   use on the Francophone Africa AZERTY CDS "kbfrAFs" and
 #   its remapped variant "kbfrAFr" with live keys for open e, also known as
 #   Latin epsilon, and open o.
 #
@@ -14917,7 +14917,7 @@
 #   dead_acute by "/" and "\" or "·" U00B7 periodcentered to work around the
 #   special formatting triggered by some ASCII-bracketed strings in Markdown,
 #   when the actual intent is to mark up keycaps in documentation.
-#   https://github.com/dispoclavier/azerty-dcs/blob/main/readme.md
+#   https://github.com/dispoclavier/azerty-cds/blob/main/readme.md
 #
 #   "▿" U25BF WHITE DOWN-POINTING SMALL TRIANGLE representing the no-break
 #   space U00A0, by at, is by courtesy of the Draw Spaces plugin of GEdit.

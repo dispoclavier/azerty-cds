@@ -1,7 +1,7 @@
 #                      Scope: Part 1 of Compose.yml
 #                       Date: See Compose.yml
 #                    Version: See # # Output of version number
-<UEFA0>                     : "version 7.1.0+25" # See #   End of line comments
+<UEFA0>                     : "version 7.1.0+26" # See #   End of line comments
 #                   Encoding: UTF-8
 #                Description: Multicharacter, multikey and dead key definitions
 #                   Platform: Linux using XKB with XCompose**
@@ -15,17 +15,17 @@
 #     Description française : Dispositions de clavier adaptées aux langues nationales, régionales et voisines de la Francophonie
 #            Target audience: General public and developers, editors, journalists, programmers, publishers, scientists, secretaries, translators, typographers, writers
 #             Destinataires : Grand public et développeurs, écrivains, éditeurs, journalistes, programmeurs, rédacteurs, scientifiques, secrétaires, traducteurs, typographes
-#              Regular names: kb(brFR(s|r)|fr(AF(s|r)|BEs|CA(ms|s)|CHs|dcs|FR(s|r)|PF(s|r)))
-#   Full names, descriptions: kbbrFRs  Breton and French AZERTY DCS
-#                             kbbrFRr  Breton and French remapped AZERTY DCS
-#                             kbfrAFs  Francophone Africa AZERTY DCS
-#                             kbfrAFr  Francophone Africa remapped AZERTY DCS
-#                             kbfrBEs  French Belgium AZERTY DCS
-#                             kbfrdcs  French debugged completed AZERTY DCS
-#                             kbfrFRs  French France AZERTY DCS
-#                             kbfrFRr  French France remapped AZERTY DCS
-#                             kbfrPFs  French Polynesia AZERTY DCS
-#                             kbfrPFr  French Polynesia remapped AZERTY DCS
+#              Regular names: kb(brFR(s|r)|fr(AF(s|r)|BEs|CA(ms|s)|CHs|cds|FR(s|r)|PF(s|r)))
+#   Full names, descriptions: kbbrFRs  Breton and French AZERTY CDS
+#                             kbbrFRr  Breton and French remapped AZERTY CDS
+#                             kbfrAFs  Francophone Africa AZERTY CDS
+#                             kbfrAFr  Francophone Africa remapped AZERTY CDS
+#                             kbfrBEs  French Belgium AZERTY CDS
+#                             kbfrcds  French debugged completed AZERTY CDS
+#                             kbfrFRs  French France AZERTY CDS
+#                             kbfrFRr  French France remapped AZERTY CDS
+#                             kbfrPFs  French Polynesia AZERTY CDS
+#                             kbfrPFr  French Polynesia remapped AZERTY CDS
 #                 (upcoming)  kbfrCAms French Canada multilingual semiautomatic keyboard layout
 #                 (upcoming)  kbfrCAs  French Canada semiautomatic keyboard layout
 #                 (upcoming)  kbfrCAr  French Canada remapped semiautomatic keyboard layout
@@ -268,7 +268,7 @@
 #   For development, maintenance and reference, UnicodeData.txt is formatted by
 #   the script format-UnicodeData-txt.pl.
 #   https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt
-#   https://github.com/dispoclavier/azerty-dcs/blob/main/linux/outils/format-UnicodeData-txt.pl
+#   https://github.com/dispoclavier/azerty-cds/blob/main/linux/outils/format-UnicodeData-txt.pl
 #
 #   The URL scheme used for the Unicode Code Charts is consistent with the
 #   omission of the plus sign in X11 keysyms.
@@ -962,11 +962,11 @@
 #
 #   The "build" number makes sense because this file is also the source code of
 #   the dead key content for Windows.
-#   https://github.com/dispoclavier/azerty-dcs/blob/main/linux/compose/readme.md
+#   https://github.com/dispoclavier/azerty-cds/blob/main/linux/compose/readme.md
 #   See #                 Legal note:
 #
 #   Version v1.0.0 was released on 2023-07-14T0423+0200.
-#   https://github.com/dispoclavier/azerty-dcs/releases/tag/v1.0.0
+#   https://github.com/dispoclavier/azerty-cds/releases/tag/v1.0.0
 #
 #
 # # Output of keyboard layout variant descriptor
@@ -982,15 +982,15 @@
 #   See #   End of line comments
 #
 #<UEFA1> : "Français France disposition de clavier semi-automatique – kbfrFRs " #
-<UEFA1> : "AZERTY DCS retouché – kbfrFRs " #
+<UEFA1> : "AZERTY CDS retouché – kbfrFRs " #
 #<UEFA2> : "Breton et français disposition de clavier semi-automatique – kbbrFRs " #
-<UEFA2> : "Breton AZERTY DCS – kbbrFRs " #
+<UEFA2> : "Breton AZERTY CDS – kbbrFRs " #
 #<UEFA3> : "Polynésie française disposition de clavier semi-automatique – kbfrPFs " #
-<UEFA3> : "Polynésie française AZERTY DCS – kbfrPFs " #
+<UEFA3> : "Polynésie française AZERTY CDS – kbfrPFs " #
 #<UEFA4> : "Afrique francophone disposition de clavier semi-automatique – kbfrAFs " #
-<UEFA4> : "Afrique francophone AZERTY DCS – kbfrAFs " #
+<UEFA4> : "Afrique francophone AZERTY CDS – kbfrAFs " #
 #<UEFA5> : "Français Belgique disposition de clavier semi-automatique – kbfrBEs " #
-<UEFA5> : "Français Belgique AZERTY DCS – kbfrBEs " #
+<UEFA5> : "Français Belgique AZERTY CDS – kbfrBEs " #
 #<UEFA6> : "Canadien multilingue disposition de clavier semi-automatique – kbfrCAms " #
 <UEFA6> : "Canadien multilingue semi-automatique – kbfrCAms " #
 #<UEFA7> : "Français Canada disposition de clavier semi-automatique – kbfrCAs " #
@@ -998,15 +998,15 @@
 #<UEFA8> : "Français Suisse disposition de clavier semi-automatique – kbfrCHs " #
 <UEFA8> : "Français Suisse semi-automatique – kbfrCHs " #
 #<UEFA9> : "Français France disposition de clavier semi-automatique redisposée – kbfrFRr " #
-<UEFA9> : "AZERTY DCS redisposé – kbfrFRr " #
+<UEFA9> : "AZERTY CDS redisposé – kbfrFRr " #
 #<UEFAA> : "Breton et français disposition de clavier semi-automatique redisposée – kbbrFRr " #
-<UEFAA> : "Breton AZERTY DCS redisposé – kbbrFRr " #
+<UEFAA> : "Breton AZERTY CDS redisposé – kbbrFRr " #
 #<UEFAB> : "Polynésie française disposition de clavier semi-automatique redisposée – kbfrPFr " #
-<UEFAB> : "Polynésie française AZERTY DCS redisposé – kbfrPFr " #
+<UEFAB> : "Polynésie française AZERTY CDS redisposé – kbfrPFr " #
 #<UEFAC> : "Afrique francophone disposition de clavier semi-automatique redisposée – kbfrAFr " #
-<UEFAC> : "Afrique francophone AZERTY DCS redisposé – kbfrAFr " #
-#<UEFAD> : "Français disposition de clavier déboguée complétée semi-automatique – kbfrdcs" #
-<UEFAD> : "AZERTY DCS – kbfrdcs" #
+<UEFAC> : "Afrique francophone AZERTY CDS redisposé – kbfrAFr " #
+#<UEFAD> : "Français disposition de clavier déboguée complétée semi-automatique – kbfrcds" #
+<UEFAD> : "AZERTY CDS – kbfrcds" #
 <UEFAE> : "" #
 <UEFAF> : "" #
 #
@@ -1064,9 +1064,9 @@
 #   plain text, the content of this file needs to be duplicated in 3 partials
 #   maxing at 2GB, due to a file size restriction in GitHub’s web interface on
 #   github.com.
-#   https://github.com/dispoclavier/azerty-dcs/blob/main/linux/compose/compose-1.yml
-#   https://github.com/dispoclavier/azerty-dcs/blob/main/linux/compose/compose-2.yml
-#   https://github.com/dispoclavier/azerty-dcs/blob/main/linux/compose/compose-3.yml
+#   https://github.com/dispoclavier/azerty-cds/blob/main/linux/compose/compose-1.yml
+#   https://github.com/dispoclavier/azerty-cds/blob/main/linux/compose/compose-2.yml
+#   https://github.com/dispoclavier/azerty-cds/blob/main/linux/compose/compose-3.yml
 #
 #   Lines starting with "#@" provide Windows-specific alternative output, as
 #   this file is also the source code for the XCompose-to-C transpiler and for
@@ -1139,7 +1139,7 @@
 #   See ### Mathematical symbols by multikey
 #   See ### Dead keys
 #   See ### Group dead key introduction
-#   https://github.com/dispoclavier/azerty-dcs/tree/main/linux/outils
+#   https://github.com/dispoclavier/azerty-cds/tree/main/linux/outils
 #
 #   Polytonic and monotonic Greek is documented in an extra table since
 #   version 6.1.1 when it was included in the transpilation.
@@ -1163,8 +1163,8 @@
 #   See # # Letter group overview
 #   https://dispoclavier.com/img/symboles.png
 #   https://dispoclavier.com/img/lettres.png
-#   https://dispoclavier.com/azerty-dcs/touches-mortes/groupe/#groupes-des-symboles
-#   https://dispoclavier.com/azerty-dcs/touches-mortes/groupe/#groupes-des-lettres
+#   https://dispoclavier.com/azerty-cds/touches-mortes/groupe/#groupes-des-symboles
+#   https://dispoclavier.com/azerty-cds/touches-mortes/groupe/#groupes-des-lettres
 #
 #   The plus sign omitted in Unicode code points for compatibility with X11
 #   keysyms needs to be readded for documentation.
@@ -1190,7 +1190,7 @@
 #
 #   Many characters supported by multikey in this section are also supported by
 #   dead keys, but for maintainability these are not cross-referenced.
-#   https://github.com/dispoclavier/azerty-dcs/commit/aa5147813f7872b2d3fe7faca6b3f6a5c6fd2ca6
+#   https://github.com/dispoclavier/azerty-cds/commit/aa5147813f7872b2d3fe7faca6b3f6a5c6fd2ca6
 #
 #
 #^# Legacy ordinal indicators
@@ -10588,7 +10588,7 @@
 #   See # # B04 greater
 #   See # # B06 grave
 #   See # # B09 colon
-#   https://github.com/dispoclavier/azerty-dcs/commit/b72a8e5752e39e1c82c920dacdd54b93ca145ef7
+#   https://github.com/dispoclavier/azerty-cds/commit/b72a8e5752e39e1c82c920dacdd54b93ca145ef7
 #
 #   The design of this sequence is consistent with "ℵ" U2135, "ℶ" U2136,
 #   "ℷ" U2137, "ℸ" U2138.

@@ -1,13 +1,14 @@
 /*****************************************************************************\
-* Module Name: kbfrdcs.h
+* Module Name: kbfrcds.h
 *
-* Virtual key defines for the DCS AZERTY keyboard layout
+* Virtual key defines for the CDS AZERTY keyboard layout
 *
 * Copyright:
 * 1985..2001 Microsoft Corporation (pro parte)
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Rename from kbfrdcs.h to kbfrcds.h      7.1.0+26.0 Wed 2026-12-09T0101+0100
 * Update SGCAPS attribute                  7.0.0.1.0 Sat 2026-09-05T1625+0200
 * Include kbd.h in kbcommon.h, not here    7.0.0.0.7 Sat 2026-09-05T1428+0200
 * Add define for key B00                   7.0.0.0.2 Wed 2026-08-26T1739+0200

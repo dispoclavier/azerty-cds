@@ -17,7 +17,7 @@
 
 #include <windows.h>
 #include "kbcommon.h"
-#include "kbfrdcs.h"
+#include "kbfrcds.h"
 
 #if defined(_M_IA64)
 #pragma section(".data")
@@ -27,13 +27,13 @@
 #define ALLOC_SECTION_LDATA
 #endif
 
-#include "kbfrdcs-allo.c"
+#include "kbfrcds-allo.c"
 
 static ALLOC_SECTION_LDATA LIGATURE16 aLigature[] = {
 
-  {VK_ESCAPE ,3 ,'f' ,'r' ,'F' ,'R' ,'_' ,'A' ,'Z' ,'E' ,'R' ,'T' ,'Y' ,'_' ,'D' ,'C' ,'S' ,0x2081 },
+  {VK_ESCAPE ,3 ,'f' ,'r' ,'F' ,'R' ,'_' ,'A' ,'Z' ,'E' ,'R' ,'T' ,'Y' ,'_' ,'C' ,'D' ,'S' ,0x2081 },
 
-  #include "kbfrdcs-ligatures.c"
+  #include "kbfrcds-ligatures.c"
   #include "kbligatures.c"
 
   {0         ,0 ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   ,0   }

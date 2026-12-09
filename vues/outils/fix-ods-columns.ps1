@@ -8,13 +8,13 @@
     Source: Google AI conversation (2026-11-29)
             Whitespace-preserving XML column trim for LibreOffice Calc.
     Usage:
-        .\fix-ods-columns.ps1                  # Defaults to .\azerty-dcs.ods (6 columns)
+        .\fix-ods-columns.ps1                  # Defaults to .\azerty-cds.ods (6 columns)
         .\fix-ods-columns.ps1 .\other.ods 6    # Targets any specified .ods file and column count
     Prerequisite: Close LibreOffice Calc before running so the .ods file is not locked.
 #>
 
 param(
-    [string]$File = ".\azerty-dcs.ods",
+    [string]$File = ".\azerty-cds.ods",
     [int]$KeepColumns = 6
 )
 

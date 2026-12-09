@@ -1,13 +1,14 @@
 /*****************************************************************************\
-* Module Name: kbfrdcs-allo.c
+* Module Name: kbfrcds-allo.c
 *
-* Row E of DCS AZERTY keyboard layout
+* Row E of CDS AZERTY keyboard layout
 *
 * Copyright:
 * 1985..2001 Microsoft Corporation (pro parte)
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Rename to kbfrcds-allo.c                7.1.0+26.0 Wed 2026-12-09T0050+0100
 * Readd double acute dead key but on E01   7.0.0.3.0 Mon 2026-09-07T1354+0200
 * Correct name kbfrdcs-common.c in include 7.0.0.0.7 Sat 2026-09-05T1446+0200
 * Replace invisible + with "&amp;" on E01  7.0.0.0.6 Fri 2026-09-04T0806+0200
@@ -61,7 +62,7 @@ static ALLOC_SECTION_LDATA VK_TO_WCHARS40 aVkToWch40[] = {
   // Modification #     |    0    |    1    |    2    |    3    |    4    |    5    |    6    |    7    |    8    |    9    |   10    |   11    |   12    |   13    |   14    |   15    |   16    |   17    |   18    |   19    |   20    |   21    |   22    |   23    |   24    |   25    |   26    |   27    |   28    |   29    |   30    |   31    |   32    |   33    |   34    |   35    |   36    |   37    |   38    |   39    |
 
   // Rows A..D are in an extra file due to not changing across AZERTY variants.
-  #include "kbfrdcs-common.c"
+  #include "kbfrcds-common.c"
 
   {0            ,0      ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        ,0        }
 };

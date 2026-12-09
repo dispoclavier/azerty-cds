@@ -1,19 +1,20 @@
 /*****************************************************************************\
-* Module Name: kbfrdcs-ligatures.c
+* Module Name: kbfrcds-ligatures.c
 *
-* DCS AZERTY subset of ligatures
+* CDS AZERTY subset of ligatures
 *
 * Copyright:
 * 1985..2001 Microsoft Corporation (pro parte)
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Rename to kbfrcds-ligatures.c           7.1.0+26.0 Wed 2026-12-09T0049+0100
 * Remove "&amp;" on E01                    7.0.0.3.0 Mon 2026-09-07T1349+0200
 * Replace invisible + with "&amp;" on E01  7.0.0.0.6 Fri 2026-09-04T0816+0200
 * Adapt to kbfrdcs-ligatures.c             7.0.0.0.0 Thu 2026-08-27T1921+0200
 * Copy from kbligazerty.c                  7.0.0.0.0 Mon 2026-08-24T1938+0200
 
-* This file only contains ligatures whose mapping is particular to DCS AZERTY.
+* This file only contains ligatures whose mapping is particular to CDS AZERTY.
 * Ligatures that do not change across layouts are configured in kbligatures.c.
 *
 \*****************************************************************************/

@@ -1,13 +1,14 @@
 /*****************************************************************************\
-* Module Name: kbfrdcs-common.c
+* Module Name: kbfrcds-common.c
 *
-* Rows A..D of DCS AZERTY keyboard layout
+* Rows A..D of CDS AZERTY keyboard layout
 *
 * Copyright:
 * 1985..2001 Microsoft Corporation (pro parte)
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Rename to kbfrcds-common.c              7.1.0+26.0 Wed 2026-12-09T0046+0100
 * Remappings at levels 3 and 4            7.1.0+15.1 Mon 2026-11-24T1136+0100
 * Subscript from "_" to "↓" U+2193        7.1.0+15.0 Mon 2026-11-23T2019+0100
 * Superscript from "^" to "↑" U+2191      7.1.0+15.0 Mon 2026-11-23T2019+0100

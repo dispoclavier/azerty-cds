@@ -7,16 +7,16 @@ nom :         nom de fichier en 8 caractères ASCII maximum
 description : partie descriptive du nom de dossier des pilotes et de leurs installateurs
 Les descriptions affichées dans la Barre des langues sont définies dans les fichiers .RC.
 -----------------------------------------------------------------------------------------
-                      Nom du projet ou du produit=AZERTY-DCS
+                      Nom du projet ou du produit=AZERTY-CDS
         Nom de l’éventuelle source header commune=kbcommon
 -----------------------------------------------------------------------------------------
-kbfrdcs;AZERTY-DCS
-kbfrdcs1;AZERTY-DCS-compat
-kbfrdcs2;AZERTY-DCS-clone
-kbfrFRs;AZERTY-DCS-retouché
-kbbrFRs;Breton-AZERTY-DCS
-kbfrAFs;Afrique-AZERTY-DCS
-kbfrPFs;Polynésie-AZERTY-DCS
-kbfrFRr;AZERTY-DCS-redisposé
-kbfrFRr1;AZERTY-DCS-redisposé-compat
-kbfrFRr2;AZERTY-DCS-redisposé-clone
+kbfrcds;AZERTY-CDS
+kbfrdcs1;AZERTY-CDS-compat
+kbfrdcs2;AZERTY-CDS-clone
+kbfrFRs;AZERTY-CDS-retouché
+kbbrFRs;Breton-AZERTY-CDS
+kbfrAFs;Afrique-AZERTY-CDS
+kbfrPFs;Polynésie-AZERTY-CDS
+kbfrFRr;AZERTY-CDS-redisposé
+kbfrFRr1;AZERTY-CDS-redisposé-compat
+kbfrFRr2;AZERTY-CDS-redisposé-clone

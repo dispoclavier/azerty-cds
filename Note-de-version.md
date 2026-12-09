@@ -1,6 +1,6 @@
-# 7.1.0-beta.13 (2026-12-06) préversion
+# 7.1.0-beta.14 (2026-12-09) préversion
 
-## AZERTY DCS
+## AZERTY CDS
 
 L’AZERTY zéro prise de tête est disponible en préversion : les pilotes sont pleinement fonctionnels, mais la documentation est encore en cours de rédaction, d’où ce statut de version beta (build 7.1.0+25).
 
@@ -11,9 +11,9 @@ L’AZERTY zéro prise de tête est disponible en préversion : les pilotes so
 3. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et "k", "l", "m", "n", "p", "q", "r", "t" ou "v".
 4. **Aide-mémoire visuel :** En plus des deux [vues de disposition](https://dispoclavier.com/azerty-dcs/#azerty-dcs-png), un [tableau synoptique](https://dispoclavier.com/doc/azerty-dcs/) est à votre disposition.
 
-### Pourquoi l’AZERTY DCS ?
+### Pourquoi l’AZERTY CDS ?
 
-DCS, c’est *débogué, complété, semi-automatique ;* mais à part cela, c’est 100 % rétrocompatible (sauf les variantes retouchées ou redisposées), c’est-à-dire pour vous, “rien” ne change — ou plutôt : tout fonctionne enfin mieux.
+CDS, c’est *complété, débogué, semi-automatique ;* mais à part cela, c’est 100 % rétrocompatible (sauf les variantes retouchées ou redisposées), c’est-à-dire pour vous, “rien” ne change — ou plutôt : tout fonctionne enfin mieux.
 
 * Ce qui est « débogué » :
   * C’est tout d’abord le verrouillage en Majuscule :
@@ -98,25 +98,25 @@ Une [vue d’ensemble en 2 tableaux synoptiques](https://dispoclavier.com/doc/a
 
 Le jour où vous déciderez de découvrir les nouvelles fonctionnalités, vous vous rendrez compte que ça change la vie. Et tout est 100 % gratuit à vie, parce que d’autres – même l’État français, donc vous aussi – ont déjà payé pour cela.
 
-L’AZERTY DCS, rétrocompatible, a des variantes retouchées et une variante redisposée, encore plus faciles à utiliser. Certes au prix de quelques disruptions ; mais au moins, la virgule et toutes les lettres du français restent à leurs places, et les grandes ponctuations, sur leurs touches (⟦?,⟧, ⟦.;⟧, ⟦/:⟧, ⟦§!⟧), ou alors elles sont ajoutées à la place de "%" ("« "), "µ" (" »"), "£" (" ›"), et à la place de la touche morte tréma ("‹ "), qui prend la place de "(", qui va sur AltGr + D comme *début,* à côté de ")" sur AltGr + F comme *fin,* laissant sa place sur ⟦°)]⟧ à l’arobase, ainsi encore plus facile à saisir que sur le Mac, et aussi facile que la perluète sur l’AZERTY PC traditionnel et l’AZERTY DCS.
+L’AZERTY CDS, rétrocompatible, a des variantes retouchées et une variante redisposée, encore plus faciles à utiliser. Certes au prix de quelques disruptions ; mais au moins, la virgule et toutes les lettres du français restent à leurs places, et les grandes ponctuations, sur leurs touches (⟦?,⟧, ⟦.;⟧, ⟦/:⟧, ⟦§!⟧), ou alors elles sont ajoutées à la place de "%" ("« "), "µ" (" »"), "£" (" ›"), et à la place de la touche morte tréma ("‹ "), qui prend la place de "(", qui va sur AltGr + D comme *début,* à côté de ")" sur AltGr + F comme *fin,* laissant sa place sur ⟦°)]⟧ à l’arobase, ainsi encore plus facile à saisir que sur le Mac, et aussi facile que la perluète sur l’AZERTY PC traditionnel et l’AZERTY CDS.
 
-### Comment installer l’AZERTY DCS ?
+### Comment installer l’AZERTY CDS ?
 
 1. Installer le [MSKLC](https://www.microsoft.com/en-us/download/details.aspx?id=102134) et faire compiler les drivers à partir du code source téléchargeable ci-dessous, ou télécharger un paquet ci-dessous :
 
 | Variante        | Paquet téléchargeable                                         |
 |:----------------|:--------------------------------------------------------------|
-| Rétrocompatible | kbfrdcs_AZERTY-DCS_[version+build]_installation.zip           |
-| Retouchée       | kbfrFRs_AZERTY-DCS-retouché_[version+build]_installation.zip  |
-| Bretonne        | kbbrFRs_Breton-AZERTY-DCS_[version+build]_installation.zip    |
-| Africaine       | kbfrAFs_Afrique-AZERTY-DCS_[version+build]_installation.zip   |
-| Polynésienne    | kbfrPFs_Polynésie-AZERTY-DCS_[version+build]_installation.zip |
-| Redisposée      | kbfrFRr_AZERTY-DCS-redisposé_[version+build]_installation.zip |
+| Rétrocompatible | kbfrdcs_AZERTY-CDS_[version+build]_installation.zip           |
+| Retouchée       | kbfrFRs_AZERTY-CDS-retouché_[version+build]_installation.zip  |
+| Bretonne        | kbbrFRs_Breton-AZERTY-CDS_[version+build]_installation.zip    |
+| Africaine       | kbfrAFs_Afrique-AZERTY-CDS_[version+build]_installation.zip   |
+| Polynésienne    | kbfrPFs_Polynésie-AZERTY-CDS_[version+build]_installation.zip |
+| Redisposée      | kbfrFRr_AZERTY-CDS-redisposé_[version+build]_installation.zip |
 
 2. Soumettre à l’antivirus puis extraire tout.
 3. Ouvrir les propriétés du `setup.exe`, cocher la case « ☐ Débloquer » en bas à droite, puis valider « OK ».
 4. Lancer le `setup.exe`, approuver dans le contrôle de compte d’utilisateur, fermer le message de confirmation.
 
-Après le prochain démarrage, l’AZERTY DCS peut être choisi comme disposition de clavier par défaut dans « Plus de paramètres de clavier » qui s’ouvrent depuis la « barre de langues » dans l’icône de langue « FRA » près de l’horloge dans la barre des tâches. Retourner dans « Heure et langue » puis aller dans « Saisie » → « Paramètres avancés de clavier » pour choisir la disposition de clavier destinée à « Remplacer la méthode d’entrée par défaut ».
+Après le prochain démarrage, l’AZERTY CDS peut être choisi comme disposition de clavier par défaut dans « Plus de paramètres de clavier » qui s’ouvrent depuis la « barre de langues » dans l’icône de langue « FRA » près de l’horloge dans la barre des tâches. Retourner dans « Heure et langue » puis aller dans « Saisie » → « Paramètres avancés de clavier » pour choisir la disposition de clavier destinée à « Remplacer la méthode d’entrée par défaut ».
 
 

@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Update                                  7.1.0+25.3 Sun 2026-12-06T2301+0100
 * Update                                  7.1.0+23.2 Thu 2026-12-04T0333+0100
 * Update sorting                          7.1.0+23.0 Wed 2026-12-02T2309+0100
 * Update double diacritic base character  7.1.0+22.0 Sat 2026-11-28T1001+0100
@@ -2839,8 +2840,8 @@
 /*<!caron>                                                         */ DEADTRANS( L'-'	,0x021F	,0x208B	,0x0000), // "-" ➔ "₋" U+208B SUBSCRIPT MINUS
 /*<!caron>                                                         */ DEADTRANS( L'('	,0x021F	,0x208D	,0x0000), // "(" ➔ "₍" U+208D SUBSCRIPT LEFT PARENTHESIS
 /*<!caron>                                                         */ DEADTRANS( L')'	,0x021F	,0x208E	,0x0000), // ")" ➔ "₎" U+208E SUBSCRIPT RIGHT PARENTHESIS
+/*<!caron>                                                         */ DEADTRANS( L'.'	,0x021F	,0x0294	,0x0000), // "." ➔ "ʔ" U+0294 LATIN LETTER GLOTTAL STOP
 /*<!caron>                                                         */ DEADTRANS( L'+'	,0x021F	,0x208A	,0x0000), // "+" ➔ "₊" U+208A SUBSCRIPT PLUS SIGN
-/*<!caron>                                                         */ DEADTRANS( L'?'	,0x021F	,0x0294	,0x0000), // "?" ➔ "ʔ" U+0294 LATIN LETTER GLOTTAL STOP
 /*<!caron>                                                         */ DEADTRANS( L'"'	,0x021F	,0x201D	,0x0000), // '"' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
 /*<!caron>                                                         */ DEADTRANS( 0x20AC	,0x021F	,0x201D	,0x0000), // '€' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
 /*<!caron>                                                         */ DEADTRANS( L'0'	,0x021F	,0x2080	,0x0000), // "0" ➔ "₀" U+2080 SUBSCRIPT ZERO
@@ -2856,13 +2857,19 @@
 /*<!caron>                                                         */ DEADTRANS( L'A'	,0x021F	,0x01CD	,0x0000), // "A" ➔ "Ǎ" U+01CD LATIN CAPITAL LETTER A WITH CARON
 /*<!caron>                                                         */ DEADTRANS( L'a'	,0x021F	,0x01CE	,0x0000), // "a" ➔ "ǎ" U+01CE LATIN SMALL LETTER A WITH CARON
 /*<!caron>                                                         */ DEADTRANS( 0x00E0	,0x021F	,0x211F	,0x0000), // "à" ➔ "℟" U+211F RESPONSE
+/*<!caron>                                                         */ DEADTRANS( 0x00C0	,0x021F	,0x211F	,0x0000), // "À" ➔ "℟" U+211F RESPONSE
 /*<!caron>                                                         */ DEADTRANS( L'C'	,0x021F	,0x010C	,0x0000), // "C" ➔ "Č" U+010C LATIN CAPITAL LETTER C WITH CARON
 /*<!caron>                                                         */ DEADTRANS( L'c'	,0x021F	,0x010D	,0x0000), // "c" ➔ "č" U+010D LATIN SMALL LETTER C WITH CARON
 /*<!caron>                                                         */ DEADTRANS( 0x00E7	,0x021F	,0x2123	,0x0000), // "ç" ➔ "℣" U+2123 VERSICLE
+/*<!caron>                                                         */ DEADTRANS( 0x00C7	,0x021F	,0x2123	,0x0000), // "Ç" ➔ "℣" U+2123 VERSICLE
 /*<!caron>                                                         */ DEADTRANS( L'D'	,0x021F	,0x010E	,0x0000), // "D" ➔ "Ď" U+010E LATIN CAPITAL LETTER D WITH CARON
 /*<!caron>                                                         */ DEADTRANS( L'd'	,0x021F	,0x010F	,0x0000), // "d" ➔ "ď" U+010F LATIN SMALL LETTER D WITH CARON
 /*<!caron>                                                         */ DEADTRANS( L'E'	,0x021F	,0x011A	,0x0000), // "E" ➔ "Ě" U+011A LATIN CAPITAL LETTER E WITH CARON
 /*<!caron>                                                         */ DEADTRANS( L'e'	,0x021F	,0x011B	,0x0000), // "e" ➔ "ě" U+011B LATIN SMALL LETTER E WITH CARON
+/*<!caron>                                                         */ DEADTRANS( 0x00E9	,0x021F	,0x279C	,0x0000), // "é" ➔ "➜" U+279C HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+/*<!caron>                                                         */ DEADTRANS( 0x00C9	,0x021F	,0x279C	,0x0000), // "É" ➔ "➜" U+279C HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+/*<!caron>                                                         */ DEADTRANS( 0x00E8	,0x021F	,0x2794	,0x0000), // "è" ➔ "➔" U+2794 HEAVY WIDE-HEADED RIGHTWARDS ARROW
+/*<!caron>                                                         */ DEADTRANS( 0x00C8	,0x021F	,0x2794	,0x0000), // "È" ➔ "➔" U+2794 HEAVY WIDE-HEADED RIGHTWARDS ARROW
 /*<!caron>                                                         */ DEADTRANS( L'G'	,0x021F	,0x01E6	,0x0000), // "G" ➔ "Ǧ" U+01E6 LATIN CAPITAL LETTER G WITH CARON
 /*<!caron>                                                         */ DEADTRANS( L'g'	,0x021F	,0x01E7	,0x0000), // "g" ➔ "ǧ" U+01E7 LATIN SMALL LETTER G WITH CARON
 /*<!caron>                                                         */ DEADTRANS( L'H'	,0x021F	,0x021E	,0x0000), // "H" ➔ "Ȟ" U+021E LATIN CAPITAL LETTER H WITH CARON
@@ -2884,6 +2891,7 @@
 /*<!caron>                                                         */ DEADTRANS( L's'	,0x021F	,0x0161	,0x0000), // "s" ➔ "š" U+0161 LATIN SMALL LETTER S WITH CARON
 /*<!caron>                                                         */ DEADTRANS( L'T'	,0x021F	,0x0164	,0x0000), // "T" ➔ "Ť" U+0164 LATIN CAPITAL LETTER T WITH CARON
 /*<!caron>                                                         */ DEADTRANS( L't'	,0x021F	,0x0165	,0x0000), // "t" ➔ "ť" U+0165 LATIN SMALL LETTER T WITH CARON
+/*<!caron>                                                         */ DEADTRANS( 0x00B2	,0x021F	,0x2033	,0x0000), // "²" ➔ "″" U+2033 DOUBLE PRIME
 /*<!caron>                                                         */ DEADTRANS( L'U'	,0x021F	,0x01D3	,0x0000), // "U" ➔ "Ǔ" U+01D3 LATIN CAPITAL LETTER U WITH CARON
 /*<!caron>                                                         */ DEADTRANS( L'u'	,0x021F	,0x01D4	,0x0000), // "u" ➔ "ǔ" U+01D4 LATIN SMALL LETTER U WITH CARON
 /*<!caron>                                                         */ DEADTRANS( L'W'	,0x021F	,0x1ACF	,0x0000), // "W" ➔ "᫏" U+1ACF COMBINING DOUBLE CARON
@@ -3048,18 +3056,31 @@
 /*<!circumflex><!circumflex><!group>                               */ DEADTRANS( L'|'	,0x01EF	,0x2E37	,0x0000), // "|" ➔ "⸷" U+2E37 DAGGER WITH RIGHT GUARD
 /*<!circumflex><!circumflex><!group>                               */ DEADTRANS( L'Z'	,0x01EF	,0x01EE	,0x0000), // "Z" ➔ "Ǯ" U+01EE LATIN CAPITAL LETTER EZH WITH CARON
 /*<!circumflex><!circumflex><!group>                               */ DEADTRANS( L'z'	,0x01EF	,0x01EF	,0x0000), // "z" ➔ "ǯ" U+01EF LATIN SMALL LETTER EZH WITH CARON
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'&'	,0x01CD	,0x2022	,0x0000), // "&" ➔ "•" U+2022 BULLET
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'\''	,0x01CD	,0x2019	,0x0000), // "'" ➔ "’" U+2019 RIGHT SINGLE QUOTATION MARK, single comma quotation mark
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x2019	,0x01CD	,0x2019	,0x0000), // "’" ➔ "’" U+2019 RIGHT SINGLE QUOTATION MARK, single comma quotation mark
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'*'	,0x01CD	,0x2717	,0x0000), // "*" ➔ "✗" U+2717 BALLOT X
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'|'	,0x01CD	,0x2E37	,0x0000), // "|" ➔ "⸷" U+2E37 DAGGER WITH RIGHT GUARD
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L':'	,0x01CD	,0x22C5	,0x0000), // ":" ➔ "⋅" U+22C5 DOT OPERATOR math
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L','	,0x01CD	,0x02BB	,0x0000), // "," ➔ "ʻ" U+02BB MODIFIER LETTER TURNED COMMA
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'$'	,0x01CD	,0x2423	,0x0000), // "$" ➔ "␣" U+2423 OPEN BOX, space character
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'='	,0x01CD	,0x208C	,0x0000), // "=" ➔ "₌" U+208C SUBSCRIPT EQUALS SIGN
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'!'	,0x01CD	,0x00A1	,0x0000), // "!" ➔ "¡" U+00A1 INVERTED EXCLAMATION MARK
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x00A7	,0x01CD	,0x00A1	,0x0000), // "§" ➔ "¡" U+00A1 INVERTED EXCLAMATION MARK
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'>'	,0x01CD	,0x2714	,0x0000), // ">" ➔ "✔" U+2714 HEAVY CHECK MARK emoji
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'<'	,0x01CD	,0x2713	,0x0000), // "<" ➔ "✓" U+2713 CHECK MARK
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'-'	,0x01CD	,0x208B	,0x0000), // "-" ➔ "₋" U+208B SUBSCRIPT MINUS
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'('	,0x01CD	,0x208D	,0x0000), // "(" ➔ "₍" U+208D SUBSCRIPT LEFT PARENTHESIS
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L')'	,0x01CD	,0x208E	,0x0000), // ")" ➔ "₎" U+208E SUBSCRIPT RIGHT PARENTHESIS
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'%'	,0x01CD	,0x2606	,0x0000), // "%" ➔ "☆" U+2606 WHITE STAR math
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'.'	,0x01CD	,0x0294	,0x0000), // "." ➔ "ʔ" U+0294 LATIN LETTER GLOTTAL STOP
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'+'	,0x01CD	,0x208A	,0x0000), // "+" ➔ "₊" U+208A SUBSCRIPT PLUS SIGN
-/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'?'	,0x01CD	,0x0294	,0x0000), // "?" ➔ "ʔ" U+0294 LATIN LETTER GLOTTAL STOP
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'?'	,0x01CD	,0x00BF	,0x0000), // "?" ➔ "¿" U+00BF INVERTED QUESTION MARK
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'"'	,0x01CD	,0x201D	,0x0000), // '"' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x20AC	,0x01CD	,0x201D	,0x0000), // '€' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L';'	,0x01CD	,0x02D0	,0x0000), // ";" ➔ "ː" U+02D0 MODIFIER LETTER TRIANGULAR COLON
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'/'	,0x01CD	,0x2718	,0x0000), // "/" ➔ "✘" U+2718 HEAVY BALLOT X
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'_'	,0x01CD	,0x29F8	,0x0000), // "_" ➔ "⧸" U+29F8 BIG SOLIDUS math
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'0'	,0x01CD	,0x2080	,0x0000), // "0" ➔ "₀" U+2080 SUBSCRIPT ZERO
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'1'	,0x01CD	,0x2081	,0x0000), // "1" ➔ "₁" U+2081 SUBSCRIPT ONE
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'2'	,0x01CD	,0x2082	,0x0000), // "2" ➔ "₂" U+2082 SUBSCRIPT TWO
@@ -3073,15 +3094,21 @@
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'A'	,0x01CD	,0x00C6	,0x0000), // "A" ➔ "Æ" U+00C6 LATIN CAPITAL LETTER AE
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'a'	,0x01CD	,0x00E6	,0x0000), // "a" ➔ "æ" U+00E6 LATIN SMALL LETTER AE
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x00E0	,0x01CD	,0x211F	,0x0000), // "à" ➔ "℟" U+211F RESPONSE
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x00C0	,0x01CD	,0x211F	,0x0000), // "À" ➔ "℟" U+211F RESPONSE
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'B'	,0x01CD	,0x0189	,0x0000), // "B" ➔ "Ɖ" U+0189 LATIN CAPITAL LETTER AFRICAN D
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'b'	,0x01CD	,0x0256	,0x0000), // "b" ➔ "ɖ" U+0256 LATIN SMALL LETTER D WITH TAIL
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'C'	,0x01CD	,0x010C	,0x0000), // "C" ➔ "Č" U+010C LATIN CAPITAL LETTER C WITH CARON
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'c'	,0x01CD	,0x010D	,0x0000), // "c" ➔ "č" U+010D LATIN SMALL LETTER C WITH CARON
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x00E7	,0x01CD	,0x2123	,0x0000), // "ç" ➔ "℣" U+2123 VERSICLE
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x00C7	,0x01CD	,0x2123	,0x0000), // "Ç" ➔ "℣" U+2123 VERSICLE
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'D'	,0x01CD	,0x010E	,0x0000), // "D" ➔ "Ď" U+010E LATIN CAPITAL LETTER D WITH CARON
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'd'	,0x01CD	,0x010F	,0x0000), // "d" ➔ "ď" U+010F LATIN SMALL LETTER D WITH CARON
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'E'	,0x01CD	,0x011A	,0x0000), // "E" ➔ "Ě" U+011A LATIN CAPITAL LETTER E WITH CARON
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'e'	,0x01CD	,0x011B	,0x0000), // "e" ➔ "ě" U+011B LATIN SMALL LETTER E WITH CARON
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x00E9	,0x01CD	,0x279C	,0x0000), // "é" ➔ "➜" U+279C HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x00C9	,0x01CD	,0x279C	,0x0000), // "É" ➔ "➜" U+279C HEAVY ROUND-TIPPED RIGHTWARDS ARROW
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x00E8	,0x01CD	,0x2794	,0x0000), // "è" ➔ "➔" U+2794 HEAVY WIDE-HEADED RIGHTWARDS ARROW
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x00C8	,0x01CD	,0x2794	,0x0000), // "È" ➔ "➔" U+2794 HEAVY WIDE-HEADED RIGHTWARDS ARROW
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'F'	,0x01CD	,0x0191	,0x0000), // "F" ➔ "Ƒ" U+0191 LATIN CAPITAL LETTER F WITH HOOK
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'f'	,0x01CD	,0x0192	,0x0000), // "f" ➔ "ƒ" U+0192 LATIN SMALL LETTER F WITH HOOK
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'G'	,0x01CD	,0x01E6	,0x0000), // "G" ➔ "Ǧ" U+01E6 LATIN CAPITAL LETTER G WITH CARON
@@ -3112,12 +3139,11 @@
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L's'	,0x01CD	,0x0161	,0x0000), // "s" ➔ "š" U+0161 LATIN SMALL LETTER S WITH CARON
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'T'	,0x01CD	,0x0164	,0x0000), // "T" ➔ "Ť" U+0164 LATIN CAPITAL LETTER T WITH CARON
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L't'	,0x01CD	,0x0165	,0x0000), // "t" ➔ "ť" U+0165 LATIN SMALL LETTER T WITH CARON
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x00B2	,0x01CD	,0x2033	,0x0000), // "²" ➔ "″" U+2033 DOUBLE PRIME
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'U'	,0x01CD	,0x01B2	,0x0000), // "U" ➔ "Ʋ" U+01B2 LATIN CAPITAL LETTER V WITH HOOK
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'u'	,0x01CD	,0x028B	,0x0000), // "u" ➔ "ʋ" U+028B LATIN SMALL LETTER V WITH HOOK
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'V'	,0x01CD	,0x0186	,0x0000), // "V" ➔ "Ɔ" U+0186 LATIN CAPITAL LETTER OPEN O
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'v'	,0x01CD	,0x0254	,0x0000), // "v" ➔ "ɔ" U+0254 LATIN SMALL LETTER OPEN O
-/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'W'	,0x01CD	,0x01A9	,0x0000), // "W" ➔ "Ʃ" U+01A9 LATIN CAPITAL LETTER ESH
-/*<!circumflex><!circumflex>                                       */ DEADTRANS( L'w'	,0x01CD	,0x0283	,0x0000), // "w" ➔ "ʃ" U+0283 LATIN SMALL LETTER ESH
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'X'	,0x01CD	,0x0190	,0x0000), // "X" ➔ "Ɛ" U+0190 LATIN CAPITAL LETTER OPEN E
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'x'	,0x01CD	,0x025B	,0x0000), // "x" ➔ "ɛ" U+025B LATIN SMALL LETTER OPEN E
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'Y'	,0x01CD	,0x01B1	,0x0000), // "Y" ➔ "Ʊ" U+01B1 LATIN CAPITAL LETTER UPSILON
