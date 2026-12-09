@@ -9,7 +9,7 @@ L’AZERTY zéro prise de tête est disponible en préversion : les pilotes so
 1. Quatre **majuscules diacritées** sont en Maj + AltGr sur les touches de leurs minuscules.
 2. Pour le **tout-en-capitales diacrité,** toutes les capitales diacritées sont en Maj.
 3. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et "k", "l", "m", "n", "p", "q", "r", "t" ou "v".
-4. **Aide-mémoire visuel :** En plus des deux [vues de disposition](https://dispoclavier.com/azerty-dcs/#azerty-dcs-png), un [tableau synoptique](https://dispoclavier.com/doc/azerty-dcs/) est à votre disposition.
+4. **Aide-mémoire visuel :** En plus des deux [vues de disposition](https://dispoclavier.com/cds/#vue-azerty-cds), un [tableau synoptique](https://dispoclavier.com/doc/azerty-cds/) est à votre disposition.
 
 ### Pourquoi l’AZERTY CDS ?
 
@@ -94,9 +94,9 @@ CDS, c’est *complété, débogué, semi-automatique ;* mais à part cela, c�
   * "¾" : le tiret trois-quarts-de-cadratin "―" U+2015 sur Maj + AltGr + S et sur Maj + AltGr + 8, le tiret de dialogue
   * "⁒" : le signe moins "−" sur AltGr + B, assorti au signe plus "+" sur Maj + ⟦+=}⟧
 
-Une [vue d’ensemble en 2 tableaux synoptiques](https://dispoclavier.com/doc/azerty-dcs/) à base du classeur [azerty-dcs.ods](https://github.com/dispoclavier/azerty-dcs/tree/main/vues/dispositions) est plus facile à consulter que les [vues de disposition](https://github.com/dispoclavier/azerty-dcs/blob/main/vues/readme.md), d’autant plus que le marquage des touches est 100 % respecté. Ces images et feuilles de calcul ne sont pas incluses dans les paquets d’installateurs afin de ne pas les alourdir, car avec les 5 113 séquences de composition et les 7 048 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
+Une [vue d’ensemble en 2 tableaux synoptiques](https://dispoclavier.com/doc/azerty-cds/) à base du classeur [azerty-cds.ods](https://github.com/dispoclavier/azerty-cds/tree/main/vues/dispositions) est plus facile à consulter que les [vues de disposition](https://github.com/dispoclavier/azerty-cds/blob/main/vues/readme.md), d’autant plus que le marquage des touches est 100 % respecté. Ces images et feuilles de calcul ne sont pas incluses dans les paquets d’installateurs afin de ne pas les alourdir, car avec les 5 113 séquences de composition et les 7 048 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
 
-Le jour où vous déciderez de découvrir les nouvelles fonctionnalités, vous vous rendrez compte que ça change la vie. Et tout est 100 % gratuit à vie, parce que d’autres – même l’État français, donc vous aussi – ont déjà payé pour cela.
+Le jour où vous déciderez de découvrir les nouvelles fonctionnalités, vous vous rendrez compte que ça change la vie. De plus, tout cela est gratuit à vie, parce que d’autres – même l’État français, donc vous aussi – ont déjà payé.
 
 L’AZERTY CDS, rétrocompatible, a des variantes retouchées et une variante redisposée, encore plus faciles à utiliser. Certes au prix de quelques disruptions ; mais au moins, la virgule et toutes les lettres du français restent à leurs places, et les grandes ponctuations, sur leurs touches (⟦?,⟧, ⟦.;⟧, ⟦/:⟧, ⟦§!⟧), ou alors elles sont ajoutées à la place de "%" ("« "), "µ" (" »"), "£" (" ›"), et à la place de la touche morte tréma ("‹ "), qui prend la place de "(", qui va sur AltGr + D comme *début,* à côté de ")" sur AltGr + F comme *fin,* laissant sa place sur ⟦°)]⟧ à l’arobase, ainsi encore plus facile à saisir que sur le Mac, et aussi facile que la perluète sur l’AZERTY PC traditionnel et l’AZERTY CDS.
 

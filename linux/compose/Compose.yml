@@ -1,5 +1,5 @@
 # START_additions_XCompose_Dispoclavier (please do not delete this keyword - ne pas effacer ce mot-clé s.v.p.)
-#                       Date: 2026-12-08T2137+0100
+#                       Date: 2026-12-09T2321+0100
 #                    Version: See # # Output of version number
 <UEFA0>                     : "version 7.1.0+26" # See #   End of line comments
 #       Operating file name*: .XCompose or Compose
@@ -663,11 +663,11 @@
 #       French typesetting, the colon is spaced out using NBTSP.
 #       See #   French usage of no-break thin space
 #
-#   Based on the visual aspect in the current edition of the style manual,
-#   Imprimerie nationale, in Unicode encoding, the guillemets are typeset with
-#   NBTSP, although the rule given on page 149 stipulates that the guillemets
-#   are to be spaced out using a justifying normal-width space; and single
-#   guillemets go unmentioned.
+#   Based on the visual aspect in the current edition of the
+#   Imprimerie nationale style manual, in Unicode encoding, the guillemets are
+#   typeset with NBTSP, although the rule given on page 149 stipulates that the
+#   guillemets are to be spaced out using a justifying normal-width space, and
+#   single guillemets go unmentioned.
 #
 <UEF64> : "« " # U00AB U202F
 <UEF65> : " »" # U202F U00BB
@@ -678,11 +678,12 @@
 # # Abbreviation "Numéro" with trailing space
 #
 #   On Linux, the "Numéro" abbreviation is provided in lowercase and titlecase,
-#   only with the regular superscript lowercase "ᵒ" U1D52 MODIFIER LETTER SMALL
-#   O, due to XKB restricting to 8 the number of keysyms per key per group, and
-#   the required use of 6 keysyms for other purposes (letter, ASCII, dead key,
-#   superscript, level-5 numpad), but macOS is able to support caps lock
-#   sensitive uppercase using "ᴼ" U1D3C MODIFIER LETTER CAPITAL O.
+#   which use only the regular superscript lowercase "ᵒ" U1D52 MODIFIER LETTER
+#   SMALL O, not in all-caps requiring "ᴼ" U1D3C MODIFIER LETTER CAPITAL O.
+#   That is due to XKB restricting to 8 the number of keysyms per key and per
+#   group, of which 6 are required for other purposes (letter, ASCII, dead key,
+#   superscript, level-5 numpad). On macOS, however, a caps-lock-sensitive
+#   uppercase string can be supported as well.
 #
 #   As a trailing space, the no-break thin space U202F meets expectations best,
 #   following the logic of the short width associated with abbreviated units in
@@ -720,8 +721,8 @@
 # # Double zero
 #
 #   Primarily intended for the level-5 numpad. On the dedicated numpad, this
-#   may be mapped on Shift + KP_0, thanks to the cursor key feature being
-#   deactivated as outdated, redundant and wasting the Shift + KP_* positions.
+#   may be mapped to Shift + KP_0 thanks to deactivating the redundant cursor
+#   key feature.
 #   See dispocla.cpp ## Level-5 numpad
 #
 <UEF6D> : "00" # See #   End of line comments
@@ -729,7 +730,7 @@
 #   A triple zero key is useful only on the dedicated numpad. On the level-5
 #   numpad, a triple zero is easily input by simultaneously hitting single and
 #   double zeros on AltFr + N and AltFr + B. As a consequence, this triple zero
-#   was dropped. But later (2021-07-01T0458+0200) it was readded as UEF7D for
+#   was dropped. But later (2021-07-01T0458+0200) it was re-added as UEF7D for
 #   Shift + KP_1.
 #   See # # Prefixes, and triple zero for numpad
 #
@@ -738,15 +739,10 @@
 #
 #   NO-BREAK SPACE U00A0 is tailored as fixed-width in word processors other
 #   than Microsoft Word 2013, because it is misused for punctuation spacing in
-#   lieu of U202F NBTSP, so that it raises issues in Polish, Russian and other
-#   locales requiring no-break space as interword space, and thus requiring the
-#   no-break space to be justifying as defined. This tailoring without settings
-#   for NBSP justification and for the space used in French punctuation spacing
-#   and without even locale sensitivity results in an abuse that makes sense as
-#   part of the downgrading policy intended to limit word processors’ usability
-#   for the interoperable representation of the world’s languages.
+#   lieu of U202F NBTSP. That raises issues in Polish, Russian and other
+#   locales which require a no-break interword space.
 #   https://answers.microsoft.com/en-us/msoffice/forum/all/word-will-not-consistently-end-lines-at-the-bottom/f3b0d024-dc9d-4678-94d9-3ade20521974
-#   « Word is the "poor man's", or simple man's, document publishing tool. »
+#   “Word is the "poor man's", or simple man's, document publishing tool.”
 #
 #   The workaround using justifying no-break strings composed of a space and a
 #   trailing break-preventer is by courtesy of Jakub Stachu, who reported this
@@ -769,8 +765,8 @@
 #
 <UEF6F> : " ﻿" # U0020 UFEFF ZERO-WIDTH NO-BREAK SPACE [2]
 #
-#   [2] The use of UFEFF BYTE ORDER MARK as ZWNBSP is obsoleted but may still
-#       be supported, as it has 10 years of precedence in that role.
+#   [2] The use of UFEFF BYTE ORDER MARK as ZWNBSP is obsolete but may still
+#       be supported, as it has 10 years of precedent in that role.
 #
 #
 # # Punctuation spacing for French, legacy
@@ -784,8 +780,8 @@
 #   However, in this manual’s last edition in its 2017 reprint, angle quotation
 #   marks are typeset with a narrow space, not a word space.
 #
-#   Once some “dysfunctional” keyboard layout variants supported some of these.
-#   Now none of these are supported anymore.
+#   Some “dysfunctional” keyboard layout variants supported part of these. Now,
+#   none of them are supported anymore.
 #
 <UEF70> : " !" # U00A0 U0021 discouraged by Imprimerie nationale
 <UEF71> : " :" # U00A0 U003A required by Imprimerie nationale
@@ -817,19 +813,21 @@
 #
 # # Punctuation spacing for French using U2009 TSP, UFEFF ZWNBSP
 #
-#   This is a workaround for an acceptable fallback, given that in most fonts,
-#   NBTSP has the same width as THIN SPACE, and THIN SPACE has line breaking
-#   class BA (break after). UFEFF ZERO WIDTH NO-BREAK SPACE is the BYTE ORDER
-#   MARK, and using it as a line break preventer is only a legacy workaround in
-#   case the recommended, more recent U2060 WORD JOINER (Unicode 3.2, 2002) is
-#   not yet supported. Hence the indefinite “a word joiner” in L2/19-286,
-#   section 20.
+#   This is a workaround with the status of an acceptable fallback, given that
+#   in most fonts, NBTSP has the same width as THIN SPACE, which has line
+#   breaking class BA (break after).
+#
+#   UFEFF ZERO WIDTH NO-BREAK SPACE is the BYTE ORDER MARK, and using it as a
+#   line break preventer is only a legacy workaround in case the recommended,
+#   more recent U2060 WORD JOINER (Unicode 3.2, 2002) is not yet supported.
+#
+#   Hence the indefinite “a word joiner” in L2/19-286, section 20.
 #   https://www.unicode.org/L2/L2019/19286-script-recs.pdf#page=14
 #
 #   This fallback works everywhere U2009 THIN SPACE and UFEFF ZERO WIDTH
 #   NO-BREAK SPACE are supported.
 #
-#   The Draw Spaces plugin for GEdit consistently represents THIN SPACE like
+#   The Draw Spaces plugin for gedit consistently represents THIN SPACE like
 #   normal SPACE, given that U2009 THIN SPACE is breaking.
 #   https://gedit-text-editor.org/user-manuals/gedit/plugin-draw-spaces.html
 #
@@ -871,16 +869,15 @@
 <UEF8E> : "&lt;"   # opening pointy bracket U003C [4]
 <UEF8F> : "&gt;"   # closing pointy bracket U003E [5]
 #
-#   [1] Escaping ampersand is required both in XML and in HTML.
-#   [2] Escaping single quote is required in XML if single quote is used to
-#       enclose values, but HTML 4 does not support this escape.
-#   [3] Escaping double quote is required in XML if double quote is used to
-#       enclose values.
+#   [1] Escaping the ampersand is required both in XML and in HTML.
+#   [2] Escaping the single quote is required in XML if used to enclose values,
+#       but HTML 4 does not support this escape.
+#   [3] Escaping the double quote is required in XML if used to enclose values.
 #   [4] Points to the left or to the right depending on writing direction.
 #       This escape is required both in XML and in HTML.
 #   [5] Points to the right or to the left depending on writing direction.
 #       This escape is required in XML. In HTML it is not, but it should be
-#       used, at least in argument values.
+#       used, at least in attribute values.
 #
 #
 # # Punctuation spacing for French using U2009 THIN SPACE, U2060 WORD JOINER
@@ -934,9 +931,8 @@
 #
 #   [1] Should be no-break but is breaking in Unicode.
 #   [2] Should be no-break like FIGURE SPACE.
-#   [3] Is no-break in Unicode for nearly no reason, which is why it is
-#       the only no-break space in that range where all spaces from U2002
-#       through U200A were originally designed to be no-break.
+#   [3] Is no-break in Unicode for no consistent reason, while all spaces from
+#       U2002 through U200A were originally designed to be no-break.
 #   [4] No-break thin space NBTSP, has become a usable avatar of
 #       U2009 THIN SPACE as originally intended.
 #       See # # Punctuation spacing for French, regular with U202F NBTSP
@@ -948,8 +944,8 @@
 #   https://unicode.org/mail-arch/unicode-ml/y2005-m11/0060.html
 #
 #   This sequence was supported initially, then it was dropped as overkill.
-#   On 2022-11-11T1420+0100 it was readded. As of version 2, it is on the U key
-#   at level 7 (AltGr + AltFr + D07).
+#   On 2022-11-11T1420+0100 it was re-added. As of version 2, it is on the
+#   U key at level 7 (AltGr + AltFr + D07).
 #
 <UEF9F> : "U+" #
 #
@@ -975,8 +971,8 @@
 #   The relevant string is mapped at level 4 of the Escape key.
 #
 #   The Belgian layout variant comes without its remapped variant because
-#   the point in having a Belgian variant is a reasonable amount of sideways
-#   compatibility with the Belgian AZERTY, and remapping defeats this point.
+#   the point of having a Belgian variant is a reasonable amount of sideways
+#   compatibility with Belgian AZERTY, and remapping defeats this point.
 #
 #   These descriptors are output with the layout ID and a trailing space for
 #   convenience.
@@ -1089,13 +1085,13 @@
 #   omitted in the documentation.
 #   See # # Maintenance of letter groups
 #
-#   The colon alignment in column 100 is based on longest multikey sequences
-#   in terms of keysym chain string length.
+#   The colon alignment in column 100 is based on the longest multikey
+#   sequences in terms of keysym chain string length.
 #   See # # SUPERSCRIPT&CURL&GROUP_4
 #   See "𐞉" U10789
 #   See "𐞫" U107AB
 #
-#   At comment lines without a URL, column 80 is usually empty (except for
+#   On comment lines without a URL, column 80 is usually empty (except for
 #   commented-out sequences), as comments are not longer than 75 characters
 #   (plus the leading "#   ").
 #
@@ -1109,7 +1105,7 @@
 #
 #       1  Apply "prepareXComposeForCheck"
 #
-#       2  Case sensitive sorting, using "Tyriar.sort-lines" > F9
+#       2  Case-sensitive sorting, using "Tyriar.sort-lines" > F9
 #
 #       3  Check for conflicts and duplicates:
 #          ^([^\s]+)\s.+\n\1(<|\s)
@@ -1120,7 +1116,7 @@
 #   all dead keysyms are prefixed with "!" so as to be sorted before letters
 #   and digits, as well as before ASCII symbols prefixed with "%", some more
 #   letters get intuitive keysyms, and ordinary ‹space› and ‹U200B› as well as
-#   ‹nobreakspace› and ‹U202F› are grouped conveniently and sorted last by the
+#   ‹nobreakspace› and ‹U202F› are grouped conveniently and sorted last by
 #   means of a prepended "~".
 #   See outils/settings.json:improveXComposeSortability
 #   See # # Dead keys not included in keysymdef.h
@@ -1152,14 +1148,12 @@
 #   file, and while processing the dead key section it expects an asterisk in
 #   the same position.
 #
-#   The dead key tables are numbered, while the multikey tables are not,
-#   because their number is not finite, so adding a new file start heading does
-#   not alter existing file names. However, as each of these headings is used
-#   to make a file name out of it, they are expected to be unique.
+#   The dead key tables are numbered, while the multikey tables are not. Thus,
+#   adding a new file-start heading does not alter existing file names.
 #
-#   The letter groups and the space and symbol groups are also documented on
-#   screenshots of two spreadsheets dumped in plain text in this file, online
-#   with tooltips.
+#   The letter groups and the space and symbol groups are also documented
+#   online in screenshots with tooltips. The spreadsheets of which these
+#   screenshots have been made are dumped in plain text in this file.
 #   See # # Space and symbol group overview
 #   See # # Letter group overview
 #   https://dispoclavier.com/img/symboles.png
@@ -1168,15 +1162,16 @@
 #   https://dispoclavier.com/azerty-cds/touches-mortes/groupe/#groupes-des-lettres
 #
 #   The plus sign omitted in Unicode code points for compatibility with X11
-#   keysyms needs to be readded for documentation.
+#   keysyms needs to be re-added for documentation.
 #   See outils/settings.json:formatChangelog
 #   See # # Notes about syntax and terms
 #
-#   As lines starting with "#@" are designed to compensate Windows users for a
-#   defective dead key implementation disregarding the official Unicode
-#   recommendation as of supporting composed letters by dead keys, these
-#   sequences are configured in this file, for all sequences to be in a single
-#   place, with special formatting in the dead key tables.
+#   Sequences starting with "#@" are designed to compensate Windows users for a
+#   defective dead key implementation which disregards the official Unicode
+#   recommendation as of supporting composed letters by dead keys. These
+#   sequences are configured in this file, so that all sequences live in a
+#   single place, while in the HTML tables the Windows-specific sequences are
+#   conveniently highlighted and annotated in tooltips.
 #   https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/#G1076
 #   See # # Notes for maintenance
 #
@@ -1194,15 +1189,15 @@
 #   https://github.com/dispoclavier/azerty-cds/commit/aa5147813f7872b2d3fe7faca6b3f6a5c6fd2ca6
 #
 #
-#^# Legacy ordinal indicators
+#^# Traditional ordinal indicators
 #
 #   The two Latin-1 ordinal indicators "ª" U00AA FEMININE ORDINAL INDICATOR and
-#   "º" U00BA MASCULINE ORDINAL INDICATOR are legacy characters, superseded by
-#   the preformatted superscript small letters to be used as ordinal indicators
-#   in Italian, Portuguese and Spanish as of "ᵃ" U1D43, "ᵒ" U1D52 and "ˢ" U02E2
-#   that allows to support plural forms, as opposed to the legacy characters
-#   designed to support singular only, as the most frequent use case, due to
-#   scarcity of code points in 8-bit charsets.
+#   "º" U00BA MASCULINE ORDINAL INDICATOR are still in active use despite their
+#   limited usability compared to the preformatted superscript small letters
+#   which can be used as ordinal indicators in Italian, Portuguese and Spanish
+#   as of "ᵃ" U1D43, "ᵉ" U1D49, "ⁱ" U2071, "ᵒ" U1D52, "ˢ" U02E2 supporting both
+#   singular and plural forms, while the singular-only ordinal indicators cover
+#   the most frequent use cases under the 8-bit charset code space constraint.
 #
 #   Consistently, preformatted superscripts support French ordinal indicators,
 #   too: "ᵈ" U1D48, "ᵉ" U1D49, "ʳ" U02B3, "ˢ" U02E2.
@@ -1210,18 +1205,18 @@
 #   https://github.com/unicode-org/cldr/blob/main/common/main/fr.xml#L1602
 #
 #   All preformatted letters benefit from multikey support thanks to multikey
-#   equivalents, in this case by ‹Multi_key›‹asciicircum›‹[the letter]›. except
+#   equivalents, in this case by ‹Multi_key›‹asciicircum›‹[the letter]›, except
 #   on Windows due to its inability to support complete layout drivers.
 #   See #*# SUPERSCRIPT
 #   See # # Multikey equivalents
 #   See windows/outils/dead-key-convert.pl # Multikey
 #
-#   The two legacy ordinal indicators are supported with alphabetic mnemonics
+#   The two historic ordinal indicators are supported with alphabetic mnemonics
 #   in group 12 of "^" on key "A", and in group 12 of "{" on key "O".
 #   See # # D01 asciicircum
 #   See # # D09 braceleft
 #
-#   The following intuitive, case sensitive, underscore-terminated multikey
+#   The following intuitive, case-sensitive, underscore-terminated multikey
 #   sequences add to this support in the symbol groups. Underscore termination
 #   is consistent with "№" U2116 NUMERO SIGN in the next section.
 #   See #^# Abbreviations, Units and Legal Symbols
@@ -1809,7 +1804,7 @@
 #   sequences do not work while seemingly completed.
 #
 #   The letter EZH is represented by digit 3, except for the standalone letter
-#   "Ʒ" U01B7, "ʒ" U0292 requiring a prepended or appended case sensitive "Z".
+#   "Ʒ" U01B7, "ʒ" U0292 requiring a prepended or appended case-sensitive "Z".
 #   The digit-3 scheme is an attempt to streamline the sequences, given that
 #   both "Z" and EZH occur as part of polygraphs.
 #   See "ǳ" U01F3
@@ -3503,7 +3498,7 @@
 #   See #*# MACRON
 #   See #*# STROKE
 #
-#   The generic currency symbol "¤" U00A4 is supported by case sensitive
+#   The generic currency symbol "¤" U00A4 is supported by case-sensitive
 #   mixed-case sequences. Unicase and reverse sequences conflict with
 #   mathematical symbols.
 #
@@ -4476,7 +4471,7 @@
 #
 # # Symbols for NO-BREAK SPACE
 #
-#   The down-pointing triangle conforms to GEdit’s Draw Spaces plugin.
+#   The down-pointing triangle conforms to gedit’s Draw Spaces plugin.
 #   https://gedit-text-editor.org/user-manuals/gedit/plugin-draw-spaces.html
 #
 #   The shouldered open box is also in group 2 of dollar.
@@ -4488,7 +4483,7 @@
 #
 # # Symbols for no-break thin space NBTSP
 #
-#   The down-pointing triangle conforms to GEdit’s Draw Spaces plugin.
+#   The down-pointing triangle conforms to gedit’s Draw Spaces plugin.
 #   https://gedit-text-editor.org/user-manuals/gedit/plugin-draw-spaces.html
 #
 #   "⎍" U238D MONOSTABLE SYMBOL is picked as a flipped narrow shouldered box,
@@ -30810,7 +30805,7 @@
 #   https://github.com/dispoclavier/azerty-cds/blob/main/readme.md
 #
 #   "▿" U25BF WHITE DOWN-POINTING SMALL TRIANGLE representing the no-break
-#   space U00A0, by at, is by courtesy of the Draw Spaces plugin of GEdit.
+#   space U00A0, by at, is by courtesy of the Draw Spaces plugin of gedit.
 #   See # # Symbols for NO-BREAK SPACE
 #
 #
@@ -36874,7 +36869,7 @@
 #   See # # MACRON&DIAERESIS
 #
 #   "▾" U25BE BLACK DOWN-POINTING SMALL TRIANGLE representing the no-break thin
-#   space U202F, by at sign, is by courtesy of the Draw Spaces plugin of GEdit.
+#   space U202F, by at sign, is by courtesy of the Draw Spaces plugin of gedit.
 #   See # # Symbols for no-break thin space NBTSP
 #
 <dead_diaeresis>                                                                           <space> : "̈" U0308 # COMBINING DIAERESIS

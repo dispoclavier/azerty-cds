@@ -1,36 +1,37 @@
 # Vues de disposition
 
-AZERTY DCS
-![AZERTY DCS](https://dispoclavier.com/img/azerty-dcs.png)
+AZERTY CDS
+![AZERTY CDS](https://dispoclavier.com/img/azerty-cds.png)
 
-AZERTY DCS à capitales verrouillées
-![AZERTY DCS à capitales verrouillées](https://dispoclavier.com/img/azerty-dcs-verrmaj.png)
+AZERTY CDS verrouillé en Majuscule
+![AZERTY CDS verrouillé en Majuscule](https://dispoclavier.com/img/azerty-cds-verrmaj.png)
 
-Plus explicite et plus facile à consulter, le [tableau de l’AZERTY DCS](https://dispoclavier.com/doc/azerty-dcs/) est issu de [2 feuilles de calcul](https://github.com/dispoclavier/azerty-dcs/tree/main/vues/dispositions).
+Plus explicite et plus facile à consulter, le [tableau synoptique de l’AZERTY CDS](https://dispoclavier.com/doc/azerty-cds/) est issu de [2 feuilles de calcul](https://github.com/dispoclavier/azerty-cds/tree/main/vues/dispositions).
 
 ## Variante retouchée de base
 
 Ces vues en instance de mise à jour sont à l’état de la version 6.2.8 (2026-03-24).
 
-AZERTY DCS retouché en mode français
-![AZERTY DCS retouché en mode français](https://dispoclavier.com/img/azerty-dcs-retouche.png)
+AZERTY CDS retouché en mode français
+![AZERTY CDS retouché en mode français](https://dispoclavier.com/img/azerty-cds-retouche.png)
 
-AZERTY DCS retouché en mode français à capitales verrouillées :
-![AZERTY DCS retouché en mode français à capitales verrouillées](https://dispoclavier.com/img/azerty-dcs-retouche-verrcap.png)
+AZERTY CDS retouché en mode français en verrouillage Capitales :
+![AZERTY CDS retouché en mode français en verrouillage Capitales](https://dispoclavier.com/img/azerty-cds-retouche-verrcap.png)
 
-AZERTY DCS retouché en mode ASCII
-![AZERTY DCS retouché en mode ASCII)](https://dispoclavier.com/img/azerty-dcs-retouche-verrmod.png)
+AZERTY CDS retouché en mode ASCII
+![AZERTY CDS retouché en mode ASCII)](https://dispoclavier.com/img/azerty-cds-retouche-verrmod.png)
 
-AZERTY DCS retouché en mode ASCII à capitales verrouillées
-![AZERTY DCS retouché en mode ASCII à capitales verrouillées](https://dispoclavier.com/img/azerty-dcs-retouche-verrmod-verrcap.png)
+AZERTY CDS retouché en mode ASCII en verrouillage Capitales
+![AZERTY CDS retouché en mode ASCII en verrouillage Capitales](https://dispoclavier.com/img/azerty-cds-retouche-verrmod-verrcap.png)
 
-Ces vues sont en ligne [avec infobulles et bascules cliquables](https://dispoclavier.com/azerty-dcs/#vue-interactive) sur la [page d’accueil de l’AZERTY DCS](https://dispoclavier.com/azerty-dcs/) sur [dispoclavier.com](https://dispoclavier.com)
+Ces vues sont en ligne [avec infobulles et bascules cliquables](https://dispoclavier.com/cds/#vue-interactive) sur la [page d’accueil de l’AZERTY CDS](https://dispoclavier.com/cds/) sur [dispoclavier.com](https://dispoclavier.com).
 
 ## Variante redisposée de base
 
 Cette vue en instance de mise à jour est à l’état de la version 6.2.8 (2026-03-24).
 
-AZERTY DCS redisposé en mode français
-![AZERTY DCS redisposé en mode français](https://dispoclavier.com/img/azerty-dcs-redispose.png)
+AZERTY CDS redisposé en mode français
+![AZERTY CDS redisposé en mode français](https://dispoclavier.com/img/azerty-cds-redispose.png)
 
-Le code source sert dans le [Keyboard Layout Editor](https://keyboard-layout-editor.com) de [Ian Prest](https://github.com/ijprest).
+Le code source sert dans le [Keyboard 
+Layout Editor](https://keyboard-layout-editor.com) de [Ian Prest](https://github.com/ijprest).
