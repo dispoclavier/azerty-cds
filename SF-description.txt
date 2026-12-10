@@ -1,0 +1,13 @@
+L’AZERTY CDS est un AZERTY complété, débogué et semi-automatique dont la disposition des touches est 100 % rétrocompatible. Pour simplifier la dactylographie, pas le français.
+
+Huit grandes ponctuations ont l’espace fine insécable avec elles, ou elles ne l’ont pas, selon qu’elles sont sur leurs places traditionnelles ou en AltGr, ou pour les guillemets sur les touches à droite, en AltGr ou en Maj + AltGr sur ⟦%ù⟧/⟦µ*⟧, ou sur ⟦¨^⟧/⟦£$¤⟧ ou ⟦°)]⟧/⟦+=}⟧.
+
+Le verrouillage en Majuscule n’affecte plus que les touches où il est utile, comme pour les chiffres et le point.
+
+La touche morte accent circonflexe fonctionne comme une touche "ê" devant k, l, m, n, p, q, r, t et v, où taper "e" devient facultatif.
+
+Quatre majuscules diacritées sont en Maj + AltGr sur leurs touches, et toutes les cinq y sont en Majuscule quand l’alphabet de base est verrouillé en capitales.
+
+  https://dispoclavier.com/doc/azerty-cds
+
+Le code source actuel est sur https://github.com/dispoclavier/azerty-cds.
