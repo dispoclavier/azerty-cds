@@ -6,7 +6,15 @@ AZERTY CDS
 AZERTY CDS verrouillé en Majuscule
 ![AZERTY CDS verrouillé en Majuscule](https://dispoclavier.com/img/azerty-cds-verrmaj.png)
 
-Plus explicite et plus facile à consulter, le [tableau synoptique de l’AZERTY CDS](https://dispoclavier.com/doc/azerty-cds/) est issu de [2 feuilles de calcul](https://github.com/dispoclavier/azerty-cds/tree/main/vues/dispositions).
+## Tableau synoptique
+
+Plus explicite et plus facile à consulter, le [tableau synoptique de l’AZERTY CDS](https://dispoclavier.com/doc/azerty-cds/) en deux parties est issu de [2 feuilles de calcul](https://github.com/dispoclavier/azerty-cds/tree/main/vues/dispositions).
+
+AZERTY CDS
+![AZERTY CDS](https://dispoclavier.com/img/azerty-cds_synopse.png)
+
+AZERTY CDS verrouillé en Majuscule
+![AZERTY CDS verrouillé en Majuscule](https://dispoclavier.com/img/azerty-cds-verrmaj_synopse.png)
 
 ## Variante retouchée de base
 
