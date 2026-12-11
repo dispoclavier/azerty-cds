@@ -98,9 +98,9 @@ CDS, c’est *complété, débogué, semi-automatique ;* mais à part cela, c�
 
 Une [vue d’ensemble en 2 tableaux synoptiques](https://dispoclavier.com/doc/azerty-cds/) à base du classeur [azerty-cds.ods](https://github.com/dispoclavier/azerty-cds/tree/main/vues/dispositions) est complémentaire des [vues de disposition](https://github.com/dispoclavier/azerty-cds/blob/main/vues/readme.md) et du marquage des touches, 100 % respecté.
 
-Ces images et feuilles de calcul ne sont pas incluses dans le paquet d’installateurs `kbfrcds_AZERTY-CDS_[version+build]_installation.zip` afin de ne pas l’alourdir, car avec les 5 113 séquences de composition et les 7 048 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
+Ces images ne sont pas incluses dans le paquet d’installateurs `kbfrcds_AZERTY-CDS_[version+build]_installation.zip` afin de ne pas l’alourdir, car avec les 5 113 séquences de composition et les 7 048 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
 
-À la place, quatre images haute définition totalisant 2 Mo sont disponibles dans `AZERTY-CDS_vues.zip` et `AZERTY-CDS_synopse.zip`.
+À la place, les quatre images haute définition totalisant 2 Mo sont disponibles dans `AZERTY-CDS_vues.zip` et `AZERTY-CDS_synopse.zip`.
 
 Le jour où vous déciderez de découvrir les nouvelles fonctionnalités, vous vous rendrez compte que ça change la vie. De plus, tout cela est gratuit à vie, parce que d’autres – même l’État français, donc vous aussi – ont déjà payé.
 
