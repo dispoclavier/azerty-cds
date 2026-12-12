@@ -257,7 +257,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 * Ɖ, ɖ, Ƒ, ƒ, Ə, ə, Ɩ, ɩ, Ĳ, ĳ, ʿ, ʾ, Ɂ, ɂ, Ʋ, ʋ, Ɔ, ɔ, Ʃ, ʃ, Ɛ, ɛ, Ʊ, ʊ, ʔ, ℣, ℟ du groupe 1 des lettres
 * ☆, ⧸, •, ␣, ✘, ✗, ✓, ✔, ¿, ː, ⋅, ¡, ➜, ➔ du groupe 1 des symboles
 
-### Retouche de la disposition de l’AZERTY DCS
+### Retouche de la disposition de l’AZERTY CDS
 
 * Les touches mortes exposant ‹ ↑ › et indice ‹ ↓ › changent de caractère mort
 * Les touches mortes point en chef ‹ ṗ › et indice ‹ ↓ › passent du niveau 4 au niveau 3
@@ -267,8 +267,8 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 
 ### Mise à niveau
 
-* 161 lettres latines d’Unicode 18.0
-* 16 symboles mathématiques historiques d’Unicode 18.0
+* 161 lettres latines d’Unicode 18.0 (sur 161)
+* 16 symboles mathématiques historiques d’Unicode 18.0 (sur 61)
 * 7 diacritiques et 8 autres caractères d’Unicode 18.0
 
 ### Débogage
