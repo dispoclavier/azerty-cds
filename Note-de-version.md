@@ -4,12 +4,13 @@
 
 L’AZERTY zéro prise de tête est disponible en préversion : les pilotes sont pleinement fonctionnels, mais la documentation est encore en cours de rédaction, d’où ce statut de version beta (build 7.1.0+26).
 
-### L’essentiel en quatre points
+### L’essentiel en cinq points
 
-1. Quatre **majuscules diacritées** sont en Maj + AltGr sur les touches de leurs minuscules.
-2. Pour le **tout-en-capitales diacrité,** toutes les capitales diacritées sont en Maj.
-3. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et "k", "l", "m", "n", "p", "q", "r", "t" ou "v".
-4. **Aide-mémoire visuel :** En plus des deux [vues de disposition](https://dispoclavier.com/cds/#vue-azerty-cds), un [tableau synoptique](https://dispoclavier.com/doc/azerty-cds/) est à votre disposition.
+1. L’**oe entrelacé** est dans la double frappe de la touche morte accent circonflexe, "o" ou "O".
+2. Quatre **majuscules diacritées** sont en Maj + AltGr sur les touches de leurs minuscules.
+3. Pour le **tout-en-capitales diacrité,** toutes les capitales diacritées sont en Maj.
+4. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et "k", "l", "m", "n", "p", "q", "r", "t" ou "v".
+5. **Aide-mémoires visuels :** En plus des deux [vues de disposition](https://dispoclavier.com/cds/#vue-azerty-cds), un [tableau synoptique](https://dispoclavier.com/doc/azerty-cds/) est à votre disposition.
 
 ### Pourquoi l’AZERTY CDS ?
 
@@ -108,7 +109,7 @@ L’AZERTY CDS, rétrocompatible, a des variantes retouchées et une variante r
 
 ### Comment installer l’AZERTY CDS ?
 
-1. Installer le [MSKLC](https://www.microsoft.com/en-us/download/details.aspx?id=102134) et faire compiler les drivers à partir du code source téléchargeable ci-dessous, ou télécharger un paquet ci-dessous :
+1. Installer le [MSKLC](https://www.microsoft.com/en-us/download/details.aspx?id=102134) et faire compiler les drivers à partir du code source téléchargeable ci-dessous, ou télécharger le premier paquet dans cette liste :
 
 | Variante        | Paquet téléchargeable                                         |
 |:----------------|:--------------------------------------------------------------|
@@ -124,5 +125,19 @@ L’AZERTY CDS, rétrocompatible, a des variantes retouchées et une variante r
 4. Lancer le `setup.exe`, approuver dans le contrôle de compte d’utilisateur, fermer le message de confirmation.
 
 Après le prochain démarrage, l’AZERTY CDS peut être choisi comme disposition de clavier par défaut dans « Plus de paramètres de clavier » qui s’ouvrent depuis la « barre de langues » dans l’icône de langue « FRA » près de l’horloge dans la barre des tâches. Retourner dans « Heure et langue » puis aller dans « Saisie » → « Paramètres avancés de clavier » pour choisir la disposition de clavier destinée à « Remplacer la méthode d’entrée par défaut ».
+
+### Comment désinstaller l’AZERTY CDS ?
+
+#### Méthode A
+
+1. Aller dans les Paramètres → Applications → Applications installées.
+2. Chercher « AZERTY CDS » dans la liste, cliquer sur les trois points puis sur « Désinstaller ».
+
+#### Méthode B
+
+1. Relancer le `setup.exe`.
+2. Dans la boîte de dialogue qui s’ouvre, laisser le choix sur « Remove the keyboard layout » et valider « Finish ».
+3. Aller chercher la boîte de dialogue « Contrôle de compte d’utilisateur » dans la barre des tâches et cliquer sur « Oui ».
+4. Fermer le message de confirmation.
 
 
