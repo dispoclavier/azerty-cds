@@ -2,19 +2,21 @@
 
 ## AZERTY CDS
 
-L’AZERTY zéro prise de tête est disponible en préversion : les pilotes sont pleinement fonctionnels, mais la documentation est encore en cours de rédaction, d’où ce statut de version beta (build 7.1.0+26).
+L’AZERTY zéro prise de tête change la vie, pas le clavier. Pour simplifier la dactylographie, pas le français.
+
+L’AZERTY CDS est disponible en préversion : les pilotes sont pleinement fonctionnels, tandis que la documentation est encore en cours de complétion, d’où ce statut de version beta (build 7.1.0+26).
 
 ### L’essentiel en cinq points
 
-1. L’**oe entrelacé** est dans la double frappe de la touche morte accent circonflexe, "o" ou "O".
+1. L’**oe entrelacé** est dans la double frappe de la touche morte accent circonflexe, par "o" ou "O".
 2. Quatre **majuscules diacritées** sont en Maj + AltGr sur les touches de leurs minuscules.
-3. Pour le **tout-en-capitales diacrité,** toutes les capitales diacritées sont en Maj.
+3. Pour le **tout-en-capitales diacrité,** cinq capitales diacritées sont en Maj sur ces touches.
 4. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et "k", "l", "m", "n", "p", "q", "r", "t" ou "v".
 5. **Aide-mémoires visuels :** En plus des deux [vues de disposition](https://dispoclavier.com/cds/#vue-azerty-cds), un [tableau synoptique](https://dispoclavier.com/doc/azerty-cds/) est à votre disposition.
 
 ### Pourquoi l’AZERTY CDS ?
 
-CDS, c’est *complété, débogué, semi-automatique ;* mais à part cela, c’est 100 % rétrocompatible (sauf les variantes retouchées ou redisposées), c’est-à-dire pour vous, “rien” ne change — ou plutôt : tout fonctionne enfin mieux.
+CDS, c’est *complété, débogué, semi-automatique.* À part cela, la disposition des touches est 100 % rétrocompatible. Vous continuez d’écrire comme d’habitude tout en sachant que ce qu’il faut est désormais à portée de doigts, et que le clavier fonctionne enfin mieux.
 
 * Ce qui est « débogué » :
   * C’est tout d’abord le verrouillage en Majuscule :
