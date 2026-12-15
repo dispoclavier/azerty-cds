@@ -11,7 +11,7 @@ L’AZERTY CDS est disponible en préversion : les pilotes sont pleinement fon
 1. L’**oe entrelacé** est dans la double frappe de la touche morte accent circonflexe, par "o" ou "O".
 2. Quatre **majuscules diacritées** sont en Maj + AltGr sur les touches de leurs minuscules.
 3. Pour le **tout-en-capitales diacrité,** cinq capitales diacritées sont en Maj sur ces touches.
-4. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et "k", "l", "m", "n", "p", "q", "r", "t" ou "v".
+4. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et "l", "m", "n", "p", "q", "t" ou "v".
 5. **Aide-mémoires visuels :** En plus des deux [vues de disposition](https://dispoclavier.com/cds/#vue-azerty-cds), un [tableau synoptique](https://dispoclavier.com/doc/azerty-cds/) est à votre disposition.
 
 ### Pourquoi l’AZERTY CDS ?
@@ -35,7 +35,7 @@ CDS, c’est *complété, débogué, semi-automatique.* À part cela, la dispos
       * les capitales des minuscules diacritées (assorties aux capitales de l’alphabet de base)
       * l’espace fine insécable sur la barre d’espace (le séparateur des milliers en français et dans une cinquantaine d’autres langues ; exemple : 1 234 567,89 ; point de code : U+202F)
   * C’est ensuite le fonctionnement des touches mortes, à commencer par la touche morte accent circonflexe.
-    * La touche morte accent circonflexe sert de touche "ê" devant "k", "l", "m", "n", "p", "q", "r", "t" ou "v" : pour écrire "être", le "e" après la touche morte accent circonflexe devient facultatif.
+    * La touche morte accent circonflexe sert de touche "ê" devant "l", "m", "n", "p", "q", "t" ou "v" : pour écrire "être", le "e" après la touche morte accent circonflexe devient facultatif.
     * Sa double frappe insère :
       * "œ" ou "Œ" quand elle est suivie de "o" ou "O"
       * "æ" ou "Æ" quand elle est suivie de "a" ou "A"
