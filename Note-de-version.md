@@ -1,10 +1,10 @@
-# 7.1.0-beta.15 (2026-12-11) préversion
+# 7.1.0-beta.16 (2026-12-16) préversion
 
 ## AZERTY CDS
 
 L’AZERTY zéro prise de tête change la vie, pas le clavier. Pour simplifier la dactylographie, pas le français.
 
-L’AZERTY CDS est disponible en préversion : les pilotes sont pleinement fonctionnels, tandis que la documentation est encore en cours de complétion, d’où ce statut de version beta (build 7.1.0+26).
+L’AZERTY CDS est disponible en préversion : les pilotes sont pleinement fonctionnels, tandis que la documentation est encore en cours de complétion, d’où ce statut de version beta (build 7.1.0+27).
 
 ### L’essentiel en cinq points
 
@@ -101,7 +101,7 @@ CDS, c’est *complété, débogué, semi-automatique.* À part cela, la dispos
 
 Une [vue d’ensemble en 2 tableaux synoptiques](https://dispoclavier.com/doc/azerty-cds/) à base du classeur [azerty-cds.ods](https://github.com/dispoclavier/azerty-cds/tree/main/vues/dispositions) est complémentaire des [vues de disposition](https://github.com/dispoclavier/azerty-cds/blob/main/vues/readme.md) et du marquage des touches, 100 % respecté.
 
-Ces images ne sont pas incluses dans le paquet d’installateurs `kbfrcds_AZERTY-CDS_[version+build]_installation.zip` afin de ne pas l’alourdir, car avec les 5 113 séquences de composition et les 7 048 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
+Ces images ne sont pas incluses dans le paquet d’installateurs `kbfrcds_AZERTY-CDS_[version+build]_installation.zip` afin de ne pas l’alourdir, car avec les 5 113 séquences de composition et les 7 058 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
 
 À la place, les quatre images haute définition qui, même compressées, totalisent à elles seules un autre mégaoctet sont disponibles dans `AZERTY-CDS_images.zip`.
 

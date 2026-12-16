@@ -5,7 +5,7 @@
 # 2025-12-23T0450+0100
 # 2025-12-31T1259+0100
 # 2026-03-16T1433+0100
-# 2026-12-05T1943+0100
+# 2026-12-16T1803+0100
 # = last modified
 #
 # This “dead key converter” generates DEADTRANS macro calls for Windows and is
@@ -155,7 +155,7 @@ my $support_all_multikey_equivalents    = !1;
 # letters by dead keys, alternative output is provided in Compose.yml, so as to
 # have all sequences in a single place, given that documenting them requires
 # special formatting in the dead key tables, that Compose.yml is the source of.
-# These lines starting with "#@" are parsed in Compose.yml alongside.
+# These lines starting with "#@<" are parsed in Compose.yml alongside.
 # https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-5/#G1076
 # See Compose.yml # # Notes about documentation
 # See Compose.yml # # Notes for maintenance
@@ -1645,7 +1645,8 @@ while ( my $line = <INPUT> ) {
 			$line =~ s/<numbersign>/<\%hash>/g;
 			$line =~ s/<(ampersand|apostrophe|asterisk|at|backslash|bar|braceleft|braceright|bracketleft|bracketright
 				|colon|comma|dollar|equal|exclam|grave|greater|less|minus|parenleft|parenright
-				|percent|period|plus|question|quotedbl|semicolon|slash|underscore)>/<\%$1>/gx;
+				|percent|period|plus|question|quotedbl|semicolon|slash
+				|underscore)>/<\%$1>/gx;
 
 			# Prefix, shorten or decode spaces
 			$line =~ s/<(space)>/<~$1>/g;

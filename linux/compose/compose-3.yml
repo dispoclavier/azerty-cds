@@ -38,19 +38,29 @@
 #
 #   "Ê" key emulation
 #
-#   The polygraphs "êk", "êl", "êm", "ên", "êp", "êqu", "êr", "êt", "êv", "êch"
-#   make ‹dead_circumflex› behave like an Ê key in most cases by using the fact
-#   that the letters k, l, m, n, p, q, r, t, v, x do not exist as precomposed
-#   letters with circumflex accent, and most of these are not in usage either
-#   with combining circumflex as known composed letters. Those that are, will
-#   need to be overridden, so as to prioritize the "Ê" key emulation
-#   sequences.
+#   By outputting the digraphs "êl", "êm", "ên", "êp", "êq", "êt", and "êv",
+#   ‹dead_circumflex› behaves like an "ê" key. Windows supports this feature
+#   when the dead key is assigned the appropriate dead character, "ê" U00EA
+#   LATIN SMALL LETTER E WITH CIRCUMFLEX in this case. Linux and macOS support
+#   longer strings as well, so that "êq" is completed to "êqu", "êch" by ‹x› is
+#   added, and uppercase is supported as well.
+#   See kbdeadtrans.c * Diacriticized letter key emulations
+#
+#   Unable to output "êch" at once, Windows native layout drivers can map ‹X›
+#   to "Ɛ" U0190 and ‹x› to "ɛ" U025B instead, matching the group-1 support.
+#   See #+# GROUP_1
+#
+#   The underlying language structure is that the letters l, m, n, p, q, t, v,
+#   and x do not exist as precomposed letters with circumflex accent, and most
+#   of these are not in usage either with combining circumflex as known
+#   composed letters. Those that are need to be overridden, so as to prioritize
+#   the "Ê" key emulation sequences.
 #
 #   French usage information by courtesy of _La fée des lettres_.
 #   https://www.motsavec.com
 #
-#   This is the full list of composed letters unsupported for the sake of Ê key
-#   emulation:
+#   This is the full list of composed letters unsupported for the sake of the
+#   "ê" key emulation:
 #
 #       ‹dead_circumflex›‹M› : "M̂" # U004D U0302 LATIN CAPITAL LETTER M WITH CIRCUMFLEX: Min Nan
 #       ‹dead_circumflex›‹m› : "m̂" # U006D U0302 LATIN SMALL LETTER M WITH CIRCUMFLEX: Min Nan
@@ -62,11 +72,6 @@
 #
 #   For maintainability, these overridden sequences have been removed.
 #   https://github.com/dispoclavier/azerty-cds/commit/f1d465e92b885ae0659bfaa5d3d418f18b7f2b13
-#
-#   Cross-platform compatibility is full on MacOS, but only partial on Windows,
-#   that is able to support only lowercase, and only digrams, provided that the
-#   dead key is assigned the appropriate dead character: "ê" U00EA LATIN SMALL
-#   LETTER E WITH CIRCUMFLEX in this case.
 #
 #   Likewise, a "Ç" key is emulated for use on the Canadian French variant.
 #   See #*# CEDILLA
@@ -107,7 +112,7 @@
 #
 #   In en_US.UTF-8/Compose, that the superscript digits by ‹dead_circumflex›
 #   feature comes from, the superscript dead key is missing, due to keysymdef.h
-#   lacking a *dead_superscript or equivalent keysym.
+#   lacking a *dead_superscript ‹UEFD1› or equivalent keysym.
 #   See # # Notes on Unicode support
 #   See # # Introducing new-school input composition
 #
@@ -129,60 +134,64 @@
 #
 #   Shortcuts in ‹dead_circumflex›
 #
-#   For consistency with the French AZERTY keyboard layout, in French mode,
-#   ‹dead_circumflex› is in the benefit of an unshifted position. Hence its use
-#   for various shortcuts.
+#   Given that consistently with the French AZERTY keyboard layout, in French
+#   mode, ‹dead_circumflex› has an unshifted key position, it is used for
+#   various shortcuts.
+#
+#   In the first place, ‹R› and ‹r› are used as a shortcut to "Ř" U0158 and
+#   "ř" U0159, second-most frequent háček letter after "ě" U011B.
+#
+#   A small set of group-1 letters are supported in ‹dead_circumflex› single
+#   press additionally to their double-press support: "Ɖ" U0189 by ‹B›,
+#   "ɖ" U0256 by ‹b›, "Ð" U00D0 by ‹D›, "ð" U00F0 by ‹d›, "Ƒ" U0191 by ‹F›,
+#   "ƒ" U0192 by ‹f›, "Ɑ" U2C6D by ‹K›, "ɑ" U0251 by ‹k›. On Windows, "Ɛ" U0190
+#   by ‹X› and "ɛ" U025B by ‹x› replace the "êch" trigraph supported on Linux
+#   and macOS.
+#   See # # Lenient dead key press
+#   See #   "Ê" key emulation
 #
 #   Followed by ‹Ccedilla›, ‹ccedilla›, ‹dead_circumflex› is a shortcut to "Ñ",
 #   "ñ" for Breton and Spanish.
 #
-#   U017F LATIN SMALL LETTER LONG S, in group 3 of s, has an additional input
-#   method by ‹dead_circumflex›‹f›, thanks to French not having any word with
-#   an "êf" digraph.
-#
-#   As "B" has not been encoded with circumflex, and no French word includes
-#   any "êb" digraph, ‹dead_circumflex›‹B› and <dead_circumflex><b> may be used
-#   as shortcuts for anything. "B" mnemonics suggest U WITH BREVE "Ŭ" U016C,
-#   "ŭ" U016D. Likewise, the "U" mnemonic is a valuable reason to make use of
-#   Ugrave for the same output (by lack of something else for the time being).
-#   "U" has not been encoded with circumflex and grave, as opposed to "A"
-#   (by ‹Agrave› on key E10), "E" (by ‹Egrave› on key E07) and "O" (French
-#   AZERTY does not feature ‹Ograve›).
+#   The "U" mnemonic is a good reason to make use of ‹Ugrave› for "Ŭ" U016C,
+#   "ŭ" U016D. ("U" has not been encoded with circumflex and grave, as opposed
+#   to "A" (by ‹Agrave› on key E10), "E" (by ‹Egrave› on key E07) and "O".)
 #
 #   Followed by ‹comma›, ‹dead_circumflex› provides an additional input method
 #   for "ʼ" U02BC MODIFIER LETTER APOSTROPHE.
 #   See # # C08 apostrophe
 #
-#   Followed by period, dead_circumflex is a shortcut to the middle dot
+#   Followed by ‹period›, ‹dead_circumflex› is a shortcut to the middle dot
 #   "·" U00B7, with mnemonics based on the superscript semantics of its
 #   legacy multikey equivalent asciicircum, consistently with superscript
 #   digits, also supported to meet current user expectations.
 #
-#   Followed by semicolon, dead_circumflex is a shortcut to the hyphenation
+#   Followed by ‹semicolon›, ‹dead_circumflex› is a shortcut to the hyphenation
 #   point "‧" U2027.
 #   See # # B08_1 period
 #
-#   Followed by colon, dead_circumflex is a shortcut to the horizontal ellipsis
-#   "…" U2026.
+#   Followed by ‹colon›, ‹dead_circumflex› is a shortcut to the horizontal
+#   ellipsis "…" U2026.
 #
-#   Followed by slash, dead_circumflex is a shortcut to the fraction slash
+#   Followed by ‹slash›, ‹dead_circumflex› is a shortcut to the fraction slash
 #   "⁄" U2044.
 #
-#   Followed by question, dead_circumflex is a shortcut to the interrobang
-#   "‽" U203D, and by exclam, to the inverted interrobang "⸘" U2E18.
+#   Followed by ‹question›, ‹dead_circumflex› is a shortcut to the interrobang
+#   "‽" U203D, and by ‹exclam›, to the turned interrobang "⸘" U2E18. (As an
+#   outsider, the interrobang is documented at the end of this subsection.)
 #   See #   Interrobang
 #
 #
 #   Dagger in ‹dead_circumflex›
 #
-#   Followed by bar, dead_circumflex yields the left-guard dagger "⸶" U2E36,
+#   Followed by bar, ‹dead_circumflex› yields the left-guard dagger "⸶" U2E36,
 #   consistently with dead_caron yielding its right-guard couterpart.
 #   See #*# HACEK
 #
 #
 #   Asterisks in ‹dead_circumflex›
 #
-#   "⁂" U2042 ASTERISM is also expected to be supported by dead_circumflex,
+#   "⁂" U2042 ASTERISM is also expected to be supported by ‹dead_circumflex›,
 #   additionally to its support in the symbol groups and by dead_abovering.
 #   See # # C07 bar
 #   See #*# RING_ABOVE
@@ -212,17 +221,17 @@
 #   convenience for French usage. and equal yields "≦" U2266 consistently with
 #   dead_caron yielding "≧" U2267 by the same base character.
 #
-#   Followed by bracketleft or braceleft, dead_circumflex is a shortcut to the
+#   Followed by bracketleft or braceleft, ‹dead_circumflex› is a shortcut to the
 #   mathematical "⟨" U27E8, and by bracketright or braceright, to its "⟩" U27E9
 #   counterpart, so as to support both mnemonics by brackets, and ease of input
 #   by braces on the same row as the French-mode easy-access level-1
-#   dead_circumflex instance.
+#   ‹dead_circumflex› instance.
 #
 #
 #   Diacritics in ‹dead_circumflex›
 #
 #   The doubled diacritic "᪰" U1AB0 COMBINING DOUBLED CIRCUMFLEX ACCENT has
-#   case insensitive "d" as base characters, with alphabetic mnemonics,
+#   case-insensitive "d" as base characters, with alphabetic mnemonics,
 #   thanks to French not having any word with "êd".
 #   https://www.motsavec.com
 #   See #   "Ê" key emulation
@@ -239,7 +248,7 @@
 #   Hinting invisible and confusable characters
 #
 #   For a smoother user experience, a number of invisible characters and three
-#   mid-height dots mapped on live keys of the DCS AZERTY (where the group dead
+#   mid-height dots placed on live keys of the AZERTY CDS (where the group dead
 #   key cannot be at level 1, due to the fully backwards compatible key map)
 #   have a visible alias that displays when the circumflex dead key is pressed
 #   prior to the assessed live key, because circumflex is the most prominent
@@ -347,8 +356,8 @@
 #   Multikey conflicts with "⋖" U22D6, "⟐" U27D0, "⪃" U2A83, "⬸" U2B38.                   <period> : "·" U00B7 # MIDDLE DOT
 <dead_circumflex>                                                                      <semicolon> : "‧" U2027 # HYPHENATION POINT
 <Multi_key><less>                                                                      <semicolon> : "‧" U2027 # HYPHENATION POINT
-<dead_circumflex>                                                                          <colon> : "…" U2026 # HORIZONTAL ELLIPSIS
-#   Multikey conflicts with "A̤", "E̤", "O̤", "a̤", "e̤", "o̤", "̤" U0324, "᫝" U1ADD, […]  <colon> : "…" U2026 # HORIZONTAL ELLIPSIS
+<dead_circumflex>                                                                          <colon> : "᪰" U1AB0 # COMBINING DOUBLED CIRCUMFLEX ACCENT
+#   Multikey conflicts with "A̤", "E̤", "O̤", "a̤", "e̤", "o̤", "̤" U0324, "᫝" U1ADD, […]         <colon> : "᪰" U1AB0 # COMBINING DOUBLED CIRCUMFLEX ACCENT
 <dead_circumflex>                                                                         <exclam> : "⸘" U2E18 # INVERTED INTERROBANG
 #   Multikey conflicts with "Ậ" U1EAC, "ậ" U1EAD, "Ệ" U1EC6, "ệ" U1EC7, "Ộ" U1ED8, […]    <exclam> : "⸘" U2E18 # INVERTED INTERROBANG
 <dead_circumflex>                                                                    <twosuperior> : "′" U2032 # PRIME
@@ -399,26 +408,14 @@
 <Multi_key><less>                                                                              <A> : "Â" U00C2 # LATIN CAPITAL LETTER A WITH CIRCUMFLEX
 <dead_circumflex>                                                                              <a> : "â" U00E2 # LATIN SMALL LETTER A WITH CIRCUMFLEX
 <Multi_key><less>                                                                              <a> : "â" U00E2 # LATIN SMALL LETTER A WITH CIRCUMFLEX
-<dead_circumflex>                                                                              <B> : "Ŭ" U016C # LATIN CAPITAL LETTER U WITH BREVE
-<Multi_key><less>                                                                              <B> : "Ŭ" U016C # LATIN CAPITAL LETTER U WITH BREVE
-<dead_circumflex>                                                                              <b> : "ŭ" U016D # LATIN SMALL LETTER U WITH BREVE
-<Multi_key><less>                                                                              <b> : "ŭ" U016D # LATIN SMALL LETTER U WITH BREVE
 <dead_circumflex>                                                                              <C> : "Ĉ" U0108 # LATIN CAPITAL LETTER C WITH CIRCUMFLEX
 #   Multikey conflicts with "⤾" U293E.                                                         <C> : "Ĉ" U0108 # LATIN CAPITAL LETTER C WITH CIRCUMFLEX
 <dead_circumflex>                                                                              <c> : "ĉ" U0109 # LATIN SMALL LETTER C WITH CIRCUMFLEX
 #   Multikey conflicts with "⤾" U293E.                                                         <c> : "ĉ" U0109 # LATIN SMALL LETTER C WITH CIRCUMFLEX
-<dead_circumflex>                                                                              <D> : "᪰" U1AB0 # COMBINING DOUBLED CIRCUMFLEX ACCENT
-<Multi_key><less>                                                                              <D> : "᪰" U1AB0 # COMBINING DOUBLED CIRCUMFLEX ACCENT
-<dead_circumflex>                                                                              <d> : "᪰" U1AB0 # COMBINING DOUBLED CIRCUMFLEX ACCENT
-<Multi_key><less>                                                                              <d> : "᪰" U1AB0 # COMBINING DOUBLED CIRCUMFLEX ACCENT
 <dead_circumflex>                                                                              <E> : "Ê" U00CA # LATIN CAPITAL LETTER E WITH CIRCUMFLEX
 <Multi_key><less>                                                                              <E> : "Ê" U00CA # LATIN CAPITAL LETTER E WITH CIRCUMFLEX
 <dead_circumflex>                                                                              <e> : "ê" U00EA # LATIN SMALL LETTER E WITH CIRCUMFLEX
 <Multi_key><less>                                                                              <e> : "ê" U00EA # LATIN SMALL LETTER E WITH CIRCUMFLEX
-<dead_circumflex>                                                                              <F> : "S" U0053 # LATIN CAPITAL LETTER S
-<Multi_key><less>                                                                              <F> : "S" U0053 # LATIN CAPITAL LETTER S
-<dead_circumflex>                                                                              <f> : "ſ" U017F # LATIN SMALL LETTER LONG S
-<Multi_key><less>                                                                              <f> : "ſ" U017F # LATIN SMALL LETTER LONG S
 <dead_circumflex>                                                                              <G> : "Ĝ" U011C # LATIN CAPITAL LETTER G WITH CIRCUMFLEX
 <Multi_key><less>                                                                              <G> : "Ĝ" U011C # LATIN CAPITAL LETTER G WITH CIRCUMFLEX
 <dead_circumflex>                                                                              <g> : "ĝ" U011D # LATIN SMALL LETTER G WITH CIRCUMFLEX
@@ -435,10 +432,6 @@
 <Multi_key><less>                                                                              <J> : "Ĵ" U0134 # LATIN CAPITAL LETTER J WITH CIRCUMFLEX
 <dead_circumflex>                                                                              <j> : "ĵ" U0135 # LATIN SMALL LETTER J WITH CIRCUMFLEX
 <Multi_key><less>                                                                              <j> : "ĵ" U0135 # LATIN SMALL LETTER J WITH CIRCUMFLEX
-<dead_circumflex>                                                                              <K> : "ÊK" # U00CA U004B French: "Ê" key emulation
-<Multi_key><less>                                                                              <K> : "ÊK" # U00CA U004B French: "Ê" key emulation
-<dead_circumflex>                                                                              <k> : "êk" # U00EA U006B French: "Ê" key emulation
-<Multi_key><less>                                                                              <k> : "êk" # U00EA U006B French: "Ê" key emulation
 <dead_circumflex>                                                                              <L> : "ÊL" # U00CA U004C French: "Ê" key emulation
 <Multi_key><less>                                                                              <L> : "ÊL" # U00CA U004C French: "Ê" key emulation
 <dead_circumflex>                                                                              <l> : "êl" # U00EA U006C French: "Ê" key emulation
@@ -463,10 +456,6 @@
 <Multi_key><less>                                                                              <Q> : "ÊQU" # U00CA U0051 U0055 French: "Ê" key emulation
 <dead_circumflex>                                                                              <q> : "êqu" # U00EA U0071 U0075 French: "Ê" key emulation
 <Multi_key><less>                                                                              <q> : "êqu" # U00EA U0071 U0075 French: "Ê" key emulation
-<dead_circumflex>                                                                              <R> : "ÊR" # U00CA U0052 French: "Ê" key emulation
-<Multi_key><less>                                                                              <R> : "ÊR" # U00CA U0052 French: "Ê" key emulation
-<dead_circumflex>                                                                              <r> : "êr" # U00EA U0072 French: "Ê" key emulation
-<Multi_key><less>                                                                              <r> : "êr" # U00EA U0072 French: "Ê" key emulation
 <dead_circumflex>                                                                              <S> : "Ŝ" U015C # LATIN CAPITAL LETTER S WITH CIRCUMFLEX
 <Multi_key><less>                                                                              <S> : "Ŝ" U015C # LATIN CAPITAL LETTER S WITH CIRCUMFLEX
 <dead_circumflex>                                                                              <s> : "ŝ" U015D # LATIN SMALL LETTER S WITH CIRCUMFLEX
@@ -808,10 +797,10 @@
 # # CIRCUMFLEX_BELOW input facility by CIRCUMFLEX&RING_ABOVE
 #
 #   For convenience, an alternative input method is provided for the circumflex
-#   below, while dead_circumflex double press is used as a facility for hatchek
+#   below, while dead_circumflex double press is used as a facility for háček
 #   to meet potential user expectations.
 #
-#   For maintainability of the code, and usability of the documentation, this
+#   For usability of the documentation and maintainability of the code, this
 #   dead key content is grouped in a single place.
 #   See #^# CIRCUMFLEX_BELOW
 #   See # # Notes about documentation
@@ -889,14 +878,18 @@
 #   dead_circumflex double press
 #   Multikey: ¦<<
 #
-#   For ease of access, and in an attempt to meet potential user expectations,
-#   the hacek dead key is also activatable by dead_circumflex double press,
-#   extending the logic that multiple dead key presses shift diacritics around,
-#   to consider that they may also turn them, except for "a", "A" and "o", "O",
-#   duplicating the group 1.
+#   For ease of access, and to address potential user expectations, a subset of
+#   the háček dead key is also triggered by a ‹dead_circumflex› double press.
+#   This extends the logic that pressing a dead key repeatedly may result in a
+#   transformed diacritic, including the mnemonic of turning it upside down.
 #
-#   For maintainability of the code, and usability of the documentation, this
-#   dead key content is grouped in a single place.
+#   The remaining base letters are used to duplicate the letter group 1, with
+#   respect to backwards-compatible AZERTY keyboard layouts lacking the level-1
+#   instance of the group dead key, but featuring the level-1 instance of the
+#   circumflex dead key.
+#
+#   For usability of the documentation and maintainability of the code, this
+#   dead key content is dispatched in two places.
 #   See #*# HACEK
 #   See #+# GROUP_1
 #   See # # Notes about documentation
@@ -929,7 +922,7 @@
 #   Consistency with the bépo keyboard layout and other diacritical dead keys
 #   requires virtualizing the circumflex accent below dead key by double press
 #   of the circumflex accent dead key. Usability however imposes to use this as
-#   a shortcut for the hatchek dead key located on B04, level 4, and to move to
+#   a shortcut for the háček dead key located on B04, level 4, and to move to
 #   triple press the variant below, while providing a shortcut using the
 #   dead_circumflex dead_abovering chord in an attempt to restore some ease of
 #   input, given that the dead_circumflex dead_caron chord conflicts with the
@@ -1189,7 +1182,7 @@
 #
 #   Subscripts in ‹dead_caron›
 #
-#   The hacek dead key supports subscript digits, for the sake of conformance
+#   The háček dead key supports subscript digits, for the sake of conformance
 #   with NF Z71-300:2019, 6.3.3 p24, that E DIN 2137-1:2020-11 has been synced
 #   with.
 #   https://de.wikipedia.org/wiki/DIN_2137#%C3%9Cberarbeitung_2020
@@ -1222,9 +1215,9 @@
 #   Diacritic in ‹dead_caron›
 #
 #   The doubled diacritic "᫏" U1ACF COMBINING DOUBLE CARON (since Unicode 17.0)
-#   is the hacek counterpart of "᪰" U1AB0 COMBINING DOUBLED CIRCUMFLEX ACCENT.
-#   It has case insensitive "w" as base characters, with graphic mnemonics,
-#   thanks to hacek not having any precomposed "w̌".
+#   is the háček counterpart of "᪰" U1AB0 COMBINING DOUBLED CIRCUMFLEX ACCENT.
+#   It has case-insensitive "w" as base characters, with graphic mnemonics,
+#   thanks to háček not having any precomposed "w̌".
 #   https://www.unicode.org/charts/PDF/Unicode-17.0/U170-1AB0.pdf
 #   See "᪰" U1AB0
 #
@@ -1232,9 +1225,11 @@
 #   Shortcuts by ‹dead_circumflex› double press
 #
 #   For ease of access, and in an attempt to meet potential user expectations,
-#   a subset of the hacek dead key output is supported by ‹dead_circumflex›
+#   a subset of the háček dead key output is supported by ‹dead_circumflex›
 #   double press, extending the logic that multiple dead key presses shift
 #   diacritics around, to consider that they may also turn them.
+#
+#   For ‹R›, ‹r›, this facility is extended to ‹dead_circumflex› single press.
 #
 #   Dead key chains involving ‹dead_caron›, however, are supported only with
 #   the group dead key.
@@ -1253,21 +1248,23 @@
 #   PRIME and DOUBLE PRIME are in ‹dead_circumflex› single and double press.
 #   See #*# CIRCUMFLEX
 #
-#   As group 1 of ‹M› supports "ʔ" U0294 as a group-1 alternative to group 2 of
-#   ‹q› and ‹Q›, ‹dead_circumflex› double press supports it by ‹period› as
-#   part of the ‹dead_caron› content.
+#   Group 1 of ‹M› supporting "ʔ" U0294 as a group-1 alternative to group 2 of
+#   ‹q› and ‹Q› requires ‹dead_circumflex› double press to support it by
+#   ‹period› as part of the ‹dead_caron› content.
 #   See #+# GROUP_1
 #
 #   The rationale for supporting "℣" U2123 and "℟" U211F by ‹ccedilla› and
 #   ‹agrave› is that ‹dead_circumflex› double press uses "V", "v" instead of
-#   "X", "x" as base characters for "Ɔ" U0186, "ɔ" U0254. The two remaining
-#   similar slots are used for "➔" U2794 by ‹egrave› and its round-tipped
-#   counterpart "➜" U279C by ‹eacute› with a shape-based mnemonic using the
-#   sharp edge of digit 7 (‹egrave›), and the round head of digit 2 (‹eacute›).
+#   "X", "x" as base characters for "Ɔ" U0186, "ɔ" U0254 as defined below.
+#
+#   The two remaining similar slots are used for "➔" U2794 by ‹egrave› and its
+#   round-tipped counterpart "➜" U279C by ‹eacute› with a shape-based mnemonic
+#   using the sharp edge of digit 7 (‹egrave›), and the round head of digit 2
+#   (‹eacute›).
 #   See #+# GROUP_1
 #
 #   Consistently, this feature is extended to support the symbol group 1 where
-#   the base symbols are at levels 1 or 2 of the backward-compatible DCS AZERTY
+#   the base symbols are at levels 1 or 2 of the backward-compatible AZERTY CDS
 #   lacking the level-1 instance of the group dead key.
 #   See # # Shortcuts by ‹dead_circumflex› double press
 #   See # # D02 percent
@@ -1496,6 +1493,14 @@
 <Multi_key><greater>                                                                           <l> : "ľ" U013E # LATIN SMALL LETTER L WITH CARON
 <dead_circumflex><dead_circumflex>                                                             <l> : "ľ" U013E # LATIN SMALL LETTER L WITH CARON
 <Multi_key><less><less>                                                                        <l> : "ľ" U013E # LATIN SMALL LETTER L WITH CARON
+<dead_caron>                                                                                   <M> : "ʿ" U02BF # MODIFIER LETTER LEFT HALF RING
+<Multi_key><greater>                                                                           <M> : "ʿ" U02BF # MODIFIER LETTER LEFT HALF RING
+<dead_circumflex><dead_circumflex>                                                             <M> : "ʿ" U02BF # MODIFIER LETTER LEFT HALF RING
+<Multi_key><less><less>                                                                        <M> : "ʿ" U02BF # MODIFIER LETTER LEFT HALF RING
+<dead_caron>                                                                                   <m> : "ʾ" U02BE # MODIFIER LETTER RIGHT HALF RING
+<Multi_key><greater>                                                                           <m> : "ʾ" U02BE # MODIFIER LETTER RIGHT HALF RING
+<dead_circumflex><dead_circumflex>                                                             <m> : "ʾ" U02BE # MODIFIER LETTER RIGHT HALF RING
+<Multi_key><less><less>                                                                        <m> : "ʾ" U02BE # MODIFIER LETTER RIGHT HALF RING
 <dead_caron>                                                                                   <N> : "Ň" U0147 # LATIN CAPITAL LETTER N WITH CARON
 <Multi_key><greater>                                                                           <N> : "Ň" U0147 # LATIN CAPITAL LETTER N WITH CARON
 <dead_circumflex><dead_circumflex>                                                             <N> : "Ň" U0147 # LATIN CAPITAL LETTER N WITH CARON
@@ -1510,10 +1515,14 @@
 #   Multikey conflicts with "⥁" U2941.                                                         <o> : "ǒ" U01D2 # LATIN SMALL LETTER O WITH CARON
 <dead_caron>                                                                                   <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
 <Multi_key><greater>                                                                           <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
+<dead_circumflex>                                                                              <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
+<Multi_key><less>                                                                              <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
 <dead_circumflex><dead_circumflex>                                                             <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
 <Multi_key><less><less>                                                                        <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
 <dead_caron>                                                                                   <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
 <Multi_key><greater>                                                                           <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
+<dead_circumflex>                                                                              <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
+<Multi_key><less>                                                                              <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
 <dead_circumflex><dead_circumflex>                                                             <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
 <Multi_key><less><less>                                                                        <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
 <dead_caron>                                                                                   <S> : "Š" U0160 # LATIN CAPITAL LETTER S WITH CARON
@@ -1536,6 +1545,14 @@
 <Multi_key><greater>                                                                           <U> : "Ǔ" U01D3 # LATIN CAPITAL LETTER U WITH CARON
 <dead_caron>                                                                                   <u> : "ǔ" U01D4 # LATIN SMALL LETTER U WITH CARON
 <Multi_key><greater>                                                                           <u> : "ǔ" U01D4 # LATIN SMALL LETTER U WITH CARON
+<dead_caron>                                                                                   <V> : "Ɔ" U0186 # LATIN CAPITAL LETTER OPEN O
+<Multi_key><greater>                                                                           <V> : "Ɔ" U0186 # LATIN CAPITAL LETTER OPEN O
+<dead_circumflex><dead_circumflex>                                                             <V> : "Ɔ" U0186 # LATIN CAPITAL LETTER OPEN O
+<Multi_key><less><less>                                                                        <V> : "Ɔ" U0186 # LATIN CAPITAL LETTER OPEN O
+<dead_caron>                                                                                   <v> : "ɔ" U0254 # LATIN SMALL LETTER OPEN O
+<Multi_key><greater>                                                                           <v> : "ɔ" U0254 # LATIN SMALL LETTER OPEN O
+<dead_circumflex><dead_circumflex>                                                             <v> : "ɔ" U0254 # LATIN SMALL LETTER OPEN O
+<Multi_key><less><less>                                                                        <v> : "ɔ" U0254 # LATIN SMALL LETTER OPEN O
 <dead_caron>                                                                                   <W> : "᫏" U1ACF # COMBINING DOUBLE CARON
 <Multi_key><greater>                                                                           <W> : "᫏" U1ACF # COMBINING DOUBLE CARON
 <dead_caron>                                                                                   <w> : "᫏" U1ACF # COMBINING DOUBLE CARON
@@ -1768,11 +1785,11 @@
 #   As a spacing clone, "ˬ" U02EC MODIFIER LETTER VOICING is a good fit.
 #
 #   As of alphabetic dead key content, by lack of precomposed letters with a
-#   hacek below, the full set of low arrowheads is mapped to mnemonic, case
-#   insensitive base letters, rather than to the conflicting less and greater:
-#   "A" for "˰" U02F0; "C", "G", "L", "W" for "˱" U02F1; "D", "M", "P", "R" for
-#   "˲" U02F2; "V" for "˯" U02EF; consistently with what is done for high
-#   arrowheads on *dead_bar triple press.
+#   háček below, the full set of low arrowheads is mapped to mnemonic,
+#   case insensitive base letters, rather than to the conflicting ‹less› and
+#   ‹greater›: "A" for "˰" U02F0; "C", "G", "L", "W" for "˱" U02F1; "D", "M",
+#   "P", "R" for "˲" U02F2; "V" for "˯" U02EF; consistently with what is done
+#   for high arrowheads on *dead_bar triple press.
 #   See #^# HIGH_BAR
 #
 <dead_caron><dead_caron>                                                                   <space> : "̬" U032C # COMBINING CARON BELOW
@@ -2167,7 +2184,7 @@
 #   as a base character.
 #   See #   Subdivision flags
 #
-#   For intuitivity, an alphabetic alternative is also provided, although "GB"
+#   For intuitiveness, an alphabetic alternative is also provided. Yet "GB"
 #   is used for the country flag, and country flag input is case insensitive.
 #   As a workaround, the unused "UK" is prefixed instead, and sequences based
 #   on "gbeng", "gbsct", "gbwls" are streamlined to "UKE", "UKS", "UKW".
@@ -3436,7 +3453,7 @@
 #
 #   Shortcut to LONG S
 #
-#   Followed by case insensitive "s", dead_grave is a shortcut to "ſ" U017F,
+#   Followed by case-insensitive "s", dead_grave is a shortcut to "ſ" U017F,
 #   as an alternative to this small-letter-only character’s shortcut in
 #   dead_diaeresis by dollar.
 #
@@ -4266,13 +4283,14 @@
 #
 #   Asterisk symbols
 #
-#   For intuitivity, with ‹asterisk› as a base character, ‹dead_diaeresis›
-#   yields "⁑" U2051, consistently with ‹dead_circumflex› and *dead_superscript
-#   for "⁂" U2042 ASTERISM. "⁑" U2051, "⁂" U2042 and "⁎" U204E are also in
-#   ‹dead_abovering›.
-#   See #*# RING_ABOVE
+#   For intuitiveness, with ‹asterisk› as a base character, ‹dead_diaeresis›
+#   yields "⁑" U2051, consistently with ‹dead_circumflex› and
+#   *dead_superscript ‹UEFD1› for "⁂" U2042 ASTERISM.
 #   See #*# CIRCUMFLEX
 #   See #*# SUPERSCRIPT
+#
+#   "⁑" U2051, "⁂" U2042 and "⁎" U204E are also in ‹dead_abovering›.
+#   See #*# RING_ABOVE
 #
 #
 #   Per mille
@@ -4312,7 +4330,7 @@
 #   See # # MACRON&DIAERESIS
 #
 #   "▾" U25BE BLACK DOWN-POINTING SMALL TRIANGLE representing the no-break thin
-#   space U202F, by at sign, is by courtesy of the Draw Spaces plugin of GEdit.
+#   space U202F, by at sign, is by courtesy of the Draw Spaces plugin of gedit.
 #   See # # Symbols for no-break thin space NBTSP
 #
 <dead_diaeresis>                                                                           <space> : "̈" U0308 # COMBINING DIAERESIS
@@ -4564,7 +4582,7 @@
 #   below, since dead_diaeresis double press is used as a facility for macron
 #   to meet potential user expectations.
 #
-#   For maintainability of the code, and usability of the documentation, this
+#   For usability of the documentation and maintainability of the code, this
 #   dead key content is grouped in a single place.
 #   See #^# DIAERESIS_BELOW
 #   See # # Notes about documentation
@@ -4606,12 +4624,12 @@
 #   dead_diaeresis double press
 #   Multikey: ¦::
 #
-#   For ease of access, and in an attempt to meet potential user expectations,
-#   the macron dead key is also activatable by dead_diaeresis double press,
-#   extending the logic that multiple dead key presses transform diacritics,
-#   to include the idea that a double press may also join the two dots.
+#   For ease of access, and to address potential user expectations, this dead
+#   key is also triggered by a ‹dead_diaeresis› double press. This extends the
+#   logic that pressing a dead key repeatedly may result in a transformed
+#   diacritic, including the mnemonic of joining two dots into a bar.
 #
-#   For maintainability of the code, and usability of the documentation, this
+#   For usability of the documentation and maintainability of the code, this
 #   dead key content is grouped in a single place.
 #   See #*# MACRON
 #   See # # Notes about documentation
@@ -5108,35 +5126,35 @@
 #   minimum number of 4 multiple presses. Support for looping through the group
 #   array is straightforward on macOS with the terminator showing the currently
 #   active group, and on Windows. In XCompose, supporting the first four groups
-#   by multiple presses is feasible, and going beyond is not even desirable, as
-#   all groups — except group 1 and group 2 — are activatable by typing a digit
-#   after pressing the group dead key. This scheme expands the group array to a
-#   total number of 12 groups accessed using the group dead key, piling up upon
+#   by multiple presses is feasible, while groups 3 through 12 are activatable
+#   by typing a digit after pressing the group dead key.
+#
+#   That scheme expands the group dead key content to 12 groups, piling up upon
 #   the default group, that is obiously numbered 0, contrasting with the scheme
 #   introduced by ISO/IEC 9995.
 #
-#   ASCII symbols and punctuation, space, no-break space:
-#   See ### Space and symbol groups
+#    * ASCII symbols and punctuation, space, no-break space:
+#      See ### Space and symbol groups
 #
-#   Latin base alphabet:
-#   See ### Letter groups
+#    * Latin base alphabet:
+#      See ### Letter groups
 #
-#   Digits and non-ASCII base characters:
-#   See #*# GROUP_1
-#   See #^# GROUP_2
-#   See #^# GROUP_3
-#   See #^# GROUP_4
-#   See #^# GROUP_5
-#   See #^# GROUP_6
-#   See #^# GROUP_7
-#   See #^# GROUP_8
-#   See #^# GROUP_9
-#   See #^# GROUP_10
-#   See #^# GROUP_11
-#   See #^# GROUP_12
+#    * Digits and non-ASCII base characters:
+#      See #*# GROUP_1
+#      See #^# GROUP_2
+#      See #^# GROUP_3
+#      See #^# GROUP_4
+#      See #^# GROUP_5
+#      See #^# GROUP_6
+#      See #^# GROUP_7
+#      See #^# GROUP_8
+#      See #^# GROUP_9
+#      See #^# GROUP_10
+#      See #^# GROUP_11
+#      See #^# GROUP_12
 #
-#   The keysym *dead_group is not supported in keysymdef.h. For the time being,
-#   the private use character UEFB0 is used as the group dead key.
+#   The keysym *dead_group ‹UEFD0› is not supported in keysymdef.h. For the
+#   time being, the private use character U+EFB0 is used as the group dead key.
 #
 #
 # # History
@@ -5252,13 +5270,14 @@
 # # Turned punctuation marks for Spanish
 #
 #   These are primarily supported in the symbol group 1 with the unspaced
-#   upright marks as base characters. However, as these punctuation marks are
-#   supported on live keys not only in isolation, but also with regular French
-#   spacing, these spaced-out punctuation marks UEF60 and UEF63 are supported
-#   as base characters alongside.
-#   See # # Punctuation spacing for French, regular with U202F NBTSP
+#   upright marks as base characters.
 #   See # # B07_3 question
-#   See # # B08-level_3 exclam
+#   See # # B10 exclam, section
+#
+#   However, as these punctuation marks are supported on live keys both in
+#   isolation and with regular French spacing, the spaced-out punctuation marks
+#   ‹UEF60› and ‹UEF63› are supported as base characters alongside.
+#   See # # Punctuation spacing for French, regular with U202F NBTSP
 #
 <UEFD0>                                                                                    <UEF60> : "¡" U00A1 # INVERTED EXCLAMATION MARK
 <Multi_key><numbersign>                                                                    <UEF60> : "¡" U00A1 # INVERTED EXCLAMATION MARK
@@ -5284,7 +5303,7 @@
 # # Oslash for Danish, Norwegian and other languages
 #
 #   While ISO layouts have "Ø", "ø" in group 1 of "O", "o", and "Œ", "œ" in
-#   group 1 of "E", "e", for intuitivity and predictability both letters "Æ",
+#   group 1 of "E", "e", for intuitiveness and predictability both letters "Æ",
 #   "æ" and "Œ", "œ" are in group 1 of "A", "a" and "O", "o" in this layout,
 #   leaving no room for Oslash.
 #
@@ -5334,7 +5353,7 @@
 #   superscripts.
 #
 #   For ease of access, the "²" and "³" superscripts are also in groups 1, 2
-#   and 3 of eacute and Eacute, mapped on key E02 of the AZERTY, where group 1
+#   and 3 of eacute and Eacute, placed on key E02 of the AZERTY, where group 1
 #   provides easy access, while groups 2 and 3 are both case insensitive and
 #   mnemonic.
 #
@@ -5367,8 +5386,8 @@
 #   Polynesian variants, only unshifted E08 is used for the macron dead key.)
 #
 #   To work around the loss of the key position where the HORIZONTAL BAR dash
-#   is mapped, this is in group 1 of case insensitive OPEN O and N WITH TILDE
-#   mapped on that key in African and Breton variants respectively.
+#   is mapped, this is in group 1 of case-insensitive OPEN O and N WITH TILDE
+#   placed on that key in African and Breton variants respectively.
 #
 <UEFD0>                                                                                    <U0254> : "―" U2015 # HORIZONTAL BAR
 <Multi_key><numbersign>                                                                    <U0254> : "―" U2015 # HORIZONTAL BAR
@@ -5531,7 +5550,7 @@
 #
 #   As FIGURE DASH occurs in single instances only, it is compatible with
 #   dead key input, unlike FIGURE SPACE and PUNCTUATION SPACE that are the
-#   tabular digit and punctuation spaces, respectively, and are mapped on live
+#   tabular digit and punctuation spaces, respectively, and are placed on live
 #   keys B07 (digitspace) and B08 (punctspace), level 6, in ASCII mode.
 #
 #   FIGURE DASH is not supported on live key to prevent its misuse for interval
@@ -5616,9 +5635,10 @@
 #
 # # Long dashes
 #
-#   For intuitivity, consistency and a streamlined user experience, long dashes
-#   are both in group 1 of EN DASH and EM DASH respectively, and in group 2 and
-#   group 3 of both EN DASH and EM DASH according to their length in em dashes.
+#   For intuitiveness, consistency, and a streamlined user experience, long
+#   dashes are in group 1 of EN DASH and EM DASH respectively, and in group 2
+#   and group 3 of both EN DASH and EM DASH according to their length in em
+#   dashes.
 #   See #   Input method for hyphens and dashes
 #
 <UEFD0><UEFD0>                                                                            <endash> : "⸺" U2E3A # TWO-EM DASH
@@ -5681,9 +5701,10 @@
 #
 # # Long dashes
 #
-#   For intuitivity, consistency and a streamlined user experience, long dashes
-#   are both in group 1 of EN DASH and EM DASH respectively, and in group 2 and
-#   group 3 of both EN DASH and EM DASH according to their length in em dashes.
+#   For intuitiveness, consistency, and a streamlined user experience, long
+#   dashes are in group 1 of EN DASH and EM DASH respectively, and in group 2
+#   and group 3 of both EN DASH and EM DASH according to their length in em
+#   dashes.
 #   See #   Input method for hyphens and dashes
 #
 <UEFD0><3>                                                                                <endash> : "⸻" U2E3B # THREE-EM DASH
@@ -6224,7 +6245,7 @@
 #       * See #^# Emoji by multikey
 #       * See # # Arrow emoji
 #
-#   A number of Supplemental Multilingual Plane emoji are mapped on live keys.
+#   A number of Supplemental Multilingual Plane emoji are placed on live keys.
 #
 #   The two emoji-related variation selectors are in the tilde-and-braceright
 #   dead key by quotedbl or EuroSign on key E, D03 for emoji style, VS16 UFE0F,
@@ -6255,7 +6276,7 @@
 #
 # # Shortcuts by ‹dead_circumflex› double press
 #
-#   For the backward-compatible DCS AZERTY (lacking the level-1 instance of the
+#   For the backward-compatible AZERTY CDS (lacking the level-1 instance of the
 #   group dead key) ‹dead_circumflex› double press supports the base symbols at
 #   levels 1 and 2 of that keyboard layout (not those at level 3, in synergy
 #   with its level-3 instance of the group dead key).
@@ -6460,7 +6481,7 @@
 #
 # # D03 quotedbl, EuroSign
 #
-#   As quotedbl is mapped on the E key in order to be replaced with EuroSign
+#   As quotedbl is placed on the E key in order to be replaced with EuroSign
 #   for compliance with the related recommendation from the European Commission
 #   to map € on AltGr + E, EuroSign works as a base character as well.
 #   See dispocla.cpp ## Note about EURO SIGN
@@ -6569,12 +6590,12 @@
 # # D04 backslash
 #
 #   The radical symbols "√" U221A, "∛" U221B, "∜" U221C are so important that
-#   they come in the very first groups of backslash, mapped on key D04 "R" for
+#   they come in the very first groups of backslash, placed on key D04 "R" for
 #   mnemonics. A more fine-grained mnemonic based on the equality of the root
 #   index to the group number is ditched in favor of usability.
 #
 #   Recycling symbols are more extensively supported in *dead_retroflexhook and
-#   by Multi_key, and paper symbols in dead_abovedot.
+#   by ‹Multi_key›, and paper symbols in dead_abovedot.
 #   See # # Recycling symbols
 #   See #*# RETROFLEX_HOOK
 #   See #*# DOT_ABOVE
@@ -7141,10 +7162,11 @@
 #
 # # C01 numbersign
 #
-#   The empty and filled checkboxes "☐" U2610, "☑" U2611 and "☒" U2612 are
-#   supported here in groups 1..3, for intuitivity and mnemonics, to ensure the
-#   usability of the group dead key, although they are inaccessible by multikey
-#   equivalents, due to an inavoidable interference of numbersign with itself.
+#   The empty and filled checkboxes "☐" U2610, "☑" U2611, and "☒" U2612 are
+#   supported here in groups 1..3, for intuitiveness and mnemonics, to ensure
+#   the usability of the group dead key. Ultimately it doesn’t matter that the
+#   the multikey equivalents are inaccessible, due to an inavoidable
+#   interference of numbersign with itself.
 #   See # # Multikey equivalents
 #
 #   The light checkbox variant "⮽" U2BBD is in group 10 rather than in group 4,
@@ -8127,9 +8149,9 @@
 #
 # # B06 grave
 #
-#   Polynesian ʻeta, Hawaiʻian ʻokina "ʻ" U02BB is here in group 1 of grave for
-#   intuitivity, but an easier alternative is dead_circumflex double press
-#   followed by comma.
+#   The Polynesian ʻeta and Hawaiʻian ʻokina "ʻ" U02BB is here in group 1 of
+#   ‹grave› for intuitiveness, but an easier alternative is ‹dead_circumflex›
+#   double press followed by ‹comma›.
 #   See #*# HACEK
 #   See # # C08 apostrophe
 #
@@ -8460,17 +8482,17 @@
 #   are mapped here based on the mnemonic of the colon-based time notation.
 #
 #   "¦" U00A6 BROKEN BAR repurposed as multikey symbol is in group 11, where
-#   the vertically “double” mnemonic is carried by the colon base character,
+#   the vertically “double” mnemonic is carried by the ‹colon› base character,
 #   while the horizontally “single” mnemonic is in the group number, as opposed
 #   to group 12 used for "‖" U2016 DOUBLE VERTICAL LINE, consistently with
-#   "∥" U2225 in the same group of bar.
+#   "∥" U2225 in the same group of ‹bar›.
 #   See # # Symbols for multikey
 #   See # # C07 bar
 #
 #   For an easier input method with respect to its potentially high frequency
 #   due to its intended repurposing as multikey symbol, "¦" U00A6 is also in
-#   dead_diaeresis followed by backslash, and it is currently the result of a
-#   double press of Multi_key.
+#   ‹dead_diaeresis› followed by ‹backslash›, and it is currently the result of
+#   a double press of ‹Multi_key›.
 #   See #*# DIAERESIS
 #   See # # Symbols for multikey
 #
@@ -8899,7 +8921,7 @@
 #   These base letters are also used for composed letters in the diacritical
 #   dead keys, where they need to be synced whenever this list is edited (as
 #   it was for v4.19.0 on 2025-01-25).
-#   See : Languages in Togo
+#   See  : Languages in Togo
 #   See # # Composed letters for languages in Togo
 #
 #   "X", "x" are the base characters of "Ɛ" U0190, "ɛ" U025B, not "Ʃ" U01A9,
@@ -8915,60 +8937,97 @@
 #   See #^# Abbreviations, Units and Legal Symbols
 #
 #
-#   Shortcut to a subset of group 1
+#   Shortcuts to a subset of group 1
 #
 #   As "Œ" U0152, "œ" U0153 is heavily used in French, and "Æ" U00C6, "æ" U00E6
 #   is also used in French, these are also in ‹dead_circumflex› double press.
-#   Consistently, this feature is extended to all base letters except "c", "d",
-#   "e", "g", "k", "l", "n", "r", "s", "t", "z".
+#   Consistently, this feature is extended to all base letters except the
+#   European háček base letters ‹c›, ‹d›, ‹e›, ‹g›, ‹k›, ‹l›, ‹n›, ‹r›, ‹s›,
+#   ‹t›, and ‹z›, and consistently, to the ‹dead_circumflex› single press base
+#   letters that the "ê" key emulation (using ‹l›, ‹m›, ‹n›, ‹p›, ‹q›, ‹t›,
+#   ‹v›, and on Linux and macOS, additionally ‹x›) does not use either, and
+#   that are not used for a shortcut to háček (‹r›): ‹b›, ‹d›, ‹f›, ‹k›; and on
+#   Windows, additionally ‹x›.
+#   See #^# HACEK and GROUP_1 input facilities by CIRCUMFLEX
 #
 #   As a consequence, "ʿ" U02BF in group 1 of ‹l› lacks the ‹dead_circumflex›
 #   double press alternative, provided by ‹M› instead, consistently with its
-#   symmetric counterpart "ʾ" U02BE by ‹m›. By contrast, group 1 of ‹M› keeps
+#   symmetric counterpart "ʾ" U02BE by ‹m›. Both half rings are moved to the
+#   ‹dead_caron› content, in order to prevent inconsistent definitions in
+#   group 1, screwing up maintenance. By contrast, group 1 of ‹M› keeps
 #   supporting "ʔ" U0294 as a group-1 alternative to group 2 of ‹q› and ‹Q›,
-#   while ‹dead_circumflex› double press supports it by ‹question› as part of
+#   while ‹dead_circumflex› double press supports it by ‹period› as part of
 #   the ‹dead_caron› content.
 #   See #*# HACEK
 #
 #   This scheme supporting "Ɛ" U0190, "ɛ" U025B by its regular group-1 base
-#   characters "X", "x" is unbalanced because "Ɔ" U0186, "ɔ" U0254 is by "C",
-#   "c". Therefore, ‹dead_circumflex› double press uses "V", "v" instead and
-#   moves "℣" U2123 and "℟" U211F to ‹ccedilla› and ‹agrave›.
+#   characters ‹X›, ‹x› is unbalanced because in group 1, "Ɔ" U0186, "ɔ" U0254
+#   is by ‹C›, ‹c›. Therefore, ‹dead_circumflex› double press uses ‹V›, ‹v›
+#   instead, and moves "℣" U2123 and "℟" U211F to ‹ccedilla› and ‹agrave›.
 #   See #*# HACEK
 #
-#   The resulting ‹dead_circumflex› double press non-hatchek output by the
-#   base alphabet is:
+#   This table shows the resulting ‹dead_circumflex› single or double press
+#   output by the base alphabet as of the letter group 1 content. (Where
+#   "Group 1" is defined, the "Output" is defined in the háček dead key.)
 #
-#       ‹A› : "Æ" U00C6
-#       ‹a› : "æ" U00E6
-#       ‹B› : "Ɖ" U0189
-#       ‹b› : "ɖ" U0256
-#       ‹F› : "Ƒ" U0191
-#       ‹f› : "ƒ" U0192
-#       ‹H› : "Ə" U018F
-#       ‹h› : "ə" U0259
-#       ‹I› : "Ɩ" U0196
-#       ‹i› : "ɩ" U0269
-#       ‹J› : "Ĳ" U0132
-#       ‹j› : "ĳ" U0133
-#       ‹M› : "ʿ" U02BF
-#       ‹m› : "ʾ" U02BE
-#       ‹O› : "Œ" U0152
-#       ‹o› : "œ" U0153
-#       ‹P› : "·" U00B7
-#       ‹p› : "·" U00B7
-#       ‹Q› : "Ɂ" U0241
-#       ‹q› : "ɂ" U0242
-#       ‹U› : "Ʋ" U01B2
-#       ‹u› : "ʋ" U028B
-#       ‹V› : "Ɔ" U0186
-#       ‹v› : "ɔ" U0254
-#       ‹X› : "Ɛ" U0190
-#       ‹x› : "ɛ" U025B
-#       ‹Y› : "Ʊ" U01B1
-#       ‹y› : "ʊ" U028A
+#                    Legend
+#                    V   Supported on all operating systems
+#                    W   Supported on Windows only
 #
-#   See #^# HACEK and GROUP_1 input facilities by CIRCUMFLEX
+#     Letter   Single press   Double press   Output      (Group 1)
+#
+#       <A>                         V        "Æ" U00C6
+#       <a>                         V        "æ" U00E6
+#       <B>          V              V        "Ɖ" U0189
+#       <b>          V              V        "ɖ" U0256
+#       <C>                                  "Ɔ" U0186
+#       <c>                                  "ɔ" U0254
+#       <D>          V                       "Ð" U00D0
+#       <d>          V                       "ð" U00F0
+#       <E>                                  "Ǝ" U018E
+#       <e>                                  "ǝ" U01DD
+#       <F>          V              V        "Ƒ" U0191
+#       <f>          V              V        "ƒ" U0192
+#       <G>                                  "Ŋ" U014A
+#       <g>                                  "ŋ" U014B
+#       <H>                         V        "Ə" U018F
+#       <h>                         V        "ə" U0259
+#       <I>                         V        "Ɩ" U0196
+#       <i>                         V        "ɩ" U0269
+#       <J>                         V        "Ĳ" U0132
+#       <j>                         V        "ĳ" U0133
+#       <K>          V                       "Ɑ" U2C6D
+#       <k>          V                       "ɑ" U0251
+#       <L>                                  "ℓ" U2113
+#       <l>                                  "ʿ" U02BF
+#       <M>                         V        "ʿ" U02BF   ("ʔ" U0294)
+#       <m>                         V        "ʾ" U02BE   ("ʾ" U02BE)
+#       <N>                                  "Ɲ" U019D
+#       <n>                                  "ɲ" U0272
+#       <O>                         V        "Œ" U0152
+#       <o>                         V        "œ" U0153
+#       <P>                         V        "·" U00B7
+#       <p>                         V        "·" U00B7
+#       <Q>                         V        "Ɂ" U0241
+#       <q>                         V        "ɂ" U0242
+#       <R>                                  "˞" U02DE
+#       <r>                                  "ɚ" U025A
+#       <S>                                  "ẞ" U1E9E
+#       <s>                                  "ß" U00DF
+#       <T>                                  "Þ" U00DE
+#       <t>                                  "þ" U00FE
+#       <U>                         V        "Ʋ" U01B2
+#       <u>                         V        "ʋ" U028B
+#       <V>                         V        "℣" U2123   ("Ɔ" U0186)
+#       <v>                         V        "℟" U211F   ("ɔ" U0254)
+#       <W>                                  "Ʃ" U01A9
+#       <w>                                  "ʃ" U0283
+#       <X>          W              V        "Ɛ" U0190
+#       <x>          W              V        "ɛ" U025B
+#       <Y>                         V        "Ʊ" U01B1
+#       <y>                         V        "ʊ" U028A
+#       <Z>                                  "Ʒ" U01B7
+#       <z>                                  "ʒ" U0292
 #
 <UEFD0>                                                                                        <A> : "Æ" U00C6 # LATIN CAPITAL LETTER AE
 <Multi_key><numbersign>                                                                        <A> : "Æ" U00C6 # LATIN CAPITAL LETTER AE
@@ -8980,10 +9039,14 @@
 <Multi_key><less><less>                                                                        <a> : "æ" U00E6 # LATIN SMALL LETTER AE
 <UEFD0>                                                                                        <B> : "Ɖ" U0189 # LATIN CAPITAL LETTER AFRICAN D
 <Multi_key><numbersign>                                                                        <B> : "Ɖ" U0189 # LATIN CAPITAL LETTER AFRICAN D
+<dead_circumflex>                                                                              <B> : "Ɖ" U0189 # LATIN CAPITAL LETTER AFRICAN D
+<Multi_key><less>                                                                              <B> : "Ɖ" U0189 # LATIN CAPITAL LETTER AFRICAN D
 <dead_circumflex><dead_circumflex>                                                             <B> : "Ɖ" U0189 # LATIN CAPITAL LETTER AFRICAN D
 <Multi_key><less><less>                                                                        <B> : "Ɖ" U0189 # LATIN CAPITAL LETTER AFRICAN D
 <UEFD0>                                                                                        <b> : "ɖ" U0256 # LATIN SMALL LETTER D WITH TAIL
 <Multi_key><numbersign>                                                                        <b> : "ɖ" U0256 # LATIN SMALL LETTER D WITH TAIL
+<dead_circumflex>                                                                              <b> : "ɖ" U0256 # LATIN SMALL LETTER D WITH TAIL
+<Multi_key><less>                                                                              <b> : "ɖ" U0256 # LATIN SMALL LETTER D WITH TAIL
 <dead_circumflex><dead_circumflex>                                                             <b> : "ɖ" U0256 # LATIN SMALL LETTER D WITH TAIL
 <Multi_key><less><less>                                                                        <b> : "ɖ" U0256 # LATIN SMALL LETTER D WITH TAIL
 <UEFD0>                                                                                        <C> : "Ɔ" U0186 # LATIN CAPITAL LETTER OPEN O
@@ -8992,18 +9055,26 @@
 <Multi_key><numbersign>                                                                        <c> : "ɔ" U0254 # LATIN SMALL LETTER OPEN O
 <UEFD0>                                                                                        <D> : "Ð" U00D0 # LATIN CAPITAL LETTER ETH
 <Multi_key><numbersign>                                                                        <D> : "Ð" U00D0 # LATIN CAPITAL LETTER ETH
+<dead_circumflex>                                                                              <D> : "Ð" U00D0 # LATIN CAPITAL LETTER ETH
+<Multi_key><less>                                                                              <D> : "Ð" U00D0 # LATIN CAPITAL LETTER ETH
 <UEFD0>                                                                                        <d> : "ð" U00F0 # LATIN SMALL LETTER ETH
 <Multi_key><numbersign>                                                                        <d> : "ð" U00F0 # LATIN SMALL LETTER ETH
+<dead_circumflex>                                                                              <d> : "ð" U00F0 # LATIN SMALL LETTER ETH
+<Multi_key><less>                                                                              <d> : "ð" U00F0 # LATIN SMALL LETTER ETH
 <UEFD0>                                                                                        <E> : "Ǝ" U018E # LATIN CAPITAL LETTER REVERSED E
 <Multi_key><numbersign>                                                                        <E> : "Ǝ" U018E # LATIN CAPITAL LETTER REVERSED E
 <UEFD0>                                                                                        <e> : "ǝ" U01DD # LATIN SMALL LETTER TURNED E
 <Multi_key><numbersign>                                                                        <e> : "ǝ" U01DD # LATIN SMALL LETTER TURNED E
 <UEFD0>                                                                                        <F> : "Ƒ" U0191 # LATIN CAPITAL LETTER F WITH HOOK
 <Multi_key><numbersign>                                                                        <F> : "Ƒ" U0191 # LATIN CAPITAL LETTER F WITH HOOK
+<dead_circumflex>                                                                              <F> : "Ƒ" U0191 # LATIN CAPITAL LETTER F WITH HOOK
+<Multi_key><less>                                                                              <F> : "Ƒ" U0191 # LATIN CAPITAL LETTER F WITH HOOK
 <dead_circumflex><dead_circumflex>                                                             <F> : "Ƒ" U0191 # LATIN CAPITAL LETTER F WITH HOOK
 <Multi_key><less><less>                                                                        <F> : "Ƒ" U0191 # LATIN CAPITAL LETTER F WITH HOOK
 <UEFD0>                                                                                        <f> : "ƒ" U0192 # LATIN SMALL LETTER F WITH HOOK
 <Multi_key><numbersign>                                                                        <f> : "ƒ" U0192 # LATIN SMALL LETTER F WITH HOOK
+<dead_circumflex>                                                                              <f> : "ƒ" U0192 # LATIN SMALL LETTER F WITH HOOK
+<Multi_key><less>                                                                              <f> : "ƒ" U0192 # LATIN SMALL LETTER F WITH HOOK
 <dead_circumflex><dead_circumflex>                                                             <f> : "ƒ" U0192 # LATIN SMALL LETTER F WITH HOOK
 <Multi_key><less><less>                                                                        <f> : "ƒ" U0192 # LATIN SMALL LETTER F WITH HOOK
 <UEFD0>                                                                                        <G> : "Ŋ" U014A # LATIN CAPITAL LETTER ENG
@@ -9036,20 +9107,20 @@
 <Multi_key><less><less>                                                                        <j> : "ĳ" U0133 # LATIN SMALL LIGATURE IJ
 <UEFD0>                                                                                        <K> : "Ɑ" U2C6D # LATIN CAPITAL LETTER ALPHA
 <Multi_key><numbersign>                                                                        <K> : "Ɑ" U2C6D # LATIN CAPITAL LETTER ALPHA
+<dead_circumflex>                                                                              <K> : "Ɑ" U2C6D # LATIN CAPITAL LETTER ALPHA
+<Multi_key><less>                                                                              <K> : "Ɑ" U2C6D # LATIN CAPITAL LETTER ALPHA
 <UEFD0>                                                                                        <k> : "ɑ" U0251 # LATIN SMALL LETTER ALPHA
 <Multi_key><numbersign>                                                                        <k> : "ɑ" U0251 # LATIN SMALL LETTER ALPHA
+<dead_circumflex>                                                                              <k> : "ɑ" U0251 # LATIN SMALL LETTER ALPHA
+<Multi_key><less>                                                                              <k> : "ɑ" U0251 # LATIN SMALL LETTER ALPHA
 <UEFD0>                                                                                        <L> : "ℓ" U2113 # SCRIPT SMALL L
 <Multi_key><numbersign>                                                                        <L> : "ℓ" U2113 # SCRIPT SMALL L
 <UEFD0>                                                                                        <l> : "ʿ" U02BF # MODIFIER LETTER LEFT HALF RING
 <Multi_key><numbersign>                                                                        <l> : "ʿ" U02BF # MODIFIER LETTER LEFT HALF RING
 <UEFD0>                                                                                        <M> : "ʔ" U0294 # LATIN LETTER GLOTTAL STOP
 <Multi_key><numbersign>                                                                        <M> : "ʔ" U0294 # LATIN LETTER GLOTTAL STOP
-<dead_circumflex><dead_circumflex>                                                             <M> : "ʿ" U02BF # MODIFIER LETTER LEFT HALF RING
-<Multi_key><less><less>                                                                        <M> : "ʿ" U02BF # MODIFIER LETTER LEFT HALF RING
 <UEFD0>                                                                                        <m> : "ʾ" U02BE # MODIFIER LETTER RIGHT HALF RING
 <Multi_key><numbersign>                                                                        <m> : "ʾ" U02BE # MODIFIER LETTER RIGHT HALF RING
-<dead_circumflex><dead_circumflex>                                                             <m> : "ʾ" U02BE # MODIFIER LETTER RIGHT HALF RING
-<Multi_key><less><less>                                                                        <m> : "ʾ" U02BE # MODIFIER LETTER RIGHT HALF RING
 <UEFD0>                                                                                        <N> : "Ɲ" U019D # LATIN CAPITAL LETTER N WITH LEFT HOOK
 <Multi_key><numbersign>                                                                        <N> : "Ɲ" U019D # LATIN CAPITAL LETTER N WITH LEFT HOOK
 <UEFD0>                                                                                        <n> : "ɲ" U0272 # LATIN SMALL LETTER N WITH LEFT HOOK
@@ -9100,22 +9171,22 @@
 <Multi_key><less><less>                                                                        <u> : "ʋ" U028B # LATIN SMALL LETTER V WITH HOOK
 <UEFD0>                                                                                        <V> : "℣" U2123 # VERSICLE
 <Multi_key><numbersign>                                                                        <V> : "℣" U2123 # VERSICLE
-<dead_circumflex><dead_circumflex>                                                             <V> : "Ɔ" U0186 # LATIN CAPITAL LETTER OPEN O
-<Multi_key><less><less>                                                                        <V> : "Ɔ" U0186 # LATIN CAPITAL LETTER OPEN O
 <UEFD0>                                                                                        <v> : "℟" U211F # RESPONSE
 <Multi_key><numbersign>                                                                        <v> : "℟" U211F # RESPONSE
-<dead_circumflex><dead_circumflex>                                                             <v> : "ɔ" U0254 # LATIN SMALL LETTER OPEN O
-<Multi_key><less><less>                                                                        <v> : "ɔ" U0254 # LATIN SMALL LETTER OPEN O
 <UEFD0>                                                                                        <W> : "Ʃ" U01A9 # LATIN CAPITAL LETTER ESH
 <Multi_key><numbersign>                                                                        <W> : "Ʃ" U01A9 # LATIN CAPITAL LETTER ESH
 <UEFD0>                                                                                        <w> : "ʃ" U0283 # LATIN SMALL LETTER ESH
 <Multi_key><numbersign>                                                                        <w> : "ʃ" U0283 # LATIN SMALL LETTER ESH
 <UEFD0>                                                                                        <X> : "Ɛ" U0190 # LATIN CAPITAL LETTER OPEN E
 <Multi_key><numbersign>                                                                        <X> : "Ɛ" U0190 # LATIN CAPITAL LETTER OPEN E
+#@<dead_circumflex>                                                                            <X> : "Ɛ" U0190 # LATIN CAPITAL LETTER OPEN E
+#@<Multi_key><less>                                                                            <X> : "Ɛ" U0190 # LATIN CAPITAL LETTER OPEN E
 <dead_circumflex><dead_circumflex>                                                             <X> : "Ɛ" U0190 # LATIN CAPITAL LETTER OPEN E
 <Multi_key><less><less>                                                                        <X> : "Ɛ" U0190 # LATIN CAPITAL LETTER OPEN E
 <UEFD0>                                                                                        <x> : "ɛ" U025B # LATIN SMALL LETTER OPEN E
 <Multi_key><numbersign>                                                                        <x> : "ɛ" U025B # LATIN SMALL LETTER OPEN E
+#@<dead_circumflex>                                                                            <x> : "ɛ" U025B # LATIN SMALL LETTER OPEN E
+#@<Multi_key><less>                                                                            <x> : "ɛ" U025B # LATIN SMALL LETTER OPEN E
 <dead_circumflex><dead_circumflex>                                                             <x> : "ɛ" U025B # LATIN SMALL LETTER OPEN E
 <Multi_key><less><less>                                                                        <x> : "ɛ" U025B # LATIN SMALL LETTER OPEN E
 <UEFD0>                                                                                        <Y> : "Ʊ" U01B1 # LATIN CAPITAL LETTER UPSILON
@@ -9927,7 +9998,7 @@
 #
 #   Group 5 of the base alphabet: Latin letters and symbols (continued)
 #
-#   Click letters have extensive, case insensitive support here in group 5, as
+#   Click letters have extensive, case-insensitive support here in group 5, as
 #   well as in the tilde-and-braceright dead key as a more specific alternative.
 #   See # # TILDE&BRACERIGHT
 #

@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Remove unused "ê" key emulation strings 7.1.0+27.0 Tue 2026-12-16T0539+0100
 * Edit annotations                        7.1.0+22.0 Wed 2026-12-02T1919+0100
 * Remove high surrogate in circumflex     7.1.0+18.0 Thu 2026-11-26T1155+0100
 * Update dead characters                  7.1.0+16.0 Mon 2026-11-24T1539+0100
@@ -174,17 +175,13 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 *
 \*****************************************************************************/
 
-/*<!dead_circumflex>*/ DEADTRANS( L'K' ,0x00EA ,0x00CA ,0x0000 ), // "Ê" LATIN CAPITAL LETTER E WITH CIRCUMFLEX
 /*<!dead_circumflex>*/ DEADTRANS( L'L' ,0x00EA ,0x00CA ,0x0000 ), // "Ê" LATIN CAPITAL LETTER E WITH CIRCUMFLEX
 /*<!dead_circumflex>*/ DEADTRANS( L'M' ,0x00EA ,0x00CA ,0x0000 ), // "Ê" LATIN CAPITAL LETTER E WITH CIRCUMFLEX
 /*<!dead_circumflex>*/ DEADTRANS( L'N' ,0x00EA ,0x00CA ,0x0000 ), // "Ê" LATIN CAPITAL LETTER E WITH CIRCUMFLEX
 /*<!dead_circumflex>*/ DEADTRANS( L'P' ,0x00EA ,0x00CA ,0x0000 ), // "Ê" LATIN CAPITAL LETTER E WITH CIRCUMFLEX
 /*<!dead_circumflex>*/ DEADTRANS( L'Q' ,0x00EA ,0x00CA ,0x0000 ), // "Ê" LATIN CAPITAL LETTER E WITH CIRCUMFLEX
-/*<!dead_circumflex>*/ DEADTRANS( L'R' ,0x00EA ,0x00CA ,0x0000 ), // "Ê" LATIN CAPITAL LETTER E WITH CIRCUMFLEX
 /*<!dead_circumflex>*/ DEADTRANS( L'T' ,0x00EA ,0x00CA ,0x0000 ), // "Ê" LATIN CAPITAL LETTER E WITH CIRCUMFLEX
 /*<!dead_circumflex>*/ DEADTRANS( L'V' ,0x00EA ,0x00CA ,0x0000 ), // "Ê" LATIN CAPITAL LETTER E WITH CIRCUMFLEX
-/*<!dead_circumflex>*/ DEADTRANS( L'X' ,0x00EA ,0x00CA ,0x0000 ), // "Ê" LATIN CAPITAL LETTER E WITH CIRCUMFLEX
-/*<!dead_circumflex>*/ DEADTRANS( L'x' ,0x00EA ,0x00EA ,0x0000 ), // "ê" LATIN SMALL LETTER E WITH CIRCUMFLEX
 /*<!dead_cedilla>   */ DEADTRANS( L'A' ,0x00E7 ,0x00C7 ,0x0000 ), // "Ç" LATIN CAPITAL LETTER C WITH CEDILLA
 /*<!dead_cedilla>   */ DEADTRANS( L'O' ,0x00E7 ,0x00C7 ,0x0000 ), // "Ç" LATIN CAPITAL LETTER C WITH CEDILLA
 /*<!dead_cedilla>   */ DEADTRANS( L'U' ,0x00E7 ,0x00C7 ,0x0000 ), // "Ç" LATIN CAPITAL LETTER C WITH CEDILLA

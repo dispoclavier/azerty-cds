@@ -8,7 +8,7 @@
 # 2025-12-26T0915+0100
 # 2026-01-30T0714+0100
 # 2026-04-09T1108+0200
-# 2026-11-26T1615+0100
+# 2026-12-16T1803+0100
 # = last modified.
 #
 # Generates an HTML table of math symbols, based on multikey sequences in
@@ -324,7 +324,7 @@ if ( $missing_count == 1 ) {
 # that disregards the official Unicode recommendation as of supporting composed
 # letters by dead keys, alternative input may be provided in Compose.yml so as
 # to have all sequences in a single place with special markup in the dead key
-# tables. These lines starting with "#@" are parsed in Compose.yml alongside.
+# tables. These lines starting with "#@<" are parsed in Compose.yml alongside.
 # https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-5/#G1076
 # See Compose.yml # # Notes about documentation
 # See Compose.yml # # Notes for maintenance
@@ -481,7 +481,7 @@ while ( my $line = <INPUT> ) {
 			) {
 
 				# The Windows-specific prefix triggers special formatting.
-				if ( $line =~ /^#@/ ) {
+				if ( $line =~ /^#@</ ) {
 					$line    =~ s/^#@//;
 					$class   = 'winspe';
 					$winspe  = ' title="Uniquement sous Windows"';
