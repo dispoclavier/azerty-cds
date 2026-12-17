@@ -36,31 +36,28 @@
 #   See # # Comma-shaped quotation marks
 #
 #
-#   "Ê" key emulation
+#   Emulating an "ê" key by ‹dead_circumflex›
 #
-#   By outputting the digraphs "êl", "êm", "ên", "êp", "êq", "êt", and "êv",
-#   ‹dead_circumflex› behaves like an "ê" key. Windows supports this feature
-#   when the dead key is assigned the appropriate dead character, "ê" U00EA
-#   LATIN SMALL LETTER E WITH CIRCUMFLEX in this case. Linux and macOS support
-#   longer strings as well, so that "êq" is completed to "êqu", "êch" by ‹x› is
-#   added, and uppercase is supported as well.
+#   By outputting the digraphs "êl", "êm", "ên", "êp", "êr", "êq", "êt", and
+#   "êv", ‹dead_circumflex› behaves like an "ê" key. The "Ê" key is so useful
+#   when writing French or Breton that some keyboard layouts feature it on
+#   level-1/level-2 live key positions.
+#
+#   Windows supports this feature if the dead key is assigned the appropriate
+#   dead character, "ê" U00EA LATIN SMALL LETTER E WITH CIRCUMFLEX in this
+#   case. Linux and macOS support longer strings as well, with uppercase, "êq"
+#   expanded to "êqu", and "êch" by ‹x› added.
 #   See kbdeadtrans.c * Diacriticized letter key emulations
 #
-#   Unable to output "êch" at once, Windows native layout drivers can map ‹X›
-#   to "Ɛ" U0190 and ‹x› to "ɛ" U025B instead, matching the group-1 support.
+#   Unable to output "êch" at once, Windows-style layout drivers can map ‹X› to
+#   "Ɛ" U0190 and ‹x› to "ɛ" U025B instead, matching these letters’ group-1
+#   support.
 #   See #+# GROUP_1
 #
-#   The underlying language structure is that the letters l, m, n, p, q, t, v,
-#   and x do not exist as precomposed letters with circumflex accent, and most
-#   of these are not in usage either with combining circumflex as known
-#   composed letters. Those that are need to be overridden, so as to prioritize
-#   the "Ê" key emulation sequences.
-#
-#   French usage information by courtesy of _La fée des lettres_.
-#   https://www.motsavec.com
-#
-#   This is the full list of composed letters unsupported for the sake of the
-#   "ê" key emulation:
+#   This feature is backed by the fact that the letters l, m, n, p, q, r, t, v,
+#   and x do not exist precomposed with circumflex accent and are scarcely used
+#   with combining circumflex accent either. The two commented-out casing pairs
+#   are:
 #
 #       ‹dead_circumflex›‹M› : "M̂" # U004D U0302 LATIN CAPITAL LETTER M WITH CIRCUMFLEX: Min Nan
 #       ‹dead_circumflex›‹m› : "m̂" # U006D U0302 LATIN SMALL LETTER M WITH CIRCUMFLEX: Min Nan
@@ -70,11 +67,14 @@
 #   By courtesy of FrathWiki.
 #   https://www.frathwiki.com/Circumflex
 #
-#   For maintainability, these overridden sequences have been removed.
-#   https://github.com/dispoclavier/azerty-cds/commit/f1d465e92b885ae0659bfaa5d3d418f18b7f2b13
+#   French usage information by courtesy of La fée des lettres.
+#   https://www.motsavec.com
 #
-#   Likewise, a "Ç" key is emulated for use on the Canadian French variant.
-#   See #*# CEDILLA
+#   Breton usage information by courtesy of Gemini.
+#   https://share.google/aimode/kzqk9AjhBzV0HTF3j
+#
+#   Likewise, a "ç" key is emulated for use on the Canadian French variant.
+#   See #   Emulating a "ç" key by ‹dead_cedilla›
 #
 #
 #   Superscripts in ‹dead_circumflex›
@@ -137,9 +137,6 @@
 #   Given that consistently with the French AZERTY keyboard layout, in French
 #   mode, ‹dead_circumflex› has an unshifted key position, it is used for
 #   various shortcuts.
-#
-#   In the first place, ‹R› and ‹r› are used as a shortcut to "Ř" U0158 and
-#   "ř" U0159, second-most frequent háček letter after "ě" U011B.
 #
 #   A small set of group-1 letters are supported in ‹dead_circumflex› single
 #   press additionally to their double-press support: "Ɖ" U0189 by ‹B›,
@@ -436,14 +433,22 @@
 <Multi_key><less>                                                                              <L> : "ÊL" # U00CA U004C French: "Ê" key emulation
 <dead_circumflex>                                                                              <l> : "êl" # U00EA U006C French: "Ê" key emulation
 <Multi_key><less>                                                                              <l> : "êl" # U00EA U006C French: "Ê" key emulation
-<dead_circumflex>                                                                              <M> : "ÊM" # U00CA U004D French: "Ê" key emulation; overrides "M̂" # U004D U0302
-<Multi_key><less>                                                                              <M> : "ÊM" # U00CA U004D French: "Ê" key emulation; overrides "M̂" # U004D U0302
-<dead_circumflex>                                                                              <m> : "êm" # U00EA U006D French: "Ê" key emulation; overrides "m̂" # U006D U0302
-<Multi_key><less>                                                                              <m> : "êm" # U00EA U006D French: "Ê" key emulation; overrides "m̂" # U006D U0302
-<dead_circumflex>                                                                              <N> : "ÊN" # U00CA U004E French: "Ê" key emulation; overrides "N̂" # U004E U0302
-<Multi_key><less>                                                                              <N> : "ÊN" # U00CA U004E French: "Ê" key emulation; overrides "N̂" # U004E U0302
-<dead_circumflex>                                                                              <n> : "ên" # U00EA U006E French: "Ê" key emulation; overrides "n̂" # U006E U0302
-#   Multikey conflicts with "↶" U21B6.                                                         <n> : "ên" # U00EA U006E French: "Ê" key emulation; overrides "n̂" # U006E U0302
+#dead_circumflex>                                                                              <M> : "M̂" # U004D U0302 LATIN CAPITAL LETTER M WITH CIRCUMFLEX: Min Nan
+#Multi_key><less>                                                                              <M> : "M̂" # U004D U0302 LATIN CAPITAL LETTER M WITH CIRCUMFLEX: Min Nan
+#dead_circumflex>                                                                              <m> : "m̂" # U006D U0302 LATIN SMALL LETTER M WITH CIRCUMFLEX: Min Nan
+#Multi_key><less>                                                                              <m> : "m̂" # U006D U0302 LATIN SMALL LETTER M WITH CIRCUMFLEX: Min Nan
+<dead_circumflex>                                                                              <M> : "ÊM" # U00CA U004D French: "Ê" key emulation
+<Multi_key><less>                                                                              <M> : "ÊM" # U00CA U004D French: "Ê" key emulation
+<dead_circumflex>                                                                              <m> : "êm" # U00EA U006D French: "Ê" key emulation
+<Multi_key><less>                                                                              <m> : "êm" # U00EA U006D French: "Ê" key emulation
+#dead_circumflex>                                                                              <N> : "N̂" # U004E U0302 LATIN CAPITAL LETTER N WITH CIRCUMFLEX: Min Nan
+#Multi_key><less>                                                                              <N> : "N̂" # U004E U0302 LATIN CAPITAL LETTER N WITH CIRCUMFLEX: Min Nan
+#dead_circumflex>                                                                              <n> : "n̂" # U006E U0302 LATIN SMALL LETTER N WITH CIRCUMFLEX: Min Nan
+#Multi_key><less>                                                                              <n> : "n̂" # U006E U0302 LATIN SMALL LETTER N WITH CIRCUMFLEX: Min Nan
+<dead_circumflex>                                                                              <N> : "ÊN" # U00CA U004E French: "Ê" key emulation
+<Multi_key><less>                                                                              <N> : "ÊN" # U00CA U004E French: "Ê" key emulation
+<dead_circumflex>                                                                              <n> : "ên" # U00EA U006E French: "Ê" key emulation
+#   Multikey conflicts with "↶" U21B6.                                                         <n> : "ên" # U00EA U006E French: "Ê" key emulation
 <dead_circumflex>                                                                              <O> : "Ô" U00D4 # LATIN CAPITAL LETTER O WITH CIRCUMFLEX
 #   Multikey conflicts with "⥀" U2940.                                                         <O> : "Ô" U00D4 # LATIN CAPITAL LETTER O WITH CIRCUMFLEX
 <dead_circumflex>                                                                              <o> : "ô" U00F4 # LATIN SMALL LETTER O WITH CIRCUMFLEX
@@ -456,6 +461,10 @@
 <Multi_key><less>                                                                              <Q> : "ÊQU" # U00CA U0051 U0055 French: "Ê" key emulation
 <dead_circumflex>                                                                              <q> : "êqu" # U00EA U0071 U0075 French: "Ê" key emulation
 <Multi_key><less>                                                                              <q> : "êqu" # U00EA U0071 U0075 French: "Ê" key emulation
+<dead_circumflex>                                                                              <R> : "ÊR" # U00CA U0052 Breton: "Ê" key emulation
+<Multi_key><less>                                                                              <R> : "ÊR" # U00CA U0052 Breton: "Ê" key emulation
+<dead_circumflex>                                                                              <r> : "êr" # U00EA U0072 Breton: "Ê" key emulation
+<Multi_key><less>                                                                              <r> : "êr" # U00EA U0072 Breton: "Ê" key emulation
 <dead_circumflex>                                                                              <S> : "Ŝ" U015C # LATIN CAPITAL LETTER S WITH CIRCUMFLEX
 <Multi_key><less>                                                                              <S> : "Ŝ" U015C # LATIN CAPITAL LETTER S WITH CIRCUMFLEX
 <dead_circumflex>                                                                              <s> : "ŝ" U015D # LATIN SMALL LETTER S WITH CIRCUMFLEX
@@ -1174,7 +1183,7 @@
 #   dead_caron
 #   Multikey: ¦>
 #
-#   For consistency with undiacriticized Czech spelling "haček" following
+#   For consistency with undiacriticized Czech spelling "háček" following
 #   Ken Whistler, this dead key is spelled "HACEK" rather than "HATCHEK".
 #   https://www.unicode.org/notes/tn24/NamesList-4.1.0en_US.txt
 #   https://www.unicode.org/notes/tn24/
@@ -1515,14 +1524,10 @@
 #   Multikey conflicts with "⥁" U2941.                                                         <o> : "ǒ" U01D2 # LATIN SMALL LETTER O WITH CARON
 <dead_caron>                                                                                   <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
 <Multi_key><greater>                                                                           <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
-<dead_circumflex>                                                                              <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
-<Multi_key><less>                                                                              <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
 <dead_circumflex><dead_circumflex>                                                             <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
 <Multi_key><less><less>                                                                        <R> : "Ř" U0158 # LATIN CAPITAL LETTER R WITH CARON
 <dead_caron>                                                                                   <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
 <Multi_key><greater>                                                                           <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
-<dead_circumflex>                                                                              <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
-<Multi_key><less>                                                                              <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
 <dead_circumflex><dead_circumflex>                                                             <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
 <Multi_key><less><less>                                                                        <r> : "ř" U0159 # LATIN SMALL LETTER R WITH CARON
 <dead_caron>                                                                                   <S> : "Š" U0160 # LATIN CAPITAL LETTER S WITH CARON
@@ -3766,15 +3771,15 @@
 #   https://www.frathwiki.com/Cedilla
 #
 #
-#   "Ç" key emulation
+#   Emulating a "ç" key by ‹dead_cedilla›
 #
-#   The polygraphs with "a", "o" and "u" make the dead_cedilla key behave like a
-#   "Ç" key in all relevant cases, along the lines of the "Ê" key emulation,
-#   for the Canadian French QWERTY variant.
-#   See #*# CIRCUMFLEX
+#   By outputting the digraphs "ça", "ço", and "çu", ‹dead_cedilla› behaves
+#   like a "ç" key, along the lines of the "ê" key emulation, for the
+#   Canadian French QWERTY variant.
+#   See #   Emulating an "ê" key by ‹dead_circumflex›
 #
 #
-#   Dotted numbers
+#   Dotted numbers in ‹dead_cedilla›
 #
 #   Digits yield numbers 1 through 10 followed by a period, as an experimental
 #   convenience. Numbers 11..20 are in dead_belowcomma.
@@ -4005,7 +4010,7 @@
 #
 #   Digits yield numbers 11 through 20 followed by a period, as an experimental
 #   convenience, while parenthesized digits and letters are not supported.
-#   Numbers 1..10 followed by a period are in dead_cedilla.
+#   Numbers 1..10 followed by a period are in ‹dead_cedilla›.
 #   See #*# CEDILLA
 #
 <dead_belowcomma>                                                                          <space> : "̦" U0326 # COMBINING COMMA BELOW

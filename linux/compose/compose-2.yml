@@ -117,7 +117,7 @@
 #   with the longstanding « ¦' » for acute accent.
 #
 #   Another reason to adopt new-school is that in en_US.UTF-8/Compose, the
-#   comma is used for both dead_cedilla and dead_ogonek, resulting in a
+#   comma is used for both ‹dead_cedilla› and dead_ogonek, resulting in a
 #   conflict on "E", that en_US.UTF-8/Compose works around by using cedilla
 #   instead of comma in the multikey sequences yielding "Ȩ" U0228 and
 #   "ȩ" U0229, that would otherwise conflict with "Ę" U0118 and "ę" U0119.
@@ -522,7 +522,7 @@
 #   used to emulate it by multikey is dead_abovedot, placed on key "U", where
 #   level-3 ampersand is unrelated.
 #
-#   The other exception is dead_cedilla on the "comma" key B07, where level 3
+#   The other exception is ‹dead_cedilla› on the "comma" key B07, where level 3
 #   is used for question mark, that is not an equivalent of any dead key
 #   either.
 #
@@ -15445,7 +15445,7 @@
 #   Multikey: ¦[
 #
 #   Given dead_ogonek’s legacy hitchhiking the multikey equivalents of
-#   dead_belowcomma: semicolon, and dead_cedilla: comma, a new-school
+#   dead_belowcomma: semicolon, and ‹dead_cedilla›: comma, a new-school
 #   alternative is required. So, bracketleft is convenient with its
 #   shape-driven mnemonic, as in en_US.UTF-8/Compose it occurs only twice.
 #

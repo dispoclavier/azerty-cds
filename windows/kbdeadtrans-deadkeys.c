@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Remove "ř" by dead_circumflex           7.1.0+28.0 Thu 2026-12-17T1114+0100
 * Complete and correct sequences          7.1.0+27.0 Wed 2026-12-16T2018+0100
 * Update                                  7.1.0+25.3 Sun 2026-12-06T2301+0100
 * Update                                  7.1.0+23.2 Thu 2026-12-04T0333+0100
@@ -3362,8 +3363,6 @@
 /*<!circumflex>                                                    */ DEADTRANS( 0x00D7	,0x00EA	,0x2A36	,0x0000), // "×" ➔ "⨶" U+2A36 CIRCLED MULTIPLICATION SIGN WITH CIRCUMFLEX ACCENT
 /*<!circumflex>                                                    */ DEADTRANS( L'O'	,0x00EA	,0x00D4	,0x0000), // "O" ➔ "Ô" U+00D4 LATIN CAPITAL LETTER O WITH CIRCUMFLEX
 /*<!circumflex>                                                    */ DEADTRANS( L'o'	,0x00EA	,0x00F4	,0x0000), // "o" ➔ "ô" U+00F4 LATIN SMALL LETTER O WITH CIRCUMFLEX
-/*<!circumflex>                                                    */ DEADTRANS( L'R'	,0x00EA	,0x0158	,0x0000), // "R" ➔ "Ř" U+0158 LATIN CAPITAL LETTER R WITH CARON
-/*<!circumflex>                                                    */ DEADTRANS( L'r'	,0x00EA	,0x0159	,0x0000), // "r" ➔ "ř" U+0159 LATIN SMALL LETTER R WITH CARON
 /*<!circumflex>                                                    */ DEADTRANS( L'S'	,0x00EA	,0x015C	,0x0000), // "S" ➔ "Ŝ" U+015C LATIN CAPITAL LETTER S WITH CIRCUMFLEX
 /*<!circumflex>                                                    */ DEADTRANS( L's'	,0x00EA	,0x015D	,0x0000), // "s" ➔ "ŝ" U+015D LATIN SMALL LETTER S WITH CIRCUMFLEX
 /*<!circumflex>                                                    */ DEADTRANS( 0x00B3	,0x00EA	,0x2033	,0x0000), // "³" ➔ "″" U+2033 DOUBLE PRIME
