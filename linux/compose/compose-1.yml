@@ -190,7 +190,7 @@
 #
 #
 #
-### Multicharacter strings for live keys
+#@# Multicharacter strings for live keys
 #
 #   Provided that the X Input Method (XIM) is enabled, XCompose can output
 #   multiple characters at once, by dead keys and multikey but also on live
@@ -255,7 +255,7 @@
 #   http://www.kreativekorp.com/ucsur/
 #
 #
-# # Notes about syntax and terms
+#=# Notes about syntax and terms
 #
 #   Characters and dead keys are referred to by their X11 keysyms as defined in
 #   keysymdef.h.
@@ -264,7 +264,7 @@
 #   For external documentation, generic X11 keysyms for Unicode characters need
 #   to be converted to Unicode code points by adding the plus sign next to the
 #   leading "U".
-#   See # # Notes about documentation
+#   See #=# Notes about documentation
 #
 #   For development, maintenance and reference, UnicodeData.txt is formatted by
 #   the script format-UnicodeData-txt.pl.
@@ -277,7 +277,7 @@
 #   https://www.unicode.org/charts/PDF/U0000.pdf
 #
 #
-#   End of line comments
+#_# End of line comments
 #
 #   All lines containing a compose sequence also contain a comment before the
 #   end of line, for safety, because sequences without a trailing numbersign
@@ -287,7 +287,7 @@
 #   https://www.x.org/releases/X11R7.5/doc/man/man5/Compose.5.html
 #
 #
-#   Headings
+#_# Headings
 #
 #   Section headings have three leading hashes for visibility. Below is a set
 #   of subsection levels with or without special markup depending on importance
@@ -296,21 +296,21 @@
 #   When the script generate-html-tables.pl parses the multikey section, it
 #   starts a new subsection partial table file at each leading `#^# `, while in
 #   the deadkey section, it does so at each leading `#*# `.
-#   See # # Notes about documentation
+#   See #=# Notes about documentation
 #
 #   Annotations feature subsection headings marked up by two leading hashes,
 #   each followed by a space. Inside these subsections, low-level subsection
 #   headings without extra markup may occur, like here.
 #
 #
-#   Key positions
+#_# Key positions
 #
 #   As a shorthand for key and level references, the user-perceived, 1-based
 #   level number is appended to the ISO key code using an underscore:
 #   [A-E](0[0-9]|1[0-2])_[1-8]
 #
 #
-#   Cross-references
+#_# Cross-references
 #
 #   All headings may be used in cross-references starting with "#   See ". Some
 #   frequent line starts like "#   Multikey conflicts with" followed by an
@@ -321,10 +321,10 @@
 #   As a consequence, edits need to be synced by global search-and-replace.
 #
 #
-#   Multikey sequence notation
+#_# Multikey sequence notation
 #
 #   The broken bar "¦" U00A6 is repurposed as multikey symbol.
-#   See # # Symbols for multikey
+#   See #=# Symbols for multikey
 #
 #   For readability, inline literal multikey sequences are bracketed with
 #   French-style (no-break thin) space padded double angle quotation marks,
@@ -337,14 +337,14 @@
 #   that NBTSP would be pointless with fixed-width fonts and hard line breaks.
 #
 #
-#   Spelling of "multikey"
+#_# Spelling of "multikey"
 #
 #   The word "multikey" is not hyphenated. “Multi words are not hyphenated
 #   unless such spelling makes for awkward reading.”
 #   https://brand.tennessee.edu/content-strategy/writing-guide/spelling-and-hyphenation/
 #
 #
-# # Breton trigraph
+#=# Breton trigraph
 #
 #   As Breton uses "c" only as part of the polygraphs "cʼh" and "ch", keyboard
 #   layouts for Breton may feature these as all-in-one strings in lowercase,
@@ -407,7 +407,7 @@
 #
 #   Additionally, the letter apostrophe in isolation is in group 1 of
 #   ‹apostrophe› and ‹rightsinglequotemark›.
-#   See # # C08 apostrophe
+#   See #=# C08 apostrophe
 #
 #   These live key sequences of the Breton trigraph are defined here.
 #
@@ -416,9 +416,9 @@
 <C_H> : "CʼH" # cited and quoted above.
 #
 #
-# # Punctuation spacing for French, regular with U202F NBTSP
+#=# Punctuation spacing for French, regular with U202F NBTSP
 #
-#   French usage of no-break thin space
+#_# French usage of no-break thin space
 #
 #   This is regular typesetting at Imprimerie nationale except for colon and
 #   quotation marks, although the latter are typeset with narrow space in the
@@ -469,7 +469,7 @@
 #   latter was designed to be no-break but was ultimately released as breaking.
 #
 #
-#   No-break thin space in the Unicode Standard
+#_# No-break thin space in the Unicode Standard
 #
 #   Indeed, U202F NARROW NO-BREAK SPACE (NNBSP), also known as "no-break thin
 #   space", is a character that despite being initially encoded for Mongolian
@@ -582,7 +582,7 @@
 #   https://www.unicode.org/versions/Unicode15.0.0/UnicodeStandard-15.0.pdf#page=45
 #
 #
-#   No-break thin space in CLDR
+#_# No-break thin space in CLDR
 #
 #   Consistently, in CLDR, U202F is the no-break thin space, short NBTSP, since
 #   2024-08-01T1742-0700 (merge date of a commit from 2024-06-25T1448-0700).
@@ -653,7 +653,7 @@
 #   https://www.unicode.org/L2/L2020/20088-uax14-spaces.pdf
 #
 #
-#   Input method for NBTSP in association
+#_# Input method for NBTSP in association
 #
 #   As of punctuation spacing automation while writing, there is a feedback
 #   item submitted while commenting an LDML extension designed for SIL/Keyman:
@@ -682,7 +682,7 @@
 <UEF67> : " ›" # U202F U203A
 #
 #
-# # Abbreviation "Numéro" with trailing space
+#=# Abbreviation "Numéro" with trailing space
 #
 #   On Linux, the "Numéro" abbreviation is provided in lowercase and titlecase,
 #   which use only the regular superscript lowercase "ᵒ" U1D52 MODIFIER LETTER
@@ -697,15 +697,15 @@
 #   the Unicode Common Locale Data Repository.
 #   https://cldr.unicode.org/translation/units/unit-names-and-patterns
 #   https://github.com/unicode-org/cldr/blob/2dc55845db031c0d1c2327f2a7f0d030f631de54/common/main/fr.xml#L11417
-#   See #   No-break thin space in CLDR
-#   See #   No-break thin space in the Unicode Standard
-#   See #   French usage of no-break thin space
+#   See #_# No-break thin space in CLDR
+#   See #_# No-break thin space in the Unicode Standard
+#   See #_# French usage of no-break thin space
 #
 <UEF68> : "nᵒ " # U006E U1D52 U202F
 <UEF69> : "Nᵒ " # U004E U1D52 U202F
 #
 #
-# # Abbreviation "Numéro" without spacing
+#=# Abbreviation "Numéro" without spacing
 #
 #   These strings are pointless as they fail to meet user expectations raised
 #   by keyboard layouts supporting semi-automated punctuation spacing, but they
@@ -716,7 +716,7 @@
 <UEF6B> : "Nᵒ" # U004E U1D52
 #
 #
-# # Bracketed ellipsis
+#=# Bracketed ellipsis
 #
 #   As used in shortened quotations. Although the constituents are in synergy
 #   on keys C08, C11, C09, an all-in-one alternative is provided one level up
@@ -725,7 +725,7 @@
 <UEF6C> : "[…]" # U005B U2026 U005D
 #
 #
-# # Double zero
+#=# Double zero
 #
 #   Primarily intended for the level-5 numpad. On the dedicated numpad, this
 #   may be mapped to Shift + KP_0 thanks to deactivating the redundant cursor
@@ -739,10 +739,10 @@
 #   double zeros on AltFr + N and AltFr + B. As a consequence, this triple zero
 #   was dropped. But later (2021-07-01T0458+0200) it was re-added as UEF7D for
 #   Shift + KP_1.
-#   See # # Prefixes, and triple zero for numpad
+#   See #=# Prefixes, and triple zero for numpad
 #
 #
-# # Justifying no-break spaces
+#=# Justifying no-break spaces
 #
 #   NO-BREAK SPACE U00A0 is tailored as fixed-width in word processors other
 #   than Microsoft Word 2013, because it is misused for punctuation spacing in
@@ -776,7 +776,7 @@
 #       be supported, as it has 10 years of precedent in that role.
 #
 #
-# # Punctuation spacing for French, legacy
+#=# Punctuation spacing for French, legacy
 #
 #   These legacy fallbacks are limited to Latin-1/Latin-9 and use U00A0 NBSP.
 #
@@ -800,7 +800,7 @@
 <UEF77> : " ›" # U00A0 U203A not mentioned by Imprimerie nationale
 #
 #
-# # Abbreviation "Numéro" with legacy NBSP
+#=# Abbreviation "Numéro" with legacy NBSP
 #
 #   With regular superscript "ᵒ" U1D52.
 #
@@ -808,17 +808,17 @@
 <UEF79> : "Nᵒ " # U004E U1D52 U00A0
 #
 #
-# # Prefixes, and triple zero for numpad
+#=# Prefixes, and triple zero for numpad
 #
 <UEF7A> : "&#"   # Decimal NCR
 <UEF7B> : "&#x"  # Hexadecimal NCR
 <UEF7C> : "0x"   # Hexadecimal number
-<UEF7D> : "000"  # See # # Double zero
+<UEF7D> : "000"  # See #=# Double zero
 <UEF7E> : "\\u{" # C, JS, Java, Ruby, Rust
 <UEF7F> : "\\x{" # Perl
 #
 #
-# # Punctuation spacing for French using U2009 TSP, UFEFF ZWNBSP
+#=# Punctuation spacing for French using U2009 TSP, UFEFF ZWNBSP
 #
 #   This is a workaround with the status of an acceptable fallback, given that
 #   in most fonts, NBTSP has the same width as THIN SPACE, which has line
@@ -850,7 +850,7 @@
 <UEF87> : " ﻿›" # U2009 UFEFF U203A
 #
 #
-# # Abbreviation "Numéro" with TSP ZWNBSP
+#=# Abbreviation "Numéro" with TSP ZWNBSP
 #
 #   With regular superscript "ᵒ" U1D52.
 #
@@ -858,12 +858,12 @@
 <UEF89> : "Nᵒ ﻿" # U004E U1D52 U2009 UFEFF
 #
 #
-# # Composed no-break THIN SPACE - ZWNBSP string in isolation
+#=# Composed no-break THIN SPACE - ZWNBSP string in isolation
 #
 <UEF8A> : " ﻿" # U2009 UFEFF
 #
 #
-# # Named entities for SGML, HTML, XML and XHTML
+#=# Named entities for SGML, HTML, XML and XHTML
 #
 #   Using "&apos;" may be discouraged, but it may be required in XML, and it is
 #   supported in HTML5.
@@ -887,7 +887,7 @@
 #       used, at least in attribute values.
 #
 #
-# # Punctuation spacing for French using U2009 THIN SPACE, U2060 WORD JOINER
+#=# Punctuation spacing for French using U2009 THIN SPACE, U2060 WORD JOINER
 #
 #   This is an acceptable fallback, given that in most fonts NBTSP has the same
 #   width as THIN SPACE, and THIN SPACE has line breaking class Break After.
@@ -907,7 +907,7 @@
 <UEF97> : " ⁠›" # U2009 U2060 U203A
 #
 #
-# # Abbreviation "Numéro" with TSP WJ
+#=# Abbreviation "Numéro" with TSP WJ
 #
 #   With regular superscript "ᵒ" U1D52.
 #
@@ -915,19 +915,19 @@
 <UEF99> : "Nᵒ ⁠" # U004E U1D52 U2009 U2060
 #
 #
-# # Composed no-break THIN SPACE - WJ string in isolation
+#=# Composed no-break THIN SPACE - WJ string in isolation
 #
 <UEF9A> : " ⁠" # U2009 U2060
 #
 #
-# # HTML entity for no-break space
+#=# HTML entity for no-break space
 #
 #   Defined as justifying in Unicode, and handled as such in user agents.
 #
 <UEF9B> : "&nbsp;" # U00A0 NO-BREAK SPACE
 #
 #
-# # Numeric character references of spaces
+#=# Numeric character references of spaces
 #
 #   Hexadecimal is preferred for readability.
 #
@@ -942,10 +942,10 @@
 #       U2002 through U200A were originally designed to be no-break.
 #   [4] No-break thin space NBTSP, has become a usable avatar of
 #       U2009 THIN SPACE as originally intended.
-#       See # # Punctuation spacing for French, regular with U202F NBTSP
+#       See #=# Punctuation spacing for French, regular with U202F NBTSP
 #
 #
-# # Unicode prefix
+#=# Unicode prefix
 #
 #   "U+" is an ASCII-fied "⊎" U228E MULTISET UNION.
 #   https://unicode.org/mail-arch/unicode-ml/y2005-m11/0060.html
@@ -957,7 +957,7 @@
 <UEF9F> : "U+" #
 #
 #
-# # Output of version number
+#=# Output of version number
 #
 #   <UEFA0> : For ease of maintenance, this is defined in the file header.
 #
@@ -973,17 +973,17 @@
 #   https://github.com/dispoclavier/azerty-cds/releases/tag/v1.0.0
 #
 #
-# # Output of keyboard layout variant descriptor
+#=# Output of keyboard layout variant descriptor
 #
 #   The relevant string is mapped at level 4 of the Escape key.
 #
-#   The Belgian layout variant comes without its remapped variant because
+#   The Belgian layout variant comes without any remapped variant because
 #   the point of having a Belgian variant is a reasonable amount of sideways
 #   compatibility with Belgian AZERTY, and remapping defeats this point.
 #
 #   These descriptors are output with the layout ID and a trailing space for
 #   convenience.
-#   See #   End of line comments
+#   See #_# End of line comments
 #
 #<UEFA1> : "Français France disposition de clavier semi-automatique – kbfrFRs " #
 <UEFA1> : "AZERTY CDS retouché – kbfrFRs " #
@@ -1015,7 +1015,7 @@
 <UEFAF> : "" #
 #
 #
-# # Phone key emoji
+#=# Phone key emoji
 #
 #   These require both the emoji style variation selector UFE0F (while Twitter
 #   displays these keycaps as emoji even in its absence) and U20E3  ⃣ COMBINING
@@ -1039,30 +1039,30 @@
 #   START_MULTIKEY
 #
 #
-### Multikey sequences
+#@# Multikey sequences
 #
 #   In this file, the reference for XCompose sequences is en_US.UTF-8/Compose,
 #   as it is used and has been designed in France.
 #   https://xorg.freedesktop.org/releases/current/doc/libX11/i18n/compose/en_US.UTF-8.html
 #
 #
-# # Design of multikey sequences
+#=# Design of multikey sequences
 #
 #   The sequence length limit reportedly varies by software, but 9 keysyms is a
 #   safe maximum, with 2^3 elements after the triggering ‹Multi_key› press.
 #
 #   Brevity is key. Non-critical elements are omitted.
 #   See #^# Western Zodiacal Signs
-#   See # # Design of math sequences
-#   See #   Streamlining
-#   See #   Conflictlessness check
+#   See #=# Design of math sequences
+#   See #_# Streamlining
+#   See #_# Conflictlessness check
 #
 #   The resulting truncated sequences may be less intuitive and thus less
 #   memorable.
-#   See # # Notes about documentation
+#   See #=# Notes about documentation
 #
 #
-# # Notes for maintenance
+#=# Notes for maintenance
 #
 #   For display in browsers as full-fledged web pages rather than merely in
 #   plain text, the content of this file needs to be duplicated in 3 partials
@@ -1072,10 +1072,13 @@
 #   https://github.com/dispoclavier/azerty-cds/blob/main/linux/compose/compose-2.yml
 #   https://github.com/dispoclavier/azerty-cds/blob/main/linux/compose/compose-3.yml
 #
+#
+#_# Windows-specific output
+#
 #   Lines starting with "#@" provide Windows-specific alternative output, as
 #   this file is also the source code for the XCompose-to-C transpiler and for
 #   dead key and multikey HTML tables.
-#   See # # Notes about documentation
+#   See #=# Notes about documentation
 #   See windows/outils/dead-key-convert.pl
 #
 #   Digits and basic ASCII mathematical operators in cross-platform compatible
@@ -1085,16 +1088,16 @@
 #   For maintainability, there is no space between the leading keysyms, but
 #   part of the keysyms may be aligned to the end for readability, and there
 #   may also be gaps for this purpose.
-#   See # # Circled by leading parenthesis
+#   See #=# Circled by leading parenthesis
 #   See #^# Alt code emulation
 #
 #   Unused slots in letter groups are populated with the group number and
 #   omitted in the documentation.
-#   See # # Maintenance of letter groups
+#   See #=# Maintenance of letter groups
 #
 #   The colon alignment in column 100 is based on the longest multikey
 #   sequences in terms of keysym chain string length.
-#   See # # SUPERSCRIPT&CURL&GROUP_4
+#   See #.# SUPERSCRIPT&CURL&GROUP_4
 #   See "𐞉" U10789
 #   See "𐞫" U107AB
 #
@@ -1103,7 +1106,7 @@
 #   (plus the leading "#   ").
 #
 #
-#   Conflictlessness check
+#_# Conflictlessness check
 #
 #   Conflicts and duplicates can be checked following a protocol like this one,
 #   where the first steps are automated using the "bhughes339.replacerules"
@@ -1126,29 +1129,29 @@
 #   ‹nobreakspace› and ‹U202F› are grouped conveniently and sorted last by
 #   means of a prepended "~".
 #   See outils/settings.json:improveXComposeSortability
-#   See # # Dead keys not included in keysymdef.h
+#   See #=# Dead keys not included in keysymdef.h
 #
 #   The removal of padding spaces is included, as it does not affect sorting.
 #   This facilitates reviews for redundancies to be redacted for a streamlined
 #   user experience.
-#   See #   Streamlining
-#   See # # Design of multikey sequences
+#   See #_# Streamlining
+#   See #=# Design of multikey sequences
 #
 #
-# # Notes about documentation
+#=# Notes about documentation
 #
 #   This file is also the source code for HTML table partials generated by the
 #   script generate-html-tables.pl documenting dead key and multikey sequences.
 #   See #*# MULTIKEY
-#   See ### Mathematical symbols by multikey
-#   See ### Dead keys
-#   See ### Group dead key introduction
+#   See #@# Mathematical symbols by multikey
+#   See #@# Dead keys
+#   See #@# Group dead key introduction
 #   https://github.com/dispoclavier/azerty-cds/tree/main/linux/outils
 #
 #   Polytonic and monotonic Greek is documented in an extra table since
 #   version 6.1.1 when it was included in the transpilation.
-#   See ### Greek with diacritics
-#   See # # End note about polytonic Greek
+#   See #@# Greek with diacritics
+#   See #=# End note about polytonic Greek
 #
 #   While processing the multikey section the script expects a caret between
 #   the leading hashes of a subsection heading to start an HTML table partial
@@ -1161,8 +1164,8 @@
 #   The letter groups and the space and symbol groups are also documented
 #   online in screenshots with tooltips. The spreadsheets of which these
 #   screenshots have been made are dumped in plain text in this file.
-#   See # # Space and symbol group overview
-#   See # # Letter group overview
+#   See #=# Space and symbol group overview
+#   See #=# Letter group overview
 #   https://dispoclavier.com/img/symboles.png
 #   https://dispoclavier.com/img/lettres.png
 #   https://dispoclavier.com/azerty-cds/touches-mortes/groupe/#groupes-des-symboles
@@ -1171,7 +1174,7 @@
 #   The plus sign omitted in Unicode code points for compatibility with X11
 #   keysyms needs to be re-added for documentation.
 #   See outils/settings.json:formatChangelog
-#   See # # Notes about syntax and terms
+#   See #=# Notes about syntax and terms
 #
 #   Sequences starting with "#@" are designed to compensate Windows users for a
 #   defective dead key implementation which disregards the official Unicode
@@ -1180,7 +1183,7 @@
 #   single place, while in the HTML tables the Windows-specific sequences are
 #   conveniently highlighted and annotated in tooltips.
 #   https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/#G1076
-#   See # # Notes for maintenance
+#   See #=# Notes for maintenance
 #
 #
 #*# MULTIKEY
@@ -1189,7 +1192,7 @@
 #
 #   In documentation, multikey sequences are noted in space-padded angle quotes
 #   with a leading "¦" (‹dead_diaeresis›‹backslash› or ‹Multi_key›‹Multi_key›).
-#   See #   Multikey sequence notation
+#   See #_# Multikey sequence notation
 #
 #   Many characters supported by multikey in this section are also supported by
 #   dead keys, but for maintainability these are not cross-referenced.
@@ -1215,13 +1218,13 @@
 #   equivalents, in this case by ‹Multi_key›‹asciicircum›‹[the letter]›, except
 #   on Windows due to its inability to support complete layout drivers.
 #   See #*# SUPERSCRIPT
-#   See # # Multikey equivalents
+#   See #=# Multikey equivalents
 #   See windows/outils/dead-key-convert.pl # Multikey
 #
 #   The two historic ordinal indicators are supported with alphabetic mnemonics
 #   in group 12 of "^" on key "A", and in group 12 of "{" on key "O".
-#   See # # D01 asciicircum
-#   See # # D09 braceleft
+#   See #=# D01 asciicircum
+#   See #=# D09 braceleft
 #
 #   The following intuitive, case-sensitive, underscore-terminated multikey
 #   sequences add to this support in the symbol groups. Underscore termination
@@ -1231,11 +1234,11 @@
 #   In many fonts, the legacy ordinal indicators have glyphs featuring a line
 #   below, which is not preferred in French and makes "º" U00BA unfit for use
 #   in the abbreviation of "numéro".
-#   See # # Abbreviation "Numéro" with trailing space
-#   See # # Abbreviation "Numéro" without spacing
-#   See # # Abbreviation "Numéro" with legacy NBSP
-#   See # # Abbreviation "Numéro" with TSP ZWNBSP
-#   See # # Abbreviation "Numéro" with TSP WJ
+#   See #=# Abbreviation "Numéro" with trailing space
+#   See #=# Abbreviation "Numéro" without spacing
+#   See #=# Abbreviation "Numéro" with legacy NBSP
+#   See #=# Abbreviation "Numéro" with TSP ZWNBSP
+#   See #=# Abbreviation "Numéro" with TSP WJ
 #
 <Multi_key><a><underscore>                                                                         : "ª" U00AA # FEMININE ORDINAL INDICATOR
 <Multi_key><o><underscore>                                                                         : "º" U00BA # MASCULINE ORDINAL INDICATOR
@@ -1285,7 +1288,7 @@
 #   consistently with the glyph and with the legacy ordinal indicators
 #   "ª" U00AA, "º" U00BA, so as to prevent a conflict with "⊽" U22BD by
 #   « ¦NOR ».
-#   See #^# Legacy ordinal indicators
+#   See #^# Traditional ordinal indicators
 #
 #   Precomposed ("℃" U2103, "℉" U2109, "Å" U212B) and dedicated ("K" U212A)
 #   measurement unit symbols are supported because their use is not discouraged
@@ -1297,17 +1300,17 @@
 #   mathematics. Version 1.6.0 added primarily VERSICLE and RESPONSE "℣" U2123,
 #   "℟" U211F, both by multikey and in letter groups 1 and 4.
 #   https://forums.steinberg.net/t/versicle-and-response-symbols/729230
-#   See # # Letterlike symbols in block U2100 used in mathematics
+#   See #=# Letterlike symbols in block U2100 used in mathematics
 #
 #   In most instances, ‹space› prepended/appended for uniqueness is duplicated
 #   as ‹nobreakspace› if synergy with ‹Multi_key› or an ASCII symbol matters,
 #   consistently with what is done for math symbols.
-#   See #   Leading ‹space›
-#   See #   Trailing ‹space›
+#   See #_# Leading ‹space›
+#   See #_# Trailing ‹space›
 #
 #   Recycling symbols are grouped separately, due to the number of implied
 #   sequences.
-#   See # # Recycling symbols
+#   See #=# Recycling symbols
 #
 <Multi_key><s><o><s>                                                                               : "§" U00A7 # SECTION SIGN
 <Multi_key><s><exclam>                                                                             : "§" U00A7 # SECTION SIGN
@@ -1462,7 +1465,7 @@
 <Multi_key><z><Z>                                                                                  : "℥" U2125 # OUNCE SIGN
 #
 #
-# # Recycling symbols
+#=# Recycling symbols
 #
 #   This input method is based on the idea that very widespread and well-known
 #   plastic type initialisms should be supported for mnemonics, as well as the
@@ -1594,7 +1597,7 @@
 #   See #*# GREEK_OR_CIRCLED
 #
 #
-# # Circled by leading parenthesis
+#=# Circled by leading parenthesis
 #
 #   For numbers by multikey, this intuitive input method is more comprehensive
 #   than the Greek or circled dead key, and it is equally efficient, provided
@@ -1605,7 +1608,7 @@
 #   cell arcs.
 #   See #*# GREEK_OR_CIRCLED
 #   See #^# CIRCLED
-#   See #   Character cell arcs
+#   See #_# Character cell arcs
 #
 #   This scheme is supported by multikey only, assuming that the use of
 #   dead_invertedbreve as a shortcut for the partial ‹Multi_key›‹parenleft›
@@ -1618,12 +1621,12 @@
 #   variants, and without circled letters, as these would conflict with
 #   dead_invertedbreve.
 #   See #*# INVERTED_BREVE
-#   See # # CIRCLED_TEEN
-#   See # # CIRCLED_NEGATIVE
-#   See # # CIRCLED_NEGATIVE_TEEN
-#   See # # CIRCLED_SANS
-#   See # # CIRCLED_NEGATIVE_SANS
-#   See # # SQUARED
+#   See #-# CIRCLED_TEEN
+#   See #-# CIRCLED_NEGATIVE
+#   See #-# CIRCLED_NEGATIVE_TEEN
+#   See #-# CIRCLED_SANS
+#   See #-# CIRCLED_NEGATIVE_SANS
+#   See #-# SQUARED
 #
 <Multi_key><parenleft>                                                             <0><parenright> : "⓪" U24EA # CIRCLED DIGIT ZERO
 <Multi_key><parenleft>                                                          <KP_0><parenright> : "⓪" U24EA # CIRCLED DIGIT ZERO
@@ -1729,7 +1732,7 @@
 <Multi_key><parenleft>                                                    <KP_5><KP_0>             : "㊿" U32BF # CIRCLED NUMBER FIFTY
 #
 #
-# # Circled by leading "o"
+#=# Circled by leading "o"
 #
 #   This case-insensitive leading "o" supports only numbers 1..10, because
 #   letters would conflict with "œ" U0153, "ꝏ" UA74F, "©" U00A9, and "⫯" U2AEF.
@@ -1830,7 +1833,7 @@
 #   Easier input of "Æ" U00C6, "æ" U00E6, "Œ" U0152, "œ" U0153 uses groups or
 #   ‹dead_circumflex› double press. The same holds true for some other letters.
 #   See #+# GROUP_1
-#   See #   Shortcuts to a subset of group 1
+#   See #_# Shortcuts for a subset of group 1
 #
 #   Titlecase sequences are supported following en_US.UTF-8/Compose, but not
 #   all reverse sequences are supported, as many of them would not make much
@@ -1843,7 +1846,7 @@
 #   affects "Æ" U00C6, "æ" U00E6, "Ǳ" U01F1, "ʣ" U02A3, "Ƣ" U01A2, "ƣ" U01A3,
 #   "ꝳ" UA773, "Ŋ" U014A, "ŋ" U014B, "Þ" U00DE, "þ" U00FE, and "ꭅ" UAB45, some
 #   of which are supported in letter group 1.
-#   See #   Trailing ‹space›
+#   See #_# Trailing ‹space›
 #   See #+# GROUP_1
 #
 #   Legacy hard-coded digraphs like "Ǳ" U01F1, "ǲ" U01F2, "ǳ" U01F3 and legacy
@@ -1857,12 +1860,12 @@
 #   When ‹space› is prepended or appended for uniqueness, alternative sequences
 #   with ‹nobreakspace› are also supported, for synergy with ‹Multi_key› and
 #   with ASCII symbols.
-#   See #   Leading ‹space›
-#   See #   Trailing ‹space›
+#   See #_# Leading ‹space›
+#   See #_# Trailing ‹space›
 #
 #   The math symbol "𝚦" U1D6A6 MATHEMATICAL ITALIC SMALL LIGATURE LONG S WITH
 #   DESCENDER S is supported in the math section.
-#   See # # Ligature in Mathematical Alphanumeric Symbols block U1D400
+#   See #=# Ligature in Mathematical Alphanumeric Symbols block U1D400
 #
 <Multi_key><bar><apostrophe><comma>                                                                : "₏" U208F # MODIFIER LETTER HIGH AND LOW VERTICAL LINE
 <Multi_key><bar><comma><apostrophe>                                                                : "₏" U208F # MODIFIER LETTER HIGH AND LOW VERTICAL LINE
@@ -2149,14 +2152,14 @@
 <Multi_key><z><KP_3>                                                                               : "ʒ" U0292 # LATIN SMALL LETTER EZH
 #
 #
-# # Superscript digraphs
+#=# Superscript digraphs
 #
 #   Superscript digraphs ("ꝰ" UA770, "𐞀" U10780.."𐞮" U107AE) have sequences
 #   starting with the superscript trigger asciicircum, followed by ampersand
 #   carrying the polygraph semantics in this instance.
 #
 #   Most of these are in the SMP.
-#   See # # Notes on Unicode support
+#   See #=# Notes on Unicode support
 #
 #   The letter EZH is represented by digit 3 as a shortcut, in "𐞊" U1078A and
 #   "𐞞" U1079E as opposed to "𐞚" U1079A, while for "𐞟" U1079F it is skipped as
@@ -2164,7 +2167,7 @@
 #
 #   In the sequence for "𐞉" U10789, the trailing "z" is skipped, too, as
 #   non-critical, for efficiency and an improved user experience.
-#   See # # Design of multikey sequences
+#   See #=# Design of multikey sequences
 #
 <Multi_key><asciicircum><ampersand><A><A>                                                          : "𐞀" U10780 # MODIFIER LETTER SMALL CAPITAL AA
 <Multi_key><asciicircum><ampersand><d><z>                                                          : "𐞇" U10787 # MODIFIER LETTER SMALL DZ DIGRAPH
@@ -2205,7 +2208,7 @@
 <Multi_key><asciicircum><ampersand><KP_9>                                                          : "ꝰ" UA770 # MODIFIER LETTER US
 #
 #
-# # Glottal stops
+#=# Glottal stops
 #
 #   Glottal stops are supported by multikey for intuitiveness thanks to the
 #   ASCII representation of unicase glottal stop by digit 7. So these sequences
@@ -2285,16 +2288,16 @@
 <Multi_key><KP_7>                                                                 <asciicircum><u> : "ˀ" U02C0 # MODIFIER LETTER GLOTTAL STOP
 #
 #
-# # Combining digraphs
+#=# Combining digraphs
 #
 #   The combining status of the diacritical marks "᷐" U1DD0.."ᷖ" U1DD6 and
 #   "᷏" U1DCF reflects in the leading ampersand, which is not associated with
 #   any dead key as a multikey equivalent.
-#   See # # Combining Diacritical Marks for Symbols used in mathematics
+#   See #=# Combining Diacritical Marks for Symbols used in mathematics
 #
 #   In the sequence for "᷐" U1DD0, the trailing "s" is skipped as non-critical,
 #   for efficiency and a streamlined user experience.
-#   See # # Design of multikey sequences
+#   See #=# Design of multikey sequences
 #
 <Multi_key><ampersand><a><e>                                                                       : "ᷔ" U1DD4 # COMBINING LATIN SMALL LETTER AE
 <Multi_key><ampersand><a><o>                                                                       : "ᷕ" U1DD5 # COMBINING LATIN SMALL LETTER AO
@@ -2310,7 +2313,7 @@
 <Multi_key><ampersand><Z>                                                                          : "᷏" U1DCF # COMBINING ZIGZAG BELOW
 #
 #
-# # Small apostrophe n
+#=# Small apostrophe n
 #
 #   Deprecated Latin small letter n preceded by apostrophe requires a curly
 #   apostrophe live key. The equivalent with ASCII apostrophe would conflict
@@ -2329,13 +2332,13 @@
 <Multi_key><ampersand><n>                                                                          : "ŉ" U0149 # LATIN SMALL LETTER N PRECEDED BY APOSTROPHE
 #
 #
-# # Spaces
+#=# Spaces
 #
 #   Given that all important space characters are supported on live keys as the
 #   only acceptable input method from a user experience point of view,
 #   dead-key-based input methods including multikey are not required for
 #   no-break space and no-break thin space, .
-#   See # # Punctuation spacing for French, regular with U202F NBTSP
+#   See #=# Punctuation spacing for French, regular with U202F NBTSP
 #
 #   en_US.UTF-8/Compose supports U00A0 NO-BREAK SPACE by « ¦␣␣ », which
 #   conflicts with every single math symbol sequence distinguished by multiple
@@ -2351,13 +2354,13 @@
 #   double leading space would screw them up), sideways-compatibility is
 #   dropped once again, and the support of spaces by dead keys is moved to the
 #   space groups, where it is consistent and complete.
-#   See # # A03_1 space
-#   See # # A03_3 nobreakspace
+#   See #=# A03_1 space
+#   See #=# A03_3 nobreakspace
 #
 #
 #^# Tone marks
 #
-# # Tone bars
+#=# Tone bars
 #
 #   As there is either a bar or a dot, and the stem may be to the right or to
 #   the left, a scheme is required that conflictlessly supports all four sets.
@@ -2368,11 +2371,11 @@
 #   multikey-only sequences for Latin digraphs, ‹exclam› is used for arrows,
 #   and ‹bar› is also used, the ultimate fix is to use ‹I› for standard tone
 #   bars, and ‹i› for dotted tone bars.
-#   See #   Tacks and turnstiles
-#   See #   Arrows and harpoons
+#   See #_# Tacks and turnstiles
+#   See #_# Arrows and harpoons
 #
 #
-# # Standard tone bars
+#=# Standard tone bars
 #
 #   Shortcuts using a visual mnemonic based on capital I are in dead_hook.
 #   See #*# HOOK
@@ -2389,7 +2392,7 @@
 <Multi_key><KP_5><I>                                                                               : "˥" U02E5 # MODIFIER LETTER EXTRA-HIGH TONE BAR
 #
 #
-# # Left-stem tone bars
+#=# Left-stem tone bars
 #
 <Multi_key><I><1>                                                                                  : "꜖" UA716 # MODIFIER LETTER EXTRA-LOW LEFT-STEM TONE BAR
 <Multi_key><I><KP_1>                                                                               : "꜖" UA716 # MODIFIER LETTER EXTRA-LOW LEFT-STEM TONE BAR
@@ -2403,7 +2406,7 @@
 <Multi_key><I><KP_5>                                                                               : "꜒" UA712 # MODIFIER LETTER EXTRA-HIGH LEFT-STEM TONE BAR
 #
 #
-# # Dotted tone bars
+#=# Dotted tone bars
 #
 <Multi_key><1><i>                                                                                  : "꜌" UA70C # MODIFIER LETTER EXTRA-LOW DOTTED TONE BAR
 <Multi_key><KP_1><i>                                                                               : "꜌" UA70C # MODIFIER LETTER EXTRA-LOW DOTTED TONE BAR
@@ -2417,7 +2420,7 @@
 <Multi_key><KP_5><i>                                                                               : "꜈" UA708 # MODIFIER LETTER EXTRA-HIGH DOTTED TONE BAR
 #
 #
-# # Dotted left-stem tone bars
+#=# Dotted left-stem tone bars
 #
 <Multi_key><i><1>                                                                                  : "꜍" UA70D # MODIFIER LETTER EXTRA-HIGH DOTTED LEFT-STEM TONE BAR
 <Multi_key><i><KP_1>                                                                               : "꜍" UA70D # MODIFIER LETTER EXTRA-HIGH DOTTED LEFT-STEM TONE BAR
@@ -2431,7 +2434,7 @@
 <Multi_key><i><KP_5>                                                                               : "꜑" UA711 # MODIFIER LETTER EXTRA-LOW DOTTED LEFT-STEM TONE BAR
 #
 #
-# # Chinantec tone marks
+#=# Chinantec tone marks
 #
 #   The dotted Chinantec tone marks "ꜗ" UA717, "ꜘ" UA718 and "ꜙ" UA719 are
 #   intuitively supported in dead_abovedot with base characters matching the
@@ -2464,7 +2467,7 @@
 #   <Multi_key><c><bar><minus> conflicts with "⫑" U2AD1.                                           : "ꜚ" UA71A # MODIFIER LETTER LOWER RIGHT CORNER ANGLE
 #
 #
-# # Zhuang tone letters
+#=# Zhuang tone letters
 #
 #   The historic Zhuang tone letters are supported for completeness, but the
 #   Cyrillic ones require the input of the full language code, also to prevent
@@ -2517,12 +2520,12 @@
 <Multi_key><z><h><KP_6>                                                                            : "ƅ" U0185 # LATIN SMALL LETTER TONE SIX
 #
 #
-# # Bracketing tone marks
+#=# Bracketing tone marks
 #
 #   The tone height is denoted by a leading digit so as to avoid localization
 #   and conflicts with angle symbols like "⊾" U22BE. Low is 1, high is 9; but
 #   for the high tone, 2 is also supported, as well as 5 for consistency.
-#   See # # Tone bars
+#   See #=# Tone bars
 #
 #   The "start" or "end" semantics are carried by a trailing parenthesis based
 #   on its writing-direction-insensitive "opening" or "closing" role.
@@ -2558,7 +2561,7 @@
 #
 #^# Punctuation and proofreading
 #
-# # Question and exclamation
+#=# Question and exclamation
 #
 #   Turned Spanish punctuation is supported in en_US.UTF-8/Compose by the most
 #   straightforward multikey sequences, using duplication throughout.
@@ -2570,7 +2573,7 @@
 #   be extended by leading ‹space› or — more intuitively — by triplication or
 #   by trailing space (less self-evident).
 #   See #^# VERTICAL_LINE_BELOW
-#   See #   Leading ‹space›
+#   See #_# Leading ‹space›
 #
 <Multi_key><exclam><exclam><exclam>                                                                : "¡" U00A1 # INVERTED EXCLAMATION MARK
 <Multi_key><exclam><exclam>                                                                <space> : "¡" U00A1 # INVERTED EXCLAMATION MARK
@@ -2593,16 +2596,16 @@
 #   However, these multikey sequences are superseded by the more streamlined
 #   support of turned punctuation in symbol group 1, with the unspaced upright
 #   marks as base characters.
-#   See # # B07_3 question
-#   See # # B10 exclam, section
+#   See #=# B07_3 question
+#   See #=# B10 exclam, section
 #
 #   Additionally, the spaced-out exclamation or question mark all-in-one output
 #   strings ‹UEF60› and ‹UEF63› are supported as base characters.
-#   See # # Turned punctuation marks for Spanish
-#   See # # Punctuation spacing for French, regular with U202F NBTSP
+#   See #=# Turned punctuation marks for Spanish
+#   See #=# Punctuation spacing for French, regular with U202F NBTSP
 #
 #
-#   Interrobang
+#_# Interrobang
 #
 #   Supported by multikey, the interrobang could be fully sideways-compatible
 #   with en_US.UTF-8/Compose. But it is not, because en_US.UTF-8/Compose’s
@@ -2612,7 +2615,7 @@
 #   from left to right, for a predictable user experience.
 #
 #   Additionally, both forms have a shortcut in the easiest French dead key.
-#   See #   Shortcuts in ‹dead_circumflex›
+#   See #_# Shortcuts in ‹dead_circumflex›
 #
 #   Final
 <Multi_key><question><exclam>                                                                      : "‽" U203D # INTERROBANG
@@ -2620,13 +2623,13 @@
 <Multi_key><exclam><question>                                                                      : "⸘" U2E18 # INVERTED INTERROBANG
 #
 #
-# # Comma-shaped quotation marks
+#=# Comma-shaped quotation marks
 #
 #   Apostrophe quotation marks and comma quotation marks "‘" U2018, "’" U2019,
 #   "‚" U201A, "“" U201C, "”" U201D, and "„" U201E by multikey cannot be fully
 #   sideways-compatible with en_US.UTF-8/Compose, due to conflicts and in favor
 #   of a more efficient and intuitive input method using diacritical dead keys.
-#   See # # Quotation mark input method
+#   See #=# Quotation mark input method
 #
 #   However, on Windows, the multikey equivalents cannot be supported, and some
 #   even conflict with diacriticized letters. To address the resulting lack of
@@ -2636,10 +2639,10 @@
 #   QUOTATION MARK, "„" U201E DOUBLE LOW-9 QUOTATION MARK, "‛" U201B SINGLE
 #   HIGH-REVERSED-9 QUOTATION MARK, "‟" U201F DOUBLE HIGH-REVERSED-9 QUOTATION
 #   MARK, and "⹂" U2E42 DOUBLE LOW-REVERSED-9 QUOTATION MARK.
-#   See #   Alternative multikey support
+#   See #_# Alternative multikey support
 #
 #
-#   6-shaped high quotation marks
+#_# 6-shaped high quotation marks
 #
 <Multi_key><6>                                                                        <apostrophe> : "‘" U2018 # LEFT SINGLE QUOTATION MARK
 <Multi_key><KP_6>                                                                     <apostrophe> : "‘" U2018 # LEFT SINGLE QUOTATION MARK
@@ -2651,7 +2654,7 @@
 <Multi_key><KP_6>                                                                       <EuroSign> : "“" U201C # LEFT DOUBLE QUOTATION MARK
 #
 #
-#   9-shaped high quotation marks
+#_# 9-shaped high quotation marks
 #
 <Multi_key><9>                                                                        <apostrophe> : "’" U2019 # RIGHT SINGLE QUOTATION MARK
 <Multi_key><KP_9>                                                                     <apostrophe> : "’" U2019 # RIGHT SINGLE QUOTATION MARK
@@ -2663,7 +2666,7 @@
 <Multi_key><KP_9>                                                                       <EuroSign> : "”" U201D # RIGHT DOUBLE QUOTATION MARK
 #
 #
-#   9-shaped low quotation marks
+#_# 9-shaped low quotation marks
 #
 <Multi_key><9>                                                                             <comma> : "‚" U201A # SINGLE LOW-9 QUOTATION MARK
 <Multi_key><KP_9>                                                                          <comma> : "‚" U201A # SINGLE LOW-9 QUOTATION MARK
@@ -2671,7 +2674,7 @@
 <Multi_key><KP_9>                                                                     <underscore> : "„" U201E # DOUBLE LOW-9 QUOTATION MARK
 #
 #
-# # Angle quotation marks
+#=# Angle quotation marks
 #
 #   The French-style "«" U00AB, "»" U00BB, "‹" U2039 and "›" U203A are on live
 #   keys, due to French spacing requirements making dead key support useless.
@@ -2685,7 +2688,7 @@
 #   mathematical symbols.
 #
 #
-# # Middle dot and bullets
+#=# Middle dot and bullets
 #
 #   "·" U00B7 MIDDLE DOT by ‹Multi_key›‹asciicircum›‹period› is part of the
 #   superscript dead key, but the reverse sequence is not in dead_abovedot,
@@ -2703,12 +2706,12 @@
 #   ‹Multi_key›‹period›‹minus› ("·" U00B7) and ‹Multi_key›‹period›‹equal›
 #   ("•" U2022) sequences cannot be maintained throughout.
 #   See #^# Bullets
-#   See # # D07 underscore
+#   See #=# D07 underscore
 #
 #
-# # Dashes and hyphens
+#=# Dashes and hyphens
 #
-#   Dashes
+#_# Dashes
 #
 #   "–" U2013 EN DASH by ‹Multi_key›‹minus›‹minus›‹period› is supported in
 #   en_US.UTF-8/Compose and, for sideways-compatibility, also in the double
@@ -2737,7 +2740,7 @@
 <Multi_key><minus><minus><minus><minus>                                                            : "—" U2014 # EM DASH
 #
 #
-#   Hyphens
+#_# Hyphens
 #
 #   U2010 HYPHEN gets neither a live key position nor a premium ‹minus› group
 #   slot, given that its correct representation is the ASCII hyphen U002D.
@@ -2774,7 +2777,7 @@
 #   U002D, encoded for an extrinsic undocumented reason discussed below.
 #   https://www.unicode.org/Public/18.0.0/ucdxml/ucd.nounihan.flat.zip
 #   https://www.unicode.org/reports/tr42/
-#   See #   Discussion of the hyphen encoding
+#   See #_# Discussion of the hyphen encoding
 #
 #       <char cp="002D" age="1.1" na="HYPHEN-MINUS" gc="Pd" ea="Na" lb="HY" SB="SC" blk="ASCII"      />
 #       <char cp="2010" age="1.1" na="HYPHEN"       gc="Pd" ea="A"  lb="BA" SB="XX" blk="Punctuation"/>
@@ -2799,10 +2802,10 @@
 #   or even only an easy-access dead key input method like in group 1 of U002D.
 #   Else, U2010 would screw things up, from undeliverable email to broken links
 #   to parse errors.
-#   See #   Keyboard support for hyphens
+#   See #_# Keyboard support for hyphens
 #
 #
-#   Discussion of the hyphen encoding
+#_# Discussion of the hyphen encoding
 #
 #   The reason why Unicode, well aware of the duplicate encoding pitfalls, and
 #   carefully avoiding an extra decimal dot, an extra factorial, and an extra
@@ -2917,7 +2920,7 @@
 #   https://web.archive.org/web/20220928085512/https://home.unicode.org/
 #
 #
-#   Keyboard support for hyphens
+#_# Keyboard support for hyphens
 #
 #   If the Unicode HYPHEN U2010 is expected to be used routinely as a hyphen,
 #   then it must be mapped at the base level just like the ASCII hyphen. That
@@ -2937,11 +2940,11 @@
 #   There, "∓" U2213 MINUS-OR-PLUS SIGN is supported instead, while HYPHEN is
 #   in group 10, almost like the outdated legacy ordinal indicators "ª" U00AA,
 #   "º" U00BA are in group 12 of ‹asciicircum› and ‹braceleft›, respectively.
-#   See #^# Legacy ordinal indicators
-#   See # # C05 minus
-#   See # # D01 asciicircum
-#   See # # D09 braceleft
-#   See # # Fallback input methods for HORIZONTAL BAR
+#   See #^# Traditional ordinal indicators
+#   See #=# C05 minus
+#   See #=# D01 asciicircum
+#   See #=# D09 braceleft
+#   See #=# Fallback input methods for HORIZONTAL BAR
 #
 #   In any event, as a matter of leaving nobody stranded, HYPHEN has an easy,
 #   two-handed shortcut in dead_acute by minus, since v6.2.3 (2026-02-23). This
@@ -2953,7 +2956,7 @@
 #   See dispocla.cpp key <AE06>
 #
 #
-#   Input method for hyphens and dashes
+#_# Input method for hyphens and dashes
 #
 #   The dashes based on multiples of the em dash encompass 8 characters listed
 #   below. Out of these, seven — all but the ASCII hyphen — are supported by a
@@ -2961,12 +2964,12 @@
 #   for the soft hyphen, supporting ten dashes and hyphens, defined below.
 #
 #   This adds to partial support in groups and diacritical dead keys.
-#   See # # Long dashes
+#   See #=# Long dashes
 #   See #^# DOUBLE_BAR
 #   See #^# HIGH_BAR
 #   See #*# FLAG
 #   See #*# DIAERESIS
-#   See # # C05 minus
+#   See #=# C05 minus
 #
 #   The mnemonic of "5" for U2013 EN DASH is the decimal form "0.5" for "½",
 #   while U2015 HORIZONTAL BAR is associated with "7" based on "0.75" for "¾".
@@ -3036,7 +3039,7 @@
 <Multi_key><KP_Subtract>                                                                    <KP_9> : "‒" U2012 # FIGURE DASH
 #
 #
-# # Ellipses and leaders
+#=# Ellipses and leaders
 #
 #   "…" U2026 HORIZONTAL ELLIPSIS is on live key, in synergy with brackets. Its
 #   en_US.UTF-8/Compose sequence ‹Multi_key›‹period›‹period› conflicts with the
@@ -3052,20 +3055,20 @@
 #
 #   For consistency and ease of input, space termination is skipped for the
 #   mathematical ellipses "⋯" U22EF, "⋮" U22EE, "⋰" U22F0, "⋱" U22F1, too.
-#   See # # Mathematical Operators of block U2200
+#   See #=# Mathematical Operators of block U2200
 #
 #
-# # Proofreading mark
+#=# Proofreading mark
 #
 #   This only supports the close-up mark. The proofreading marks "‸" U2038 and
 #   "⁁" U2041 are supported in group 11 of "^" and of "@" on "Y".
-#   See # # D01 asciicircum
-#   See # # D06 at
+#   See #=# D01 asciicircum
+#   See #=# D06 at
 #
 <Multi_key><parenleft><parenright><minus>                                                          : "⁐" U2050 # CLOSE UP
 #
 #
-# # Replacement character
+#=# Replacement character
 #
 #   This character is usually handled at rendering level only. Making it part
 #   of the original text stream may be considered questionable. Therefore, this
@@ -3080,7 +3083,7 @@
 #   fractions ½, ⅓, ⅔, ¼, ¾, ⅕, ⅖, ⅗, ⅘, ⅙, ⅚, ⅐, ⅛, ⅜, ⅝, ⅞, ⅑ and ⅒ as more
 #   frequently used than circled digits, but ⅒ is now ‹Multi_key›‹1›‹1›, not
 #   ‹Multi_key›‹1›‹1›‹0›.
-#   See ### Multikey sequences
+#   See #@# Multikey sequences
 #
 #   Sequences with an interspersed slash are also supported for a predictable,
 #   intuitive, consistent, versatile user experience. As a result, fraction
@@ -3090,7 +3093,7 @@
 #
 #   Freely composed vulgar fractions may use "⁄" U2044 FRACTION SLASH with
 #   autoformatted base digits.
-#   See # # Fraction slash
+#   See #=# Fraction slash
 #
 <Multi_key><1><4>                                                                                  : "¼" U00BC # VULGAR FRACTION ONE QUARTER
 <Multi_key><KP_1><KP_4>                                                                            : "¼" U00BC # VULGAR FRACTION ONE QUARTER
@@ -3205,7 +3208,7 @@
 #   "ᴑ" U1D11, so it cannot be supported. To compensate this loss, new
 #   sequences involving zeros are added, additionally to the support in
 #   groups 11 and 12 of "%".
-#   See # # D02 percent
+#   See #=# D02 percent
 #
 <Multi_key><0><percent>                                                                            : "‰" U2030 # PER MILLE SIGN
 <Multi_key><KP_0><percent>                                                                         : "‰" U2030 # PER MILLE SIGN
@@ -3214,7 +3217,7 @@
 <Multi_key><KP_0><KP_0>                                                                            : "‱" U2031 # PER TEN THOUSAND SIGN
 #
 #
-# # Degree sign
+#=# Degree sign
 #
 #   On keyboard layouts sideways-compatible with French AZERTY having "°" U00B0
 #   on live key E11, level 2, and with a level-5 numpad consistent with this
@@ -3240,15 +3243,15 @@
 #   A set of bullets is supported in the symbol groups, but it is limited to
 #   "•" U2022, "◦" U25E6, "‣" U2023 and "⬝" U2B1D, as well as "▪" U25AA and
 #   "⁃" U2043.
-#   See # # D08 ampersand
-#   See # # C01 numbersign
-#   See # # C05 minus
+#   See #=# D08 ampersand
+#   See #=# C01 numbersign
+#   See #=# C05 minus
 #
 #   A complementary, partly intersecting set including "▪" U25AA, "▫" U25AB,
 #   "‣" U2023, "▹" U25B9, "➢" U27A2, "➣" U27A3, and "•" U2022 and "◦" U25E6,
 #   fills the slots resulting from the heart emoji multikey sequences when
 #   completing the digits beyond "3" and "8".
-#   See # # Heart emoji
+#   See #=# Heart emoji
 #
 <Multi_key><less>                                                                              <0> : "➣" U27A3 # THREE-D BOTTOM-LIGHTED RIGHTWARDS ARROWHEAD
 <Multi_key><less>                                                                           <KP_0> : "➣" U27A3 # THREE-D BOTTOM-LIGHTED RIGHTWARDS ARROWHEAD
@@ -3299,7 +3302,7 @@
 #   Sequences based on English mnemonics have French equivalents.
 #
 #   "∎" U220E END OF PROOF has bilingual support in the math symbols.
-#   See # # Mathematical Operators of block U2200
+#   See #=# Mathematical Operators of block U2200
 #
 #   These sequences are case-insensitive in that they can be typed either in
 #   lowercase or in uppercase, but neither in titlecase nor in mixed case.
@@ -3425,7 +3428,7 @@
 <Multi_key><Eacute><a>                                                                             : "☆" U2606 # WHITE STAR
 #
 #
-#   Tainome and kome
+#_# Tainome and kome
 #
 #   Japanese tainome and kome are supported with cross-language sequences.
 #
@@ -3435,7 +3438,7 @@
 <Multi_key><T><A><I>                                                                               : "◉" U25C9 # FISHEYE, Japanese tainome, bullet
 #
 #
-#   Pointers
+#_# Pointers
 #
 #   "☚" U261A and "☛" U261B are no emoji, yet these are rendered as emoji on
 #   Microsoft PCs, with the upside that finger-pointing emoji are less screwed
@@ -3477,7 +3480,7 @@
 <Multi_key><I><R><M><P><D>                                                                         : "👉" U1F449 # WHITE RIGHT POINTING BACKHAND INDEX
 #
 #
-#   Directional bullets
+#_# Directional bullets
 #
 #   "⁌" U204C and "⁍" U204D (superficially matching "¶" U00B6 and "⁋" U204B)
 #   are part of the signature marks and are considered general punctuation.
@@ -3569,7 +3572,7 @@
 <Multi_key><Y><equal>                                                                              : "¥" U00A5 # YEN SIGN
 #
 #
-# # Currency symbols by ISO codes
+#=# Currency symbols by ISO codes
 #
 #   This only supports non-trivial symbols. Dollar sign and results made of
 #   sequences including Latin base letters and punctuation are commented out,
@@ -3586,10 +3589,10 @@
 #   for predictability, unlike what is done for ad-hoc sequences as used in the
 #   Zodiacal sign section and in the Math symbol section.
 #   See #^# Western Zodiacal Signs
-#   See ### Mathematical symbols by multikey
-#   See # # Design of multikey sequences
-#   See # # Design of math sequences
-#   See #   Streamlining
+#   See #@# Mathematical symbols by multikey
+#   See #=# Design of multikey sequences
+#   See #=# Design of math sequences
+#   See #_# Streamlining
 #
 <Multi_key><a><e><d>                                                                               : "د.إ" # U062F U002E U0625 UAE Dirham THE UNITED ARAB EMIRATES
 <Multi_key><A><E><D>                                                                               : "د.إ" # U062F U002E U0625 UAE Dirham THE UNITED ARAB EMIRATES
@@ -3938,7 +3941,7 @@
 #
 #   "♮" U266E and "♯" U266F are also math symbols and as such have other
 #   sequences as well.
-#   See # # Miscellaneous Symbols in block U2600 used in mathematics
+#   See #=# Miscellaneous Symbols in block U2600 used in mathematics
 #
 <Multi_key><n><4>                                                                                  : "♩" U2669 # QUARTER NOTE
 <Multi_key><n><KP_4>                                                                               : "♩" U2669 # QUARTER NOTE
@@ -3976,8 +3979,8 @@
 #   four characters long, for conflictless consistency. Ultimately however, any
 #   redundant characters are dropped for a streamlined user experience and also
 #   to avoid superfluous dead keys on Windows.
-#   See #   Streamlining
-#   See #   Conflictlessness check
+#   See #_# Streamlining
+#   See #_# Conflictlessness check
 #
 #   Base 16 numeric sequences are also supported, not conflicting with vulgar
 #   fractions where for efficiency, the slash is not mandatory, only supported
@@ -3985,10 +3988,10 @@
 #   conflicts with dead_abovering.
 #
 #
-# # Traditional signs emoji
+#=# Traditional signs emoji
 #
 #
-#   Aries, Bélier
+#_# Aries, Bélier
 #
 <Multi_key><1><asterisk>                                                                           : "♈" U2648 # ARIES emoji
 <Multi_key><KP_1><KP_Multiply>                                                                     : "♈" U2648 # ARIES emoji
@@ -4003,7 +4006,7 @@
 <Multi_key><B><Eacute>                                                                             : "♈" U2648 # ARIES emoji
 #
 #
-#   Taurus, Taureau
+#_# Taurus, Taureau
 #
 <Multi_key><2><asterisk>                                                                           : "♉" U2649 # TAURUS emoji
 <Multi_key><KP_2><KP_Multiply>                                                                     : "♉" U2649 # TAURUS emoji
@@ -4011,7 +4014,7 @@
 <Multi_key><T><A><U><R>                                                                            : "♉" U2649 # TAURUS emoji
 #
 #
-#   Gemini, Gémeaux
+#_# Gemini, Gémeaux
 #
 <Multi_key><3><asterisk>                                                                           : "♊" U264A # GEMINI emoji
 <Multi_key><KP_3><KP_Multiply>                                                                     : "♊" U264A # GEMINI emoji
@@ -4023,7 +4026,7 @@
 <Multi_key><G><Eacute><M><E>                                                                       : "♊" U264A # GEMINI emoji
 #
 #
-#   Cancer
+#_# Cancer
 #
 <Multi_key><4><asterisk>                                                                           : "♋" U264B # CANCER emoji
 <Multi_key><KP_4><KP_Multiply>                                                                     : "♋" U264B # CANCER emoji
@@ -4033,7 +4036,7 @@
 <Multi_key><C><A><N>                                                                               : "♋" U264B # CANCER emoji
 #
 #
-#   Leo, Lion
+#_# Leo, Lion
 #
 <Multi_key><5><asterisk>                                                                           : "♌" U264C # LEO emoji
 <Multi_key><KP_5><KP_Multiply>                                                                     : "♌" U264C # LEO emoji
@@ -4043,7 +4046,7 @@
 <Multi_key><L><I><O><N>                                                                            : "♌" U264C # LEO emoji
 #
 #
-#   Virgo, Vierge
+#_# Virgo, Vierge
 #
 <Multi_key><6><asterisk>                                                                           : "♍" U264D # VIRGO emoji
 <Multi_key><KP_6><KP_Multiply>                                                                     : "♍" U264D # VIRGO emoji
@@ -4053,7 +4056,7 @@
 <Multi_key><V><I><E><R>                                                                            : "♍" U264D # VIRGO emoji
 #
 #
-#   Libra, Balance
+#_# Libra, Balance
 #
 <Multi_key><7><asterisk>                                                                           : "♎" U264E # LIBRA emoji
 <Multi_key><KP_7><KP_Multiply>                                                                     : "♎" U264E # LIBRA emoji
@@ -4064,7 +4067,7 @@
 <Multi_key><B><A>                                                                                  : "♎" U264E # LIBRA emoji
 #
 #
-#   Scorpio, Scorpion
+#_# Scorpio, Scorpion
 #
 <Multi_key><8><asterisk>                                                                           : "♏" U264F # SCORPIUS emoji
 <Multi_key><KP_8><KP_Multiply>                                                                     : "♏" U264F # SCORPIUS emoji
@@ -4072,7 +4075,7 @@
 <Multi_key><S><C><O><R>                                                                            : "♏" U264F # SCORPIUS emoji
 #
 #
-#   Sagittarius, Sagittaire
+#_# Sagittarius, Sagittaire
 #
 <Multi_key><9><asterisk>                                                                           : "♐" U2650 # SAGITTARIUS emoji
 <Multi_key><KP_9><KP_Multiply>                                                                     : "♐" U2650 # SAGITTARIUS emoji
@@ -4080,7 +4083,7 @@
 <Multi_key><S><A><G><I>                                                                            : "♐" U2650 # SAGITTARIUS emoji
 #
 #
-#   Capricornus, Capricorne
+#_# Capricornus, Capricorne
 #
 <Multi_key><A><asterisk>                                                                           : "♑" U2651 # CAPRICORN emoji
 <Multi_key><a><asterisk>                                                                           : "♑" U2651 # CAPRICORN emoji
@@ -4088,7 +4091,7 @@
 <Multi_key><C><A><P><R>                                                                            : "♑" U2651 # CAPRICORN emoji
 #
 #
-#   Aquarius, Verseau
+#_# Aquarius, Verseau
 #
 <Multi_key><B><asterisk>                                                                           : "♒" U2652 # AQUARIUS emoji
 <Multi_key><b><asterisk>                                                                           : "♒" U2652 # AQUARIUS emoji
@@ -4099,7 +4102,7 @@
 <Multi_key><V><E><R><S>                                                                            : "♒" U2652 # AQUARIUS emoji
 #
 #
-#   Pisces, Poissons
+#_# Pisces, Poissons
 #
 <Multi_key><C><asterisk>                                                                           : "♓" U2653 # PISCES emoji
 <Multi_key><c><asterisk>                                                                           : "♓" U2653 # PISCES emoji
@@ -4109,10 +4112,10 @@
 <Multi_key><P><O><I><S>                                                                            : "♓" U2653 # PISCES emoji
 #
 #
-# # New sign emoji
+#=# New sign emoji
 #
 #
-#   Ophiuchus, Serpentaire
+#_# Ophiuchus, Serpentaire
 #
 <Multi_key><D><asterisk>                                                                           : "⛎" U26CE # OPHIUCHUS emoji
 <Multi_key><d><asterisk>                                                                           : "⛎" U26CE # OPHIUCHUS emoji
@@ -4151,16 +4154,16 @@
 #^# Circle quadrants
 #
 #   These extend filled and empty circles on D06, groups 1..3.
-#   See # # D06 at
+#   See #=# D06 at
 #
 #   Half circles are supported in mathematical symbols.
-#   See # # Geometric Shapes in block U25A0 used in mathematics
+#   See #=# Geometric Shapes in block U25A0 used in mathematics
 #
 #   The leading letter prevents a conflict with "↉" U2189 and is case-sensitive
 #   in that it is a small q for empty quadrants, a capital Q for filled ones.
 #
 #
-# # Circle filled by quarters
+#=# Circle filled by quarters
 #
 <Multi_key><Q><0>                                                                                  : "○" U25CB # WHITE CIRCLE
 <Multi_key><Q><KP_0>                                                                               : "○" U25CB # WHITE CIRCLE
@@ -4174,7 +4177,7 @@
 <Multi_key><Q><KP_4>                                                                               : "●" U25CF # BLACK CIRCLE
 #
 #
-# # Circle with quadrant outline
+#=# Circle with quadrant outline
 #
 <Multi_key><q><0>                                                                                  : "○" U25CB # WHITE CIRCLE
 <Multi_key><q><KP_0>                                                                               : "○" U25CB # WHITE CIRCLE
@@ -4190,7 +4193,7 @@
 #
 #^# Square boxes
 #
-# # Checkboxes
+#=# Checkboxes
 #
 #   The empty-checkbox "☐" U2610 sequence works with ‹space›, with
 #   ‹nobreakspace› and with ‹underscore› as well.
@@ -4201,7 +4204,7 @@
 #
 #   Regular empty, check-filled and X-filled checkboxes are also in groups 1..3
 #   of numbersign, and the alternative with a light X is also in group 10.
-#   See # # C01 numbersign
+#   See #=# C01 numbersign
 #
 #Multi_key><bracketleft><space><bracketright>                                                      : "☐" U2610 # BALLOT BOX
 <Multi_key><bracketleft><space>                                                                    : "☐" U2610 # BALLOT BOX
@@ -4213,7 +4216,7 @@
 <Multi_key><bracketleft><X><bracketright>                                                          : "⮽" U2BBD # BALLOT BOX WITH LIGHT X
 #
 #
-# # Shadowed circle
+#=# Shadowed circle
 #
 #   Also in group 12 of "@".
 #   The sequence « ¦() » conflicts with "≬" U226C BETWEEN.
@@ -4221,7 +4224,7 @@
 <Multi_key><parenleft><underscore><parenright>                                                     : "❍" U274D # SHADOWED WHITE CIRCLE
 #
 #
-# # End marks
+#=# End marks
 #
 #   Multikey sequences are based on the shadow type: box shadow or drop shadow;
 #   on the shadow direction: up or down; and on the shadow side: left or right.
@@ -4243,12 +4246,12 @@
 #
 #^# Emoji by multikey
 #
-# # Sun emoji
+#=# Sun emoji
 #
 #   Due to its importance, the sun emoji is also supported by two unambiguous
 #   and case-insensitive English and French, Italian, Portuguese and Spanish
 #   multikey sequences.
-#   See # # C02 dollar
+#   See #=# C02 dollar
 #
 #   Sun
 <Multi_key><s><u><n>                                                                               : "☀" U2600 # BLACK SUN WITH RAYS emoji
@@ -4258,16 +4261,16 @@
 <Multi_key><S><O><L>                                                                               : "☀" U2600 # BLACK SUN WITH RAYS emoji
 #
 #
-# # Snowflake emoji
+#=# Snowflake emoji
 #
 #   Due to its hijacked semantics, the snowflake emoji is not supported in
 #   group 7 of "`", but in an extra group of "`", with a consistent alphabetic
 #   mnemonic on B06 "N", and by two case-insensitive, unambiguous English and
 #   French multikey sequences. (Streamlining the French sequence to « ¦ne »
 #   would defeat this point.)
-#   See # # B06 grave
-#   See # # Currency symbols by ISO codes
-#   See #   Streamlining
+#   See #=# B06 grave
+#   See #=# Currency symbols by ISO codes
+#   See #_# Streamlining
 #
 #   Snow
 <Multi_key><s><n><o>                                                                               : "❄" U2744 # SNOWFLAKE emoji
@@ -4277,24 +4280,24 @@
 <Multi_key><N><E><I>                                                                               : "❄" U2744 # SNOWFLAKE emoji
 #
 #
-# # Skull and crossbones emoji
+#=# Skull and crossbones emoji
 #
 #   This emoji is supported only for its semantics related to toxic substances,
 #   and its case-insensitive, multilingual multikey sequence is consistent with
 #   this approach. Additionally it is supported in an extra group of asciitilde
 #   on D05 "T" with a consistent alphabetic mnemonic.
-#   See # # D05 asciitilde
+#   See #=# D05 asciitilde
 #
 <Multi_key><t><o><x>                                                                               : "☠" U2620 # SKULL AND CROSSBONES emoji
 <Multi_key><T><O><X>                                                                               : "☠" U2620 # SKULL AND CROSSBONES emoji
 #
 #
-# # Square emoji
+#=# Square emoji
 #
 #   The only cross-platform supportable black or white square emoji come in
 #   four sizes and are also supported in the symbol groups.
-#   See # # B01 slash
-#   See # # C01 numbersign
+#   See #=# B01 slash
+#   See #=# C01 numbersign
 #
 <Multi_key><1>                                                                        <numbersign> : "▪" U25AA # BLACK SMALL SQUARE emoji
 <Multi_key><KP_1>                                                                     <numbersign> : "▪" U25AA # BLACK SMALL SQUARE emoji
@@ -4314,18 +4317,18 @@
 <Multi_key><KP_4>                                                                     <underscore> : "⬜" U2B1C # WHITE LARGE SQUARE emoji
 #
 #
-# # Smiley emoji
+#=# Smiley emoji
 #
 #   Additionally to support in group 3 of the parentheses, these are supported
 #   by their traditional ASCII representation.
-#   See # # C03 parenleft
-#   See # # C04 parenright
+#   See #=# C03 parenleft
+#   See #=# C04 parenright
 #
 <Multi_key><colon><parenleft>                                                                      : "☹" U2639 # WHITE FROWNING FACE emoji with skin tone support
 <Multi_key><colon><parenright>                                                                     : "☺" U263A # WHITE SMILING FACE emoji with skin tone support, 25th-ranking
 #
 #
-# # Heart emoji
+#=# Heart emoji
 #
 #   Due to its design, the traditional heart multikey sequence is expected to
 #   output "❤" U2764 HEAVY BLACK HEART, France’s (red) most-used heart emoji.
@@ -4353,7 +4356,7 @@
 #   is to use digit 8 instead, as digit 8 is usable both ways. Hence the
 #   sequence used for "♡" U2661 as a math symbol.
 #   See "♡" U2661
-#   See # # Miscellaneous Symbols in block U2600 used in mathematics
+#   See #=# Miscellaneous Symbols in block U2600 used in mathematics
 #
 #   For completeness, the remaining digits are supported, too. All these
 #   sequences are deactivated consistently as multikey equivalents.
@@ -4363,12 +4366,12 @@
 #   Previously, the heart emoji logic was followed through, supporting the full
 #   set of filled suits (emoji "♥" U2665, "♣" U2663, "♦" U2666, "♠" U2660) and
 #   outlined suits (non-emoji "♡" U2661, "♧" U2667, "♢" U2662, "♤" U2664).
-#   See # # B07_1 comma
-#   See # # CIRCUMFLEX&GROUP_2
-#   See # # Miscellaneous Symbols in block U2600 used in mathematics
+#   See #=# B07_1 comma
+#   See #.# CIRCUMFLEX&GROUP_2
+#   See #=# Miscellaneous Symbols in block U2600 used in mathematics
 #
 #
-# # Scissors
+#=# Scissors
 #
 #   Along with the scissors emoji "✂" U2702, the full scissors dingbat range
 #   "✀" U2700.."✄" U2704 is supported based on the traditional ASCII scissors
@@ -4376,7 +4379,7 @@
 #   or by a case-insensitive letter attribute localized in English and French.
 #
 #   This adds to the support of "✂" U2702 and "✀" U2700 in the symbol groups.
-#   See # # B03 less
+#   See #=# B03 less
 #
 <Multi_key><8><less>                                                                       <space> : "✂" U2702 # BLACK SCISSORS emoji
 <Multi_key><8><less>                                                                <nobreakspace> : "✂" U2702 # BLACK SCISSORS emoji
@@ -4441,15 +4444,15 @@
 #
 #^# Technical symbols
 #
-# # Diameter sign
+#=# Diameter sign
 #
 #   This sequence is case-insensitive, but it has a leading space to prevent a
 #   conflict with "⊘" U2298 CIRCLED DIVISION SLASH.
-#   See #   Leading ‹space›
+#   See #_# Leading ‹space›
 #
 #   However, that complication doesn’t matter, as "⌀" U2300 is also on live key
 #   C03 "D", level 7, and in group 1 of "(" on the same.
-#   See # # C03 parenleft
+#   See #=# C03 parenleft
 #
 <Multi_key><space><o><slash>                                                                       : "⌀" U2300 # DIAMETER SIGN
 <Multi_key><nobreakspace><o><slash>                                                                : "⌀" U2300 # DIAMETER SIGN
@@ -4457,29 +4460,29 @@
 <Multi_key><nobreakspace><O><slash>                                                                : "⌀" U2300 # DIAMETER SIGN
 #
 #
-# # Alternative multiplication symbol
+#=# Alternative multiplication symbol
 #
 #   An x-shaped alternative multiplication symbol is supported with respect to
 #   its use on real-world websites repurposing the Cyrillic small letter ha
 #   "х" U0445 as a multiplication symbol, with a look and feel similar to Latin
 #   small letter "x" without actually being a Latin letter. And without search
 #   equivalence.
-#   See # # Multiplication and division symbols
-#   See #   Leading ‹space›
+#   See #=# Multiplication and division symbols
+#   See #_# Leading ‹space›
 #
 <Multi_key><space><space><x>                                                                       : "х" U0445 # CYRILLIC SMALL LETTER HA
 <Multi_key><nobreakspace><space><x>                                                                : "х" U0445 # CYRILLIC SMALL LETTER HA
 <Multi_key><nobreakspace><nobreakspace><x>                                                         : "х" U0445 # CYRILLIC SMALL LETTER HA
 #
 #
-# # Power switch
+#=# Power switch
 #
 #   Unambiguous, widely used symbol carrying both ON and OFF semantics.
 #
 <Multi_key><O><I>                                                                                  : "⏻" U23FB # POWER SYMBOL
 #
 #
-# # Symbol for SPACE
+#=# Symbol for SPACE
 #
 #   The open box is also in group 1 of dollar.
 #
@@ -4487,7 +4490,7 @@
 <Multi_key><S><P>                                                                                  : "␣" U2423 # OPEN BOX
 #
 #
-# # Symbols for NO-BREAK SPACE
+#=# Symbols for NO-BREAK SPACE
 #
 #   The down-pointing triangle conforms to gedit’s Draw Spaces plugin.
 #   https://gedit-text-editor.org/user-manuals/gedit/plugin-draw-spaces.html
@@ -4499,7 +4502,7 @@
 <Multi_key><N><B><S>                                                                               : "▿" U25BF # WHITE DOWN-POINTING SMALL TRIANGLE
 #
 #
-# # Symbols for no-break thin space NBTSP
+#=# Symbols for no-break thin space NBTSP
 #
 #   The down-pointing triangle conforms to gedit’s Draw Spaces plugin.
 #   https://gedit-text-editor.org/user-manuals/gedit/plugin-draw-spaces.html
@@ -4518,7 +4521,7 @@
 <Multi_key><W><L>                                                                                  : "⌇" U2307 # WAVY LINE
 #
 #
-# # Symbols related to Enter or Return keys
+#=# Symbols related to Enter or Return keys
 #
 #   Some of these are case-sensitive.
 #
@@ -4536,7 +4539,7 @@
 <Multi_key><L><R><E><T>                                                                            : "⮠" U2BA0 # DOWNWARDS TRIANGLE-HEADED ARROW WITH LONG TIP LEFTWARDS
 #
 #
-# # Symbols for Tab key
+#=# Symbols for Tab key
 #
 #   Case-sensitive.
 #
@@ -4544,7 +4547,7 @@
 <Multi_key><T><A><B>                                                                               : "⭾" U2B7E # HORIZONTAL TAB KEY
 #
 #
-# # Symbols for cursor keys
+#=# Symbols for cursor keys
 #
 #   The sequences for the home key are streamlined by truncation.
 #
@@ -4552,12 +4555,12 @@
 #   key "⇲" U21F2.
 #
 #   This is not a comprehensive set, as arrow keys are supported otherwise.
-#   See # # Arrows in block U2190 used in mathematics
-#   See # # Arrows as on the numpad
+#   See #=# Arrows in block U2190 used in mathematics
+#   See #=# Arrows as on the numpad
 #   See #*# HORN
 #
 #
-#   Home key
+#_# Home key
 #
 #   The home key has several symbols, one of which has made it into the ISO/IEC
 #   keyboard standard 9995-7: "⇱" U21F1.
@@ -4588,7 +4591,7 @@
 <Multi_key><KP_3><D>                                                                               : "↸" U21B8 # NORTH WEST ARROW TO LONG BAR
 #
 #
-#   End key
+#_# End key
 #
 #   The end key is mostly text-labeled, but ISO/IEC 9995-7 provides a symbol.
 #   https://en.wikipedia.org/wiki/End_key
@@ -4599,7 +4602,7 @@
 <Multi_key><F><I>                                                                                  : "⇲" U21F2 # SOUTH EAST ARROW TO CORNER
 #
 #
-# # Symbols for deletion keys
+#=# Symbols for deletion keys
 #
 #   Backspace
 #Multi_key><b><k><s><p>                                                                            : "⟵" U27F5 # LONG LEFTWARDS ARROW
@@ -4619,13 +4622,13 @@
 <Multi_key><X><T><R>                                                                               : "⌦" U2326 # ERASE TO THE RIGHT
 #
 #
-# # Symbol for Escape key
+#=# Symbol for Escape key
 #
 <Multi_key><e><s><c>                                                                               : "⎋" U238B # BROKEN CIRCLE WITH NORTHWEST ARROW
 <Multi_key><E><S><C>                                                                               : "⎋" U238B # BROKEN CIRCLE WITH NORTHWEST ARROW
 #
 #
-# # Symbols for modifier keys
+#=# Symbols for modifier keys
 #
 #   "⟰" U27F0 UPWARDS QUADRUPLE ARROW is proposed for repurposing as level-5
 #   select, by lack of a quintuple arrow and with the rationale that this key
@@ -4692,7 +4695,7 @@
 <Multi_key><O><P><T>                                                                               : "⌥" U2325 # OPTION KEY
 #
 #
-# # Symbols for multikey
+#=# Symbols for multikey
 #
 #   The ISO/IEC 9995-7 symbol "⎄" U2384 is supported by case-insensitive
 #   « ¦cmp » streamlined to « ¦cm ». « ¦COM » would conflict with "℅" U2105.
@@ -4709,7 +4712,7 @@
 #   providing a more powerful input method for common digraphs. Downgrading the
 #   multikey symbol from "⎄" U2384 to "¦" U00A6 consistently stands for a more
 #   streamlined, less screwed-up user experience.
-#   See ### Group dead key introduction
+#   See #@# Group dead key introduction
 #
 #   The broken bar "¦" U00A6 repurposed as multikey symbol is consistently the
 #   dead character of ‹Multi_key›. Given that ‹Multi_key› double press is not
@@ -4729,22 +4732,22 @@
 #   reverse sequence, that is used in en_US.UTF-8/Compose for letters with
 #   circumflex and dot below, and here, for "ꜝ" UA71D MODIFIER LETTER RAISED
 #   EXCLAMATION MARK.
-#   See # # CIRCUMFLEX&DOT_BELOW
+#   See #-# CIRCUMFLEX&DOT_BELOW
 #   See #*# SUPERSCRIPT
 #
 <Multi_key><exclam><asciicircum>                                                                   : "¦" U00A6 # BROKEN BAR repurposed as multikey symbol
 #
 #   Other intuitive options « ¦|: » and « ¦:| » are discarded due to conflicts.
-#   See # # DIAERESIS&MACRON
+#   See #-# DIAERESIS&MACRON
 #
 #   By contrast, "¦" U00A6 is in dead_diaeresis with backslash as a base
 #   character, for an easy shortcut using no more than two unshifted keys,
 #   and it is in group 11 of colon for mnemonics and visibility.
 #   See #*# DIAERESIS
-#   See # # B09 colon
+#   See #=# B09 colon
 #
 #
-# # Symbols for key events
+#=# Symbols for key events
 #
 #   These are suggested for use as symbols for key down, key up events.
 #
@@ -4754,7 +4757,7 @@
 <Multi_key><K><U>                                                                                  : "⏶" U23F6 # BLACK MEDIUM UP-POINTING TRIANGLE
 #
 #
-# # Referring to en_US.UTF-8/Compose
+#=# Referring to en_US.UTF-8/Compose
 #
 #   This output is not cross-platform compatible, as on Windows it needs to
 #   be truncated to a maximum of 16 UTF-16 code units: "en_US.UTF-8/Comp".
@@ -4822,7 +4825,7 @@
 #   Box drawings are supported by multikey only, assuming that dead_breve as a
 #   shortcut for ‹Multi_key›‹parenright› would be considered pointless, and for
 #   technical consistency as of not mixing up dead keys and multikey.
-#   See # # Circled by leading parenthesis
+#   See #=# Circled by leading parenthesis
 #
 #   The mnemonic uses the leading parenright, as parenright is on C04 "F",
 #   consistently with the box drawings’ French name "filets".
@@ -4831,10 +4834,10 @@
 #   parenleft for a graphic mnemonic based on the shape of uppercase letter D
 #   on C03, where parenleft is also mapped, and with a proximity mnemonic, as
 #   the bulk of box drawings starts with parenright on key "F", C04.
-#   See #   Character cell arcs
+#   See #_# Character cell arcs
 #
 #
-# # Classic box drawings
+#=# Classic box drawings
 #
 #   The digit position sets the direction clockwise:
 #
@@ -4874,7 +4877,7 @@
 #       * Cross box drawings "🮯" U1FBAF.
 #
 #
-#   Light and heavy solid lines
+#_# Light and heavy solid lines
 #
 <Multi_key><parenright>                                                               <1><0><1><0> : "─" U2500 # BOX DRAWINGS LIGHT HORIZONTAL
 <Multi_key><parenright>                                                   <KP_1><KP_0><KP_1><KP_0> : "─" U2500 # BOX DRAWINGS LIGHT HORIZONTAL
@@ -4886,7 +4889,7 @@
 <Multi_key><parenright>                                                   <KP_0><KP_3><KP_0><KP_3> : "┃" U2503 # BOX DRAWINGS HEAVY VERTICAL
 #
 #
-#   Light and heavy dashed lines
+#_# Light and heavy dashed lines
 #
 <Multi_key><parenright>                                                                     <3><h> : "┄" U2504 # BOX DRAWINGS LIGHT TRIPLE DASH HORIZONTAL
 <Multi_key><parenright>                                                                  <KP_3><h> : "┄" U2504 # BOX DRAWINGS LIGHT TRIPLE DASH HORIZONTAL
@@ -4906,7 +4909,7 @@
 <Multi_key><parenright>                                                            <KP_4><KP_4><v> : "┋" U250B # BOX DRAWINGS HEAVY QUADRUPLE DASH VERTICAL
 #
 #
-#   Light and heavy line box components
+#_# Light and heavy line box components
 #
 <Multi_key><parenright>                                                               <1><1><0><0> : "┌" U250C # BOX DRAWINGS LIGHT DOWN AND RIGHT
 <Multi_key><parenright>                                                   <KP_1><KP_1><KP_0><KP_0> : "┌" U250C # BOX DRAWINGS LIGHT DOWN AND RIGHT
@@ -5038,7 +5041,7 @@
 <Multi_key><parenright>                                                   <KP_3><KP_3><KP_3><KP_3> : "╋" U254B # BOX DRAWINGS HEAVY VERTICAL AND HORIZONTAL
 #
 #
-#   Light and heavy dashed lines
+#_# Light and heavy dashed lines
 #
 <Multi_key><parenright>                                                                     <2><h> : "╌" U254C # BOX DRAWINGS LIGHT DOUBLE DASH HORIZONTAL
 <Multi_key><parenright>                                                                  <KP_2><h> : "╌" U254C # BOX DRAWINGS LIGHT DOUBLE DASH HORIZONTAL
@@ -5050,7 +5053,7 @@
 <Multi_key><parenright>                                                            <KP_2><KP_2><v> : "╏" U254F # BOX DRAWINGS HEAVY DOUBLE DASH VERTICAL
 #
 #
-#   Double lines
+#_# Double lines
 #
 <Multi_key><parenright>                                                               <2><0><2><0> : "═" U2550 # BOX DRAWINGS DOUBLE HORIZONTAL
 <Multi_key><parenright>                                                   <KP_2><KP_0><KP_2><KP_0> : "═" U2550 # BOX DRAWINGS DOUBLE HORIZONTAL
@@ -5058,7 +5061,7 @@
 <Multi_key><parenright>                                                   <KP_0><KP_2><KP_0><KP_2> : "║" U2551 # BOX DRAWINGS DOUBLE VERTICAL
 #
 #
-#   Light and double line box components
+#_# Light and double line box components
 #
 <Multi_key><parenright>                                                               <2><1><0><0> : "╒" U2552 # BOX DRAWINGS DOWN SINGLE AND RIGHT DOUBLE
 <Multi_key><parenright>                                                   <KP_2><KP_1><KP_0><KP_0> : "╒" U2552 # BOX DRAWINGS DOWN SINGLE AND RIGHT DOUBLE
@@ -5116,7 +5119,7 @@
 <Multi_key><parenright>                                                   <KP_2><KP_2><KP_2><KP_2> : "╬" U256C # BOX DRAWINGS DOUBLE VERTICAL AND HORIZONTAL
 #
 #
-#   Character cell arcs
+#_# Character cell arcs
 #
 <Multi_key><parenleft>                                                                <1><1><0><0> : "╭" U256D # BOX DRAWINGS LIGHT ARC DOWN AND RIGHT
 <Multi_key><parenleft>                                                    <KP_1><KP_1><KP_0><KP_0> : "╭" U256D # BOX DRAWINGS LIGHT ARC DOWN AND RIGHT
@@ -5128,7 +5131,7 @@
 <Multi_key><parenleft>                                                    <KP_1><KP_0><KP_0><KP_1> : "╰" U2570 # BOX DRAWINGS LIGHT ARC UP AND RIGHT
 #
 #
-#   Character cell diagonals
+#_# Character cell diagonals
 #
 <Multi_key><parenright>                                                                     <1><d> : "╱" U2571 # BOX DRAWINGS LIGHT DIAGONAL UPPER RIGHT TO LOWER LEFT
 <Multi_key><parenright>                                                                  <KP_1><d> : "╱" U2571 # BOX DRAWINGS LIGHT DIAGONAL UPPER RIGHT TO LOWER LEFT
@@ -5140,7 +5143,7 @@
 <Multi_key><parenright>                                                            <KP_2><KP_1><d> : "╳" U2573 # BOX DRAWINGS LIGHT DIAGONAL CROSS
 #
 #
-#   Light and heavy half lines
+#_# Light and heavy half lines
 #
 <Multi_key><parenright>                                                               <0><0><1><0> : "╴" U2574 # BOX DRAWINGS LIGHT LEFT
 <Multi_key><parenright>                                                   <KP_0><KP_0><KP_1><KP_0> : "╴" U2574 # BOX DRAWINGS LIGHT LEFT
@@ -5160,7 +5163,7 @@
 <Multi_key><parenright>                                                   <KP_0><KP_3><KP_0><KP_0> : "╻" U257B # BOX DRAWINGS HEAVY DOWN
 #
 #
-#   Mixed light and heavy lines
+#_# Mixed light and heavy lines
 #
 <Multi_key><parenright>                                                               <3><0><1><0> : "╼" U257C # BOX DRAWINGS LIGHT LEFT AND HEAVY RIGHT
 <Multi_key><parenright>                                                   <KP_3><KP_0><KP_1><KP_0> : "╼" U257C # BOX DRAWINGS LIGHT LEFT AND HEAVY RIGHT
@@ -5184,7 +5187,7 @@
 #
 #   The purpose of the leading plus is to prevent conflicts with the vulgar
 #   fractions.
-#   See # # Vulgar fractions
+#   See #^# Vulgar fractions
 #   See #*# HORN
 #
 #   Codes with fewer than 3 digits are space-terminated. Level-3 "nobreakspace"
@@ -5200,7 +5203,7 @@
 #
 #   As this feature is designed for Windows users, keypad equivalents are not
 #   supported.
-#   See # # Notes for maintenance
+#   See #=# Notes for maintenance
 #
 <Multi_key><plus>                                                                <1>       <space> : "☺" U263A #
 <Multi_key><plus>                                                                <1><nobreakspace> : "☺" U263A #
@@ -5658,11 +5661,11 @@
 #   feature the dead key identifier output as the very longest multiple press
 #   virtual dead key, the multikey double press is defined in its own
 #   subsection (not the last of the MULTIKEY section, though).
-#   See # # Dead characters
+#   See #=# Dead characters
 #
 #   This was initially and still is one of the various input methods for the
 #   simple multikey symbol "¦".
-#   See # # Symbols for multikey
+#   See #=# Symbols for multikey
 #
 <Multi_key><Multi_key>                                                                             : "¦" U00A6 # BROKEN BAR repurposed as multikey symbol
 #
@@ -5670,7 +5673,7 @@
 #   START_MATH
 #
 #
-### Mathematical symbols by multikey
+#@# Mathematical symbols by multikey
 #
 #   The General Category "Symbol, other" (So) does not preclude a symbol from
 #   being a math symbol, despite there is the dedicated "Symbol, math" (Sm).
@@ -5698,12 +5701,12 @@
 #   Some of these additional symbols are supported as keyboard symbols instead:
 #   "↴" U21B4, "↵" U21B5, "↸" U21B8, "↹" U21B9.
 #   https://tug.ctan.org/fonts/xcharter-math/unimath-xcharter.pdf#page=20
-#   See # # Symbols related to Enter or Return keys
-#   See # # Symbols for Tab key
-#   See # # Symbols for cursor keys
+#   See #=# Symbols related to Enter or Return keys
+#   See #=# Symbols for Tab key
+#   See #=# Symbols for cursor keys
 #
 #
-# # Count of math symbols
+#=# Count of math symbols
 #       
 #       2384 total characters with Derived Property Math
 #            https://www.unicode.org/Public/18.0.0/ucd/DerivedCoreProperties.txt
@@ -5723,20 +5726,20 @@
 #       2343 total characters set out for use in math
 #
 #       −996 SMP alphanumeric math symbols in groups 6..10
-#            See # # Mathematical Latin alphabets and digits
-#            See # # Mathematical Greek alphabets and symbols
+#            See #=# Mathematical Latin alphabets and digits
+#            See #=# Mathematical Greek alphabets and symbols
 #       −143 Arabic SMP mathematical characters
 #         −3 Arabic[-Indic] BMP mathematical symbols
 #         −2 Garay plus and minus signs
 #        −20 CJK mathematical presentation forms
 #        −29 partials
 #         −8 vertical symbols
-#            See # # Mathematical symbols in Miscellaneous Technical block U2300
+#            See #=# Mathematical symbols in Miscellaneous Technical block U2300
 #       ――――
 #       1142 horizontal full math symbols and diacritics in this section
 #
 #
-# # Layout of math symbols
+#=# Layout of math symbols
 #
 #   For maintainability, the symbols are ordered by ascending code point.
 #
@@ -5748,45 +5751,45 @@
 #   the preposition is "in".
 #
 #
-# # Overview of math symbols
+#=# Overview of math symbols
 #
-#      1  # # Not sign
-#      1  # # Plus-minus
-#      2  # # Multiplication and division signs
-#      9  # # Greek mathematical SMP symbols
-#      1  # # Double vertical bar
-#      3  # # Primes
-#      3  # # Reversed primes
-#      1  # # Character tie
-#      1  # # Fraction slash
-#      1  # # Commercial minus sign
-#      1  # # Quadruple prime
-#      4  # # Invisible operators
-#     10  # # Superscript or subscript signs, symbol and punctuation
-#     21  # # Combining Diacritical Marks for Symbols used in mathematics
-#     48  # # Letterlike symbols in block U2100 used in mathematics
-#     84  # # Arrows in block U2190 used in mathematics
-#    256  # # Mathematical Operators of block U2200
-#      6  # # Mathematical symbols in Miscellaneous Technical block U2300
-#     45  # # Geometric Shapes in block U25A0 used in mathematics
-#     11  # # Miscellaneous Symbols in block U2600 used in mathematics
-#     48  # # Miscellaneous Mathematical Symbols-A of block U27C0
-#     16  # # Supplemental Arrows-A of block U27F0
-#    128  # # Supplemental Arrows-B of block U2900
-#    128  # # Miscellaneous Mathematical Symbols-B of block U2980
-#    256  # # Supplemental Mathematical Operators of block U2A00
-#     29  # # Miscellaneous Symbols and Arrows in block U2B00 used in mathematics
-#      1  # # Hebrew presentation form in block FB00 used in mathematics
-#     17  # # Symbols in Miscellaneous Symbols Supplement block U1CEC0 used in mathematics
-#      1  # # Ligature in Mathematical Alphanumeric Symbols block U1D400
-#      9  # # Supplemental Arrows-C in block U1F800 used in chemistry
+#      1  #=# Not sign
+#      1  #=# Plus-minus
+#      2  #=# Multiplication and division signs
+#      9  #=# Greek mathematical SMP symbols
+#      1  #=# Double vertical bar
+#      3  #=# Primes
+#      3  #=# Reversed primes
+#      1  #=# Character tie
+#      1  #=# Fraction slash
+#      1  #=# Commercial minus sign
+#      1  #=# Quadruple prime
+#      4  #=# Invisible operators
+#     10  #=# Superscript or subscript signs, symbol and punctuation
+#     21  #=# Combining Diacritical Marks for Symbols used in mathematics
+#     48  #=# Letterlike symbols in block U2100 used in mathematics
+#     84  #=# Arrows in block U2190 used in mathematics
+#    256  #=# Mathematical Operators of block U2200
+#      6  #=# Mathematical symbols in Miscellaneous Technical block U2300
+#     45  #=# Geometric Shapes in block U25A0 used in mathematics
+#     11  #=# Miscellaneous Symbols in block U2600 used in mathematics
+#     48  #=# Miscellaneous Mathematical Symbols-A of block U27C0
+#     16  #=# Supplemental Arrows-A of block U27F0
+#    128  #=# Supplemental Arrows-B of block U2900
+#    128  #=# Miscellaneous Mathematical Symbols-B of block U2980
+#    256  #=# Supplemental Mathematical Operators of block U2A00
+#     29  #=# Miscellaneous Symbols and Arrows in block U2B00 used in mathematics
+#      1  #=# Hebrew presentation form in block FB00 used in mathematics
+#     17  #=# Symbols in Miscellaneous Symbols Supplement block U1CEC0 used in mathematics
+#      1  #=# Ligature in Mathematical Alphanumeric Symbols block U1D400
+#      9  #=# Supplemental Arrows-C in block U1F800 used in chemistry
 #   ――――
 #   1142
 #
 #
-# # Design of math sequences
+#=# Design of math sequences
 #
-#   Mnemonicity
+#_# Mnemonicity
 #
 #   Supporting all math symbols by multikey would be pointless if this was only
 #   to introduce another steep learning curve. Therefore, any multikey sequence
@@ -5803,7 +5806,7 @@
 #   both.
 #
 #
-#   Streamlining
+#_# Streamlining
 #
 #   Intuitivity and efficiency are key, with the stress on efficiency, so that
 #   a sequence may appear truncated because the output is already clear before
@@ -5814,7 +5817,7 @@
 #   contrast, useless trailing multikey sequence constituents are only revealed
 #   while checking conflictlessness, and need then to be removed carefully for
 #   the purpose of not imposing any useless workload on end users.
-#   See #   Conflictlessness check
+#   See #_# Conflictlessness check
 #
 #   When streamlining defeats intuitiveness and consistency, more consistent
 #   and intuitive sequences are supported alongside, as for "⇺" U21FA,
@@ -5835,7 +5838,7 @@
 #   See #Multi_key><
 #
 #
-#   Design schemes
+#_# Design schemes
 #
 #   Math sequences are set up using one of two design schemes, or both:
 #
@@ -5847,7 +5850,7 @@
 #       description as for "⇖" U21D6.
 #
 #
-#   Parsing order
+#_# Parsing order
 #
 #   Symbols supported by descriptive sequences are parsed consistently with the
 #   Latin script, from left to right and from top to bottom. As a result, for
@@ -5857,13 +5860,13 @@
 #
 #   Symbols for angles, however, are parsed counter-clockwise, for consistency
 #   and to keep things simple and straightforward.
-#   See #   Angle symbols
+#   See #_# Angle symbols
 #
 #   Also, mirror arrows have alternative right-to-left sequences.
-#   See #   Mirror arrows
+#   See #_# Mirror arrows
 #
 #
-#   Order sensitivity
+#_# Order sensitivity
 #
 #   As far as possible, descriptive sequences for symmetric symbols such as
 #   "⋈" U22C8 BOWTIE and "⨝" U2A1D JOIN are fully or partly symmetric for the
@@ -5872,15 +5875,15 @@
 #   have multikey equivalents with the attribute in leading position.
 #   See "⨢" U2A22
 #   See "⨣" U2A23
-#   See # # Superscript or subscript signs, symbol, punctuation
+#   See #=# Superscript or subscript signs, symbol, punctuation
 #   See "⁺" U207A
 #
 #   By contrast, many sequences are required to be order-sensitive, as for
 #   "±" U00B1 and "∓" U2213, "⨤" U2A24 and "⨦" U2A26.
-#   See # # Plus-minus
+#   See #=# Plus-minus
 #
 #
-#   Trailing ‹space›
+#_# Trailing ‹space›
 #
 #   For a conflictless support of variable length sequences, space termination
 #   is required for many math symbols, unless trailing space is non-critical.
@@ -5892,7 +5895,7 @@
 #   may need to be connected to the symbol by a no-break space.
 #
 #
-#   Leading ‹space›
+#_# Leading ‹space›
 #
 #   Distinguishing math sequences from each other is the main usage of leading
 #   space, when intuitiveness requires similar sequences for various symbols,
@@ -5923,7 +5926,7 @@
 #   See windows/outils/dead-key-convert.pl # Multikey
 #
 #
-#   Negation
+#_# Negation
 #
 #   Negated sequences work the other way around: letters first, slash last,
 #   to further prevent conflicts with dead key equivalents, as in "∄" U2204,
@@ -5942,7 +5945,7 @@
 #   is always at the bottom.
 #
 #
-#   Reverse or turned symbols
+#_# Reverse or turned symbols
 #
 #   For opposite or reverse relationships, when the symbol is turned, flipped
 #   horizontally or vertically, a matching alternate slug is used, as well as
@@ -5992,7 +5995,7 @@
 #   this is available, like for "∧" U2227, "⋀" U22C0.
 #
 #
-#   Brackets and lozenges
+#_# Brackets and lozenges
 #
 #   The rule about trailing transforms also holds true when the transform is a
 #   bracket, as for "⟨" U27E8, "⟩" U27E9 and other angle brackets and flattened
@@ -6012,7 +6015,7 @@
 #   the the trailing transform. So, both ways are supported.
 #
 #
-#   Slanted symbols
+#_# Slanted symbols
 #
 #   Some slanted math symbols are glyph variants selected by VS1 UFE00.
 #   https://www.unicode.org/Public/16.0.0/ucd/StandardizedVariants.txt
@@ -6038,7 +6041,7 @@
 #   for the third line.
 #
 #
-#   Underscore and overscore
+#_# Underscore and overscore
 #
 #   While sequences for double-line-equal symbols are made with the equal sign,
 #   single-line equal translates to underscore throughout, at any position in
@@ -6059,7 +6062,7 @@
 #   for brevity, making up streamlined shortcuts, as for "⩞" U2A5E.
 #
 #
-#   Underscore in arrows and harpoons
+#_# Underscore in arrows and harpoons
 #
 #   For intuitiveness, ‹underscore› is used in alternative sequences for
 #   combining arrows and harpoons below "⃬" U20EC.."⃯" U20EF, as opposed to the
@@ -6072,7 +6075,7 @@
 #   for a more streamlined user experience.
 #
 #
-#   Arrows and harpoons
+#_# Arrows and harpoons
 #
 #   Arrows are better supported thanks to this scheme, with the minus dedicated
 #   to horizontal stems, the exclamation mark to vertical stems, the slash and
@@ -6111,20 +6114,20 @@
 #   whether their stem is horizontal or vertical.
 #
 #
-#   Mirror arrows
+#_# Mirror arrows
 #
 #   A number of leftwards arrows have been encoded as a mirrored counterpart of
 #   a rightwards arrow. For convenience, these may be supported both by regular
 #   descriptive sequences and by alternative copies of the rightwards sequences
 #   with minimal changes, mainly "less" instead of "greater", following the
 #   logic through by parsing the mirrored arrow from right to left.
-#   See #   Parsing order
+#   See #_# Parsing order
 #   See #   Mirror of
 #   See "⬰" U2B30
 #   See "⇴" U21F4
 #
 #
-#   Angle symbols
+#_# Angle symbols
 #
 #   Angles are parsed counter-clockwise in the geometrically positive direction
 #   while translating a horizontal angle leg to minus, like a horizontal arrow
@@ -6142,7 +6145,7 @@
 #   assumed to refer to the same angle.
 #
 #
-#   Tacks and turnstiles
+#_# Tacks and turnstiles
 #
 #   The most straightforward multikey sequences for tacks are based on capital
 #   letter "T", with both graphic and alphabetic mnemonics. Non-down tacks have
@@ -6160,7 +6163,7 @@
 #   end of the sequence (unless space termination is required, but mostly it is
 #   not, then). Alternatively, short tacks may also use lowercase "t" instead,
 #   if this does not conflict with tone bars.
-#   See #^# Tone bars
+#   See #=# Tone bars
 #
 #   Tacks with a multiple-line head have a leading digit (typically 2 or 3) in
 #   their sequence, and those with multiple stems (again 2 or 3) have a digit
@@ -6170,10 +6173,10 @@
 #   some adaptation in tone bar sequences for the purpose, while descriptive
 #   sequences are kept for variety, assuming that removing any is not desirable
 #   at this point.
-#   See #^# Tone bars
+#   See #=# Tone bars
 #
 #
-#   Small symbols
+#_# Small symbols
 #
 #   Small alternative symbols ("∊" U220A, "∍" U220D, "⋷" U22F7, "⋾" U22FE,
 #   "⋼" U22FC, "⋴" U22F4, "⩡" U2A61) are distinguished from normal-size
@@ -6181,7 +6184,7 @@
 #   mnemonic and to prevent overuse of grave and period.
 #
 #
-#   Outsourcing to dead keys
+#_# Outsourcing to dead keys
 #
 #   Slash, pipe, and backslash in leading position followed by a trailing digit
 #   are in the related dead keys for consistency, where the multikey sequences
@@ -6201,13 +6204,13 @@
 #   See #*# REVERSED
 #
 #
-#   Alternative keysyms
+#_# Alternative keysyms
 #
 #   Sequences including quotedbl need to be duplicated using EuroSign instead,
 #   because EuroSign replaces quotedbl on AltGr/Option + E. As an exception to
 #   the rule, group 1 of EuroSign yields "★" U2605, while group 1 of quotedbl
 #   yields the turned letter apostrophe "ʻ" U02BB.
-#   See # # D03 quotedbl, EuroSign
+#   See #=# D03 quotedbl, EuroSign
 #
 #   Sequences including exclam need to be duplicated using section instead, as
 #   in French mode, on key B10 at level 3, section replaces exclam.
@@ -6227,7 +6230,7 @@
 #   periodcentered replaces backslash.
 #
 #
-# # Not sign
+#=# Not sign
 #
 #   For consistency of "⇁" U21C1 with the other harpoons, and with respect to
 #   the availability of alphabetic sequences for the not sign, this is given
@@ -6238,13 +6241,13 @@
 #   "⫱" U2AF1 and "№" U2116.
 #
 #   The not sign is also in group 4 of grave on the N key.
-#   See # # B06 grave
+#   See #=# B06 grave
 #
 #   The non-math REVERSED NOT SIGN"⌐" U2310 and TURNED NOT SIGN "⌙" U2319 are
 #   supported outside the math section.
 #   See #*# REVERSED
-#   See # # TURNED&GROUP_1
-#   See # # TURNED&GROUP_2
+#   See #.# TURNED&GROUP_1
+#   See #.# TURNED&GROUP_2
 #
 <Multi_key><n><o><t>                                                                               : "¬" U00AC # NOT SIGN
 <Multi_key><space><space><minus><apostrophe>                                                       : "¬" U00AC # NOT SIGN
@@ -6255,12 +6258,12 @@
 <Multi_key><nobreakspace><nobreakspace><minus><rightsinglequotemark>                               : "¬" U00AC # NOT SIGN
 #
 #
-# # Plus-minus
+#=# Plus-minus
 #
 #   Order matters, unlike in en_US.UTF-8/Compose not supporting "∓" U2213.
 #   The sideways-compatible sequence supported here for "±" U00B1 contrasts
 #   with the reverse sequence used for "∓" U2213.
-#   See #   Order sensitivity
+#   See #_# Order sensitivity
 #
 #   On the associated keyboard layouts, "±" U00B1 is at level 7 on the key
 #   (D05) where the minus sign "−" U2212 is at level 5.
@@ -6269,24 +6272,24 @@
 #   Additionally, for intuitiveness and completeness of the symbol groups and
 #   with respect to incomplete keyboard layouts, there is a fallback input
 #   method in group 1 of plus. (And "∓" U2213 is in group 3.)
-#   See # # C06 plus
+#   See #=# C06 plus
 #
 <Multi_key><plus><minus>                                                                           : "±" U00B1 # PLUS-MINUS SIGN
 #
 #
-# # Multiplication and division symbols
+#=# Multiplication and division symbols
 #
 #   Non-ASCII basic operators are supported by multikey despite being on live
 #   keys.
 #
 #   Additionally, for incomplete keyboard layouts, there is a fallback input
 #   method in the symbol groups.
-#   See # # B02 asterisk
-#   See # # B01 slash
+#   See #=# B02 asterisk
+#   See #=# B01 slash
 #
 #   Besides the cross product "⨯" U2A2F, an alternative multiplication symbol
 #   is also supported.
-#   See # # Alternative multiplication symbol
+#   See #=# Alternative multiplication symbol
 #   See "⨯" U2A2F
 #
 <Multi_key><x>                                                                             <space> : "×" U00D7 # MULTIPLICATION SIGN
@@ -6297,11 +6300,11 @@
 <Multi_key><period><minus><period>                                                  <nobreakspace> : "÷" U00F7 # DIVISION SIGN
 #
 #
-# # Greek mathematical BMP symbols
+#=# Greek mathematical BMP symbols
 #
 #   This section is limited to Greek symbols in the Basic Multilingual Plane
 #   with the Derived Property "Math". There are many more Greek symbols.
-#   See # # Mathematical Greek alphabets and symbols
+#   See #=# Mathematical Greek alphabets and symbols
 #
 #   The at sign is part of these multikey sequences for consistency with the
 #   Greek dead key. However, in the multikey equivalent of dead_greek, ‹at›
@@ -6327,27 +6330,27 @@
 <Multi_key><e><periodcentered><dead_greek>                                                         : "϶" U03F6 # GREEK REVERSED LUNATE EPSILON SYMBOL
 #
 #
-# # Double vertical bar
+#=# Double vertical bar
 #
 #   These sequences symmetrize the support in dead_macron followed by digit 2.
 #   See #*# MACRON
 #
 #   With a similar mnemonic, "∥" U2225 is in group 12 of bar, while "‖" U2016
 #   is in the same group of colon, mitigating a potential accessibility bias.
-#   See # # C07 bar
-#   See # # B09 colon
+#   See #=# C07 bar
+#   See #=# B09 colon
 #
 #   Additionally, this can be input by dead_diaeresis followed by slash (not
 #   bar, due to conflicts with the diaeresis and macron virtual dead keys).
 #   See #*# DIAERESIS
-#   See # # DIAERESIS&MACRON
-#   See # # MACRON&DIAERESIS
+#   See #-# DIAERESIS&MACRON
+#   See #-# MACRON&DIAERESIS
 #
 <Multi_key><2><bar>                                                                                : "‖" U2016 # DOUBLE VERTICAL LINE
 <Multi_key><KP_2><bar>                                                                             : "‖" U2016 # DOUBLE VERTICAL LINE
 #
 #
-# # Primes
+#=# Primes
 #
 #   This adds to the support by dead_acute, where multikey sequences are
 #   reversed. Space termination is not needed here either, so it is skipped
@@ -6356,7 +6359,7 @@
 #
 #   The quadruple prime "⁗" U2057 is sorted in its own subsection for the sake
 #   of ascending order.
-#   See # # Quadruple prime
+#   See #=# Quadruple prime
 #
 <Multi_key><1><apostrophe>                                                                         : "′" U2032 # PRIME
 <Multi_key><KP_1><apostrophe>                                                                      : "′" U2032 # PRIME
@@ -6372,7 +6375,7 @@
 <Multi_key><KP_3><rightsinglequotemark>                                                            : "‴" U2034 # TRIPLE PRIME
 #
 #
-# # Reversed primes
+#=# Reversed primes
 #
 #   Although not being math symbols, these are supported for consistency.
 #   Space termination is not needed, so it is skipped for ease of input.
@@ -6387,17 +6390,17 @@
 <Multi_key><KP_3><grave>                                                                           : "‷" U2037 # REVERSED TRIPLE PRIME
 #
 #
-# # Character tie
+#=# Character tie
 #
 <Multi_key><parenleft>                                                                     <space> : "⁀" U2040 # CHARACTER TIE
 <Multi_key><parenleft>                                                              <nobreakspace> : "⁀" U2040 # CHARACTER TIE
 #
 #
-# # Fraction slash
+#=# Fraction slash
 #
 #   On the associated keyboard layouts, "⁄" U2044 FRACTION SLASH is on live key
 #   B09, level 7, in ASCII mode also at level 6.
-#   See # # Vulgar fractions
+#   See #^# Vulgar fractions
 #   See dispocla.cpp ## Format controls
 #   See dispocla.cpp key <AB09>
 #
@@ -6406,7 +6409,7 @@
 #
 #   Also in the superscript small cap dead key followed by any of the four
 #   spaces.
-#   See # # SUPERSCRIPT&SUBSCRIPT
+#   See #-# SUPERSCRIPT&SUBSCRIPT
 #
 #   Additionally, "⁄" U2044 FRACTION SLASH is supported by multikey nearly the
 #   same way as "⧵" U29F5 REVERSE SOLIDUS OPERATOR, while the letter slash
@@ -6425,7 +6428,7 @@
 <Multi_key><nobreakspace><nobreakspace><nobreakspace><slash>                                       : "⁄" U2044 # FRACTION SLASH
 #
 #
-# # Commercial minus sign
+#=# Commercial minus sign
 #
 #   As this is used in current writing, and thanks to its unique Multi_key
 #   sequence, space termination is not needed and is skipped.
@@ -6433,10 +6436,10 @@
 <Multi_key><period><slash><period>                                                                 : "⁒" U2052 # COMMERCIAL MINUS SIGN
 #
 #
-# # Quadruple prime
+#=# Quadruple prime
 #
 #   Although no math symbol, this is supported for consistency.
-#   See # # Primes
+#   See #=# Primes
 #   See #*# ACUTE
 #
 <Multi_key><4><apostrophe>                                                                         : "⁗" U2057 # QUADRUPLE PRIME
@@ -6445,12 +6448,12 @@
 <Multi_key><KP_4><rightsinglequotemark>                                                            : "⁗" U2057 # QUADRUPLE PRIME
 #
 #
-# # Invisible operators
+#=# Invisible operators
 #
 #   For intuitiveness, these sequences use a leading ‹ampersand›, like those of
 #   the combining diacritics used in mathematics, that invisible operators have
 #   the lack of advance width in common with.
-#   See # # Combining Diacritical Marks for Symbols used in mathematics
+#   See #=# Combining Diacritical Marks for Symbols used in mathematics
 #
 #   This scheme prevents "⨯" U2A2F from needing two leading spaces rather than
 #   a single one, to distinguish it from "×" U00D7.
@@ -6473,7 +6476,7 @@
 <Multi_key><ampersand><plus>                                                                           : "⁤" U2064 # INVISIBLE PLUS
 #
 #
-# # Superscript or subscript signs, symbol, punctuation
+#=# Superscript or subscript signs, symbol, punctuation
 #
 #   These are primarily supported by the dead keys dedicated to superscripts
 #   and subscripts, not included in keysymdef.h but required for full Unicode
@@ -6485,7 +6488,7 @@
 #   not space-terminated. As they work the other way around, they result in a
 #   beneficial order insensitivity. However, some are commented out due to
 #   conflicts with other multikey equivalents.
-#   See #   Order sensitivity
+#   See #_# Order sensitivity
 #
 <Multi_key><plus><asciicircum>                                                                     : "⁺" U207A # SUPERSCRIPT PLUS SIGN
 <Multi_key><minus><asciicircum>                                                            <space> : "⁻" U207B # SUPERSCRIPT MINUS
@@ -6504,12 +6507,12 @@
 <Multi_key><parenright><underscore>                                                 <nobreakspace> : "₎" U208E # SUBSCRIPT RIGHT PARENTHESIS
 #
 #
-# # Combining Diacritical Marks for Symbols used in mathematics
+#=# Combining Diacritical Marks for Symbols used in mathematics
 #
 #   Here, ampersand is in leading position consistently with the "combining"
 #   semantics of ampersand in this context, and thanks to ampersand not being
 #   a multikey equivalent of any dead key.
-#   See # # TILDE&BRACERIGHT
+#   See #-# TILDE&BRACERIGHT
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Combining_Diacritical_Marks_for_Symbols_block
 #   https://en.wikipedia.org/wiki/Combining_Diacritical_Marks_for_Symbols
@@ -6581,13 +6584,13 @@
 <Multi_key><nobreakspace><ampersand><minus>                                                        : "⃯" U20EF # COMBINING RIGHT ARROW BELOW
 #
 #
-# # Letterlike symbols in block U2100 used in mathematics
+#=# Letterlike symbols in block U2100 used in mathematics
 #
 #   Many of these are included in groups 6 to 10, where the complete sets of
 #   alphanumeric mathematical symbols are supported. Not so the liter symbol
 #   "ℓ" U2113, as "𝓁" U1D4C1 is encoded separately.
-#   See # # Mathematical Latin alphabets and digits
-#   See # # Mathematical Greek alphabets and symbols
+#   See #=# Mathematical Latin alphabets and digits
+#   See #=# Mathematical Greek alphabets and symbols
 #
 #   Sequences for double-struck or outlined symbols use duplication; script is
 #   a trailing asciitilde; blackletter is numbersign; Hebrew gets a trailing
@@ -6698,7 +6701,7 @@
 <Multi_key><ampersand><percent>                                                                    : "⅋" U214B # TURNED AMPERSAND
 #
 #
-# # Arrows in block U2190 used in mathematics
+#=# Arrows in block U2190 used in mathematics
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Arrows_block
 #   https://en.wikipedia.org/wiki/Arrows_(Unicode_block)
@@ -6708,9 +6711,9 @@
 #
 #   Single-line stem (U2190..U2199) and double-line stem (U21D0..U21D9) basic
 #   arrows used in math are also easily input by digits 0..9 in groups 2 and 3.
-#   See # # Arrows as on the numpad
-#   See # # Basic simple arrows
-#   See # # Basic double arrows
+#   See #=# Arrows as on the numpad
+#   See #=# Basic simple arrows
+#   See #=# Basic double arrows
 #
 <Multi_key><less><minus>                                                                   <space> : "←" U2190 # LEFTWARDS ARROW
 <Multi_key><less><minus>                                                            <nobreakspace> : "←" U2190 # LEFTWARDS ARROW
@@ -6946,7 +6949,7 @@
 #   "↦" U21A6, and from "⇽" U21FD, "⇾" U21FE. Most intuitively, minus occurs
 #   twice, but leading space is also supported. Similar redundancies exist for
 #   "⇹" U21F9.."⇻" U21FB.
-#   See #   Leading ‹space›
+#   See #_# Leading ‹space›
 #
 <Multi_key><less><minus><bar><minus>                                                       <space> : "⇷" U21F7 # LEFTWARDS ARROW WITH VERTICAL STROKE
 <Multi_key><less><minus><bar><minus>                                                <nobreakspace> : "⇷" U21F7 # LEFTWARDS ARROW WITH VERTICAL STROKE
@@ -6978,7 +6981,7 @@
 <Multi_key><less><bar><minus><bar>                                                                 : "⇿" U21FF # LEFT RIGHT OPEN-HEADED ARROW
 #
 #
-# # Mathematical Operators of block U2200
+#=# Mathematical Operators of block U2200
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Mathematical_Operators_block
 #   https://en.wikipedia.org/wiki/Mathematical_Operators_(Unicode_block)
@@ -7119,8 +7122,8 @@
 <Multi_key><KP_8>                                                                   <nobreakspace> : "∞" U221E # INFINITY
 #
 #   Angles are parsed counter-clockwise.
-#   See #   Parsing order
-#   See #   Angle symbols
+#   See #_# Parsing order
+#   See #_# Angle symbols
 #
 <Multi_key><L>                                                                             <space> : "∟" U221F # RIGHT ANGLE
 <Multi_key><L>                                                                      <nobreakspace> : "∟" U221F # RIGHT ANGLE
@@ -7415,7 +7418,7 @@
 #   The underscore in the "⊈" U2288 and "⊉" U2289 sequences trails, so as to
 #   distinguish these sequences from those of "⊊" U228A and "⊋" U228B, where
 #   the slash trails.
-#   See #   Negation
+#   See #_# Negation
 #
 <Multi_key><c><slash><underscore>                                                                  : "⊈" U2288 # NEITHER A SUBSET OF NOR EQUAL TO
 <Multi_key><b><slash><underscore>                                                                  : "⊉" U2289 # NEITHER A SUPERSET OF NOR EQUAL TO
@@ -7506,7 +7509,7 @@
 #
 #   The "T"-based sequences are more powerful and straightforward once the
 #   scheme is known.
-#   See #   Tacks and turnstiles
+#   See #_# Tacks and turnstiles
 #
 <Multi_key><T><greater>                                                                    <space> : "⊢" U22A2 # RIGHT TACK
 <Multi_key><T><greater>                                                             <nobreakspace> : "⊢" U22A2 # RIGHT TACK
@@ -7660,8 +7663,8 @@
 #   the upper left corner, the latter sequence is regular and is used for both
 #   symbols, with or without leading space for uniqueness. However, for equity,
 #   the shortcut with "x" goes the other way around.
-#   See #   Parsing order
-#   See #   Leading ‹space›
+#   See #_# Parsing order
+#   See #_# Leading ‹space›
 #   See "⨝" U2A1D
 #
 #Multi_key><space><bar><x><bar>                                                                    : "⋈" U22C8 # BOWTIE
@@ -7778,7 +7781,7 @@
 #
 #   Consistently with "≤" U2264, "≥" U2265, underscore is used in sequences for
 #   single-line equal in middle position too, and even in overscore position.
-#   See #   Underscore and overscore
+#   See #_# Underscore and overscore
 #
 <Multi_key><less><underscore><greater>                                                     <space> : "⋚" U22DA # LESS-THAN EQUAL TO OR GREATER-THAN
 <Multi_key><less><underscore><greater>                                              <nobreakspace> : "⋚" U22DA # LESS-THAN EQUAL TO OR GREATER-THAN
@@ -7809,7 +7812,7 @@
 #   The bracket carrying the square shape and semantics is supported both ways,
 #   the one consistent with the symbol’s shape, and the other one the other way
 #   around, for lenience, in an effort to streamline the user experience.
-#   See #   Streamlining
+#   See #_# Streamlining
 #
 #Multi_key><c><bracketleft><slash><underscore>                                                     : "⋢" U22E2 # NOT SQUARE IMAGE OF OR EQUAL TO
 <Multi_key><c><bracketleft><slash>                                                                 : "⋢" U22E2 # NOT SQUARE IMAGE OF OR EQUAL TO
@@ -7850,7 +7853,7 @@
 #
 #   Consistently with arrows, verticality of ellipsis translates to ‹exclam› in
 #   the sequence. For intuitiveness, however, ‹bar› is supported alongside.
-#   See # # Ellipses and leaders
+#   See #=# Ellipses and leaders
 #
 <Multi_key><period><period><period><exclam>                                                        : "⋮" U22EE # VERTICAL ELLIPSIS
 <Multi_key><period><period><period><section>                                                       : "⋮" U22EE # VERTICAL ELLIPSIS
@@ -7915,7 +7918,7 @@
 <Multi_key><Z><E>                                                                                  : "⋿" U22FF # Z NOTATION BAG MEMBERSHIP
 #
 #
-# # Mathematical symbols in Miscellaneous Technical block U2300
+#=# Mathematical symbols in Miscellaneous Technical block U2300
 #
 #   Supporting the 29 technically outdated partials by multikey is pointless.
 #   Likewise, the 9 vertical brackets, also known as horizontal brackets, are
@@ -8019,7 +8022,7 @@
 <Multi_key><slash><underscore><periodcentered><underscore>                                         : "⏢" U23E2 # WHITE TRAPEZIUM
 #
 #
-# # Geometric Shapes in block U25A0 used in mathematics
+#=# Geometric Shapes in block U25A0 used in mathematics
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Geometric_Shapes_block
 #   https://en.wikipedia.org/wiki/Geometric_Shapes
@@ -8245,7 +8248,7 @@
 <Multi_key><underscore><slash><bar>                                                                : "◿" U25FF # LOWER RIGHT TRIANGLE
 #
 #
-# # Miscellaneous Symbols in block U2600 used in mathematics
+#=# Miscellaneous Symbols in block U2600 used in mathematics
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Characters_in_other_blocks
 #   https://en.wikipedia.org/wiki/Miscellaneous_Symbols
@@ -8255,7 +8258,7 @@
 #   "★" U2605 is also in group 1 of EuroSign on the "E" key with a French
 #   alphabetic mnemonic. Leading space is supported incrementally for
 #   consistency and lenience.
-#   See #   Leading ‹space›
+#   See #_# Leading ‹space›
 #
 <Multi_key><asterisk><numbersign>                                                          <space> : "★" U2605 # BLACK STAR
 <Multi_key><asterisk><numbersign>                                                   <nobreakspace> : "★" U2605 # BLACK STAR
@@ -8284,7 +8287,7 @@
 <Multi_key><o><slash><greater>                                                                     : "♂" U2642 # MALE SIGN
 #
 #   Sequences for "♠" U2660, "♡" U2661 are redesigned based on parsing order.
-#   See # # Heart emoji
+#   See #=# Heart emoji
 #
 #Multi_key><space><less><3><numbersign><minus>                                                     : "♠" U2660 # BLACK SPADE SUIT
 <Multi_key><space><less><3>                                                                        : "♠" U2660 # BLACK SPADE SUIT
@@ -8324,7 +8327,7 @@
 #   Music signs are also more extensively supported by multikey and in the
 #   symbol groups.
 #   See #^# Music signs
-#   See # # C01 numbersign
+#   See #=# C01 numbersign
 #
 <Multi_key><space><h>                                                                              : "♮" U266E # MUSIC NATURAL SIGN
 <Multi_key><nobreakspace><h>                                                                       : "♮" U266E # MUSIC NATURAL SIGN
@@ -8333,7 +8336,7 @@
 <Multi_key><numbersign>                                                                    <space> : "♯" U266F # MUSIC SHARP SIGN
 <Multi_key><numbersign>                                                             <nobreakspace> : "♯" U266F # MUSIC SHARP SIGN
 #
-# # Miscellaneous Mathematical Symbols-A of block U27C0
+#=# Miscellaneous Mathematical Symbols-A of block U27C0
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Miscellaneous_Mathematical_Symbols-A_block
 #   https://en.wikipedia.org/wiki/Miscellaneous_Mathematical_Symbols-A
@@ -8603,7 +8606,7 @@
 <Multi_key><nobreakspace><parenright><bracketleft>                                                 : "⟯" U27EF # MATHEMATICAL RIGHT FLATTENED PARENTHESIS
 #
 #
-# # Supplemental Arrows-A of block U27F0
+#=# Supplemental Arrows-A of block U27F0
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Supplemental_Arrows-A_block
 #   https://en.wikipedia.org/wiki/Supplemental_Arrows-A
@@ -8653,7 +8656,7 @@
 <Multi_key><asciitilde><asciitilde><asciitilde><greater>                                           : "⟿" U27FF # LONG RIGHTWARDS SQUIGGLE ARROW
 #
 #
-# # Supplemental Arrows-B of block U2900
+#=# Supplemental Arrows-B of block U2900
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Supplemental_Arrows-B_block
 #   https://en.wikipedia.org/wiki/Supplemental_Arrows-B
@@ -8662,7 +8665,7 @@
 #
 #   Consistently with "⇺" U21FA, "⇻" U21FB among others, "⤀" U2900, "⤁" U2901,
 #   "⤂" U2902, "⤃" U2903 are additionally supported with a longer sequence.
-#   See #   Streamlining
+#   See #_# Streamlining
 #
 <Multi_key><minus><bar><greater><greater>                                                          : "⤀" U2900 # RIGHTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE
 <Multi_key><minus><bar><minus><greater><greater>                                                   : "⤀" U2900 # RIGHTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE
@@ -8685,7 +8688,7 @@
 #   containing exclam twice are also provided alongside. The one for "⤈" U2908
 #   is truncated for efficiency, as the trailing greater is non-critical, much
 #   like in the sequence for "⤃" U2903 above.
-#   See #   Streamlining
+#   See #_# Streamlining
 #
 <Multi_key><exclam><bar><greater>                                                                  : "⤈" U2908 # DOWNWARDS ARROW WITH HORIZONTAL STROKE
 <Multi_key><section><bar><greater>                                                                 : "⤈" U2908 # DOWNWARDS ARROW WITH HORIZONTAL STROKE
@@ -9003,7 +9006,7 @@
 #   case-insensitive "J", single for efficiency (although the glyphs suggest
 #   duplicating the "j"); and capital "Y", referring to "ϒ" U03D2 GREEK UPSILON
 #   WITH HOOK SYMBOL, along with small "y" for lenience.
-#   See # # Greek mathematical BMP symbols
+#   See #=# Greek mathematical BMP symbols
 #
 <Multi_key><j><minus>                                                                              : "⥼" U297C # LEFT FISH TAIL
 <Multi_key><J><minus>                                                                              : "⥼" U297C # LEFT FISH TAIL
@@ -9031,7 +9034,7 @@
 <Multi_key><section><y>                                                                            : "⥿" U297F # DOWN FISH TAIL
 #
 #
-# # Miscellaneous Mathematical Symbols-B of block U2980
+#=# Miscellaneous Mathematical Symbols-B of block U2980
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Miscellaneous_Mathematical_Symbols-B_block
 #   https://en.wikipedia.org/wiki/Miscellaneous_Mathematical_Symbols-B
@@ -9149,8 +9152,8 @@
 #   horizontal arrow stem, not underscore. For efficiency, the trailing slash
 #   of "⦫" U29AB is dropped, and so are the trailing less and backslash of
 #   "⦭" U29AD, the trailing greater of "⦮" U29AE, and the bar of "⦯" U29AF.
-#   See #   Angle symbols
-#   See #   Streamlining
+#   See #_# Angle symbols
+#   See #_# Streamlining
 #
 <Multi_key><minus><parenright><slash><greater>                                                     : "⦨" U29A8 # MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING UP AND RIGHT
 <Multi_key><less><backslash><parenleft><minus>                                                     : "⦩" U29A9 # MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING UP AND LEFT
@@ -9213,8 +9216,8 @@
 #   The other way around for intuitiveness is prevented from screwing up the
 #   simple up arrow "↑" U2191 and can therefore be streamlined by truncating it
 #   to the same length.
-#   See #   Arrows and harpoons
-#   See #   Parsing order
+#   See #_# Arrows and harpoons
+#   See #_# Parsing order
 #
 <Multi_key><O><less><exclam>                                                                       : "⦽" U29BD # UP ARROW THROUGH CIRCLE
 <Multi_key><O><less><section>                                                                      : "⦽" U29BD # UP ARROW THROUGH CIRCLE
@@ -9374,7 +9377,7 @@
 #
 #   Due to its (upper left) box shadow, the D'Alembertian symbol "⧠" U29E0 is
 #   also supported as part of the end marks.
-#   See # # End marks
+#   See #=# End marks
 #
 <Multi_key><bracketleft><bracketleft><bracketright>                                                : "⧠" U29E0 # SQUARE WITH CONTOURED OUTLINE
 #Multi_key><slash><bar><underscore><underscore>                                                    : "⧡" U29E1 # INCREASES AS
@@ -9506,7 +9509,7 @@
 <Multi_key><minus><parenleft><parenright>                                                          : "⧿" U29FF # MINY
 #
 #
-# # Supplemental Mathematical Operators of block U2A00
+#=# Supplemental Mathematical Operators of block U2A00
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Supplemental_Mathematical_Operators_block
 #   https://en.wikipedia.org/wiki/Supplemental_Mathematical_Operators
@@ -9603,7 +9606,7 @@
 #   same sequences with a leading space for uniqueness. However, for equity,
 #   the shortcut with "x" goes the other way around.
 #   See "⋈" U22C8
-#   See #   Leading ‹space›
+#   See #_# Leading ‹space›
 #
 #Multi_key><bar><x><bar>                                                                           : "⨝" U2A1D # JOIN
 <Multi_key><bar><x>                                                                                : "⨝" U2A1D # JOIN
@@ -9946,7 +9949,7 @@
 #
 #   "⩡" U2A61 looks like a small "⊻" U22BB and thus qualifies for a sequence
 #   with trailing comma.
-#   See #   Small symbols
+#   See #_# Small symbols
 #
 <Multi_key><v><underscore><comma>                                                                  : "⩡" U2A61 # SMALL VEE WITH UNDERBAR
 <Multi_key><underscore><underscore><v>                                                     <space> : "⩢" U2A62 # LOGICAL OR WITH DOUBLE OVERBAR
@@ -10080,7 +10083,7 @@
 #
 #   The symbol "⪤" U2AA4 seems to be more common than "⪥" U2AA5. Therefore it
 #   is given the easier sequence with less leading spaces.
-#   See #   Leading ‹space›
+#   See #_# Leading ‹space›
 #
 <Multi_key><space><greater><less>                                                                  : "⪤" U2AA4 # GREATER-THAN OVERLAPPING LESS-THAN
 <Multi_key><nobreakspace><greater><less>                                                           : "⪤" U2AA4 # GREATER-THAN OVERLAPPING LESS-THAN
@@ -10449,7 +10452,7 @@
 <Multi_key><I><I>                                                                                  : "⫿" U2AFF # N-ARY WHITE VERTICAL BAR
 #
 #
-# # Miscellaneous Symbols and Arrows in block U2B00 used in mathematics
+#=# Miscellaneous Symbols and Arrows in block U2B00 used in mathematics
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Miscellaneous_Symbols_and_Arrows_block
 #   https://en.wikipedia.org/wiki/Miscellaneous_Symbols_and_Arrows
@@ -10580,7 +10583,7 @@
 <Multi_key><minus><greater><asciitilde><periodcentered>                                            : "⭌" U2B4C # RIGHTWARDS ARROW ABOVE REVERSE TILDE OPERATOR
 #
 #
-# # Hebrew presentation form in block FB00 used in mathematics
+#=# Hebrew presentation form in block FB00 used in mathematics
 #
 #   As a matter of truncating the descending arm of the plus sign out of
 #   staurophobia or whatever, an alternative plus sign has been encoded.
@@ -10595,25 +10598,25 @@
 #   to group 11 in the wake of a similar move of "※" U203B, designed to unite
 #   "∗" U2217 with "∖" U2216, "∥" U2225, "∕" U2215, "⋈" U22C8, "⟂" U27C2 and
 #   "‖" U2016 in group 12.
-#   See # # C06 plus
-#   See # # B02 asterisk
-#   See # # D04 backslash
-#   See # # C07 bar
-#   See # # B01 slash
-#   See # # B04 greater
-#   See # # B06 grave
-#   See # # B09 colon
+#   See #=# C06 plus
+#   See #=# B02 asterisk
+#   See #=# D04 backslash
+#   See #=# C07 bar
+#   See #=# B01 slash
+#   See #=# B04 greater
+#   See #=# B06 grave
+#   See #=# B09 colon
 #   https://github.com/dispoclavier/azerty-cds/commit/b72a8e5752e39e1c82c920dacdd54b93ca145ef7
 #
 #   The design of this sequence is consistent with "ℵ" U2135, "ℶ" U2136,
 #   "ℷ" U2137, "ℸ" U2138.
-#   See # # Letterlike symbols in block U2100 used in mathematics
+#   See #=# Letterlike symbols in block U2100 used in mathematics
 #
 <Multi_key><plus><backslash>                                                                       : "﬩" UFB29 # HEBREW LETTER ALTERNATIVE PLUS SIGN
 <Multi_key><plus><periodcentered>                                                                  : "﬩" UFB29 # HEBREW LETTER ALTERNATIVE PLUS SIGN
 #
 #
-# # Symbols in Miscellaneous Symbols Supplement block U1CEC0 used in mathematics
+#=# Symbols in Miscellaneous Symbols Supplement block U1CEC0 used in mathematics
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Characters_in_other_blocks
 #   https://en.wikipedia.org/wiki/Miscellaneous_Symbols_Supplement
@@ -10628,8 +10631,8 @@
 #   Nevertheless, the letter in the multikey sequence is case-insensitive for a
 #   streamlined user experience by not requiring pointless precision, while the
 #   sequence already has triple leading space.
-#   See #   Leading ‹space›
-#   See #   Streamlining
+#   See #_# Leading ‹space›
+#   See #_# Streamlining
 #
 <Multi_key><2><v><2>                                                                               : "𜻝" U1CEDD # SQUARE ROOT OF SQUARE ROOT
 <Multi_key><KP_2><v><KP_2>                                                                         : "𜻝" U1CEDD # SQUARE ROOT OF SQUARE ROOT
@@ -10693,7 +10696,7 @@
 <Multi_key><h><y>                                                                                  : "𜻽" U1CEFD # HYPERBOLA
 #
 #
-# # Ligature in Mathematical Alphanumeric Symbols block U1D400
+#=# Ligature in Mathematical Alphanumeric Symbols block U1D400
 #
 #   https://www.unicode.org/charts/PDF/U1D400.pdf
 #   https://www.unicode.org/charts/nameslist/n_1D400.html
@@ -10707,7 +10710,7 @@
 <Multi_key><j><s><slash>                                                                           : "𝚦" U1D6A6 # MATHEMATICAL ITALIC SMALL LIGATURE LONG S WITH DESCENDER S
 #
 #
-# # Supplemental Arrows-C in block U1F800 used in chemistry
+#=# Supplemental Arrows-C in block U1F800 used in chemistry
 #
 #   https://en.wikipedia.org/wiki/Mathematical_operators_and_symbols_in_Unicode#Characters_in_other_blocks
 #   https://en.wikipedia.org/wiki/Supplemental_Arrows-C
@@ -10766,7 +10769,7 @@
 <Multi_key><less><minus><comma><minus>                                                             : "🣘" U1F8D8 # LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
 #
 #
-# # LaTeX codes
+#=# LaTeX codes
 #
 #   Under the keysym maximum number constraint of 9, including the initial
 #   ‹Multi_key› press, many LaTeX commands need to be truncated to make working
@@ -10825,7 +10828,7 @@
 #   START_GREEK
 #
 #
-### Greek with diacritics
+#@# Greek with diacritics
 #
 #   Polytonic Greek is supported alongside to meet eventual user expectations,
 #   despite its exclusion from the French NF Z71-300:2026 standard.
@@ -10845,8 +10848,8 @@
 #   The few occurrences of precomposed vrachy are in dead_caron, with the
 #   mnemonic upside that the mapping of dead_caron on the "V" key also matches
 #   the initial of vrachy.
-#   See #   Dead key layout overview
-#   See # # Order of dead key content lists
+#   See #_# Dead key layout overview
+#   See #=# Order of dead key content lists
 #
 #       dead_acute              oxia
 #       dead_grave              varia
@@ -10870,10 +10873,10 @@
 #
 #       dead_doubleacute        tonos
 #
-#   See # # End note about polytonic Greek
+#   See #=# End note about polytonic Greek
 #
 #
-# # GREEK_OR_CIRCLED&DOUBLEACUTE
+#-# GREEK_OR_CIRCLED&DOUBLEACUTE
 #   Tonos
 #
 <dead_greek><dead_doubleacute>                                                             <space> : "́" U0301 # COMBINING ACUTE ACCENT
@@ -10986,7 +10989,7 @@
 <Multi_key><EuroSign><at>                                                                      <y> : "ύ" U03CD # GREEK SMALL LETTER UPSILON WITH TONOS
 #
 #
-# # GREEK_OR_CIRCLED&ACUTE
+#-# GREEK_OR_CIRCLED&ACUTE
 #   Oxia
 #
 <dead_greek><dead_acute>                                                                   <space> : "́" U0301 # COMBINING ACUTE ACCENT
@@ -11063,7 +11066,7 @@
 <Multi_key><apostrophe><at>                                                                    <y> : "ύ" U1F7B # GREEK SMALL LETTER UPSILON WITH OXIA
 #
 #
-# # GREEK_OR_CIRCLED&ACUTE&DOT_BELOW
+#-# GREEK_OR_CIRCLED&ACUTE&DOT_BELOW
 #   Oxia ypogegrammeni
 #
 <dead_greek><dead_acute><dead_belowdot>                                                        <a> : "ᾴ" U1FB4 # GREEK SMALL LETTER ALPHA WITH OXIA AND YPOGEGRAMMENI
@@ -11122,7 +11125,7 @@
 <Multi_key><section><apostrophe><at>                                                           <v> : "ῴ" U1FF4 # GREEK SMALL LETTER OMEGA WITH OXIA AND YPOGEGRAMMENI
 #
 #
-# # GREEK_OR_CIRCLED&INVERTED_BREVE
+#-# GREEK_OR_CIRCLED&INVERTED_BREVE
 #   Dasia
 #
 <dead_greek><dead_invertedbreve>                                                    <nobreakspace> : "῾" U1FFE # GREEK DASIA
@@ -11199,7 +11202,7 @@
 <Multi_key><parenleft><at>                                                                     <y> : "ὑ" U1F51 # GREEK SMALL LETTER UPSILON WITH DASIA
 #
 #
-# # GREEK_OR_CIRCLED&INVERTED_BREVE&ACUTE
+#-# GREEK_OR_CIRCLED&INVERTED_BREVE&ACUTE
 #   Dasia oxia
 #
 <dead_greek><dead_invertedbreve><dead_acute>                                        <nobreakspace> : "῞" U1FDE # GREEK DASIA AND OXIA
@@ -11396,7 +11399,7 @@
 <Multi_key><apostrophe><parenleft><at>                                                         <y> : "ὕ" U1F55 # GREEK SMALL LETTER UPSILON WITH DASIA AND OXIA
 #
 #
-# # GREEK_OR_CIRCLED&INVERTED_BREVE&ACUTE&DOT_BELOW
+#-# GREEK_OR_CIRCLED&INVERTED_BREVE&ACUTE&DOT_BELOW
 #   Dasia oxia ypogegrammeni
 #
 <dead_greek><dead_invertedbreve><dead_acute><dead_belowdot>                                    <A> : "ᾍ" U1F8D # GREEK CAPITAL LETTER ALPHA WITH DASIA AND OXIA AND PROSGEGRAMMENI
@@ -11833,7 +11836,7 @@
 <Multi_key><section><apostrophe><parenleft><at>                                                <v> : "ᾥ" U1FA5 # GREEK SMALL LETTER OMEGA WITH DASIA AND OXIA AND YPOGEGRAMMENI
 #
 #
-# # GREEK_OR_CIRCLED&INVERTED_BREVE&CIRCUMFLEX
+#-# GREEK_OR_CIRCLED&INVERTED_BREVE&CIRCUMFLEX
 #   Dasia perispomeni
 #
 <dead_greek><dead_invertedbreve><dead_circumflex>                                   <nobreakspace> : "῟" U1FDF # GREEK DASIA AND PERISPOMENI
@@ -11982,7 +11985,7 @@
 <Multi_key><less><parenleft><at>                                                               <y> : "ὗ" U1F57 # GREEK SMALL LETTER UPSILON WITH DASIA AND PERISPOMENI
 #
 #
-# # GREEK_OR_CIRCLED&INVERTED_BREVE&CIRCUMFLEX&DOT_BELOW
+#-# GREEK_OR_CIRCLED&INVERTED_BREVE&CIRCUMFLEX&DOT_BELOW
 #   Dasia perispomeni ypogegrammeni
 #
 <dead_greek><dead_invertedbreve><dead_circumflex><dead_belowdot>                               <A> : "ᾏ" U1F8F # GREEK CAPITAL LETTER ALPHA WITH DASIA AND PERISPOMENI AND PROSGEGRAMMENI
@@ -12419,7 +12422,7 @@
 <Multi_key><section><less><parenleft><at>                                                      <v> : "ᾧ" U1FA7 # GREEK SMALL LETTER OMEGA WITH DASIA AND PERISPOMENI AND YPOGEGRAMMENI
 #
 #
-# # GREEK_OR_CIRCLED&INVERTED_BREVE&GRAVE
+#-# GREEK_OR_CIRCLED&INVERTED_BREVE&GRAVE
 #   Dasia varia
 #
 <dead_greek><dead_invertedbreve><dead_grave>                                        <nobreakspace> : "῝" U1FDD # GREEK DASIA AND VARIA
@@ -12616,7 +12619,7 @@
 <Multi_key><grave><parenleft><at>                                                              <y> : "ὓ" U1F53 # GREEK SMALL LETTER UPSILON WITH DASIA AND VARIA
 #
 #
-# # GREEK_OR_CIRCLED&INVERTED_BREVE&GRAVE&DOT_BELOW
+#-# GREEK_OR_CIRCLED&INVERTED_BREVE&GRAVE&DOT_BELOW
 #   Dasia varia ypogegrammeni
 #
 <dead_greek><dead_invertedbreve><dead_grave><dead_belowdot>                                    <A> : "ᾋ" U1F8B # GREEK CAPITAL LETTER ALPHA WITH DASIA AND VARIA AND PROSGEGRAMMENI
@@ -13053,7 +13056,7 @@
 <Multi_key><section><grave><parenleft><at>                                                     <v> : "ᾣ" U1FA3 # GREEK SMALL LETTER OMEGA WITH DASIA AND VARIA AND YPOGEGRAMMENI
 #
 #
-# # GREEK_OR_CIRCLED&INVERTED_BREVE&DOT_BELOW
+#-# GREEK_OR_CIRCLED&INVERTED_BREVE&DOT_BELOW
 #   Dasia ypogegrammeni
 #
 <dead_greek><dead_invertedbreve><dead_belowdot>                                                <A> : "ᾉ" U1F89 # GREEK CAPITAL LETTER ALPHA WITH DASIA AND PROSGEGRAMMENI
@@ -13166,7 +13169,7 @@
 <Multi_key><section><parenleft><at>                                                            <v> : "ᾡ" U1FA1 # GREEK SMALL LETTER OMEGA WITH DASIA AND YPOGEGRAMMENI
 #
 #
-# # GREEK_OR_CIRCLED&BREVE
+#-# GREEK_OR_CIRCLED&BREVE
 #   Psili
 #
 <dead_greek><dead_breve>                                                            <nobreakspace> : "᾿" U1FBF # GREEK PSILI
@@ -13235,7 +13238,7 @@
 <Multi_key><parenright><at>                                                                    <y> : "ὐ" U1F50 # GREEK SMALL LETTER UPSILON WITH PSILI
 #
 #
-# # GREEK_OR_CIRCLED&BREVE&ACUTE
+#-# GREEK_OR_CIRCLED&BREVE&ACUTE
 #   Psili oxia
 #
 <dead_greek><dead_breve><dead_acute>                                                <nobreakspace> : "῎" U1FCE # GREEK PSILI AND OXIA
@@ -13420,7 +13423,7 @@
 <Multi_key><apostrophe><parenright><at>                                                        <y> : "ὔ" U1F54 # GREEK SMALL LETTER UPSILON WITH PSILI AND OXIA
 #
 #
-# # GREEK_OR_CIRCLED&BREVE&ACUTE&DOT_BELOW
+#-# GREEK_OR_CIRCLED&BREVE&ACUTE&DOT_BELOW
 #   Psili ypogegrammeni
 #
 <dead_greek><dead_breve><dead_acute><dead_belowdot>                                            <A> : "ᾌ" U1F8C # GREEK CAPITAL LETTER ALPHA WITH PSILI AND OXIA AND PROSGEGRAMMENI
@@ -13857,7 +13860,7 @@
 <Multi_key><section><apostrophe><parenright><at>                                               <v> : "ᾤ" U1FA4 # GREEK SMALL LETTER OMEGA WITH PSILI AND OXIA AND YPOGEGRAMMENI
 #
 #
-# # GREEK_OR_CIRCLED&BREVE&CIRCUMFLEX
+#-# GREEK_OR_CIRCLED&BREVE&CIRCUMFLEX
 #   Psili perispomeni
 #
 <dead_greek><dead_breve><dead_circumflex>                                           <nobreakspace> : "῏" U1FCF # GREEK PSILI AND PERISPOMENI
@@ -13994,7 +13997,7 @@
 <Multi_key><less><parenright><at>                                                              <y> : "ὖ" U1F56 # GREEK SMALL LETTER UPSILON WITH PSILI AND PERISPOMENI
 #
 #
-# # GREEK_OR_CIRCLED&BREVE&CIRCUMFLEX&DOT_BELOW
+#-# GREEK_OR_CIRCLED&BREVE&CIRCUMFLEX&DOT_BELOW
 #   Psili perispomeni ypogegrammeni
 #
 <dead_greek><dead_breve><dead_circumflex><dead_belowdot>                                       <A> : "ᾎ" U1F8E # GREEK CAPITAL LETTER ALPHA WITH PSILI AND PERISPOMENI AND PROSGEGRAMMENI
@@ -14431,7 +14434,7 @@
 <Multi_key><section><less><parenright><at>                                                     <v> : "ᾦ" U1FA6 # GREEK SMALL LETTER OMEGA WITH PSILI AND PERISPOMENI AND YPOGEGRAMMENI
 #
 #
-# # GREEK_OR_CIRCLED&BREVE&GRAVE
+#-# GREEK_OR_CIRCLED&BREVE&GRAVE
 #   Psili varia
 #
 <dead_greek><dead_breve><dead_grave>                                                <nobreakspace> : "῍" U1FCD # GREEK PSILI AND VARIA
@@ -14616,7 +14619,7 @@
 <Multi_key><grave><parenright><at>                                                             <y> : "ὒ" U1F52 # GREEK SMALL LETTER UPSILON WITH PSILI AND VARIA
 #
 #
-# # GREEK_OR_CIRCLED&BREVE&GRAVE&DOT_BELOW
+#-# GREEK_OR_CIRCLED&BREVE&GRAVE&DOT_BELOW
 #   Psili varia ypogegrammeni
 #
 <dead_greek><dead_breve><dead_grave><dead_belowdot>                                            <A> : "ᾊ" U1F8A # GREEK CAPITAL LETTER ALPHA WITH PSILI AND VARIA AND PROSGEGRAMMENI
@@ -15053,7 +15056,7 @@
 <Multi_key><section><grave><parenright><at>                                                    <v> : "ᾢ" U1FA2 # GREEK SMALL LETTER OMEGA WITH PSILI AND VARIA AND YPOGEGRAMMENI
 #
 #
-# # GREEK_OR_CIRCLED&BREVE&DOT_BELOW
+#-# GREEK_OR_CIRCLED&BREVE&DOT_BELOW
 #   Psili ypogegrammeni
 #
 <dead_greek><dead_breve><dead_belowdot>                                                        <A> : "ᾈ" U1F88 # GREEK CAPITAL LETTER ALPHA WITH PSILI AND PROSGEGRAMMENI
@@ -15166,7 +15169,7 @@
 <Multi_key><section><parenright><at>                                                           <v> : "ᾠ" U1FA0 # GREEK SMALL LETTER OMEGA WITH PSILI AND YPOGEGRAMMENI
 #
 #
-# # GREEK_OR_CIRCLED&HOOK_ABOVE
+#-# GREEK_OR_CIRCLED&HOOK_ABOVE
 #   Koronis
 #
 <dead_greek><UEFD3>                                                                        <space> : "̓" U0343 # COMBINING GREEK KORONIS
@@ -15187,7 +15190,7 @@
 <Multi_key><bracketright><at>                                                              <U202F> : "᾽" U1FBD # GREEK KORONIS
 #
 #
-# # GREEK_OR_CIRCLED&MACRON
+#-# GREEK_OR_CIRCLED&MACRON
 #   Makron
 #
 <dead_greek><dead_macron>                                                                  <space> : "̄" U0304 # COMBINING MACRON
@@ -15232,7 +15235,7 @@
 <Multi_key><bar><at>                                                                           <y> : "ῡ" U1FE1 # GREEK SMALL LETTER UPSILON WITH MACRON
 #
 #
-# # GREEK_OR_CIRCLED&CIRCUMFLEX
+#-# GREEK_OR_CIRCLED&CIRCUMFLEX
 #   Perispomeni
 #
 <dead_greek><dead_circumflex>                                                              <space> : "͂" U0342 # COMBINING GREEK PERISPOMENI
@@ -15273,7 +15276,7 @@
 <Multi_key><less><at>                                                                          <y> : "ῦ" U1FE6 # GREEK SMALL LETTER UPSILON WITH PERISPOMENI
 #
 #
-# # GREEK_OR_CIRCLED&CIRCUMFLEX&DOT_BELOW
+#-# GREEK_OR_CIRCLED&CIRCUMFLEX&DOT_BELOW
 #   Perispomeni ypogegrammeni
 #
 <dead_greek><dead_circumflex><dead_belowdot>                                                   <a> : "ᾷ" U1FB7 # GREEK SMALL LETTER ALPHA WITH PERISPOMENI AND YPOGEGRAMMENI
@@ -15332,7 +15335,7 @@
 <Multi_key><section><less><at>                                                                 <v> : "ῷ" U1FF7 # GREEK SMALL LETTER OMEGA WITH PERISPOMENI AND YPOGEGRAMMENI
 #
 #
-# # GREEK_OR_CIRCLED&HACEK
+#-# GREEK_OR_CIRCLED&HACEK
 #   Vrachy
 #
 <dead_greek><dead_caron>                                                                   <space> : "̆" U0306 # COMBINING BREVE
@@ -15377,7 +15380,7 @@
 <Multi_key><greater><at>                                                                       <y> : "ῠ" U1FE0 # GREEK SMALL LETTER UPSILON WITH VRACHY
 #
 #
-# # GREEK_OR_CIRCLED&GRAVE
+#-# GREEK_OR_CIRCLED&GRAVE
 #   Varia
 #
 <dead_greek><dead_grave>                                                                   <space> : "̀" U0300 # COMBINING GRAVE ACCENT
@@ -15454,7 +15457,7 @@
 <Multi_key><grave><at>                                                                         <y> : "ὺ" U1F7A # GREEK SMALL LETTER UPSILON WITH VARIA
 #
 #
-# # GREEK_OR_CIRCLED&GRAVE&DOT_BELOW
+#-# GREEK_OR_CIRCLED&GRAVE&DOT_BELOW
 #   Varia ypogegrammeni
 #
 <dead_greek><dead_grave><dead_belowdot>                                                        <a> : "ᾲ" U1FB2 # GREEK SMALL LETTER ALPHA WITH VARIA AND YPOGEGRAMMENI
@@ -15513,7 +15516,7 @@
 <Multi_key><section><grave><at>                                                                <v> : "ῲ" U1FF2 # GREEK SMALL LETTER OMEGA WITH VARIA AND YPOGEGRAMMENI
 #
 #
-# # GREEK_OR_CIRCLED&DIAERESIS
+#-# GREEK_OR_CIRCLED&DIAERESIS
 #   Dialytika
 #
 <dead_greek><dead_diaeresis>                                                               <space> : "̈" U0308 # COMBINING DIAERESIS
@@ -15550,7 +15553,7 @@
 <Multi_key><colon><at>                                                                         <y> : "ϋ" U03CB # GREEK SMALL LETTER UPSILON WITH DIALYTIKA
 #
 #
-# # GREEK_OR_CIRCLED&DIAERESIS&DOUBLEACUTE
+#-# GREEK_OR_CIRCLED&DIAERESIS&DOUBLEACUTE
 #   Dialytika tonos
 #
 <dead_greek><dead_diaeresis><dead_doubleacute>                                             <space> : "̈́" U0344 # COMBINING GREEK DIALYTIKA TONOS
@@ -15663,7 +15666,7 @@
 <Multi_key><EuroSign><colon><at>                                                               <y> : "ΰ" U03B0 # GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND TONOS
 #
 #
-# # GREEK_OR_CIRCLED&DIAERESIS&ACUTE
+#-# GREEK_OR_CIRCLED&DIAERESIS&ACUTE
 #   Dialytika oxia
 #
 <dead_greek><dead_diaeresis><dead_acute>                                            <nobreakspace> : "΅" U1FEE # GREEK DIALYTIKA AND OXIA
@@ -15716,7 +15719,7 @@
 <Multi_key><apostrophe><colon><at>                                                             <y> : "ΰ" U1FE3 # GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND OXIA
 #
 #
-# # GREEK_OR_CIRCLED&DIAERESIS&CIRCUMFLEX
+#-# GREEK_OR_CIRCLED&DIAERESIS&CIRCUMFLEX
 #   Dialytika perispomeni
 #
 <dead_greek><dead_diaeresis><dead_circumflex>                                       <nobreakspace> : "῁" U1FC1 # GREEK DIALYTIKA AND PERISPOMENI
@@ -15769,7 +15772,7 @@
 <Multi_key><less><colon><at>                                                                   <y> : "ῧ" U1FE7 # GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND PERISPOMENI
 #
 #
-# # GREEK_OR_CIRCLED&DIAERESIS&GRAVE
+#-# GREEK_OR_CIRCLED&DIAERESIS&GRAVE
 #   Dialytika varia
 #
 <dead_greek><dead_diaeresis><dead_grave>                                            <nobreakspace> : "῭" U1FED # GREEK DIALYTIKA AND VARIA
@@ -15822,7 +15825,7 @@
 <Multi_key><grave><colon><at>                                                                  <y> : "ῢ" U1FE2 # GREEK SMALL LETTER UPSILON WITH DIALYTIKA AND VARIA
 #
 #
-# # GREEK_OR_CIRCLED&DOT_BELOW
+#-# GREEK_OR_CIRCLED&DOT_BELOW
 #   Ypogegrammeni
 #
 <dead_greek><dead_belowdot>                                                                <space> : "ͅ" U0345 # COMBINING GREEK YPOGEGRAMMENI
@@ -15887,10 +15890,10 @@
 <Multi_key><section><at>                                                                       <v> : "ῳ" U1FF3 # GREEK SMALL LETTER OMEGA WITH YPOGEGRAMMENI
 #
 #
-# # End note about polytonic Greek
+#=# End note about polytonic Greek
 #
 #   Here ends the section dedicated to polytonic and monotonic Greek.
-#   See ### Greek with diacritics
+#   See #@# Greek with diacritics
 #
 #   The Greek base alphabet for technical use is in the Latin dead key section,
 #   where the Greek letter dead key also supports circled, consistently with
@@ -15907,7 +15910,7 @@
 #   fully comprehensive coverage of the Latin script, and given the fact that
 #   polytonic Greek is part of the Western civilisation, unsupporting polytonic
 #   Greek is not an option.
-#   See # # Notes about documentation
+#   See #=# Notes about documentation
 #
 #
 #   END_GREEK
