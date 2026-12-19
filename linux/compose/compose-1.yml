@@ -475,7 +475,7 @@
 #   space", is a character that despite being initially encoded for Mongolian
 #   with specific handling intended, was moved out of the projected Mongolian
 #   block starting at U1800, and into the General Punctuation block, with the
-#   rationale that it is useful to other scripts as well — scripts that
+#   rationale that it is useful to other scripts as well – scripts that
 #   require a no-break thin space but were deprived of it since Unicode 1.0.0
 #   (1991) until Unicode 3.0.0 (1999).
 #
@@ -489,7 +489,7 @@
 #   beginning if there had been no desire to keep the working-as-intended U2009
 #   proprietary.
 #
-#   That is the hidden — almost occult — fact where stances like “The NNBSP can
+#   That is the hidden – almost occult – fact where stances like “The NNBSP can
 #   be used to represent the narrow space occurring around punctuation
 #   characters in French typography, which is called an ‘espace fine
 #   insécable.’” (TUS) and “When NARROW NO-BREAK SPACE occurs in French text,
@@ -567,7 +567,8 @@
 #   (since 2024-03: Script Encoding Working Group) recommendation made
 #   on 2019-07-22 for the Unicode Technical Committee meeting #160.
 #   https://www.unicode.org/L2/topical/scriptadhoc/
-#   Recommendations to UTC #160 July 2019 on Script Proposals — Script Ad Hoc group
+#   Recommendations to UTC #160 July 2019 on Script Proposals — Script Ad Hoc
+#   group
 #   https://www.unicode.org/L2/L2019/19286-script-recs.pdf#page=14
 #
 #      The Unicode Standard includes several different space characters.
@@ -2570,7 +2571,7 @@
 #
 #   As dead_belowdot double press is used to virtualize dead_belowverticalline,
 #   the sequences for "¡" U00A1 cannot be fully sideways-compatible and need to
-#   be extended by leading ‹space› or — more intuitively — by triplication or
+#   be extended by leading ‹space› or – more intuitively – by triplication or
 #   by trailing space (less self-evident).
 #   See #^# VERTICAL_LINE_BELOW
 #   See #_# Leading ‹space›
@@ -2615,7 +2616,7 @@
 #   from left to right, for a predictable user experience.
 #
 #   Additionally, both forms have a shortcut in the easiest French dead key.
-#   See #_# Shortcuts in ‹dead_circumflex›
+#   See #_# Shortcuts in CIRCUMFLEX
 #
 #   Final
 <Multi_key><question><exclam>                                                                      : "‽" U203D # INTERROBANG
@@ -2720,7 +2721,7 @@
 #   used as the entry point of the high bar dead key.
 #
 #   Also, "―" U2015 HORIZONTAL BAR needs support as well, while for an unknown
-#   reason — it may even be designed as a ¾-em dash, as in Cambria —
+#   reason – it may even be designed as a ¾-em dash, as in Cambria –
 #   en_US.UTF-8/Compose skips this one. HORIZONTAL BAR is supported in the
 #   high bar dead key by ‹Multi_key›‹minus›‹minus›‹minus›‹period›.
 #   See #^# DOUBLE_BAR
@@ -2952,14 +2953,14 @@
 #   likewise.
 #
 #   By contrast, "‑" U2011 NON-BREAKING HYPHEN is so important that it is on
-#   live key E06, level 2.
+#   live key E06_2.
 #   See dispocla.cpp key <AE06>
 #
 #
 #_# Input method for hyphens and dashes
 #
 #   The dashes based on multiples of the em dash encompass 8 characters listed
-#   below. Out of these, seven — all but the ASCII hyphen — are supported by a
+#   below. Out of these, seven – all but the ASCII hyphen – are supported by a
 #   digit-based multikey scheme with leading minus and trailing digit except
 #   for the soft hyphen, supporting ten dashes and hyphens, defined below.
 #
@@ -3220,7 +3221,7 @@
 #=# Degree sign
 #
 #   On keyboard layouts sideways-compatible with French AZERTY having "°" U00B0
-#   on live key E11, level 2, and with a level-5 numpad consistent with this
+#   on live key E11_2, and with a level-5 numpad consistent with this
 #   feature, the unavailability of en_US.UTF-8/Compose’s support of the degree
 #   sign by ‹Multi_key›‹o›‹o› conflicting with "ꝏ" UA74F LATIN SMALL LETTER OO
 #   does not negatively affect the user experience.
@@ -4341,7 +4342,7 @@
 <Multi_key><less>                                                                              <3> : "❤" U2764 # HEAVY BLACK HEART emoji, red heart, most-used in France
 <Multi_key><less>                                                                           <KP_3> : "❤" U2764 # HEAVY BLACK HEART emoji, red heart, most-used in France
 #
-#   This however disrupts en_US.UTF-8/Compose supporting the least frequent
+#   This, however, disrupts en_US.UTF-8/Compose supporting the least frequent
 #   heart emoji, "♥" U2665 BLACK HEART SUIT, the 14th-ranking emoji, from
 #   the suit series U2660..U2667. This heart emoji is supported by this
 #   alternative sequence, still based on a shape-driven mnemonic.
@@ -4868,7 +4869,7 @@
 #   The 16 character cell diagonals, new for Unicode 16.0, from "🯐" U1FBD0 BOX
 #   DRAWINGS LIGHT DIAGONAL MIDDLE RIGHT TO LOWER LEFT through "🯟" U1FBDF BOX
 #   DRAWINGS LIGHT DIAGONAL UPPER LEFT TO MIDDLE RIGHT TO LOWER LEFT are not
-#   supported however, nor are the other SMP box drawings:
+#   supported, however, nor are the other SMP box drawings:
 #
 #       * Box drawings "𜰛" U1CC1B.."𜰠" U1CC20.
 #       * Double diagonal box drawings "𜸉" U1CE09.."𜸊" U1CE0A.
@@ -5811,6 +5812,7 @@
 #   Intuitivity and efficiency are key, with the stress on efficiency, so that
 #   a sequence may appear truncated because the output is already clear before
 #   a pattern is finished, as for "⦭" U29AD, "⦫" U29AB, "⦮" U29AE, "⦯" U29AF.
+#
 #   Redundant characters are dropped, even as many as for "⤐" U2910, both for
 #   a streamlined user experience and to avoid superfluous dead keys on Windows
 #   where composition is implemented using chained dead keys. In XCompose, by
@@ -5842,12 +5844,12 @@
 #
 #   Math sequences are set up using one of two design schemes, or both:
 #
-#     * Description: ASCII symbols are used as basic shapes and concatenated to
-#       mimick the symbol’s shape, as for "⋈" U22C8 BOWTIE and "⨝" U2A1D JOIN;
+#    * Description: ASCII symbols are used as basic shapes and concatenated to
+#      mimick the symbol’s shape, as for "⋈" U22C8 BOWTIE and "⨝" U2A1D JOIN;
 #
-#     * Modification: An ASCII symbol is used as an attribute and appended to a
-#       preceding symbol, that may be a single character as for "⁺" U207A, or a
-#       description as for "⇖" U21D6.
+#    * Modification: An ASCII symbol is used as an attribute and appended to a
+#      preceding symbol, that may be a single character as for "⁺" U207A, or a
+#      description as for "⇖" U21D6.
 #
 #
 #_# Parsing order
@@ -6225,9 +6227,9 @@
 #   with apostrophe should also work with rightsinglequotemark. Yet apostrophe
 #   is on key E12, at the same (base) level as rightsinglequotemark on E04.
 #
-#   Sequences including backslash need to be duplicated using periodcentered
-#   instead, as in French mode, on key B10 at level 1 of unremapped variants,
-#   periodcentered replaces backslash.
+#   Sequences including ‹backslash› need to be duplicated using
+#   ‹periodcentered› instead, as in French mode, on key B10_1 of unremapped
+#   variants, ‹periodcentered› replaces ‹backslash›.
 #
 #
 #=# Not sign
@@ -6399,7 +6401,7 @@
 #=# Fraction slash
 #
 #   On the associated keyboard layouts, "⁄" U2044 FRACTION SLASH is on live key
-#   B09, level 7, in ASCII mode also at level 6.
+#   B09_7, in ASCII mode also at level 6.
 #   See #^# Vulgar fractions
 #   See dispocla.cpp ## Format controls
 #   See dispocla.cpp key <AB09>

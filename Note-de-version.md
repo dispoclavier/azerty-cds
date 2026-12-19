@@ -1,4 +1,4 @@
-# 7.1.0-beta.17 (2026-12-18)
+# 7.1.0-beta.17 (2026-12-19)
 
 ## AZERTY CDS
 
@@ -11,7 +11,7 @@ L’AZERTY CDS est en beta mais les pilotes sont pleinement fonctionnels (build�
 1. L’**oe entrelacé** est dans la double frappe de la touche morte accent circonflexe, par "o" ou "O".
 2. Quatre **majuscules diacritées** sont en Maj + AltGr sur les touches de leurs minuscules.
 3. Pour le **tout-en-capitales diacrité,** cinq capitales diacritées sont en Maj sur ces touches.
-4. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et "l", "m", "n", "p", "q", "r", "t" ou "v".
+4. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et "l", "m", "n", "p", "q", "r", "t" et "v".
 5. **Aide-mémoires visuels :** En plus des deux [vues de disposition](https://dispoclavier.com/cds/#vue-azerty-cds), un [tableau synoptique](https://dispoclavier.com/doc/azerty-cds/) est à votre disposition.
 
 ### Pourquoi l’AZERTY CDS ?

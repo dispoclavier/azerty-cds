@@ -26,7 +26,7 @@
 #   See #*# INVERTED_BREVE
 #
 #
-#_# Quotation marks in ‹dead_circumflex›
+#_# Quotation marks in CIRCUMFLEX
 #
 #   Followed by ‹quotedbl›, ‹EuroSign›, ‹apostrophe› or ‹rightsinglequotemark›,
 #   ‹dead_circumflex› yields turned high curly quotation marks U2018, U201C
@@ -36,7 +36,7 @@
 #   See #=# Comma-shaped quotation marks
 #
 #
-#_# Emulating an "ê" key by ‹dead_circumflex›
+#_# Emulating an "ê" key by CIRCUMFLEX
 #
 #   By outputting the digraphs "êl", "êm", "ên", "êp", "êr", "êq", "êt", and
 #   "êv", ‹dead_circumflex› behaves like an "ê" key. The "Ê" key is so useful
@@ -74,10 +74,10 @@
 #   https://share.google/aimode/kzqk9AjhBzV0HTF3j
 #
 #   Likewise, a "ç" key is emulated for use on the Canadian French variant.
-#   See #_# Emulating a "ç" key by ‹dead_cedilla›
+#   See #_# Emulating a "ç" key by CEDILLA
 #
 #
-#_# Superscripts in ‹dead_circumflex›
+#_# Superscripts in CIRCUMFLEX
 #
 #   For the sake of usability and meeting predictable user expectations, that
 #   also have been escalated to the level of standards support, superscript
@@ -132,7 +132,7 @@
 #   See #*# SUPERSCRIPT
 #
 #
-#_# Shortcuts in ‹dead_circumflex›
+#_# Shortcuts in CIRCUMFLEX
 #
 #   Given that consistently with the French AZERTY keyboard layout, in French
 #   mode, ‹dead_circumflex› has an unshifted key position, it is used for
@@ -145,48 +145,45 @@
 #   by ‹X› and "ɛ" U025B by ‹x› replace the "êch" trigraph supported on Linux
 #   and macOS.
 #   See #=# Lenient dead key press
-#   See #_# Emulating an "ê" key by ‹dead_circumflex›
+#   See #_# Emulating an "ê" key by CIRCUMFLEX
 #
-#   Followed by ‹Ccedilla›, ‹ccedilla›, ‹dead_circumflex› is a shortcut to "Ñ",
-#   "ñ" for Breton and Spanish.
+#   Followed by ‹ccedilla›, ‹dead_circumflex› is a shortcut for "ñ" used in
+#   Breton and Spanish.
 #
-#   The "U" mnemonic is a good reason to make use of ‹Ugrave› for "Ŭ" U016C,
-#   "ŭ" U016D. ("U" has not been encoded with circumflex and grave, as opposed
-#   to "A" (by ‹Agrave› on key E10), "E" (by ‹Egrave› on key E07) and "O".)
+#   The "U" mnemonic is a good reason to make use of ‹ugrave› for "ŭ" U016D.
+#   "U" has not been encoded with circumflex and grave, as opposed to "A", "E",
+#   and "O", preventing the use of ‹agrave› (E10) and ‹egrave› (E07).
 #
 #   Followed by ‹comma›, ‹dead_circumflex› provides an additional input method
 #   for "ʼ" U02BC MODIFIER LETTER APOSTROPHE.
 #   See #=# C08 apostrophe
 #
-#   Followed by ‹period›, ‹dead_circumflex› is a shortcut to the middle dot
+#   Followed by ‹period›, ‹dead_circumflex› is a shortcut for the middle dot
 #   "·" U00B7, with mnemonics based on the superscript semantics of its
 #   legacy multikey equivalent asciicircum, consistently with superscript
 #   digits, also supported to meet current user expectations.
 #
-#   Followed by ‹semicolon›, ‹dead_circumflex› is a shortcut to the hyphenation
-#   point "‧" U2027.
+#   Followed by ‹semicolon›, ‹dead_circumflex› is a shortcut for the
+#   hyphenation point "‧" U2027.
 #   See #=# B08_1 period
 #
-#   Followed by ‹colon›, ‹dead_circumflex› is a shortcut to the horizontal
-#   ellipsis "…" U2026.
-#
-#   Followed by ‹slash›, ‹dead_circumflex› is a shortcut to the fraction slash
+#   Followed by ‹slash›, ‹dead_circumflex› is a shortcut for the fraction slash
 #   "⁄" U2044.
 #
-#   Followed by ‹question›, ‹dead_circumflex› is a shortcut to the interrobang
-#   "‽" U203D, and by ‹exclam›, to the turned interrobang "⸘" U2E18. (As an
+#   Followed by ‹question›, ‹dead_circumflex› is a shortcut for the interrobang
+#   "‽" U203D, and by ‹exclam›, for the turned interrobang "⸘" U2E18. (As an
 #   outsider, the interrobang is documented at the end of this subsection.)
 #   See #_# Interrobang
 #
 #
-#_# Dagger in ‹dead_circumflex›
+#_# Dagger in CIRCUMFLEX
 #
 #   Followed by bar, ‹dead_circumflex› yields the left-guard dagger "⸶" U2E36,
 #   consistently with dead_caron yielding its right-guard couterpart.
 #   See #*# HACEK
 #
 #
-#_# Asterisks in ‹dead_circumflex›
+#_# Asterisks in CIRCUMFLEX
 #
 #   "⁂" U2042 ASTERISM is also expected to be supported by ‹dead_circumflex›,
 #   additionally to its support in the symbol groups and by ‹dead_abovering›.
@@ -194,7 +191,7 @@
 #   See #*# RING_ABOVE
 #
 #
-#_# Per mille in ‹dead_circumflex›
+#_# Per mille in CIRCUMFLEX
 #
 #   As per mille "‰" U2030 and per myriad "‱" U2031 are not widely used, due
 #   to their confusability and limited availability, they are relegated to the
@@ -208,7 +205,7 @@
 #   See #*# DIAERESIS
 #
 #
-#_# Math symbols in ‹dead_circumflex›
+#_# Math symbols in CIRCUMFLEX
 #
 #   Consistently with other dead keys supporting diacriticized math symbols,
 #   ‹plus› yields "⨣" U2A23, ‹asciitilde› yields "⩯" U2A6F, ‹at› and
@@ -218,20 +215,20 @@
 #   convenience for French usage. and equal yields "≦" U2266 consistently with
 #   dead_caron yielding "≧" U2267 by the same base character.
 #
-#   Followed by bracketleft or braceleft, ‹dead_circumflex› is a shortcut to the
-#   mathematical "⟨" U27E8, and by bracketright or braceright, to its "⟩" U27E9
-#   counterpart, so as to support both mnemonics by brackets, and ease of input
-#   by braces on the same row as the French-mode easy-access level-1
-#   ‹dead_circumflex› instance.
+#   Followed by ‹bracketleft› or ‹braceleft›, ‹dead_circumflex› is a shortcut
+#   for the mathematical "⟨" U27E8, and by ‹bracketright› or ‹braceright›, for
+#   its "⟩" U27E9 counterpart, so as to support both mnemonics by brackets, and
+#   for ease of input by braces on the same row as the French-mode easy-access
+#   level-1 ‹dead_circumflex› instance.
 #
 #
-#_# Diacritics in ‹dead_circumflex›
+#_# Diacritics in CIRCUMFLEX
 #
 #   The doubled diacritic "᪰" U1AB0 COMBINING DOUBLED CIRCUMFLEX ACCENT has
 #   case-insensitive "d" as base characters, with alphabetic mnemonics,
 #   thanks to French not having any word with "êd".
 #   https://www.motsavec.com
-#   See #_# Emulating an "ê" key by ‹dead_circumflex›
+#   See #_# Emulating an "ê" key by CIRCUMFLEX
 #   See "᫏" U1ACF
 #
 #   The double diacritic "᷍" U1DCD has ‹dollar› as a mnemonic base character.
@@ -242,7 +239,7 @@
 #   mapping of the circumflex dead key on French keyboard layouts.
 #
 #
-#_# Hinting invisibles and confusables by ‹dead_circumflex›
+#_# Hinting invisibles and confusables by CIRCUMFLEX
 #
 #   For a smoother user experience, a number of invisible characters and three
 #   mid-height dots placed on live keys of the AZERTY CDS (where the group dead
@@ -290,6 +287,7 @@
 #   On systems where dead keys can output multiple code units at once, this
 #   feature is enhanced to output a descriptive label in the target locale,
 #   French in this instance.
+#
 #
 <dead_circumflex>                                                                          <space> : "̂" U0302 # COMBINING CIRCUMFLEX ACCENT
 <Multi_key><less>                                                                          <space> : "̂" U0302 # COMBINING CIRCUMFLEX ACCENT
@@ -928,22 +926,28 @@
 #
 #   "˿" U02FF MODIFIER LETTER LOW LEFT ARROW is also supported, with the
 #   rationale that it is low, and that its arrowhead matches the
-#   dead_circumflex multikey equivalent. Its base characters are quotedbl and
-#   EuroSign.
+#   dead_circumflex multikey equivalent. Its base characters are ‹quotedbl› and
+#   ‹EuroSign›.
 #
 #
 #_# Chord shortcut for CIRCUMFLEX_BELOW
 #
 #   Consistency with the bépo keyboard layout and other diacritical dead keys
 #   requires virtualizing the circumflex accent below dead key by double press
-#   of the circumflex accent dead key. Usability however imposes to use this as
-#   a shortcut for the háček dead key located on B04, level 4, and to move to
-#   triple press the variant below, while providing a shortcut using the
-#   dead_circumflex dead_abovering chord in an attempt to restore some ease of
-#   input, given that the dead_circumflex dead_caron chord conflicts with the
-#   space-terminated sequences for "≶" U2276 and "≷" U2277, and the
-#   dead_circumflex *dead_flag chord, with those for "⇐" U21D0 and "⪙" U2A99.
+#   of the circumflex accent dead key.
 #   https://bepo.fr/wiki/Touches_mortes#Circonflexe_souscrit
+#
+#   Usability, however, requires using ‹dead_circumflex› double press as a
+#   shortcut for the háček dead key placed on B04_4, and moving the circumflex
+#   accent below to triple press. This in turn requires a shortcut using a
+#   chord, ‹dead_circumflex›‹dead_abovering› for instance: both dead keys are
+#   placed on the adjacent keys B02_4 and B03_4 (where ‹dead_circumflex› has a
+#   permanent place across both ASCII mode and French mode).
+#
+#   (The ‹dead_circumflex›‹dead_caron› chord conflicts with "≶" U2276 and
+#   "≷" U2277, and the ‹dead_circumflex› *dead_flag ‹UEFD7› chord conflicts
+#   with "⇐" U21D0 and "⪙" U2A99.)
+#
 #
 <dead_circumflex><dead_circumflex><dead_circumflex>                                        <space> : "̭" U032D # COMBINING CIRCUMFLEX ACCENT BELOW
 #   Multikey conflicts with "⋘" U22D8.                                                     <space> : "̭" U032D # COMBINING CIRCUMFLEX ACCENT BELOW
@@ -1195,7 +1199,7 @@
 #   https://www.unicode.org/notes/tn24/
 #
 #
-#_# Subscripts in ‹dead_caron›
+#_# Subscripts in HACEK
 #
 #   The háček dead key supports subscript digits, for the sake of conformance
 #   with NF Z71-300:2019, 6.3.3 p24, that E DIN 2137-1:2020-11 has been synced
@@ -1213,21 +1217,21 @@
 #   symbols, that would require leading space.
 #
 #
-#_# Turned letter apostrophe in ‹dead_caron›
+#_# Turned letter apostrophe in HACEK
 #
 #   Followed by comma, dead_caron provides an additional input method for
 #   "ʻ" U02BB MODIFIER LETTER TURNED COMMA.
 #   See #=# B06 grave
 #
 #
-#_# Dagger in ‹dead_caron›
+#_# Dagger in HACEK
 #
 #   Followed by bar, dead_caron yields the right-guard dagger "⸷" U2E37,
 #   consistently with dead_circumflex yielding its left-guard couterpart.
 #   See #*# CIRCUMFLEX
 #
 #
-#_# Diacritic in ‹dead_caron›
+#_# Diacritic in HACEK
 #
 #   The doubled diacritic "᫏" U1ACF COMBINING DOUBLE CARON (since Unicode 17.0)
 #   is the háček counterpart of "᪰" U1AB0 COMBINING DOUBLED CIRCUMFLEX ACCENT.
@@ -1243,6 +1247,7 @@
 #   a subset of the háček dead key output is supported by ‹dead_circumflex›
 #   double press, extending the logic that multiple dead key presses shift
 #   diacritics around, to consider that they may also turn them.
+#   See #^# CIRCUMFLEX_CIRCUMFLEX
 #
 #   Dead key chains involving ‹dead_caron›, however, are supported only with
 #   the group dead key.
@@ -1261,27 +1266,30 @@
 #   PRIME and DOUBLE PRIME are in ‹dead_circumflex› single and double press.
 #   See #*# CIRCUMFLEX
 #
-#   Group 1 of ‹M› supporting "ʔ" U0294 as a group-1 alternative to group 2 of
-#   ‹q› and ‹Q› requires ‹dead_circumflex› double press to support it by
-#   ‹period› as part of the ‹dead_caron› content.
+#   As group 1 of ‹M› supports "ʔ" U0294, to provide a group-1 alternative to
+#   group 2 of ‹q› and ‹Q›, ‹dead_circumflex› double press supports it by
+#   ‹period› as part of the ‹dead_caron› content, because ‹m› and ‹M› are used
+#   as base characters for the half rings "ʾ" U02BE, "ʿ" U02BF.
 #   See #+# GROUP_1
 #
 #   The rationale for supporting "℣" U2123 and "℟" U211F by ‹ccedilla› and
 #   ‹agrave› is that ‹dead_circumflex› double press uses "V", "v" instead of
-#   "X", "x" as base characters for "Ɔ" U0186, "ɔ" U0254 as defined below.
+#   "C", "c" as base characters for "Ɔ" U0186, "ɔ" U0254.
 #
-#   The two remaining similar slots are used for "➔" U2794 by ‹egrave› and its
-#   round-tipped counterpart "➜" U279C by ‹eacute› with a shape-based mnemonic
-#   using the sharp edge of digit 7 (‹egrave›), and the round head of digit 2
-#   (‹eacute›).
+#   The two remaining similar slots are used for "➔" U2794 by ‹egrave›, and
+#   its round-tipped counterpart "➜" U279C by ‹eacute›, with a shape-based
+#   mnemonic using the sharp edge of digit 7 on AZERTY’s "è" key, and the round
+#   head of digit 2 on AZERTY’s "é" key.
 #   See #+# GROUP_1
 #
 #   Consistently, this feature is extended to support a subset of the symbol
 #   group 1.
 #   See #=# Shortcuts by ‹dead_circumflex› double press
 #
-#   For portability, the full dead key content is supported, as well as
-#   multikey, even though multikey does not make sense in these instances.
+#   For portability, the full dead key content including the multikey
+#   equivalents is supported, even though multikey does not make sense in these
+#   instances.
+#
 #
 <dead_caron>                                                                               <space> : "̌" U030C # COMBINING CARON
 <Multi_key><greater>                                                                       <space> : "̌" U030C # COMBINING CARON
@@ -1879,7 +1887,7 @@
 #   and "🏳" U1F3F3 WAVING WHITE FLAG, by slash.
 #
 #
-#_# Cross-platform compatibility
+#_# Cross-platform compatibility of FLAG
 #
 #   Windows supports an extra modifier added on Caps Lock for continuous input,
 #   and also for composing flags. As for letter emoji, WORD JOINER needs to be
@@ -1900,7 +1908,7 @@
 #   See #^# Currency symbols
 #
 #
-#_# Auxiliary characters
+#_# Auxiliary characters in FLAG
 #
 #   Auxiliary characters are supported with dead keys in synergy as base
 #   characters. The multikey equivalents without full ASCII would not make
@@ -1915,6 +1923,7 @@
 #   "˭" U02ED MODIFIER LETTER UNASPIRATED, while "꞊" UA78A MODIFIER LETTER
 #   SHORT EQUALS SIGN is consistently in *dead_bar double press.
 #   See #^# DOUBLE_BAR
+#
 #
 <UEFD7>                                                                                    <space> : "᫨" U1AE8 # COMBINING EQUALS SIGN ABOVE
 <Multi_key><equal>                                                                         <space> : "᫨" U1AE8 # COMBINING EQUALS SIGN ABOVE
@@ -3421,7 +3430,7 @@
 #   dead_grave
 #   Multikey: ¦`
 #
-#_# Quotation marks
+#_# Quotation marks in GRAVE
 #
 #   Followed by quotedbl, EuroSign, apostrophe or rightsinglequotemark,
 #   dead_grave yields reversed high, opening curly quotation marks U201B,
@@ -3430,36 +3439,34 @@
 #   See #=# Quotation mark input method
 #
 #
-#_# Reversed primes
+#_# Reversed primes in GRAVE
 #
 #   The reversed primes by digits sequences add to the support of "‵" U2035,
 #   "‶" U2036, "‷" U2037 by multikey.
 #   See #=# Reversed primes
 #
 #
-#_# End marks
+#_# End marks in GRAVE
 #
-#   Followed by bracketleft, dead_grave is a shortcut to the box-shadowed
-#   "❑" U2751, with mnemonics based on the slant of the grave accent.
+#   Followed by ‹bracketleft›, ‹dead_grave› is a shortcut for the box-shadowed
+#   "❑" U2751, with mnemonics based on the grave accent’s slant.
 #   See #*# ACUTE
 #   See "❒" U2752
 #
-#   Followed by bracketright, dead_grave is a shortcut to the drop-shadowed
-#   "❏" U274F, with mnemonics based on the slant of the grave accent. This
-#   makes for a streamlined user experience, as opposed to lenient bracket
-#   sides while using group 1 for the drop-shadowed square.
+#   Followed by ‹bracketright›, ‹dead_grave› is a shortcut for the
+#   drop-shadowed "❏" U274F, with mnemonics based on the grave accent’s slant.
 #   See #*# ACUTE
 #   See "❐" U2750
 #
 #
-#_# Shortcut for LONG S
+#_# Shortcut for LONG S in GRAVE
 #
-#   Followed by case-insensitive "s", dead_grave is a shortcut to "ſ" U017F,
+#   Followed by case-insensitive "s", dead_grave is a shortcut for "ſ" U017F,
 #   as an alternative to this small-letter-only character’s shortcut in
 #   dead_diaeresis by dollar.
 #
 #
-#_# Grave accent below
+#_# Grave accent below in GRAVE
 #
 #   "̖" U0316 COMBINING GRAVE ACCENT BELOW has ampersand as a base character,
 #   and underscore yields its spacing counterpart "ˎ" U02CE MODIFIER LETTER LOW
@@ -3470,7 +3477,8 @@
 #   for this diacritic.
 #   See #^# DOUBLE_GRAVE
 #   See #*# ACUTE
-#   See #_# Acute accent below in ‹dead_acute›
+#   See #_# Acute accent below in ACUTE
+#
 #
 <dead_grave>                                                                               <space> : "̀" U0300 # COMBINING GRAVE ACCENT
 <Multi_key><grave>                                                                         <space> : "̀" U0300 # COMBINING GRAVE ACCENT
@@ -3700,11 +3708,11 @@
 #   key, as opposed to those with double acute accent, in the benefit of an
 #   additional dedicated dead key.
 #   See #*# DOUBLE_ACUTE
-#   See #^# DOUBLE_ACUTE
+#   See #^# DOUBLE_ACUTE_EMULATION
 #
-#   With quotedbl, this yields "⹂" U2E42 DOUBLE LOW-REVERSED-9 QUOTATION MARK,
-#   as an alternative to the regular input method involving dead_diaeresis for
-#   "low" and dead_grave for "reversed".
+#   With ‹quotedbl›, this yields "⹂" U2E42 DOUBLE LOW-REVERSED-9 QUOTATION
+#   MARK, as an alternative to the regular input method involving
+#   ‹dead_diaeresis› for "low" and ‹dead_grave› for "reversed".
 #   See #-# DIAERESIS&GRAVE
 #
 <dead_grave><dead_grave>                                                                   <space> : "̏" U030F # COMBINING DOUBLE GRAVE ACCENT
@@ -3767,15 +3775,15 @@
 #   https://www.frathwiki.com/Cedilla
 #
 #
-#_# Emulating a "ç" key by ‹dead_cedilla›
+#_# Emulating a "ç" key by CEDILLA
 #
 #   By outputting the digraphs "ça", "ço", and "çu", ‹dead_cedilla› behaves
 #   like a "ç" key, along the lines of the "ê" key emulation, for the
 #   Canadian French QWERTY variant.
-#   See #_# Emulating an "ê" key by ‹dead_circumflex›
+#   See #_# Emulating an "ê" key by CIRCUMFLEX
 #
 #
-#_# Dotted numbers in ‹dead_cedilla›
+#_# Dotted numbers in CEDILLA
 #
 #   Digits yield numbers 1 through 10 followed by a period, as an experimental
 #   convenience. Numbers 11..20 are in dead_belowcomma.
@@ -3784,6 +3792,7 @@
 #   Still, the parenthesized digits and letters are not supported. Circled
 #   numbers are provided instead.
 #   See #=# Circled by leading parenthesis
+#
 #
 <dead_cedilla>                                                                             <space> : "̧" U0327 # COMBINING CEDILLA
 <Multi_key><comma>                                                                         <space> : "̧" U0327 # COMBINING CEDILLA
@@ -3970,6 +3979,8 @@
 #   dead_belowcomma
 #   Multikey: ¦;
 #
+#_# Cedilla or COMMA_BELOW
+#
 #   The "k", "l", "n", "r" with cedilla "Ķ" U0136, "ķ" U0137, "Ļ" U013B,
 #   "ļ" U013C, "Ņ" U0145, "ņ" U0146, "Ŗ" U0156, "ŗ" U0157 are reported to be
 #   actually with comma below and to need comma-below glyphs accordingly:
@@ -3997,17 +4008,24 @@
 #   As a consequence, the cuatrillo with comma "Ꜯ" UA72E, "ꜯ" UA72F cannot be
 #   by "K", "k". So it is by "C", "c", by "F", "f" and by "Q", "q" instead,
 #   with Spanish, English and French mnemonics based on the numeral.
-#   
+#
+#
+#_# Glottal letters in COMMA_BELOW
+#
 #   The glottal letters "Ꞻ" UA7BA, "ꞻ" UA7BB, "Ꞽ" UA7BC, "ꞽ" UA7BD, "Ꞿ" UA7BE,
 #   "ꞿ" UA7BF, new for Unicode 12.0, are duplicated here for convenience.
 #   See LETTER GLOTTAL
 #   See #^# GLOTTAL
 #   See #^# COMMA_ABOVE
 #
+#
+#_# Numbers in COMMA_BELOW
+#
 #   Digits yield numbers 11 through 20 followed by a period, as an experimental
 #   convenience, while parenthesized digits and letters are not supported.
 #   Numbers 1..10 followed by a period are in ‹dead_cedilla›.
 #   See #*# CEDILLA
+#
 #
 <dead_belowcomma>                                                                          <space> : "̦" U0326 # COMBINING COMMA BELOW
 #   Multikey conflicts with "⨾" U2A3E.                                                     <space> : "̦" U0326 # COMBINING COMMA BELOW
@@ -4238,13 +4256,13 @@
 #   Multikey: ¦:
 #
 #   As this is the second most outstanding dead key on French keyboard layouts,
-#   and "C" with diaeresis above is rare — it occurs in Yaneshaʼ, Chamicuro and
-#   Chechen — and is not precomposed, the slot is used for "Ç" U00C7, "ç" U00E7
+#   and "C" with diaeresis above is rare – it occurs in Yaneshaʼ, Chamicuro and
+#   Chechen – and is not precomposed, the slot is used for "Ç" U00C7, "ç" U00E7
 #   as a matter of enhancing the user experience on incomplete keyboard layouts
 #   for French.
 #
 #
-#_# Quotation marks
+#_# Quotation marks in DIAERESIS
 #
 #   Followed by ‹quotedbl›, ‹EuroSign›, ‹apostrophe› or ‹rightsinglequotemark›,
 #   ‹dead_diaeresis› yields low, opening, curly quotation marks U201A, U201E.
@@ -4254,7 +4272,7 @@
 #   See #=# Comma-shaped quotation marks
 #
 #
-#_# Shortcuts in ‹dead_diaeresis›
+#_# Shortcuts in DIAERESIS
 #
 #   For usability, in French mode, ‹dead_diaeresis› is in the benefit of an
 #   unshifted position. Hence its use for various shortcuts.
@@ -4275,14 +4293,14 @@
 #   See dispocla.cpp key <AC11>
 #
 #
-#_# Superscripts
+#_# Superscripts in DIAERESIS
 #
 #   As ‹dead_circumflex› is lacking the multikey equivalents, ‹dead_diaeresis›
 #   is a full-support alternative.
 #   See #*# CIRCUMFLEX
 #
 #
-#_# Asterisk symbols
+#_# Asterisk symbols in DIAERESIS
 #
 #   For intuitiveness, with ‹asterisk› as a base character, ‹dead_diaeresis›
 #   yields "⁑" U2051, consistently with ‹dead_circumflex› and
@@ -4294,7 +4312,7 @@
 #   See #*# RING_ABOVE
 #
 #
-#_# Per mille
+#_# Per mille in DIAERESIS
 #
 #   Given that per mille "‰" U2030 and per myriad "‱" U2031 are scarcely used,
 #   due to their confusability and limited availability, they are relegated to
@@ -4308,7 +4326,7 @@
 #   See #*# CIRCUMFLEX
 #
 #
-#_# Long dashes
+#_# Long dashes in DIAERESIS
 #
 #   An alternative input method for multiple-em dashes ("⸺" U2E3A by "–" U2013,
 #   "⸻" U2E3B by "—" U2014) is also provided, easing the input by proximity of
@@ -4317,7 +4335,7 @@
 #   See #_# Input method for hyphens and dashes
 #
 #
-#_# Symbols for documentation
+#_# Symbols for documentation in DIAERESIS
 #
 #   Two less expected yet heavily used symbols, "‖" U2016 DOUBLE VERTICAL LINE
 #   and "¦" U00A6 BROKEN BAR repurposed as multikey symbol, have quick access
@@ -4333,6 +4351,7 @@
 #   "▾" U25BE BLACK DOWN-POINTING SMALL TRIANGLE representing the no-break thin
 #   space U202F, by at sign, is by courtesy of the Draw Spaces plugin of gedit.
 #   See #=# Symbols for no-break thin space NBTSP
+#
 #
 <dead_diaeresis>                                                                           <space> : "̈" U0308 # COMBINING DIAERESIS
 #   Multikey conflicts with "∶" U2236.                                                     <space> : "̈" U0308 # COMBINING DIAERESIS
@@ -4660,14 +4679,17 @@
 #
 #   Consistency with the bépo keyboard layout and other diacritical dead keys
 #   requires virtualizing the diaeresis below dead key by double press
-#   of the diaeresis dead key. Usability however imposes to use diaeresis
-#   double press as a shortcut for the macron dead key located at level 4,
-#   unlike diaeresis that is in the benefit of a duplicate mapping at base
-#   level — a feature that Polynesian variants provide also for the macron dead
-#   key —, and to move to triple press the diaeresis below, while providing the
+#   of the diaeresis dead key.
+#
+#   Usability, however, imposes to use ‹dead_diaeresis›
+#   double press as a shortcut for the macron dead key placed on C07_4, while
+#   in French mode, diaeresis is in the benefit of a duplicate mapping at base
+#   level – a feature that Polynesian variants provide also for the macron dead
+#   key –, and to move to triple press the diaeresis below, while providing the
 #   chord dead_diaeresis dead_circumflex as a shortcut in an attempt to restore
 #   some ease of input.
 #   https://bepo.fr/wiki/Touches_mortes#Tr%C3%A9ma_souscrit
+#
 #
 <dead_diaeresis><dead_diaeresis><dead_diaeresis>                                           <space> : "̤" U0324 # COMBINING DIAERESIS BELOW
 <Multi_key><colon><colon><colon>                                                           <space> : "̤" U0324 # COMBINING DIAERESIS BELOW
@@ -4764,18 +4786,28 @@
 #   Multikey: ¦!
 #   Multikey: ¦§
 #
+#   Dot below has no reported usage beyond Unicode precomposed letters.
+#   https://www.frathwiki.com/Dot_Below
+#
+#
+#_# Punctuation in DOT_BELOW
+#
 #   Digits yield multidot punctuation, and "⃨" U20E8 COMBINING TRIPLE UNDERDOT
 #   has underscore as a base character.
 #
-#   Dot below has no reported usage beyond Unicode precomposed letters.
-#   https://www.frathwiki.com/Dot_Below
+#
+#_# Math symbols in DOT_BELOW
 #
 #   Consistently with other dead keys supporting diacriticized math symbols,
 #   plus yields "⨥" U2A25, minus yields "⨪" U2A2A, and equal yields "⩦" U2A66.
 #
+#
+#_# Multikey equivalent alias for DOT_BELOW
+#
 #   For convenience, the multikey sequence « ¦§ » is also supported, to account
-#   for the mapping of the section sign at level 3 of B10 in French mode for
-#   the synergy with digits and for backward compatibility.
+#   for the mapping of the section sign on B10_3 in French mode for synergy
+#   with digits and for backward compatibility.
+#
 #
 <dead_belowdot>                                                                            <space> : "̣" U0323 # COMBINING DOT BELOW
 <Multi_key><exclam>                                                                        <space> : "̣" U0323 # COMBINING DOT BELOW
@@ -5567,7 +5599,7 @@
 #   https://web.archive.org/web/20180121071439/http://www.technicalauthoring.com/wiki/index.php/Figure_dash
 #
 #   Unicode does not promote the misuse of FIGURE DASH for interval notation as
-#   advocated on the web page cited above, but Unicode did — and still does —
+#   advocated on the web page cited above, but Unicode did – and still does –
 #   promote the misuse of FIGURE SPACE as a numeric group separator, in UAX#14.
 #   https://www.unicode.org/reports/tr14/tr14-57.html#NNBSPdoc
 #   https://www.unicode.org/L2/L2020/20005-uax14-material.pdf#page=6
@@ -6217,8 +6249,8 @@
 #   This section is ordered by keys rather than by groups, although each ASCII
 #   symbol supports the 12 groups.
 #
-#   Mnemonics are not limited to using the ASCII symbol, and may also — or
-#   alternatively — be based on the letter or the other punctuation on the same
+#   Mnemonics are not limited to using the ASCII symbol, and may also – or
+#   alternatively – be based on the letter or the other punctuation on the same
 #   key.
 #
 #
@@ -6622,9 +6654,9 @@
 #   See #*# DOT_ABOVE
 #
 #   Since v6.0.0, periodcentered is mapped at level 1 instead of backslash
-#   on B10 except on remapped variants. The backslash is supported on D04,
-#   level 3. As a consequence, for the symbol groups, periodcentered works
-#   as an alias base character.
+#   on B10 except on remapped variants. The backslash is supported on D04_3.
+#   As a consequence, for the symbol groups, periodcentered works as an alias
+#   base character.
 #
 <UEFD0>                                                                                <backslash> : "√" U221A # SQUARE ROOT math
 <Multi_key><numbersign>                                                                <backslash> : "√" U221A # SQUARE ROOT math
@@ -6805,14 +6837,15 @@
 #   https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/#G2459
 #   https://www.unicode.org/versions/Unicode15.0.0/UnicodeStandard-15.0.pdf#page=132&zoom=100,0,410
 #
-#   Since v1.7.0, dead_greek is also mapped at level 3 instead of the at sign
-#   on D06, level 3. The at sign is supported on E11, level 1, making its D06,
-#   level 3 instance redundant, so that this position is available for an easy
-#   dead_greek duplicate. As a consequence, for the symbol groups, dead_greek
-#   works as an alias base character.
+#   Since v1.7.0, dead_greek is also placed at level 3 instead of the at sign
+#   on D06_3. The at sign is supported on E11_1, making its D06_3 instance
+#   redundant, so that this position is available for an easy dead_greek
+#   duplicate. As a consequence, for the symbol groups, dead_greek is supported
+#   as an alias base character.
 #
-#   As "⚪" U26AA is the dead character and dead key identifier of the
-#   Greek-or-circled dead key, it has an easy shortcut by triple press.
+#   Given that "⚪" U26AA is the dead character and dead key identifier of the
+#   Greek-or-circled dead key, it has an easy shortcut by ‹dead_greek› triple
+#   press.
 #   See #^# GREEK_OR_CIRCLED_DK_ID
 #
 <UEFD0>                                                                                       <at> : "◌" U25CC # DOTTED CIRCLE, generic base character for combining diacritics
@@ -8500,7 +8533,7 @@
 #=# B09 colon
 #
 #   Clock/watch/alarm/timer emoji "⌚" U231A, "⏱" U23F1, "⏰" U23F0, "⏲" U23F2
-#   are mapped here based on the mnemonic of the colon-based time notation.
+#   are placed here for the mnemonic of the colon-based time notation.
 #
 #   "¦" U00A6 BROKEN BAR repurposed as multikey symbol is in group 11, where
 #   the vertically “double” mnemonic is carried by the ‹colon› base character,
@@ -8580,8 +8613,8 @@
 #   keys that made it into the Windows layout driver source code by Ian James
 #   as LOYA and ROYA, but not into ISO/IEC 9995.
 #
-#   Since v1.0.0, section is mapped at level 3 of B10, consistently with the
-#   legacy keycap and in synergy with the level-3 digits. The exclam is mapped
+#   Since v1.0.0, section is placed at level 3 of B10, consistently with the
+#   legacy keycap and in synergy with the level-3 digits. The exclam is placed
 #   here in ASCII mode since v6.0.0. As a consequence, for the symbol groups,
 #   section works as an alias base character.
 #
@@ -8970,7 +9003,7 @@
 #   ‹t›, and ‹z›, and consistently, to the ‹dead_circumflex› single press base
 #   letters that the "ê" key emulation (using ‹l›, ‹m›, ‹n›, ‹p›, ‹q›, ‹t›,
 #   ‹v›, and on Linux and macOS, additionally ‹x›) does not use either, and
-#   that are not used for a shortcut to háček (‹r›): ‹b›, ‹d›, ‹f›, ‹k›; and on
+#   that are not used for a háček shortcut (‹r›): ‹b›, ‹d›, ‹f›, ‹k›; and on
 #   Windows, additionally ‹x›.
 #   See #^# CIRCUMFLEX_CIRCUMFLEX
 #
@@ -9052,6 +9085,7 @@
 #       <y>                         V        "ʊ" U028A
 #       <Z>                                  "Ʒ" U01B7
 #       <z>                                  "ʒ" U0292
+#
 #
 <UEFD0>                                                                                        <A> : "Æ" U00C6 # LATIN CAPITAL LETTER AE
 <Multi_key><numbersign>                                                                        <A> : "Æ" U00C6 # LATIN CAPITAL LETTER AE
