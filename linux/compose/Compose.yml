@@ -1,7 +1,7 @@
 # START_additions_XCompose_Dispoclavier (please do not edit this keyword - ne pas modifier ce mot-clé s.v.p.)
-#                       Date: 2026-12-19T0748+0100
+#                       Date: 2026-12-20T1934+0100
 #                    Version: See #=# Output of version number
-<UEFA0>                     : "version 7.1.0+28" # See #   End of line comments
+<UEFA0>                     : "version 7.1.0+29" # See #   End of line comments
 #       Operating file name*: .XCompose or Compose
 #                   Encoding: UTF-8
 #                Description: Multicharacter, multikey and dead key definitions
@@ -290,18 +290,35 @@
 #
 #_# Headings
 #
-#   Section headings have three leading hashes for visibility. Below is a set
-#   of subsection levels with or without special markup depending on importance
-#   and functionality, as follows.
+#   Heading levels are differentiated, in that the dead keys placed on key
+#   positions are prefixed "#*# ", the dead keys virtualized by multiple press
+#   are prefixed "#^# ", dead key combinations without the group dead key are
+#   prefixed "#=# ", and where the group dead key is involved, the prefix is
+#   "#.# ".
+#
+#       #*# Dead key placed on a key position
+#       #^# Dead key virtualized by multiple press
+#       #-# Dead key combination with other dead key(s)
+#       #.# Dead key with group selection
+#
+#       #@# Comment heading level 1
+#       #=# Comment heading level 2
+#       #_# Comment heading level 3
 #
 #   When the script generate-html-tables.pl parses the multikey section, it
 #   starts a new subsection partial table file at each leading `#^# `, while in
 #   the deadkey section, it does so at each leading `#*# `.
 #   See #=# Notes about documentation
 #
-#   Annotations feature subsection headings marked up by two leading hashes,
-#   each followed by a space. Inside these subsections, low-level subsection
-#   headings without extra markup may occur, like here.
+#
+#_# Cross-references
+#
+#   All headings may be used in cross-references starting with "#   See ".
+#
+#   Some frequent line starts like "#   Multikey conflicts with" followed by an
+#   enumeration, or "#   Multikey is supported as part of math symbols." or
+#   "#   As this dead key exists for" as a typical paragraph start may also be
+#   quoted in cross-references.
 #
 #
 #_# Key positions
@@ -309,17 +326,6 @@
 #   As a shorthand for key and level references, the user-perceived, 1-based
 #   level number is appended to the ISO key code using an underscore:
 #   [A-E](0[0-9]|1[0-2])_[1-8]
-#
-#
-#_# Cross-references
-#
-#   All headings may be used in cross-references starting with "#   See ". Some
-#   frequent line starts like "#   Multikey conflicts with" followed by an
-#   enumeration, or "#   Multikey is supported as part of math symbols." or
-#   "#   As this dead key exists for" as a typical paragraph start may also be
-#   used in this setting.
-#
-#   As a consequence, edits need to be synced by global search-and-replace.
 #
 #
 #_# Multikey sequence notation
@@ -1476,7 +1482,7 @@
 #   https://www.unicode.org/L2/L2000/00292-n2240.pdf
 #
 #   The remaining numbers are put to good use by supporting the numberless
-#   symbols "♲" U2672 by "0", "♺" U267A by "8", and "♻" U267B by "9",
+#   symbols "♲" U2672 by ‹0›, "♺" U267A by ‹8›, and "♻" U267B by ‹9›,
 #   consistently with the way the same recycling symbols are supported in the
 #   retroflex hook dead key.
 #   See #*# RETROFLEX_HOOK
@@ -1590,10 +1596,10 @@
 #^# Circled numbers
 #
 #   Another multikey implementation of circled digits and circled or squared
-#   letters is provided by the multikey equivalents of dead_greek, extended to
-#   support circled alongside (Greek-or-circled). The multikey equivalent of
-#   dead_greek is the at sign, with a shape-based mnemonic and a positional
-#   mnemonic on D06 "Y", in French "Greek I" ("i grec"). Extending dead_greek
+#   letters is provided by the multikey equivalents of ‹dead_greek›, extended
+#   to support circled alongside (Greek-or-circled). The multikey equivalent of
+#   ‹dead_greek› is the at sign, with a shape-based mnemonic and a positional
+#   mnemonic on D06 "Y", in French "Greek I" ("i grec"). Extending ‹dead_greek›
 #   to support circled is all the more convenient as Greek does not feature
 #   dedicated digits.
 #   See #*# GREEK_OR_CIRCLED
@@ -1613,7 +1619,7 @@
 #   See #_# Character cell arcs
 #
 #   This scheme is supported by multikey only, assuming that the use of
-#   dead_invertedbreve as a shortcut for the partial ‹Multi_key›‹parenleft›
+#   ‹dead_invertedbreve› as a shortcut for the partial ‹Multi_key›‹parenleft›
 #   would be considered pointless, and for technical consistency. Else, dead
 #   keys and multikey would be mixed up.
 #   See #^# Box drawings
@@ -1621,7 +1627,7 @@
 #   However, this only supports basic circled digits and numbers, for sideways
 #   compatibility with en_US.UTF-8/Compose, without the font type and color
 #   variants, and without circled letters, as these would conflict with
-#   dead_invertedbreve.
+#   ‹dead_invertedbreve›.
 #   See #*# INVERTED_BREVE
 #   See #-# CIRCLED_TEEN
 #   See #-# CIRCLED_NEGATIVE
@@ -2161,7 +2167,7 @@
 #   carrying the polygraph semantics in this instance.
 #
 #   Most of these are in the SMP.
-#   See #=# Notes on Unicode support
+#   See #=# Notes on Latin script support
 #
 #   The letter EZH is represented by digit 3 as a shortcut, in "𐞊" U1078A and
 #   "𐞞" U1079E as opposed to "𐞚" U1079A, while for "𐞟" U1079F it is skipped as
@@ -2379,7 +2385,7 @@
 #
 #=# Standard tone bars
 #
-#   Shortcuts using a visual mnemonic based on capital I are in dead_hook.
+#   Shortcuts using a visual mnemonic based on capital I are in ‹dead_hook›.
 #   See #*# HOOK
 #
 <Multi_key><1><I>                                                                                  : "˩" U02E9 # MODIFIER LETTER EXTRA-LOW TONE BAR
@@ -2439,16 +2445,16 @@
 #=# Chinantec tone marks
 #
 #   The dotted Chinantec tone marks "ꜗ" UA717, "ꜘ" UA718 and "ꜙ" UA719 are
-#   intuitively supported in dead_abovedot with base characters matching the
+#   intuitively supported in ‹dead_abovedot› with base characters matching the
 #   vertical, diagonal or horizontal dash, but without multikey equivalents,
-#   while "ꜚ" UA71A is in dead_horn in lieu of a spacing clone of horn.
+#   while "ꜚ" UA71A is in ‹dead_horn› in lieu of a spacing clone of horn.
 #   https://fr.wikipedia.org/wiki/Barre_de_ton_chinant%C3%A8que
 #   https://www.unicode.org/L2/L2004/04349r-chinantec.pdf
 #   See #*# DOT_ABOVE
 #   See #*# HORN
 #
 #   For an unconflicting, partially order-insensitive emulation of the
-#   deactivated multikey sequences in dead_abovedot, case-insensitive "C" is
+#   deactivated multikey sequences in ‹dead_abovedot›, case-insensitive "C" is
 #   prepended. "ꜚ" UA71A is supported consistently with minus-bar sequences.
 #
 <Multi_key><C>                                                                       <period><bar> : "ꜗ" UA717 # MODIFIER LETTER DOT VERTICAL BAR
@@ -2570,10 +2576,10 @@
 #
 <Multi_key><question><question>                                                                    : "¿" U00BF # INVERTED QUESTION MARK
 #
-#   As dead_belowdot double press is used to virtualize dead_belowverticalline,
-#   the sequences for "¡" U00A1 cannot be fully sideways-compatible and need to
-#   be extended by leading ‹space› or – more intuitively – by triplication or
-#   by trailing space (less self-evident).
+#   Given that ‹dead_belowdot› double press is used to virtualize
+#   ‹dead_belowverticalline›, the sequences for "¡" U00A1 cannot be fully
+#   sideways-compatible and need to be extended by leading ‹space› or – more
+#   intuitively – by triplication or by trailing ‹space› (less self-evident).
 #   See #^# VERTICAL_LINE_BELOW
 #   See #_# Leading ‹space›
 #
@@ -2693,7 +2699,7 @@
 #=# Middle dot and bullets
 #
 #   "·" U00B7 MIDDLE DOT by ‹Multi_key›‹asciicircum›‹period› is part of the
-#   superscript dead key, but the reverse sequence is not in dead_abovedot,
+#   superscript dead key, but the reverse sequence is not in ‹dead_abovedot›,
 #   as the concept of an asciicircum with a dot above is so unrelated that the
 #   scheme would be too unintuitive. However, for sideways-compatibility with
 #   en_US.UTF-8/Compose, the multikey part is provided here.
@@ -2733,8 +2739,8 @@
 #   length of the em dash as 4 hyphens.
 #
 #   This new multikey sequence is not the most user-friendly, but this is only
-#   about multikey support. U2013 and U2014, and depending on the keyboard
-#   layout variant, also U2015, are placed on level-2 live key positions.
+#   about multikey support. U2013, U2014, and U2015 on part of the variants,
+#   are placed on level-2 live key positions.
 #   See dispocla.cpp key <AE03>
 #   See dispocla.cpp key <AE04>
 #   See dispocla.cpp key <AE08>
@@ -2745,11 +2751,11 @@
 #_# Hyphens
 #
 #   U2010 HYPHEN gets neither a live key position nor a premium ‹minus› group
-#   slot, given that its correct representation is the ASCII hyphen U002D.
+#   slot, given that it awkwardly competes with the ASCII hyphen U002D.
 #   Assigning it an extra scalar has mainly had the adverse effect of fooling a
 #   type foundry in the neighborhood into giving U002D a hybrid glyph fitting
 #   neither the expectations for a hyphen, nor those for a minus sign, fully
-#   expressing its genericity pointed in the Code Chart since 2021
+#   expressing its genericity pointed out in the Code Chart since 2021
 #   (version 14.0.0):
 #   https://www.unicode.org/charts/nameslist/n_0000.html
 #
@@ -2758,21 +2764,21 @@
 #
 #   The hiccup is in “all of which” while only the latter two should qualify.
 #
-#   Most confusingly, in the Core Specification, Unicode claims that in what is
-#   obviously a matter of font design, the ASCII hyphen U002D is longer than an
-#   average HYPHEN U2010, although virtually all fonts except a single one give
-#   both hyphens the exact same glyph.
+#   Most confusingly, in the Core Specification, Unicode started claiming that
+#   in what is obviously a matter of font design, the ASCII hyphen U002D is
+#   longer than an average HYPHEN U2010, although virtually all fonts except a
+#   single one give both hyphens the exact same glyph.
+#   https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/#G6120
 #   https://www.unicode.org/versions/Unicode1.0.0/ch03_1.pdf
 #
-#   As a consequence, U002D HYPHEN-MINUS stands out among ASCII punctuation in
-#   that its usage in writing is de facto deprecated or discouraged in favor of
-#   its homoglyph U2010.
+#   As a consequence, U002D HYPHEN-MINUS joins the group of ASCII punctuation
+#   marks that are de facto deprecated or discouraged in favor of their
+#   non-ASCII alternatives (for instance the real-world homoglyph U2010).
 #   https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-6/#G6120
 #
-#   That, however, is counterbalanced in the section about mathematical symbols
-#   where the ASCII hyphen is categorized as a punctuation and contrasted with
-#   the minus sign as a math symbol. This implicitly does away with the
-#   duplicate.
+#   That, however, is counterbalanced in the section about mathematical
+#   symbols reinstating the ASCII hyphen as punctuation and contrasting it with
+#   the minus sign as a math symbol – implicitly ruling out the duplicate.
 #   https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/#G58950
 #
 #   The Unicode Character Database in XML shows that U2010 is a duplicate of
@@ -2949,8 +2955,8 @@
 #   See #=# Fallback input methods for HORIZONTAL BAR
 #
 #   In any event, as a matter of leaving nobody stranded, HYPHEN has an easy,
-#   two-handed shortcut in dead_acute by minus, since v6.2.3 (2026-02-23). This
-#   works on the standard layout (D12, E06) and on remapped variants (E04, C12)
+#   two-handed shortcut in ‹dead_acute› by minus (since v6.2.3 (2026-02-23)).
+#   This works on the standard layout (D12, E06) and on remapped variants (E04, C12)
 #   likewise.
 #
 #   By contrast, "‑" U2011 NON-BREAKING HYPHEN is so important that it is on
@@ -3048,7 +3054,7 @@
 #   redesigned sequence below.
 #   See dispocla.cpp key <AC11>
 #
-#   This underscore terminated multikey scheme also supports the one dot leader
+#   This underscore-terminated multikey scheme also supports the one dot leader
 #   "․" U2024 and the two dot leader "‥" U2025.
 #
 <Multi_key><period><underscore>                                                                    : "․" U2024 # ONE DOT LEADER
@@ -3229,11 +3235,11 @@
 #   See dispocla.cpp ## Level-5 numpad
 #
 #   However, the degree sign is supported by dead key, too, if only to improve
-#   the usability of multikey. The most straightforward candidate is "0" as a
-#   base character of dead_abovering, given that "o" is required for "ⱺ" U2C7A.
-#   For multikey, the outcome is ‹Multi_key›‹asterisk›‹0›, and the dead key
-#   working as a shortcut goes ‹dead_abovering›‹0›. The other way around is
-#   supported here, for sideways-compatibility with en_US.UTF-8/Compose.
+#   the usability of multikey. The most straightforward candidate is ‹0› as a
+#   base character of ‹dead_abovering›, given that ‹o› is required for
+#   "ⱺ" U2C7A. For multikey, the outcome is « ¦*0 », and the dead key working
+#   as a shortcut goes ‹dead_abovering›‹0›. The other way around is supported
+#   here, for sideways-compatibility with en_US.UTF-8/Compose.
 #   See #*# RING_ABOVE
 #
 <Multi_key><0><asterisk>                                                                           : "°" U00B0 # DEGREE SIGN
@@ -3987,7 +3993,7 @@
 #   Base 16 numeric sequences are also supported, not conflicting with vulgar
 #   fractions where for efficiency, the slash is not mandatory, only supported
 #   for intuitiveness. These are terminated by asterisk, not started, avoiding
-#   conflicts with dead_abovering.
+#   conflicts with ‹dead_abovering›.
 #
 #
 #=# Traditional signs emoji
@@ -4729,9 +4735,9 @@
 <Multi_key><M><U><L>                                                                               : "¦" U00A6 # BROKEN BAR repurposed as multikey symbol
 #
 #   The sideways-compatible sequence « ¦!^ » as in en_US.UTF-8/Compose could be
-#   supported in dead_belowdot, but given the merely fortuitous relationship to
-#   the dead key, it is here without the dead key alternative, and without the
-#   reverse sequence, that is used in en_US.UTF-8/Compose for letters with
+#   supported in ‹dead_belowdot›, but given the merely fortuitous relationship
+#   to the dead key, it is here without the dead key alternative, and without
+#   the reverse sequence, that is used in en_US.UTF-8/Compose for letters with
 #   circumflex and dot below, and here, for "ꜝ" UA71D MODIFIER LETTER RAISED
 #   EXCLAMATION MARK.
 #   See #-# CIRCUMFLEX&DOT_BELOW
@@ -4742,7 +4748,7 @@
 #   Other intuitive options « ¦|: » and « ¦:| » are discarded due to conflicts.
 #   See #-# DIAERESIS&MACRON
 #
-#   By contrast, "¦" U00A6 is in dead_diaeresis with backslash as a base
+#   By contrast, "¦" U00A6 is in ‹dead_diaeresis› with ‹backslash› as a base
 #   character, for an easy shortcut using no more than two unshifted keys,
 #   and it is in group 11 of colon for mnemonics and visibility.
 #   See #*# DIAERESIS
@@ -4824,18 +4830,17 @@
 #   https://www.unicode.org/charts/nameslist/n_2500.html
 #   https://www.w3.org/TR/xml-entity-names/025.html
 #
-#   Box drawings are supported by multikey only, assuming that dead_breve as a
-#   shortcut for ‹Multi_key›‹parenright› would be considered pointless, and for
-#   technical consistency as of not mixing up dead keys and multikey.
+#   Box drawings are supported by multikey only, for technical consistency as
+#   of not mixing up dead keys and multikey.
 #   See #=# Circled by leading parenthesis
 #
-#   The mnemonic uses the leading parenright, as parenright is on C04 "F",
+#   The mnemonic uses the leading ‹parenright›, as ‹parenright› is on C04 "F",
 #   consistently with the box drawings’ French name "filets".
 #
 #   As an exception to the rule, sequences for character cell arcs start with
-#   parenleft for a graphic mnemonic based on the shape of uppercase letter D
-#   on C03, where parenleft is also mapped, and with a proximity mnemonic, as
-#   the bulk of box drawings starts with parenright on key "F", C04.
+#   ‹parenleft› for a graphic mnemonic based on the shape of uppercase
+#   letter "D" on C03, where ‹parenleft› is also mapped, and with a proximity
+#   mnemonic, as the bulk of box drawings starts with ‹parenright› on C04 "F".
 #   See #_# Character cell arcs
 #
 #
@@ -4855,28 +4860,17 @@
 #       2: double;
 #       3: heavy.
 #
-#   Example: ‹1›‹0›‹1›‹0› : "─" U2500 BOX DRAWINGS LIGHT HORIZONTAL.
+#   Example: « ¦1010 » : "─" U2500 BOX DRAWINGS LIGHT HORIZONTAL.
 #
 #   Multiple dashes are input by the number of dashes, typed once for light,
-#   twice for heavy, terminated by "h" for horizontal, or "v" for vertical,
+#   twice for heavy, terminated by ‹h› for horizontal, or ‹v› for vertical,
 #   as in ‹3›‹h› : "┄" U2504 BOX DRAWINGS LIGHT TRIPLE DASH HORIZONTAL, and in
 #   ‹3›‹3›‹h› : "┅" U2505 BOX DRAWINGS HEAVY TRIPLE DASH HORIZONTAL.
 #
-#   Diagonals are input by 1 for the slash slant, 2 for the backslash slant,
-#   both 1 and 2 for a cross, and terminated by "d" for diagonal, as in
-#   ‹1›‹d› : "╱" U2571 BOX DRAWINGS LIGHT DIAGONAL UPPER RIGHT TO LOWER LEFT,
-#   ‹1›‹2›‹d› : "╳" U2573 BOX DRAWINGS LIGHT DIAGONAL CROSS.
-#
-#   The 16 character cell diagonals, new for Unicode 16.0, from "🯐" U1FBD0 BOX
-#   DRAWINGS LIGHT DIAGONAL MIDDLE RIGHT TO LOWER LEFT through "🯟" U1FBDF BOX
-#   DRAWINGS LIGHT DIAGONAL UPPER LEFT TO MIDDLE RIGHT TO LOWER LEFT are not
-#   supported, however, nor are the other SMP box drawings:
-#
-#       * Box drawings "𜰛" U1CC1B.."𜰠" U1CC20.
-#       * Double diagonal box drawings "𜸉" U1CE09.."𜸊" U1CE0A.
-#       * Box drawings "𜸖" U1CE16.."𜸙" U1CE19.
-#       * Diagonal box drawings "🮠" U1FBA0.."🮮" U1FBAE.
-#       * Cross box drawings "🮯" U1FBAF.
+#   Diagonals are input by ‹1› for the slash slant, ‹2› for the backslash
+#   slant, both ‹1› and ‹2› for a cross, and terminated by ‹d› for diagonal, as
+#   in « ¦1d » : "╱" U2571 BOX DRAWINGS LIGHT DIAGONAL UPPER RIGHT TO LOWER LEFT,
+#   ‹ ¦12d » : "╳" U2573 BOX DRAWINGS LIGHT DIAGONAL CROSS.
 #
 #
 #_# Light and heavy solid lines
@@ -5177,482 +5171,942 @@
 <Multi_key><parenright>                                                   <KP_0><KP_1><KP_0><KP_3> : "╿" U257F # BOX DRAWINGS HEAVY UP AND LIGHT DOWN
 #
 #
+#=# SMP box drawings
+#
+#   The 16 character cell diagonals, new for Unicode 16.0, from "🯐" U1FBD0 BOX
+#   DRAWINGS LIGHT DIAGONAL MIDDLE RIGHT TO LOWER LEFT through "🯟" U1FBDF BOX
+#   DRAWINGS LIGHT DIAGONAL UPPER LEFT TO MIDDLE RIGHT TO LOWER LEFT are not
+#   supported, however, nor are the other SMP box drawings:
+#
+#       * Box drawings "𜰛" U1CC1B.."𜰠" U1CC20.
+#       * Double diagonal box drawings "𜸉" U1CE09.."𜸊" U1CE0A.
+#       * Box drawings "𜸖" U1CE16.."𜸙" U1CE19.
+#       * Diagonal box drawings "🮠" U1FBA0.."🮮" U1FBAE.
+#       * Cross box drawings "🮯" U1FBAF.
+#
+#
 #^# Alt code emulation
 #
 #   This feature is designed to mitigate a design flaw on some compact laptops
 #   shipped without any emulation of the full-size numeric keypad at function
 #   level, as it is traditionally built into compact keyboards.
 #
-#   Initially intended for Windows users, this Alt + numpad input method
-#   emulation is also available to Linux users and macOS users, so far as these
-#   dead key and multikey definitions are transpiled to C and XML.
+#   Initially intended for Windows users and transpiled to C, this Alt + numpad
+#   input method emulation is therefore also available to Linux users, and to
+#   macOS users so far as these dead-key/multikey definitions are transpiled
+#   to XML.
 #
-#   The purpose of the leading plus is to prevent conflicts with the vulgar
-#   fractions.
+#   The purpose of the leading ‹plus› is to prevent conflicts with the vulgar
+#   fractions. The resulting conflicts with ‹dead_horn› multikey equivalents
+#   are resolved by commenting these out.
 #   See #^# Vulgar fractions
 #   See #*# HORN
+#   See #=# Multikey equivalents
 #
-#   Codes with fewer than 3 digits are space-terminated. Level-3 "nobreakspace"
-#   is supported alongside for synergy with level-3 digits. These codes are due
-#   to the IBM PC OEM code page 437.
+#   The variable-length codes are due to the IBM PC OEM code page 437. 1-digit
+#   and 2-digit codes are ‹space›-terminated, with level-3 ‹nobreakspace›
+#   supported alongside for synergy with level-3 digits.
 #
-#   The 4-digit codes with a leading "0" map to the ANSI code page Windows-1252
-#   (issued by Microsoft based on an ANSI draft).
+#   The 4-digit codes feature a leading ‹0› and are due to the Windows-1252
+#   code page, which Microsoft issued based on an ANSI draft.
 #
 #   By courtesy of:
 #   https://www.freecodecamp.org/news/alt-codes-special-characters-keyboard-symbols-windows-list/
 #   https://www.asciitable.com/alt-codes
 #
-#   As this feature is designed for Windows users, keypad equivalents are not
-#   supported.
-#   See #=# Notes for maintenance
 #
 <Multi_key><plus>                                                                <1>       <space> : "☺" U263A #
+<Multi_key><plus>                                                             <KP_1>       <space> : "☺" U263A #
 <Multi_key><plus>                                                                <1><nobreakspace> : "☺" U263A #
+<Multi_key><plus>                                                             <KP_1><nobreakspace> : "☺" U263A #
 <Multi_key><plus>                                                                <2>       <space> : "☻" U263B #
+<Multi_key><plus>                                                             <KP_2>       <space> : "☻" U263B #
 <Multi_key><plus>                                                                <2><nobreakspace> : "☻" U263B #
+<Multi_key><plus>                                                             <KP_2><nobreakspace> : "☻" U263B #
 <Multi_key><plus>                                                                <3>       <space> : "♥" U2665 #
+<Multi_key><plus>                                                             <KP_3>       <space> : "♥" U2665 #
 <Multi_key><plus>                                                                <3><nobreakspace> : "♥" U2665 #
+<Multi_key><plus>                                                             <KP_3><nobreakspace> : "♥" U2665 #
 <Multi_key><plus>                                                                <4>       <space> : "♦" U2666 #
+<Multi_key><plus>                                                             <KP_4>       <space> : "♦" U2666 #
 <Multi_key><plus>                                                                <4><nobreakspace> : "♦" U2666 #
+<Multi_key><plus>                                                             <KP_4><nobreakspace> : "♦" U2666 #
 <Multi_key><plus>                                                                <5>       <space> : "♣" U2663 #
+<Multi_key><plus>                                                             <KP_5>       <space> : "♣" U2663 #
 <Multi_key><plus>                                                                <5><nobreakspace> : "♣" U2663 #
+<Multi_key><plus>                                                             <KP_5><nobreakspace> : "♣" U2663 #
 <Multi_key><plus>                                                                <6>       <space> : "♠" U2660 #
+<Multi_key><plus>                                                             <KP_6>       <space> : "♠" U2660 #
 <Multi_key><plus>                                                                <6><nobreakspace> : "♠" U2660 #
+<Multi_key><plus>                                                             <KP_6><nobreakspace> : "♠" U2660 #
 <Multi_key><plus>                                                                <7>       <space> : "•" U2022 #
+<Multi_key><plus>                                                             <KP_7>       <space> : "•" U2022 #
 <Multi_key><plus>                                                                <7><nobreakspace> : "•" U2022 #
+<Multi_key><plus>                                                             <KP_7><nobreakspace> : "•" U2022 #
 <Multi_key><plus>                                                                <8>       <space> : "◘" U25D8 #
+<Multi_key><plus>                                                             <KP_8>       <space> : "◘" U25D8 #
 <Multi_key><plus>                                                                <8><nobreakspace> : "◘" U25D8 #
+<Multi_key><plus>                                                             <KP_8><nobreakspace> : "◘" U25D8 #
 <Multi_key><plus>                                                                <9>       <space> : "○" U25CB #
+<Multi_key><plus>                                                             <KP_9>       <space> : "○" U25CB #
 <Multi_key><plus>                                                                <9><nobreakspace> : "○" U25CB #
+<Multi_key><plus>                                                             <KP_9><nobreakspace> : "○" U25CB #
 <Multi_key><plus>                                                             <1><0>       <space> : "◙" U25D9 #
+<Multi_key><plus>                                                       <KP_1><KP_0>       <space> : "◙" U25D9 #
 <Multi_key><plus>                                                             <1><0><nobreakspace> : "◙" U25D9 #
+<Multi_key><plus>                                                       <KP_1><KP_0><nobreakspace> : "◙" U25D9 #
 <Multi_key><plus>                                                             <1><1>       <space> : "♂" U2642 #
+<Multi_key><plus>                                                       <KP_1><KP_1>       <space> : "♂" U2642 #
 <Multi_key><plus>                                                             <1><1><nobreakspace> : "♂" U2642 #
+<Multi_key><plus>                                                       <KP_1><KP_1><nobreakspace> : "♂" U2642 #
 <Multi_key><plus>                                                             <1><2>       <space> : "♀" U2640 #
+<Multi_key><plus>                                                       <KP_1><KP_2>       <space> : "♀" U2640 #
 <Multi_key><plus>                                                             <1><2><nobreakspace> : "♀" U2640 #
+<Multi_key><plus>                                                       <KP_1><KP_2><nobreakspace> : "♀" U2640 #
 <Multi_key><plus>                                                             <1><3>       <space> : "♪" U266A #
+<Multi_key><plus>                                                       <KP_1><KP_3>       <space> : "♪" U266A #
 <Multi_key><plus>                                                             <1><3><nobreakspace> : "♪" U266A #
+<Multi_key><plus>                                                       <KP_1><KP_3><nobreakspace> : "♪" U266A #
 <Multi_key><plus>                                                             <1><4>       <space> : "♫" U266B #
+<Multi_key><plus>                                                       <KP_1><KP_4>       <space> : "♫" U266B #
 <Multi_key><plus>                                                             <1><4><nobreakspace> : "♫" U266B #
+<Multi_key><plus>                                                       <KP_1><KP_4><nobreakspace> : "♫" U266B #
 <Multi_key><plus>                                                             <1><5>       <space> : "☼" U263C #
+<Multi_key><plus>                                                       <KP_1><KP_5>       <space> : "☼" U263C #
 <Multi_key><plus>                                                             <1><5><nobreakspace> : "☼" U263C #
+<Multi_key><plus>                                                       <KP_1><KP_5><nobreakspace> : "☼" U263C #
 <Multi_key><plus>                                                             <1><6>       <space> : "►" U25BA #
+<Multi_key><plus>                                                       <KP_1><KP_6>       <space> : "►" U25BA #
 <Multi_key><plus>                                                             <1><6><nobreakspace> : "►" U25BA #
+<Multi_key><plus>                                                       <KP_1><KP_6><nobreakspace> : "►" U25BA #
 <Multi_key><plus>                                                             <1><7>       <space> : "◄" U25C4 #
+<Multi_key><plus>                                                       <KP_1><KP_7>       <space> : "◄" U25C4 #
 <Multi_key><plus>                                                             <1><7><nobreakspace> : "◄" U25C4 #
+<Multi_key><plus>                                                       <KP_1><KP_7><nobreakspace> : "◄" U25C4 #
 <Multi_key><plus>                                                             <1><8>       <space> : "↕" U2195 #
+<Multi_key><plus>                                                       <KP_1><KP_8>       <space> : "↕" U2195 #
 <Multi_key><plus>                                                             <1><8><nobreakspace> : "↕" U2195 #
+<Multi_key><plus>                                                       <KP_1><KP_8><nobreakspace> : "↕" U2195 #
 <Multi_key><plus>                                                             <1><9>       <space> : "‼" U203C #
+<Multi_key><plus>                                                       <KP_1><KP_9>       <space> : "‼" U203C #
 <Multi_key><plus>                                                             <1><9><nobreakspace> : "‼" U203C #
+<Multi_key><plus>                                                       <KP_1><KP_9><nobreakspace> : "‼" U203C #
 <Multi_key><plus>                                                             <2><0>       <space> : "¶" U00B6 #
+<Multi_key><plus>                                                       <KP_2><KP_0>       <space> : "¶" U00B6 #
 <Multi_key><plus>                                                             <2><0><nobreakspace> : "¶" U00B6 #
+<Multi_key><plus>                                                       <KP_2><KP_0><nobreakspace> : "¶" U00B6 #
 <Multi_key><plus>                                                             <2><1>       <space> : "§" U00A7 #
+<Multi_key><plus>                                                       <KP_2><KP_1>       <space> : "§" U00A7 #
 <Multi_key><plus>                                                             <2><1><nobreakspace> : "§" U00A7 #
+<Multi_key><plus>                                                       <KP_2><KP_1><nobreakspace> : "§" U00A7 #
 <Multi_key><plus>                                                             <2><2>       <space> : "▬" U25AC #
+<Multi_key><plus>                                                       <KP_2><KP_2>       <space> : "▬" U25AC #
 <Multi_key><plus>                                                             <2><2><nobreakspace> : "▬" U25AC #
+<Multi_key><plus>                                                       <KP_2><KP_2><nobreakspace> : "▬" U25AC #
 <Multi_key><plus>                                                             <2><3>       <space> : "↨" U21A8 #
+<Multi_key><plus>                                                       <KP_2><KP_3>       <space> : "↨" U21A8 #
 <Multi_key><plus>                                                             <2><3><nobreakspace> : "↨" U21A8 #
+<Multi_key><plus>                                                       <KP_2><KP_3><nobreakspace> : "↨" U21A8 #
 <Multi_key><plus>                                                             <2><4>       <space> : "↑" U2191 #
+<Multi_key><plus>                                                       <KP_2><KP_4>       <space> : "↑" U2191 #
 <Multi_key><plus>                                                             <2><4><nobreakspace> : "↑" U2191 #
+<Multi_key><plus>                                                       <KP_2><KP_4><nobreakspace> : "↑" U2191 #
 <Multi_key><plus>                                                             <2><5>       <space> : "↓" U2193 #
+<Multi_key><plus>                                                       <KP_2><KP_5>       <space> : "↓" U2193 #
 <Multi_key><plus>                                                             <2><5><nobreakspace> : "↓" U2193 #
+<Multi_key><plus>                                                       <KP_2><KP_5><nobreakspace> : "↓" U2193 #
 <Multi_key><plus>                                                             <2><6>       <space> : "→" U2192 #
+<Multi_key><plus>                                                       <KP_2><KP_6>       <space> : "→" U2192 #
 <Multi_key><plus>                                                             <2><6><nobreakspace> : "→" U2192 #
+<Multi_key><plus>                                                       <KP_2><KP_6><nobreakspace> : "→" U2192 #
 <Multi_key><plus>                                                             <2><7>       <space> : "←" U2190 #
+<Multi_key><plus>                                                       <KP_2><KP_7>       <space> : "←" U2190 #
 <Multi_key><plus>                                                             <2><7><nobreakspace> : "←" U2190 #
+<Multi_key><plus>                                                       <KP_2><KP_7><nobreakspace> : "←" U2190 #
 <Multi_key><plus>                                                             <2><8>       <space> : "∟" U221F #
+<Multi_key><plus>                                                       <KP_2><KP_8>       <space> : "∟" U221F #
 <Multi_key><plus>                                                             <2><8><nobreakspace> : "∟" U221F #
+<Multi_key><plus>                                                       <KP_2><KP_8><nobreakspace> : "∟" U221F #
 <Multi_key><plus>                                                             <2><9>       <space> : "↔" U2194 #
+<Multi_key><plus>                                                       <KP_2><KP_9>       <space> : "↔" U2194 #
 <Multi_key><plus>                                                             <2><9><nobreakspace> : "↔" U2194 #
+<Multi_key><plus>                                                       <KP_2><KP_9><nobreakspace> : "↔" U2194 #
 <Multi_key><plus>                                                             <3><0>       <space> : "▲" U25B2 #
+<Multi_key><plus>                                                       <KP_3><KP_0>       <space> : "▲" U25B2 #
 <Multi_key><plus>                                                             <3><0><nobreakspace> : "▲" U25B2 #
+<Multi_key><plus>                                                       <KP_3><KP_0><nobreakspace> : "▲" U25B2 #
 <Multi_key><plus>                                                             <3><1>       <space> : "▼" U25BC #
+<Multi_key><plus>                                                       <KP_3><KP_1>       <space> : "▼" U25BC #
 <Multi_key><plus>                                                             <3><1><nobreakspace> : "▼" U25BC #
+<Multi_key><plus>                                                       <KP_3><KP_1><nobreakspace> : "▼" U25BC #
 <Multi_key><plus>                                                             <3><2>       <space> : " " U0020 #
+<Multi_key><plus>                                                       <KP_3><KP_2>       <space> : " " U0020 #
 <Multi_key><plus>                                                             <3><2><nobreakspace> : " " U0020 #
+<Multi_key><plus>                                                       <KP_3><KP_2><nobreakspace> : " " U0020 #
 <Multi_key><plus>                                                             <3><3>       <space> : "!" U0021 #
+<Multi_key><plus>                                                       <KP_3><KP_3>       <space> : "!" U0021 #
 <Multi_key><plus>                                                             <3><3><nobreakspace> : "!" U0021 #
+<Multi_key><plus>                                                       <KP_3><KP_3><nobreakspace> : "!" U0021 #
 <Multi_key><plus>                                                             <3><4>       <space> : """ U0022 #
+<Multi_key><plus>                                                       <KP_3><KP_4>       <space> : """ U0022 #
 <Multi_key><plus>                                                             <3><4><nobreakspace> : """ U0022 #
+<Multi_key><plus>                                                       <KP_3><KP_4><nobreakspace> : """ U0022 #
 <Multi_key><plus>                                                             <3><5>       <space> : "#" U0023 #
+<Multi_key><plus>                                                       <KP_3><KP_5>       <space> : "#" U0023 #
 <Multi_key><plus>                                                             <3><5><nobreakspace> : "#" U0023 #
+<Multi_key><plus>                                                       <KP_3><KP_5><nobreakspace> : "#" U0023 #
 <Multi_key><plus>                                                             <3><6>       <space> : "$" U0024 #
+<Multi_key><plus>                                                       <KP_3><KP_6>       <space> : "$" U0024 #
 <Multi_key><plus>                                                             <3><6><nobreakspace> : "$" U0024 #
+<Multi_key><plus>                                                       <KP_3><KP_6><nobreakspace> : "$" U0024 #
 <Multi_key><plus>                                                             <3><7>       <space> : "%" U0025 #
+<Multi_key><plus>                                                       <KP_3><KP_7>       <space> : "%" U0025 #
 <Multi_key><plus>                                                             <3><7><nobreakspace> : "%" U0025 #
+<Multi_key><plus>                                                       <KP_3><KP_7><nobreakspace> : "%" U0025 #
 <Multi_key><plus>                                                             <3><8>       <space> : "&" U0026 #
+<Multi_key><plus>                                                       <KP_3><KP_8>       <space> : "&" U0026 #
 <Multi_key><plus>                                                             <3><8><nobreakspace> : "&" U0026 #
+<Multi_key><plus>                                                       <KP_3><KP_8><nobreakspace> : "&" U0026 #
 <Multi_key><plus>                                                             <3><9>       <space> : "'" U0027 #
+<Multi_key><plus>                                                       <KP_3><KP_9>       <space> : "'" U0027 #
 <Multi_key><plus>                                                             <3><9><nobreakspace> : "'" U0027 #
+<Multi_key><plus>                                                       <KP_3><KP_9><nobreakspace> : "'" U0027 #
 <Multi_key><plus>                                                             <4><0>       <space> : "(" U0028 #
+<Multi_key><plus>                                                       <KP_4><KP_0>       <space> : "(" U0028 #
 <Multi_key><plus>                                                             <4><0><nobreakspace> : "(" U0028 #
+<Multi_key><plus>                                                       <KP_4><KP_0><nobreakspace> : "(" U0028 #
 <Multi_key><plus>                                                             <4><1>       <space> : ")" U0029 #
+<Multi_key><plus>                                                       <KP_4><KP_1>       <space> : ")" U0029 #
 <Multi_key><plus>                                                             <4><1><nobreakspace> : ")" U0029 #
+<Multi_key><plus>                                                       <KP_4><KP_1><nobreakspace> : ")" U0029 #
 <Multi_key><plus>                                                             <4><2>       <space> : "*" U002A #
+<Multi_key><plus>                                                       <KP_4><KP_2>       <space> : "*" U002A #
 <Multi_key><plus>                                                             <4><2><nobreakspace> : "*" U002A #
+<Multi_key><plus>                                                       <KP_4><KP_2><nobreakspace> : "*" U002A #
 <Multi_key><plus>                                                             <4><3>       <space> : "+" U002B #
+<Multi_key><plus>                                                       <KP_4><KP_3>       <space> : "+" U002B #
 <Multi_key><plus>                                                             <4><3><nobreakspace> : "+" U002B #
+<Multi_key><plus>                                                       <KP_4><KP_3><nobreakspace> : "+" U002B #
 <Multi_key><plus>                                                             <4><4>       <space> : "," U002C #
+<Multi_key><plus>                                                       <KP_4><KP_4>       <space> : "," U002C #
 <Multi_key><plus>                                                             <4><4><nobreakspace> : "," U002C #
+<Multi_key><plus>                                                       <KP_4><KP_4><nobreakspace> : "," U002C #
 <Multi_key><plus>                                                             <4><5>       <space> : "-" U002D #
+<Multi_key><plus>                                                       <KP_4><KP_5>       <space> : "-" U002D #
 <Multi_key><plus>                                                             <4><5><nobreakspace> : "-" U002D #
+<Multi_key><plus>                                                       <KP_4><KP_5><nobreakspace> : "-" U002D #
 <Multi_key><plus>                                                             <4><6>       <space> : "." U002E #
+<Multi_key><plus>                                                       <KP_4><KP_6>       <space> : "." U002E #
 <Multi_key><plus>                                                             <4><6><nobreakspace> : "." U002E #
+<Multi_key><plus>                                                       <KP_4><KP_6><nobreakspace> : "." U002E #
 <Multi_key><plus>                                                             <4><7>       <space> : "/" U002F #
+<Multi_key><plus>                                                       <KP_4><KP_7>       <space> : "/" U002F #
 <Multi_key><plus>                                                             <4><7><nobreakspace> : "/" U002F #
+<Multi_key><plus>                                                       <KP_4><KP_7><nobreakspace> : "/" U002F #
 <Multi_key><plus>                                                             <4><8>       <space> : "0" U0030 #
+<Multi_key><plus>                                                       <KP_4><KP_8>       <space> : "0" U0030 #
 <Multi_key><plus>                                                             <4><8><nobreakspace> : "0" U0030 #
+<Multi_key><plus>                                                       <KP_4><KP_8><nobreakspace> : "0" U0030 #
 <Multi_key><plus>                                                             <4><9>       <space> : "1" U0031 #
+<Multi_key><plus>                                                       <KP_4><KP_9>       <space> : "1" U0031 #
 <Multi_key><plus>                                                             <4><9><nobreakspace> : "1" U0031 #
+<Multi_key><plus>                                                       <KP_4><KP_9><nobreakspace> : "1" U0031 #
 <Multi_key><plus>                                                             <5><0>       <space> : "2" U0032 #
+<Multi_key><plus>                                                       <KP_5><KP_0>       <space> : "2" U0032 #
 <Multi_key><plus>                                                             <5><0><nobreakspace> : "2" U0032 #
+<Multi_key><plus>                                                       <KP_5><KP_0><nobreakspace> : "2" U0032 #
 <Multi_key><plus>                                                             <5><1>       <space> : "3" U0033 #
+<Multi_key><plus>                                                       <KP_5><KP_1>       <space> : "3" U0033 #
 <Multi_key><plus>                                                             <5><1><nobreakspace> : "3" U0033 #
+<Multi_key><plus>                                                       <KP_5><KP_1><nobreakspace> : "3" U0033 #
 <Multi_key><plus>                                                             <5><2>       <space> : "4" U0034 #
+<Multi_key><plus>                                                       <KP_5><KP_2>       <space> : "4" U0034 #
 <Multi_key><plus>                                                             <5><2><nobreakspace> : "4" U0034 #
+<Multi_key><plus>                                                       <KP_5><KP_2><nobreakspace> : "4" U0034 #
 <Multi_key><plus>                                                             <5><3>       <space> : "5" U0035 #
+<Multi_key><plus>                                                       <KP_5><KP_3>       <space> : "5" U0035 #
 <Multi_key><plus>                                                             <5><3><nobreakspace> : "5" U0035 #
+<Multi_key><plus>                                                       <KP_5><KP_3><nobreakspace> : "5" U0035 #
 <Multi_key><plus>                                                             <5><4>       <space> : "6" U0036 #
+<Multi_key><plus>                                                       <KP_5><KP_4>       <space> : "6" U0036 #
 <Multi_key><plus>                                                             <5><4><nobreakspace> : "6" U0036 #
+<Multi_key><plus>                                                       <KP_5><KP_4><nobreakspace> : "6" U0036 #
 <Multi_key><plus>                                                             <5><5>       <space> : "7" U0037 #
+<Multi_key><plus>                                                       <KP_5><KP_5>       <space> : "7" U0037 #
 <Multi_key><plus>                                                             <5><5><nobreakspace> : "7" U0037 #
+<Multi_key><plus>                                                       <KP_5><KP_5><nobreakspace> : "7" U0037 #
 <Multi_key><plus>                                                             <5><6>       <space> : "8" U0038 #
+<Multi_key><plus>                                                       <KP_5><KP_6>       <space> : "8" U0038 #
 <Multi_key><plus>                                                             <5><6><nobreakspace> : "8" U0038 #
+<Multi_key><plus>                                                       <KP_5><KP_6><nobreakspace> : "8" U0038 #
 <Multi_key><plus>                                                             <5><7>       <space> : "9" U0039 #
+<Multi_key><plus>                                                       <KP_5><KP_7>       <space> : "9" U0039 #
 <Multi_key><plus>                                                             <5><7><nobreakspace> : "9" U0039 #
+<Multi_key><plus>                                                       <KP_5><KP_7><nobreakspace> : "9" U0039 #
 <Multi_key><plus>                                                             <5><8>       <space> : ":" U003A #
+<Multi_key><plus>                                                       <KP_5><KP_8>       <space> : ":" U003A #
 <Multi_key><plus>                                                             <5><8><nobreakspace> : ":" U003A #
+<Multi_key><plus>                                                       <KP_5><KP_8><nobreakspace> : ":" U003A #
 <Multi_key><plus>                                                             <5><9>       <space> : ";" U003B #
+<Multi_key><plus>                                                       <KP_5><KP_9>       <space> : ";" U003B #
 <Multi_key><plus>                                                             <5><9><nobreakspace> : ";" U003B #
+<Multi_key><plus>                                                       <KP_5><KP_9><nobreakspace> : ";" U003B #
 <Multi_key><plus>                                                             <6><0>       <space> : "<" U003C #
+<Multi_key><plus>                                                       <KP_6><KP_0>       <space> : "<" U003C #
 <Multi_key><plus>                                                             <6><0><nobreakspace> : "<" U003C #
+<Multi_key><plus>                                                       <KP_6><KP_0><nobreakspace> : "<" U003C #
 <Multi_key><plus>                                                             <6><1>       <space> : "=" U003D #
+<Multi_key><plus>                                                       <KP_6><KP_1>       <space> : "=" U003D #
 <Multi_key><plus>                                                             <6><1><nobreakspace> : "=" U003D #
+<Multi_key><plus>                                                       <KP_6><KP_1><nobreakspace> : "=" U003D #
 <Multi_key><plus>                                                             <6><2>       <space> : ">" U003E #
+<Multi_key><plus>                                                       <KP_6><KP_2>       <space> : ">" U003E #
 <Multi_key><plus>                                                             <6><2><nobreakspace> : ">" U003E #
+<Multi_key><plus>                                                       <KP_6><KP_2><nobreakspace> : ">" U003E #
 <Multi_key><plus>                                                             <6><3>       <space> : "?" U003F #
+<Multi_key><plus>                                                       <KP_6><KP_3>       <space> : "?" U003F #
 <Multi_key><plus>                                                             <6><3><nobreakspace> : "?" U003F #
+<Multi_key><plus>                                                       <KP_6><KP_3><nobreakspace> : "?" U003F #
 <Multi_key><plus>                                                             <6><4>       <space> : "@" U0040 #
+<Multi_key><plus>                                                       <KP_6><KP_4>       <space> : "@" U0040 #
 <Multi_key><plus>                                                             <6><4><nobreakspace> : "@" U0040 #
+<Multi_key><plus>                                                       <KP_6><KP_4><nobreakspace> : "@" U0040 #
 <Multi_key><plus>                                                             <6><5>       <space> : "A" U0041 #
+<Multi_key><plus>                                                       <KP_6><KP_5>       <space> : "A" U0041 #
 <Multi_key><plus>                                                             <6><5><nobreakspace> : "A" U0041 #
+<Multi_key><plus>                                                       <KP_6><KP_5><nobreakspace> : "A" U0041 #
 <Multi_key><plus>                                                             <6><6>       <space> : "B" U0042 #
+<Multi_key><plus>                                                       <KP_6><KP_6>       <space> : "B" U0042 #
 <Multi_key><plus>                                                             <6><6><nobreakspace> : "B" U0042 #
+<Multi_key><plus>                                                       <KP_6><KP_6><nobreakspace> : "B" U0042 #
 <Multi_key><plus>                                                             <6><7>       <space> : "C" U0043 #
+<Multi_key><plus>                                                       <KP_6><KP_7>       <space> : "C" U0043 #
 <Multi_key><plus>                                                             <6><7><nobreakspace> : "C" U0043 #
+<Multi_key><plus>                                                       <KP_6><KP_7><nobreakspace> : "C" U0043 #
 <Multi_key><plus>                                                             <6><8>       <space> : "D" U0044 #
+<Multi_key><plus>                                                       <KP_6><KP_8>       <space> : "D" U0044 #
 <Multi_key><plus>                                                             <6><8><nobreakspace> : "D" U0044 #
+<Multi_key><plus>                                                       <KP_6><KP_8><nobreakspace> : "D" U0044 #
 <Multi_key><plus>                                                             <6><9>       <space> : "E" U0045 #
+<Multi_key><plus>                                                       <KP_6><KP_9>       <space> : "E" U0045 #
 <Multi_key><plus>                                                             <6><9><nobreakspace> : "E" U0045 #
+<Multi_key><plus>                                                       <KP_6><KP_9><nobreakspace> : "E" U0045 #
 <Multi_key><plus>                                                             <7><0>       <space> : "F" U0046 #
+<Multi_key><plus>                                                       <KP_7><KP_0>       <space> : "F" U0046 #
 <Multi_key><plus>                                                             <7><0><nobreakspace> : "F" U0046 #
+<Multi_key><plus>                                                       <KP_7><KP_0><nobreakspace> : "F" U0046 #
 <Multi_key><plus>                                                             <7><1>       <space> : "G" U0047 #
+<Multi_key><plus>                                                       <KP_7><KP_1>       <space> : "G" U0047 #
 <Multi_key><plus>                                                             <7><1><nobreakspace> : "G" U0047 #
+<Multi_key><plus>                                                       <KP_7><KP_1><nobreakspace> : "G" U0047 #
 <Multi_key><plus>                                                             <7><2>       <space> : "H" U0048 #
+<Multi_key><plus>                                                       <KP_7><KP_2>       <space> : "H" U0048 #
 <Multi_key><plus>                                                             <7><2><nobreakspace> : "H" U0048 #
+<Multi_key><plus>                                                       <KP_7><KP_2><nobreakspace> : "H" U0048 #
 <Multi_key><plus>                                                             <7><3>       <space> : "I" U0049 #
+<Multi_key><plus>                                                       <KP_7><KP_3>       <space> : "I" U0049 #
 <Multi_key><plus>                                                             <7><3><nobreakspace> : "I" U0049 #
+<Multi_key><plus>                                                       <KP_7><KP_3><nobreakspace> : "I" U0049 #
 <Multi_key><plus>                                                             <7><4>       <space> : "J" U004A #
+<Multi_key><plus>                                                       <KP_7><KP_4>       <space> : "J" U004A #
 <Multi_key><plus>                                                             <7><4><nobreakspace> : "J" U004A #
+<Multi_key><plus>                                                       <KP_7><KP_4><nobreakspace> : "J" U004A #
 <Multi_key><plus>                                                             <7><5>       <space> : "K" U004B #
+<Multi_key><plus>                                                       <KP_7><KP_5>       <space> : "K" U004B #
 <Multi_key><plus>                                                             <7><5><nobreakspace> : "K" U004B #
+<Multi_key><plus>                                                       <KP_7><KP_5><nobreakspace> : "K" U004B #
 <Multi_key><plus>                                                             <7><6>       <space> : "L" U004C #
+<Multi_key><plus>                                                       <KP_7><KP_6>       <space> : "L" U004C #
 <Multi_key><plus>                                                             <7><6><nobreakspace> : "L" U004C #
+<Multi_key><plus>                                                       <KP_7><KP_6><nobreakspace> : "L" U004C #
 <Multi_key><plus>                                                             <7><7>       <space> : "M" U004D #
+<Multi_key><plus>                                                       <KP_7><KP_7>       <space> : "M" U004D #
 <Multi_key><plus>                                                             <7><7><nobreakspace> : "M" U004D #
+<Multi_key><plus>                                                       <KP_7><KP_7><nobreakspace> : "M" U004D #
 <Multi_key><plus>                                                             <7><8>       <space> : "N" U004E #
+<Multi_key><plus>                                                       <KP_7><KP_8>       <space> : "N" U004E #
 <Multi_key><plus>                                                             <7><8><nobreakspace> : "N" U004E #
+<Multi_key><plus>                                                       <KP_7><KP_8><nobreakspace> : "N" U004E #
 <Multi_key><plus>                                                             <7><9>       <space> : "O" U004F #
+<Multi_key><plus>                                                       <KP_7><KP_9>       <space> : "O" U004F #
 <Multi_key><plus>                                                             <7><9><nobreakspace> : "O" U004F #
+<Multi_key><plus>                                                       <KP_7><KP_9><nobreakspace> : "O" U004F #
 <Multi_key><plus>                                                             <8><0>       <space> : "P" U0050 #
+<Multi_key><plus>                                                       <KP_8><KP_0>       <space> : "P" U0050 #
 <Multi_key><plus>                                                             <8><0><nobreakspace> : "P" U0050 #
+<Multi_key><plus>                                                       <KP_8><KP_0><nobreakspace> : "P" U0050 #
 <Multi_key><plus>                                                             <8><1>       <space> : "Q" U0051 #
+<Multi_key><plus>                                                       <KP_8><KP_1>       <space> : "Q" U0051 #
 <Multi_key><plus>                                                             <8><1><nobreakspace> : "Q" U0051 #
+<Multi_key><plus>                                                       <KP_8><KP_1><nobreakspace> : "Q" U0051 #
 <Multi_key><plus>                                                             <8><2>       <space> : "R" U0052 #
+<Multi_key><plus>                                                       <KP_8><KP_2>       <space> : "R" U0052 #
 <Multi_key><plus>                                                             <8><2><nobreakspace> : "R" U0052 #
+<Multi_key><plus>                                                       <KP_8><KP_2><nobreakspace> : "R" U0052 #
 <Multi_key><plus>                                                             <8><3>       <space> : "S" U0053 #
+<Multi_key><plus>                                                       <KP_8><KP_3>       <space> : "S" U0053 #
 <Multi_key><plus>                                                             <8><3><nobreakspace> : "S" U0053 #
+<Multi_key><plus>                                                       <KP_8><KP_3><nobreakspace> : "S" U0053 #
 <Multi_key><plus>                                                             <8><4>       <space> : "T" U0054 #
+<Multi_key><plus>                                                       <KP_8><KP_4>       <space> : "T" U0054 #
 <Multi_key><plus>                                                             <8><4><nobreakspace> : "T" U0054 #
+<Multi_key><plus>                                                       <KP_8><KP_4><nobreakspace> : "T" U0054 #
 <Multi_key><plus>                                                             <8><5>       <space> : "U" U0055 #
+<Multi_key><plus>                                                       <KP_8><KP_5>       <space> : "U" U0055 #
 <Multi_key><plus>                                                             <8><5><nobreakspace> : "U" U0055 #
+<Multi_key><plus>                                                       <KP_8><KP_5><nobreakspace> : "U" U0055 #
 <Multi_key><plus>                                                             <8><6>       <space> : "V" U0056 #
+<Multi_key><plus>                                                       <KP_8><KP_6>       <space> : "V" U0056 #
 <Multi_key><plus>                                                             <8><6><nobreakspace> : "V" U0056 #
+<Multi_key><plus>                                                       <KP_8><KP_6><nobreakspace> : "V" U0056 #
 <Multi_key><plus>                                                             <8><7>       <space> : "W" U0057 #
+<Multi_key><plus>                                                       <KP_8><KP_7>       <space> : "W" U0057 #
 <Multi_key><plus>                                                             <8><7><nobreakspace> : "W" U0057 #
+<Multi_key><plus>                                                       <KP_8><KP_7><nobreakspace> : "W" U0057 #
 <Multi_key><plus>                                                             <8><8>       <space> : "X" U0058 #
+<Multi_key><plus>                                                       <KP_8><KP_8>       <space> : "X" U0058 #
 <Multi_key><plus>                                                             <8><8><nobreakspace> : "X" U0058 #
+<Multi_key><plus>                                                       <KP_8><KP_8><nobreakspace> : "X" U0058 #
 <Multi_key><plus>                                                             <8><9>       <space> : "Y" U0059 #
+<Multi_key><plus>                                                       <KP_8><KP_9>       <space> : "Y" U0059 #
 <Multi_key><plus>                                                             <8><9><nobreakspace> : "Y" U0059 #
+<Multi_key><plus>                                                       <KP_8><KP_9><nobreakspace> : "Y" U0059 #
 <Multi_key><plus>                                                             <9><0>       <space> : "Z" U005A #
+<Multi_key><plus>                                                       <KP_9><KP_0>       <space> : "Z" U005A #
 <Multi_key><plus>                                                             <9><0><nobreakspace> : "Z" U005A #
+<Multi_key><plus>                                                       <KP_9><KP_0><nobreakspace> : "Z" U005A #
 <Multi_key><plus>                                                             <9><1>       <space> : "[" U005B #
+<Multi_key><plus>                                                       <KP_9><KP_1>       <space> : "[" U005B #
 <Multi_key><plus>                                                             <9><1><nobreakspace> : "[" U005B #
+<Multi_key><plus>                                                       <KP_9><KP_1><nobreakspace> : "[" U005B #
 <Multi_key><plus>                                                             <9><2>       <space> : "\\" # U005U005C #
+<Multi_key><plus>                                                       <KP_9><KP_2>       <space> : "\\" # U005U005C #
 <Multi_key><plus>                                                             <9><2><nobreakspace> : "\\" # U005U005C #
+<Multi_key><plus>                                                       <KP_9><KP_2><nobreakspace> : "\\" # U005U005C #
 <Multi_key><plus>                                                             <9><3>       <space> : "]" U005D #
+<Multi_key><plus>                                                       <KP_9><KP_3>       <space> : "]" U005D #
 <Multi_key><plus>                                                             <9><3><nobreakspace> : "]" U005D #
+<Multi_key><plus>                                                       <KP_9><KP_3><nobreakspace> : "]" U005D #
 <Multi_key><plus>                                                             <9><4>       <space> : "^" U005E #
+<Multi_key><plus>                                                       <KP_9><KP_4>       <space> : "^" U005E #
 <Multi_key><plus>                                                             <9><4><nobreakspace> : "^" U005E #
+<Multi_key><plus>                                                       <KP_9><KP_4><nobreakspace> : "^" U005E #
 <Multi_key><plus>                                                             <9><5>       <space> : "_" U005F #
+<Multi_key><plus>                                                       <KP_9><KP_5>       <space> : "_" U005F #
 <Multi_key><plus>                                                             <9><5><nobreakspace> : "_" U005F #
+<Multi_key><plus>                                                       <KP_9><KP_5><nobreakspace> : "_" U005F #
 <Multi_key><plus>                                                             <9><6>       <space> : "`" U0060 #
+<Multi_key><plus>                                                       <KP_9><KP_6>       <space> : "`" U0060 #
 <Multi_key><plus>                                                             <9><6><nobreakspace> : "`" U0060 #
+<Multi_key><plus>                                                       <KP_9><KP_6><nobreakspace> : "`" U0060 #
 <Multi_key><plus>                                                             <9><7>       <space> : "a" U0061 #
+<Multi_key><plus>                                                       <KP_9><KP_7>       <space> : "a" U0061 #
 <Multi_key><plus>                                                             <9><7><nobreakspace> : "a" U0061 #
+<Multi_key><plus>                                                       <KP_9><KP_7><nobreakspace> : "a" U0061 #
 <Multi_key><plus>                                                             <9><8>       <space> : "b" U0062 #
+<Multi_key><plus>                                                       <KP_9><KP_8>       <space> : "b" U0062 #
 <Multi_key><plus>                                                             <9><8><nobreakspace> : "b" U0062 #
+<Multi_key><plus>                                                       <KP_9><KP_8><nobreakspace> : "b" U0062 #
 <Multi_key><plus>                                                             <9><9>       <space> : "c" U0063 #
+<Multi_key><plus>                                                       <KP_9><KP_9>       <space> : "c" U0063 #
 <Multi_key><plus>                                                             <9><9><nobreakspace> : "c" U0063 #
+<Multi_key><plus>                                                       <KP_9><KP_9><nobreakspace> : "c" U0063 #
 <Multi_key><plus>                                                          <1><0><0>               : "d" U0064 #
+<Multi_key><plus>                                                 <KP_1><KP_0><KP_0>               : "d" U0064 #
 <Multi_key><plus>                                                          <1><0><1>               : "e" U0065 #
+<Multi_key><plus>                                                 <KP_1><KP_0><KP_1>               : "e" U0065 #
 <Multi_key><plus>                                                          <1><0><2>               : "f" U0066 #
+<Multi_key><plus>                                                 <KP_1><KP_0><KP_2>               : "f" U0066 #
 <Multi_key><plus>                                                          <1><0><3>               : "g" U0067 #
+<Multi_key><plus>                                                 <KP_1><KP_0><KP_3>               : "g" U0067 #
 <Multi_key><plus>                                                          <1><0><4>               : "h" U0068 #
+<Multi_key><plus>                                                 <KP_1><KP_0><KP_4>               : "h" U0068 #
 <Multi_key><plus>                                                          <1><0><5>               : "i" U0069 #
+<Multi_key><plus>                                                 <KP_1><KP_0><KP_5>               : "i" U0069 #
 <Multi_key><plus>                                                          <1><0><6>               : "j" U006A #
+<Multi_key><plus>                                                 <KP_1><KP_0><KP_6>               : "j" U006A #
 <Multi_key><plus>                                                          <1><0><7>               : "k" U006B #
+<Multi_key><plus>                                                 <KP_1><KP_0><KP_7>               : "k" U006B #
 <Multi_key><plus>                                                          <1><0><8>               : "l" U006C #
+<Multi_key><plus>                                                 <KP_1><KP_0><KP_8>               : "l" U006C #
 <Multi_key><plus>                                                          <1><0><9>               : "m" U006D #
+<Multi_key><plus>                                                 <KP_1><KP_0><KP_9>               : "m" U006D #
 <Multi_key><plus>                                                          <1><1><0>               : "n" U006E #
+<Multi_key><plus>                                                 <KP_1><KP_1><KP_0>               : "n" U006E #
 <Multi_key><plus>                                                          <1><1><1>               : "o" U006F #
+<Multi_key><plus>                                                 <KP_1><KP_1><KP_1>               : "o" U006F #
 <Multi_key><plus>                                                          <1><1><2>               : "p" U0070 #
+<Multi_key><plus>                                                 <KP_1><KP_1><KP_2>               : "p" U0070 #
 <Multi_key><plus>                                                          <1><1><3>               : "q" U0071 #
+<Multi_key><plus>                                                 <KP_1><KP_1><KP_3>               : "q" U0071 #
 <Multi_key><plus>                                                          <1><1><4>               : "r" U0072 #
+<Multi_key><plus>                                                 <KP_1><KP_1><KP_4>               : "r" U0072 #
 <Multi_key><plus>                                                          <1><1><5>               : "s" U0073 #
+<Multi_key><plus>                                                 <KP_1><KP_1><KP_5>               : "s" U0073 #
 <Multi_key><plus>                                                          <1><1><6>               : "t" U0074 #
+<Multi_key><plus>                                                 <KP_1><KP_1><KP_6>               : "t" U0074 #
 <Multi_key><plus>                                                          <1><1><7>               : "u" U0075 #
+<Multi_key><plus>                                                 <KP_1><KP_1><KP_7>               : "u" U0075 #
 <Multi_key><plus>                                                          <1><1><8>               : "v" U0076 #
+<Multi_key><plus>                                                 <KP_1><KP_1><KP_8>               : "v" U0076 #
 <Multi_key><plus>                                                          <1><1><9>               : "w" U0077 #
+<Multi_key><plus>                                                 <KP_1><KP_1><KP_9>               : "w" U0077 #
 <Multi_key><plus>                                                          <1><2><0>               : "x" U0078 #
+<Multi_key><plus>                                                 <KP_1><KP_2><KP_0>               : "x" U0078 #
 <Multi_key><plus>                                                          <1><2><1>               : "y" U0079 #
+<Multi_key><plus>                                                 <KP_1><KP_2><KP_1>               : "y" U0079 #
 <Multi_key><plus>                                                          <1><2><2>               : "z" U007A #
+<Multi_key><plus>                                                 <KP_1><KP_2><KP_2>               : "z" U007A #
 <Multi_key><plus>                                                          <1><2><3>               : "{" U007B #
+<Multi_key><plus>                                                 <KP_1><KP_2><KP_3>               : "{" U007B #
 <Multi_key><plus>                                                          <1><2><4>               : "|" U007C #
+<Multi_key><plus>                                                 <KP_1><KP_2><KP_4>               : "|" U007C #
 <Multi_key><plus>                                                          <1><2><5>               : "}" U007D #
+<Multi_key><plus>                                                 <KP_1><KP_2><KP_5>               : "}" U007D #
 <Multi_key><plus>                                                          <1><2><6>               : "~" U007E #
+<Multi_key><plus>                                                 <KP_1><KP_2><KP_6>               : "~" U007E #
 <Multi_key><plus>                                                          <1><2><7>               : "⌂" U2302 #
+<Multi_key><plus>                                                 <KP_1><KP_2><KP_7>               : "⌂" U2302 #
 <Multi_key><plus>                                                          <1><2><8>               : "Ç" U00C7 #
+<Multi_key><plus>                                                 <KP_1><KP_2><KP_8>               : "Ç" U00C7 #
 <Multi_key><plus>                                                          <1><2><9>               : "ü" U00FC #
+<Multi_key><plus>                                                 <KP_1><KP_2><KP_9>               : "ü" U00FC #
 <Multi_key><plus>                                                          <1><3><0>               : "é" U00E9 #
+<Multi_key><plus>                                                 <KP_1><KP_3><KP_0>               : "é" U00E9 #
 <Multi_key><plus>                                                          <1><3><1>               : "â" U00E2 #
+<Multi_key><plus>                                                 <KP_1><KP_3><KP_1>               : "â" U00E2 #
 <Multi_key><plus>                                                          <1><3><2>               : "ä" U00E4 #
+<Multi_key><plus>                                                 <KP_1><KP_3><KP_2>               : "ä" U00E4 #
 <Multi_key><plus>                                                          <1><3><3>               : "à" U00E0 #
+<Multi_key><plus>                                                 <KP_1><KP_3><KP_3>               : "à" U00E0 #
 <Multi_key><plus>                                                          <1><3><4>               : "å" U00E5 #
+<Multi_key><plus>                                                 <KP_1><KP_3><KP_4>               : "å" U00E5 #
 <Multi_key><plus>                                                          <1><3><5>               : "ç" U00E7 #
+<Multi_key><plus>                                                 <KP_1><KP_3><KP_5>               : "ç" U00E7 #
 <Multi_key><plus>                                                          <1><3><6>               : "ê" U00EA #
+<Multi_key><plus>                                                 <KP_1><KP_3><KP_6>               : "ê" U00EA #
 <Multi_key><plus>                                                          <1><3><7>               : "ë" U00EB #
+<Multi_key><plus>                                                 <KP_1><KP_3><KP_7>               : "ë" U00EB #
 <Multi_key><plus>                                                          <1><3><8>               : "è" U00E8 #
+<Multi_key><plus>                                                 <KP_1><KP_3><KP_8>               : "è" U00E8 #
 <Multi_key><plus>                                                          <1><3><9>               : "ï" U00EF #
+<Multi_key><plus>                                                 <KP_1><KP_3><KP_9>               : "ï" U00EF #
 <Multi_key><plus>                                                          <1><4><0>               : "î" U00EE #
+<Multi_key><plus>                                                 <KP_1><KP_4><KP_0>               : "î" U00EE #
 <Multi_key><plus>                                                          <1><4><1>               : "ì" U00EC #
+<Multi_key><plus>                                                 <KP_1><KP_4><KP_1>               : "ì" U00EC #
 <Multi_key><plus>                                                          <1><4><2>               : "Ä" U00C4 #
+<Multi_key><plus>                                                 <KP_1><KP_4><KP_2>               : "Ä" U00C4 #
 <Multi_key><plus>                                                          <1><4><3>               : "Å" U00C5 #
+<Multi_key><plus>                                                 <KP_1><KP_4><KP_3>               : "Å" U00C5 #
 <Multi_key><plus>                                                          <1><4><4>               : "É" U00C9 #
+<Multi_key><plus>                                                 <KP_1><KP_4><KP_4>               : "É" U00C9 #
 <Multi_key><plus>                                                          <1><4><5>               : "æ" U00E6 #
+<Multi_key><plus>                                                 <KP_1><KP_4><KP_5>               : "æ" U00E6 #
 <Multi_key><plus>                                                          <1><4><6>               : "Æ" U00C6 #
+<Multi_key><plus>                                                 <KP_1><KP_4><KP_6>               : "Æ" U00C6 #
 <Multi_key><plus>                                                          <1><4><7>               : "ô" U00F4 #
+<Multi_key><plus>                                                 <KP_1><KP_4><KP_7>               : "ô" U00F4 #
 <Multi_key><plus>                                                          <1><4><8>               : "ö" U00F6 #
+<Multi_key><plus>                                                 <KP_1><KP_4><KP_8>               : "ö" U00F6 #
 <Multi_key><plus>                                                          <1><4><9>               : "ò" U00F2 #
+<Multi_key><plus>                                                 <KP_1><KP_4><KP_9>               : "ò" U00F2 #
 <Multi_key><plus>                                                          <1><5><0>               : "û" U00FB #
+<Multi_key><plus>                                                 <KP_1><KP_5><KP_0>               : "û" U00FB #
 <Multi_key><plus>                                                          <1><5><1>               : "ù" U00F9 #
+<Multi_key><plus>                                                 <KP_1><KP_5><KP_1>               : "ù" U00F9 #
 <Multi_key><plus>                                                          <1><5><2>               : "ÿ" U00FF #
+<Multi_key><plus>                                                 <KP_1><KP_5><KP_2>               : "ÿ" U00FF #
 <Multi_key><plus>                                                          <1><5><3>               : "Ö" U00D6 #
+<Multi_key><plus>                                                 <KP_1><KP_5><KP_3>               : "Ö" U00D6 #
 <Multi_key><plus>                                                          <1><5><4>               : "Ü" U00DC #
+<Multi_key><plus>                                                 <KP_1><KP_5><KP_4>               : "Ü" U00DC #
 <Multi_key><plus>                                                          <1><5><5>               : "¢" U00A2 #
+<Multi_key><plus>                                                 <KP_1><KP_5><KP_5>               : "¢" U00A2 #
 <Multi_key><plus>                                                          <1><5><6>               : "£" U00A3 #
+<Multi_key><plus>                                                 <KP_1><KP_5><KP_6>               : "£" U00A3 #
 <Multi_key><plus>                                                          <1><5><7>               : "¥" U00A5 #
+<Multi_key><plus>                                                 <KP_1><KP_5><KP_7>               : "¥" U00A5 #
 <Multi_key><plus>                                                          <1><5><8>               : "₧" U20A7 #
+<Multi_key><plus>                                                 <KP_1><KP_5><KP_8>               : "₧" U20A7 #
 <Multi_key><plus>                                                          <1><5><9>               : "ƒ" U0192 #
+<Multi_key><plus>                                                 <KP_1><KP_5><KP_9>               : "ƒ" U0192 #
 <Multi_key><plus>                                                          <1><6><4>               : "ñ" U00F1 #
+<Multi_key><plus>                                                 <KP_1><KP_6><KP_4>               : "ñ" U00F1 #
 <Multi_key><plus>                                                          <1><6><5>               : "Ñ" U00D1 #
+<Multi_key><plus>                                                 <KP_1><KP_6><KP_5>               : "Ñ" U00D1 #
 <Multi_key><plus>                                                          <1><6><6>               : "ª" U00AA #
+<Multi_key><plus>                                                 <KP_1><KP_6><KP_6>               : "ª" U00AA #
 <Multi_key><plus>                                                          <1><6><7>               : "º" U00BA #
+<Multi_key><plus>                                                 <KP_1><KP_6><KP_7>               : "º" U00BA #
 <Multi_key><plus>                                                          <1><6><8>               : "¿" U00BF #
+<Multi_key><plus>                                                 <KP_1><KP_6><KP_8>               : "¿" U00BF #
 <Multi_key><plus>                                                          <1><6><9>               : "®" U00AE #
+<Multi_key><plus>                                                 <KP_1><KP_6><KP_9>               : "®" U00AE #
 <Multi_key><plus>                                                          <1><7><0>               : "¬" U00AC #
+<Multi_key><plus>                                                 <KP_1><KP_7><KP_0>               : "¬" U00AC #
 <Multi_key><plus>                                                          <1><7><1>               : "½" U00BD #
+<Multi_key><plus>                                                 <KP_1><KP_7><KP_1>               : "½" U00BD #
 <Multi_key><plus>                                                          <1><7><2>               : "¼" U00BC #
+<Multi_key><plus>                                                 <KP_1><KP_7><KP_2>               : "¼" U00BC #
 <Multi_key><plus>                                                          <1><7><3>               : "¡" U00A1 #
+<Multi_key><plus>                                                 <KP_1><KP_7><KP_3>               : "¡" U00A1 #
 <Multi_key><plus>                                                          <1><7><4>               : "«" U00AB #
+<Multi_key><plus>                                                 <KP_1><KP_7><KP_4>               : "«" U00AB #
 <Multi_key><plus>                                                          <1><7><5>               : "»" U00BB #
+<Multi_key><plus>                                                 <KP_1><KP_7><KP_5>               : "»" U00BB #
 <Multi_key><plus>                                                          <1><7><6>               : "░" U2591 #
+<Multi_key><plus>                                                 <KP_1><KP_7><KP_6>               : "░" U2591 #
 <Multi_key><plus>                                                          <1><7><7>               : "▒" U2592 #
+<Multi_key><plus>                                                 <KP_1><KP_7><KP_7>               : "▒" U2592 #
 <Multi_key><plus>                                                          <1><7><8>               : "▓" U2593 #
+<Multi_key><plus>                                                 <KP_1><KP_7><KP_8>               : "▓" U2593 #
 <Multi_key><plus>                                                          <1><7><9>               : "│" U2502 #
+<Multi_key><plus>                                                 <KP_1><KP_7><KP_9>               : "│" U2502 #
 <Multi_key><plus>                                                          <1><8><0>               : "┤" U2524 #
+<Multi_key><plus>                                                 <KP_1><KP_8><KP_0>               : "┤" U2524 #
 <Multi_key><plus>                                                          <1><8><1>               : "╡" U2561 #
+<Multi_key><plus>                                                 <KP_1><KP_8><KP_1>               : "╡" U2561 #
 <Multi_key><plus>                                                          <1><8><2>               : "╢" U2562 #
+<Multi_key><plus>                                                 <KP_1><KP_8><KP_2>               : "╢" U2562 #
 <Multi_key><plus>                                                          <1><8><3>               : "╖" U2556 #
+<Multi_key><plus>                                                 <KP_1><KP_8><KP_3>               : "╖" U2556 #
 <Multi_key><plus>                                                          <1><8><4>               : "╕" U2555 #
+<Multi_key><plus>                                                 <KP_1><KP_8><KP_4>               : "╕" U2555 #
 <Multi_key><plus>                                                          <1><8><5>               : "╣" U2563 #
+<Multi_key><plus>                                                 <KP_1><KP_8><KP_5>               : "╣" U2563 #
 <Multi_key><plus>                                                          <1><8><6>               : "║" U2551 #
+<Multi_key><plus>                                                 <KP_1><KP_8><KP_6>               : "║" U2551 #
 <Multi_key><plus>                                                          <1><8><7>               : "╗" U2557 #
+<Multi_key><plus>                                                 <KP_1><KP_8><KP_7>               : "╗" U2557 #
 <Multi_key><plus>                                                          <1><8><8>               : "╝" U255D #
+<Multi_key><plus>                                                 <KP_1><KP_8><KP_8>               : "╝" U255D #
 <Multi_key><plus>                                                          <1><8><9>               : "╜" U255C #
+<Multi_key><plus>                                                 <KP_1><KP_8><KP_9>               : "╜" U255C #
 <Multi_key><plus>                                                          <1><9><0>               : "╛" U255B #
+<Multi_key><plus>                                                 <KP_1><KP_9><KP_0>               : "╛" U255B #
 <Multi_key><plus>                                                          <1><9><1>               : "┐" U2510 #
+<Multi_key><plus>                                                 <KP_1><KP_9><KP_1>               : "┐" U2510 #
 <Multi_key><plus>                                                          <1><9><2>               : "└" U2514 #
+<Multi_key><plus>                                                 <KP_1><KP_9><KP_2>               : "└" U2514 #
 <Multi_key><plus>                                                          <1><9><3>               : "┴" U2534 #
+<Multi_key><plus>                                                 <KP_1><KP_9><KP_3>               : "┴" U2534 #
 <Multi_key><plus>                                                          <1><9><4>               : "┬" U252C #
+<Multi_key><plus>                                                 <KP_1><KP_9><KP_4>               : "┬" U252C #
 <Multi_key><plus>                                                          <1><9><5>               : "├" U251C #
+<Multi_key><plus>                                                 <KP_1><KP_9><KP_5>               : "├" U251C #
 <Multi_key><plus>                                                          <1><9><6>               : "─" U2500 #
+<Multi_key><plus>                                                 <KP_1><KP_9><KP_6>               : "─" U2500 #
 <Multi_key><plus>                                                          <1><9><7>               : "┼" U253C #
+<Multi_key><plus>                                                 <KP_1><KP_9><KP_7>               : "┼" U253C #
 <Multi_key><plus>                                                          <1><9><8>               : "╞" U255E #
+<Multi_key><plus>                                                 <KP_1><KP_9><KP_8>               : "╞" U255E #
 <Multi_key><plus>                                                          <1><9><9>               : "╟" U255F #
+<Multi_key><plus>                                                 <KP_1><KP_9><KP_9>               : "╟" U255F #
 <Multi_key><plus>                                                          <2><0><0>               : "╚" U255A #
+<Multi_key><plus>                                                 <KP_2><KP_0><KP_0>               : "╚" U255A #
 <Multi_key><plus>                                                          <2><0><1>               : "╔" U2554 #
+<Multi_key><plus>                                                 <KP_2><KP_0><KP_1>               : "╔" U2554 #
 <Multi_key><plus>                                                          <2><0><2>               : "╩" U2569 #
+<Multi_key><plus>                                                 <KP_2><KP_0><KP_2>               : "╩" U2569 #
 <Multi_key><plus>                                                          <2><0><3>               : "╦" U2566 #
+<Multi_key><plus>                                                 <KP_2><KP_0><KP_3>               : "╦" U2566 #
 <Multi_key><plus>                                                          <2><0><4>               : "╠" U2560 #
+<Multi_key><plus>                                                 <KP_2><KP_0><KP_4>               : "╠" U2560 #
 <Multi_key><plus>                                                          <2><0><5>               : "═" U2550 #
+<Multi_key><plus>                                                 <KP_2><KP_0><KP_5>               : "═" U2550 #
 <Multi_key><plus>                                                          <2><0><6>               : "╬" U256C #
+<Multi_key><plus>                                                 <KP_2><KP_0><KP_6>               : "╬" U256C #
 <Multi_key><plus>                                                          <2><0><7>               : "╧" U2567 #
+<Multi_key><plus>                                                 <KP_2><KP_0><KP_7>               : "╧" U2567 #
 <Multi_key><plus>                                                          <2><0><8>               : "╨" U2568 #
+<Multi_key><plus>                                                 <KP_2><KP_0><KP_8>               : "╨" U2568 #
 <Multi_key><plus>                                                          <2><0><9>               : "╤" U2564 #
+<Multi_key><plus>                                                 <KP_2><KP_0><KP_9>               : "╤" U2564 #
 <Multi_key><plus>                                                          <2><1><0>               : "╥" U2565 #
+<Multi_key><plus>                                                 <KP_2><KP_1><KP_0>               : "╥" U2565 #
 <Multi_key><plus>                                                          <2><1><1>               : "╙" U2559 #
+<Multi_key><plus>                                                 <KP_2><KP_1><KP_1>               : "╙" U2559 #
 <Multi_key><plus>                                                          <2><1><2>               : "╘" U2558 #
+<Multi_key><plus>                                                 <KP_2><KP_1><KP_2>               : "╘" U2558 #
 <Multi_key><plus>                                                          <2><1><3>               : "╒" U2552 #
+<Multi_key><plus>                                                 <KP_2><KP_1><KP_3>               : "╒" U2552 #
 <Multi_key><plus>                                                          <2><1><4>               : "╓" U2553 #
+<Multi_key><plus>                                                 <KP_2><KP_1><KP_4>               : "╓" U2553 #
 <Multi_key><plus>                                                          <2><1><5>               : "╫" U256B #
+<Multi_key><plus>                                                 <KP_2><KP_1><KP_5>               : "╫" U256B #
 <Multi_key><plus>                                                          <2><1><6>               : "╪" U256A #
+<Multi_key><plus>                                                 <KP_2><KP_1><KP_6>               : "╪" U256A #
 <Multi_key><plus>                                                          <2><1><7>               : "┘" U2518 #
+<Multi_key><plus>                                                 <KP_2><KP_1><KP_7>               : "┘" U2518 #
 <Multi_key><plus>                                                          <2><1><8>               : "┌" U250C #
+<Multi_key><plus>                                                 <KP_2><KP_1><KP_8>               : "┌" U250C #
 <Multi_key><plus>                                                          <2><1><9>               : "█" U2588 #
+<Multi_key><plus>                                                 <KP_2><KP_1><KP_9>               : "█" U2588 #
 <Multi_key><plus>                                                          <2><2><0>               : "▄" U2584 #
+<Multi_key><plus>                                                 <KP_2><KP_2><KP_0>               : "▄" U2584 #
 <Multi_key><plus>                                                          <2><2><1>               : "▌" U258C #
+<Multi_key><plus>                                                 <KP_2><KP_2><KP_1>               : "▌" U258C #
 <Multi_key><plus>                                                          <2><2><2>               : "▐" U2590 #
+<Multi_key><plus>                                                 <KP_2><KP_2><KP_2>               : "▐" U2590 #
 <Multi_key><plus>                                                          <2><2><3>               : "▀" U2580 #
+<Multi_key><plus>                                                 <KP_2><KP_2><KP_3>               : "▀" U2580 #
 <Multi_key><plus>                                                          <2><2><4>               : "α" U03B1 #
+<Multi_key><plus>                                                 <KP_2><KP_2><KP_4>               : "α" U03B1 #
 <Multi_key><plus>                                                          <2><2><5>               : "ß" U00DF #
+<Multi_key><plus>                                                 <KP_2><KP_2><KP_5>               : "ß" U00DF #
 <Multi_key><plus>                                                          <2><2><6>               : "Γ" U0393 #
+<Multi_key><plus>                                                 <KP_2><KP_2><KP_6>               : "Γ" U0393 #
 <Multi_key><plus>                                                          <2><2><7>               : "π" U03C0 #
+<Multi_key><plus>                                                 <KP_2><KP_2><KP_7>               : "π" U03C0 #
 <Multi_key><plus>                                                          <2><2><8>               : "Σ" U03A3 #
+<Multi_key><plus>                                                 <KP_2><KP_2><KP_8>               : "Σ" U03A3 #
 <Multi_key><plus>                                                          <2><2><9>               : "σ" U03C3 #
+<Multi_key><plus>                                                 <KP_2><KP_2><KP_9>               : "σ" U03C3 #
 <Multi_key><plus>                                                          <2><3><0>               : "µ" U00B5 #
+<Multi_key><plus>                                                 <KP_2><KP_3><KP_0>               : "µ" U00B5 #
 <Multi_key><plus>                                                          <2><3><1>               : "τ" U03C4 #
+<Multi_key><plus>                                                 <KP_2><KP_3><KP_1>               : "τ" U03C4 #
 <Multi_key><plus>                                                          <2><3><2>               : "Φ" U03A6 #
+<Multi_key><plus>                                                 <KP_2><KP_3><KP_2>               : "Φ" U03A6 #
 <Multi_key><plus>                                                          <2><3><3>               : "Θ" U0398 #
+<Multi_key><plus>                                                 <KP_2><KP_3><KP_3>               : "Θ" U0398 #
 <Multi_key><plus>                                                          <2><3><4>               : "Ω" U2126 #
+<Multi_key><plus>                                                 <KP_2><KP_3><KP_4>               : "Ω" U2126 #
 <Multi_key><plus>                                                          <2><3><5>               : "δ" U03B4 #
+<Multi_key><plus>                                                 <KP_2><KP_3><KP_5>               : "δ" U03B4 #
 <Multi_key><plus>                                                          <2><3><6>               : "∞" U221E #
+<Multi_key><plus>                                                 <KP_2><KP_3><KP_6>               : "∞" U221E #
 <Multi_key><plus>                                                          <2><3><7>               : "φ" U03C6 #
+<Multi_key><plus>                                                 <KP_2><KP_3><KP_7>               : "φ" U03C6 #
 <Multi_key><plus>                                                          <2><3><8>               : "ε" U03B5 #
+<Multi_key><plus>                                                 <KP_2><KP_3><KP_8>               : "ε" U03B5 #
 <Multi_key><plus>                                                          <2><3><9>               : "∩" U2229 #
+<Multi_key><plus>                                                 <KP_2><KP_3><KP_9>               : "∩" U2229 #
 <Multi_key><plus>                                                          <2><4><0>               : "≡" U2261 #
+<Multi_key><plus>                                                 <KP_2><KP_4><KP_0>               : "≡" U2261 #
 <Multi_key><plus>                                                          <2><4><1>               : "±" U00B1 #
+<Multi_key><plus>                                                 <KP_2><KP_4><KP_1>               : "±" U00B1 #
 <Multi_key><plus>                                                          <2><4><2>               : "≥" U2265 #
+<Multi_key><plus>                                                 <KP_2><KP_4><KP_2>               : "≥" U2265 #
 <Multi_key><plus>                                                          <2><4><3>               : "≤" U2264 #
+<Multi_key><plus>                                                 <KP_2><KP_4><KP_3>               : "≤" U2264 #
 <Multi_key><plus>                                                          <2><4><4>               : "⌠" U2320 #
+<Multi_key><plus>                                                 <KP_2><KP_4><KP_4>               : "⌠" U2320 #
 <Multi_key><plus>                                                          <2><4><5>               : "⌡" U2321 #
+<Multi_key><plus>                                                 <KP_2><KP_4><KP_5>               : "⌡" U2321 #
 <Multi_key><plus>                                                          <2><4><7>               : "≈" U2248 #
+<Multi_key><plus>                                                 <KP_2><KP_4><KP_7>               : "≈" U2248 #
 <Multi_key><plus>                                                          <2><4><8>               : "°" U00B0 #
+<Multi_key><plus>                                                 <KP_2><KP_4><KP_8>               : "°" U00B0 #
 <Multi_key><plus>                                                          <2><4><9>               : "∙" U2219 #
+<Multi_key><plus>                                                 <KP_2><KP_4><KP_9>               : "∙" U2219 #
 <Multi_key><plus>                                                          <2><5><0>               : "·" U00B7 #
+<Multi_key><plus>                                                 <KP_2><KP_5><KP_0>               : "·" U00B7 #
 <Multi_key><plus>                                                          <2><5><1>               : "√" U221A #
+<Multi_key><plus>                                                 <KP_2><KP_5><KP_1>               : "√" U221A #
 <Multi_key><plus>                                                          <2><5><2>               : "ⁿ" U207F #
+<Multi_key><plus>                                                 <KP_2><KP_5><KP_2>               : "ⁿ" U207F #
 <Multi_key><plus>                                                          <2><5><4>               : "■" U25A0 #
+<Multi_key><plus>                                                 <KP_2><KP_5><KP_4>               : "■" U25A0 #
 <Multi_key><plus>                                                          <2><5><5>               : " " U0020 #
+<Multi_key><plus>                                                 <KP_2><KP_5><KP_5>               : " " U0020 #
 <Multi_key><plus>                                                       <0><1><2><8>               : "€" U20AC #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_2><KP_8>               : "€" U20AC #
 <Multi_key><plus>                                                       <0><1><3><0>               : "‘" U2018 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_3><KP_0>               : "‘" U2018 #
 <Multi_key><plus>                                                       <0><1><3><2>               : "„" U201E #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_3><KP_2>               : "„" U201E #
 <Multi_key><plus>                                                       <0><1><3><3>               : "…" U2026 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_3><KP_3>               : "…" U2026 #
 <Multi_key><plus>                                                       <0><1><3><4>               : "†" U2020 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_3><KP_4>               : "†" U2020 #
 <Multi_key><plus>                                                       <0><1><3><5>               : "‡" U2021 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_3><KP_5>               : "‡" U2021 #
 <Multi_key><plus>                                                       <0><1><3><7>               : "‰" U2030 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_3><KP_7>               : "‰" U2030 #
 <Multi_key><plus>                                                       <0><1><3><8>               : "Š" U0160 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_3><KP_8>               : "Š" U0160 #
 <Multi_key><plus>                                                       <0><1><3><9>               : "‹" U2039 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_3><KP_9>               : "‹" U2039 #
 <Multi_key><plus>                                                       <0><1><4><0>               : "Œ" U0152 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_4><KP_0>               : "Œ" U0152 #
 <Multi_key><plus>                                                       <0><1><4><2>               : "Ž" U017D #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_4><KP_2>               : "Ž" U017D #
 <Multi_key><plus>                                                       <0><1><4><5>               : "‘" U2018 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_4><KP_5>               : "‘" U2018 #
 <Multi_key><plus>                                                       <0><1><4><6>               : "’" U2019 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_4><KP_6>               : "’" U2019 #
 <Multi_key><plus>                                                       <0><1><4><7>               : "“" U201C #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_4><KP_7>               : "“" U201C #
 <Multi_key><plus>                                                       <0><1><4><8>               : "”" U201D #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_4><KP_8>               : "”" U201D #
 <Multi_key><plus>                                                       <0><1><5><1>               : "—" U2014 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_5><KP_1>               : "—" U2014 #
 <Multi_key><plus>                                                       <0><1><5><3>               : "™" U2122 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_5><KP_3>               : "™" U2122 #
 <Multi_key><plus>                                                       <0><1><5><4>               : "š" U0161 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_5><KP_4>               : "š" U0161 #
 <Multi_key><plus>                                                       <0><1><5><5>               : "›" U203A #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_5><KP_5>               : "›" U203A #
 <Multi_key><plus>                                                       <0><1><5><6>               : "œ" U0153 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_5><KP_6>               : "œ" U0153 #
 <Multi_key><plus>                                                       <0><1><5><8>               : "ž" U017E #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_5><KP_8>               : "ž" U017E #
 <Multi_key><plus>                                                       <0><1><5><9>               : "Ÿ" U0178 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_5><KP_9>               : "Ÿ" U0178 #
 <Multi_key><plus>                                                       <0><1><6><4>               : "¤" U00A4 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_6><KP_4>               : "¤" U00A4 #
 <Multi_key><plus>                                                       <0><1><6><6>               : "¦" U00A6 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_6><KP_6>               : "¦" U00A6 #
 <Multi_key><plus>                                                       <0><1><6><8>               : "¨" U00A8 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_6><KP_8>               : "¨" U00A8 #
 <Multi_key><plus>                                                       <0><1><6><9>               : "©" U00A9 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_6><KP_9>               : "©" U00A9 #
 <Multi_key><plus>                                                       <0><1><7><5>               : "¯" U00AF #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_7><KP_5>               : "¯" U00AF #
 <Multi_key><plus>                                                       <0><1><7><8>               : "²" U00B2 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_7><KP_8>               : "²" U00B2 #
 <Multi_key><plus>                                                       <0><1><7><9>               : "³" U00B3 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_7><KP_9>               : "³" U00B3 #
 <Multi_key><plus>                                                       <0><1><8><0>               : "´" U00B4 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_8><KP_0>               : "´" U00B4 #
 <Multi_key><plus>                                                       <0><1><8><3>               : "·" U00B7 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_8><KP_3>               : "·" U00B7 #
 <Multi_key><plus>                                                       <0><1><8><4>               : "¸" U00B8 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_8><KP_4>               : "¸" U00B8 #
 <Multi_key><plus>                                                       <0><1><8><5>               : "¹" U00B9 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_8><KP_5>               : "¹" U00B9 #
 <Multi_key><plus>                                                       <0><1><8><8>               : "¼" U00BC #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_8><KP_8>               : "¼" U00BC #
 <Multi_key><plus>                                                       <0><1><8><9>               : "½" U00BD #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_8><KP_9>               : "½" U00BD #
 <Multi_key><plus>                                                       <0><1><9><0>               : "¾" U00BE #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_9><KP_0>               : "¾" U00BE #
 <Multi_key><plus>                                                       <0><1><9><2>               : "À" U00C0 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_9><KP_2>               : "À" U00C0 #
 <Multi_key><plus>                                                       <0><1><9><3>               : "Á" U00C1 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_9><KP_3>               : "Á" U00C1 #
 <Multi_key><plus>                                                       <0><1><9><4>               : "Â" U00C2 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_9><KP_4>               : "Â" U00C2 #
 <Multi_key><plus>                                                       <0><1><9><5>               : "Ã" U00C3 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_9><KP_5>               : "Ã" U00C3 #
 <Multi_key><plus>                                                       <0><1><9><6>               : "Ä" U00C4 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_9><KP_6>               : "Ä" U00C4 #
 <Multi_key><plus>                                                       <0><1><9><7>               : "Å" U00C5 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_9><KP_7>               : "Å" U00C5 #
 <Multi_key><plus>                                                       <0><1><9><8>               : "Æ" U00C6 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_9><KP_8>               : "Æ" U00C6 #
 <Multi_key><plus>                                                       <0><1><9><9>               : "Ç" U00C7 #
+<Multi_key><plus>                                           <KP_0><KP_1><KP_9><KP_9>               : "Ç" U00C7 #
 <Multi_key><plus>                                                       <0><2><0><0>               : "È" U00C8 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_0><KP_0>               : "È" U00C8 #
 <Multi_key><plus>                                                       <0><2><0><1>               : "É" U00C9 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_0><KP_1>               : "É" U00C9 #
 <Multi_key><plus>                                                       <0><2><0><2>               : "Ê" U00CA #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_0><KP_2>               : "Ê" U00CA #
 <Multi_key><plus>                                                       <0><2><0><3>               : "Ë" U00CB #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_0><KP_3>               : "Ë" U00CB #
 <Multi_key><plus>                                                       <0><2><0><4>               : "Ì" U00CC #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_0><KP_4>               : "Ì" U00CC #
 <Multi_key><plus>                                                       <0><2><0><5>               : "Í" U00CD #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_0><KP_5>               : "Í" U00CD #
 <Multi_key><plus>                                                       <0><2><0><6>               : "Ï" U00CF #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_0><KP_6>               : "Ï" U00CF #
 <Multi_key><plus>                                                       <0><2><0><7>               : "Ï" U00CF #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_0><KP_7>               : "Ï" U00CF #
 <Multi_key><plus>                                                       <0><2><0><8>               : "Ð" U00D0 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_0><KP_8>               : "Ð" U00D0 #
 <Multi_key><plus>                                                       <0><2><1><0>               : "Ò" U00D2 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_1><KP_0>               : "Ò" U00D2 #
 <Multi_key><plus>                                                       <0><2><1><1>               : "Ó" U00D3 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_1><KP_1>               : "Ó" U00D3 #
 <Multi_key><plus>                                                       <0><2><1><2>               : "Ô" U00D4 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_1><KP_2>               : "Ô" U00D4 #
 <Multi_key><plus>                                                       <0><2><1><3>               : "Õ" U00D5 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_1><KP_3>               : "Õ" U00D5 #
 <Multi_key><plus>                                                       <0><2><1><4>               : "Ö" U00D6 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_1><KP_4>               : "Ö" U00D6 #
 <Multi_key><plus>                                                       <0><2><1><5>               : "×" U00D7 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_1><KP_5>               : "×" U00D7 #
 <Multi_key><plus>                                                       <0><2><1><6>               : "Ø" U00D8 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_1><KP_6>               : "Ø" U00D8 #
 <Multi_key><plus>                                                       <0><2><1><7>               : "Ù" U00D9 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_1><KP_7>               : "Ù" U00D9 #
 <Multi_key><plus>                                                       <0><2><1><8>               : "Ú" U00DA #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_1><KP_8>               : "Ú" U00DA #
 <Multi_key><plus>                                                       <0><2><1><9>               : "Û" U00DB #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_1><KP_9>               : "Û" U00DB #
 <Multi_key><plus>                                                       <0><2><2><0>               : "Ü" U00DC #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_2><KP_0>               : "Ü" U00DC #
 <Multi_key><plus>                                                       <0><2><2><1>               : "Ý" U00DD #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_2><KP_1>               : "Ý" U00DD #
 <Multi_key><plus>                                                       <0><2><2><2>               : "Þ" U00DE #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_2><KP_2>               : "Þ" U00DE #
 <Multi_key><plus>                                                       <0><2><2><3>               : "ß" U00DF #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_2><KP_3>               : "ß" U00DF #
 <Multi_key><plus>                                                       <0><2><2><4>               : "à" U00E0 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_2><KP_4>               : "à" U00E0 #
 <Multi_key><plus>                                                       <0><2><2><5>               : "á" U00E1 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_2><KP_5>               : "á" U00E1 #
 <Multi_key><plus>                                                       <0><2><2><6>               : "â" U00E2 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_2><KP_6>               : "â" U00E2 #
 <Multi_key><plus>                                                       <0><2><2><7>               : "ã" U00E3 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_2><KP_7>               : "ã" U00E3 #
 <Multi_key><plus>                                                       <0><2><2><8>               : "ä" U00E4 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_2><KP_8>               : "ä" U00E4 #
 <Multi_key><plus>                                                       <0><2><2><9>               : "å" U00E5 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_2><KP_9>               : "å" U00E5 #
 <Multi_key><plus>                                                       <0><2><3><0>               : "æ" U00E6 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_3><KP_0>               : "æ" U00E6 #
 <Multi_key><plus>                                                       <0><2><3><1>               : "ç" U00E7 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_3><KP_1>               : "ç" U00E7 #
 <Multi_key><plus>                                                       <0><2><3><2>               : "è" U00E8 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_3><KP_2>               : "è" U00E8 #
 <Multi_key><plus>                                                       <0><2><3><3>               : "é" U00E9 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_3><KP_3>               : "é" U00E9 #
 <Multi_key><plus>                                                       <0><2><3><4>               : "ê" U00EA #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_3><KP_4>               : "ê" U00EA #
 <Multi_key><plus>                                                       <0><2><3><5>               : "ë" U00EB #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_3><KP_5>               : "ë" U00EB #
 <Multi_key><plus>                                                       <0><2><3><6>               : "ì" U00EC #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_3><KP_6>               : "ì" U00EC #
 <Multi_key><plus>                                                       <0><2><3><7>               : "í" U00ED #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_3><KP_7>               : "í" U00ED #
 <Multi_key><plus>                                                       <0><2><3><8>               : "î" U00EE #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_3><KP_8>               : "î" U00EE #
 <Multi_key><plus>                                                       <0><2><3><9>               : "ï" U00EF #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_3><KP_9>               : "ï" U00EF #
 <Multi_key><plus>                                                       <0><2><4><0>               : "ð" U00F0 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_4><KP_0>               : "ð" U00F0 #
 <Multi_key><plus>                                                       <0><2><4><2>               : "ò" U00F2 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_4><KP_2>               : "ò" U00F2 #
 <Multi_key><plus>                                                       <0><2><4><3>               : "ó" U00F3 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_4><KP_3>               : "ó" U00F3 #
 <Multi_key><plus>                                                       <0><2><4><4>               : "ô" U00F4 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_4><KP_4>               : "ô" U00F4 #
 <Multi_key><plus>                                                       <0><2><4><5>               : "õ" U00F5 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_4><KP_5>               : "õ" U00F5 #
 <Multi_key><plus>                                                       <0><2><4><6>               : "ö" U00F6 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_4><KP_6>               : "ö" U00F6 #
 <Multi_key><plus>                                                       <0><2><4><7>               : "÷" U00F7 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_4><KP_7>               : "÷" U00F7 #
 <Multi_key><plus>                                                       <0><2><4><8>               : "ø" U00F8 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_4><KP_8>               : "ø" U00F8 #
 <Multi_key><plus>                                                       <0><2><4><9>               : "ú" U00FA #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_4><KP_9>               : "ú" U00FA #
 <Multi_key><plus>                                                       <0><2><5><0>               : "û" U00FB #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_5><KP_0>               : "û" U00FB #
 <Multi_key><plus>                                                       <0><2><5><1>               : "ü" U00FC #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_5><KP_1>               : "ü" U00FC #
 <Multi_key><plus>                                                       <0><2><5><2>               : "ù" U00F9 #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_5><KP_2>               : "ù" U00F9 #
 <Multi_key><plus>                                                       <0><2><5><3>               : "ý" U00FD #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_5><KP_3>               : "ý" U00FD #
 <Multi_key><plus>                                                       <0><2><5><4>               : "þ" U00FE #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_5><KP_4>               : "þ" U00FE #
 <Multi_key><plus>                                                       <0><2><5><5>               : "ÿ" U00FF #
+<Multi_key><plus>                                           <KP_0><KP_2><KP_5><KP_5>               : "ÿ" U00FF #
 #
 #
 #^# MULTIKEY_DK_ID
@@ -5824,26 +6278,26 @@
 #
 #   When streamlining defeats intuitiveness and consistency, more consistent
 #   and intuitive sequences are supported alongside, as for "⇺" U21FA,
-#   "⇻" U21FB, where the minus standing for the stem next to the arrowhead is
-#   optionally supported, because skipping this constituent is unfeasible for
-#   "⇷" U21F7, "⇸" U21F8 due to conflicts with horizontal-only special arrows
-#   featuring outline heads while the stem is plain: "⇽" U21FD, "⇾" U21FE.
-#   (The third one is "⇿" U21FF.) As a result, the vertical counterparts
-#   "⤈" U2908, "⤉" U2909 have both the streamlined sequences for convenience,
-#   and the long sequences for intuitiveness.
+#   "⇻" U21FB, where the ‹minus› standing for the stem next to the arrowhead
+#   is optionally supported, because skipping this constituent is unfeasible
+#   for "⇷" U21F7, "⇸" U21F8 due to conflicts with horizontal-only special
+#   arrows featuring outline heads while the stem is plain: "⇽" U21FD,
+#   "⇾" U21FE. (The third one is "⇿" U21FF.) As a result, the vertical
+#   counterparts "⤈" U2908, "⤉" U2909 have both the streamlined sequences for
+#   convenience, and the long sequences for intuitiveness.
 #
-#   Sequences streamlined by dropping non-critical input besides trailing space
-#   are duplicated full-length and commented out for the record, right above
-#   the streamlined sequences, in case some of them need to be restored later
-#   to prevent conflicts with new sequences (as it happened for "⊟" U229F,
-#   "⋕" U22D5, "⏢" U23E2, "⧈" U29C8), assuming that this is a good place to
-#   store this information.
-#   See #Multi_key><
+#   Sequences streamlined by dropping non-critical input besides trailing
+#   space are duplicated full-length and commented out for the record, right
+#   above the streamlined sequences, in case some of them need to be restored
+#   later to prevent conflicts with new sequences (as it happened for
+#   "⊟" U229F, "⋕" U22D5, "⏢" U23E2, "⧈" U29C8), assuming that this is a good
+#   place to store this information.
+#   See #Multi_key>
 #
 #
 #_# Design schemes
 #
-#   Math sequences are set up using one of two design schemes, or both:
+#   Math sequences are set up using two design schemes:
 #
 #    * Description: ASCII symbols are used as basic shapes and concatenated to
 #      mimick the symbol’s shape, as for "⋈" U22C8 BOWTIE and "⨝" U2A1D JOIN;
@@ -5893,19 +6347,19 @@
 #   Both ASCII space and Latin-1 no-break space are supported as terminating
 #   space, the no-break space because in French mode, it is mapped at level 3,
 #   in synergy with the ASCII symbols, that are likely to occur at the end of
-#   math symbol multikey sequences; even if not, " " U00A0 is supported for
-#   consistency and maintainability and with respect to a following number that
-#   may need to be connected to the symbol by a no-break space.
+#   math symbol multikey sequences; even if not, ‹nobreakspace› is supported
+#   for consistency and maintainability and with respect to a following number
+#   that may need to be connected to the symbol by a no-break space.
 #
 #
 #_# Leading ‹space›
 #
 #   Distinguishing math sequences from each other is the main usage of leading
-#   space, when intuitiveness requires similar sequences for various symbols,
+#   ‹space›, when intuitiveness requires similar sequences for various symbols,
 #   like for "⋈" U22C8 BOWTIE and "⨝" U2A1D JOIN. To fix these issues,
-#   sequences start with a space, or with no-break space supported for the sake
+#   sequences start with a space, or with ‹nobreakspace› supported for the sake
 #   of synergy with the ‹Multi_key› dead key, mapped invariably at level 3,
-#   both in French mode, where it is on key E12, and in ASCII mode, where it is
+#   both in French mode where it is on key E12, and in ASCII mode where it is
 #   also on key D12; yet the space character at level 3 is no-break space in
 #   French mode, ASCII space in ASCII mode.
 #
@@ -5920,12 +6374,12 @@
 #   Triple:   "⁄" U2044, "⧵" U29F5.
 #
 #   Previously, when things did not work as expected, the likely culprit was a
-#   conflict with a dead key equivalent. Examples included "≪" U226A, "≫" U226B
-#   and "⋘" U22D8. More extensively ruling out dead key multikey equivalents
-#   helps since v6.2.5 make some of these math sequences more streamlined again.
-#   As Windows is unable to support the multikey equivalents due to keyboard
-#   layout driver file size restrictions, the resulting incompleteness does not
-#   alter the user experience.
+#   conflict with a dead key multikey equivalent. Examples included "≪" U226A,
+#   "≫" U226B, and "⋘" U22D8. More extensively ruling out dead key multikey
+#   equivalents helps since v6.2.5 with making some of these math sequences
+#   more streamlined again. As Windows is unable to support the multikey
+#   equivalents (due to keyboard layout driver file size restrictions), in many
+#   cases the user experience is unaffected.
 #   See windows/outils/dead-key-convert.pl # Multikey
 #
 #
@@ -15959,7 +16413,7 @@
 #   https://www.x.org/releases/X11R7.5/doc/man/man5/Compose.5.html
 #
 #
-#=# Notes on Unicode support
+#=# Notes on Latin script support
 #
 #   Starting with version 7.1.0-beta.12 (2026-12-04), the Latin script is fully
 #   supported as of Unicode 18.0 (released on 2025-09-16).
@@ -15973,13 +16427,9 @@
 #
 #   The issues related to SMP support do not affect Linux nor macOS, as opposed
 #   to Windows, where the DEADTRANS macro only outputs one single code unit 
-#   instead of at least 2 (to support SMP and simply diacriticized BMP), or 16
-#   (maximum length of live key output). As a consequence, input of SMP
-#   characters and composed letters by dead keys is unstraightforward.
-#
-#   Supporting the Latin script necessarily breaks some sequences compared to
-#   en_US.UTF-8/Compose, as ASCII symbols and punctuation are more extensively
-#   used.
+#   instead of at least 2 (to support SMP and simply diacriticized BMP),
+#   or 16 (maximum length of live key output), screwing up the input of SMP
+#   characters and composed letters by dead keys.
 #
 #   With ‹Multi_key› thought of as a generic dead key taking arguments, the
 #   base letter that those modifications are applied to is typed last. This
@@ -15988,26 +16438,29 @@
 #   other way around.
 #
 #   As a result, semantics of paired punctuation may be switched compared to
-#   en_US.UTF-8/Compose. For example, the multikey equivalent of dead_breve
+#   en_US.UTF-8/Compose. For example, the multikey equivalent of ‹dead_breve›
 #   in en_US.UTF-8/Compose goes ‹Multi_key›‹a›‹parenleft›, while in new-school
 #   input composition this becomes ‹Multi_key›‹parenright›‹a›.
 #
 #   The ‹Multi_key›-modifier-baseletter scheme is not proper to new school.
-#   Already en_US.UTF-8/Compose has a prepended "U" with a shape-based
-#   mnemonic: ‹Multi_key›‹U›‹a›, as well as a prepended initial:
+#   Already en_US.UTF-8/Compose has a prepended ‹U› with a shape-based
+#   mnemonic: ‹Multi_key›‹U›‹a›; as well as a prepended initial:
 #   ‹Multi_key›‹b›‹a›.
 #
 #   While that change alone would not warrant a thorough overhaul, more tweaks
 #   are required, such as supporting superscript and subscript by repurposing
-#   asciicircum and underscore, formerly the equivalent of dead_circumflex and
-#   dead_macron.
+#   ‹asciicircum› and ‹underscore›, formerly the equivalent of
+#   ‹dead_circumflex› and ‹dead_macron›.
 #
-#   So, when "<" and ">" are used for circumflex and háček (caron) and
-#   "|" for macron, ":" gets used for diaeresis like in Vim, and ‹quotedbl›
-#   looks fine for double acute accent.
+#   As a consequence, ‹less› is used for ‹dead_circumflex›, ‹greater› is used
+#   for ‹dead_caron›, and ‹bar›, for ‹dead_macron›. Consistently, ‹colon› gets
+#   used for ‹dead_diaeresis› like in Vim, while ‹quotedbl› looks fine for
+#   ‹dead_doubleacute› – based on ‹apostrophe› for ‹dead_acute›.
 #
-#   Bottom line: Full Unicode support requires an upgraded multikey scheme,
-#   called "new-school input composition" for the purpose.
+#   Bottom line: Full Latin script support requires an upgraded multikey
+#   scheme, called "new-school input composition" for the purpose, which uses
+#   ASCII symbols and punctuation more extensively, and necessarily breaks some
+#   sequences compared to en_US.UTF-8/Compose.
 #
 #
 #=# Introducing new-school input composition
@@ -16069,16 +16522,13 @@
 #   wide adoption motivated by the observation of usability and adequacy.
 #
 #   The resulting inconsistencies due to dead key sequences without a supported
-#   multikey equivalent require transpiling multikey sequences separately, as
-#   opposed to connecting the dead keys to a similar number of multikey entry
-#   points, as it is straightforward when manually configuring the dead keys
-#   on Windows.
+#   multikey equivalent require transpiling separately the multikey equivalents
+#   to XML. Windows, by contrast, is unable to support any multikey
+#   equivalents, because it requires capping the layout driver file size by
+#   unsupporting the multikey equivalents.
 #   See windows/outils/dead-key-convert.pl # Multikey
-#   https://github.com/dispoclavier/azerty-cds/blob/main/windows/outils/dead-key-convert.pl
 #
-#   Most multikey equivalents below the dead key sequences have been added by
-#   the script generate-multikey.pl.
-#   See linux-chromeos/outils/generate-multikey.pl
+#   Most multikey equivalents have been added programmatically.
 #   https://github.com/dispoclavier/azerty-cds/blob/main/linux/outils/generate-multikey.pl
 #
 #
@@ -16688,22 +17138,23 @@
 #
 #   Common quotation marks:                              single, double
 #
-#       Circumflex:   turned high    opening or closing   U2018, U201C
+#       Circumflex:   turned   high   opening or closing  U2018, U201C
 #       See #*# CIRCUMFLEX
 #
-#       Acute accent: high           closing or opening   U2019, U201D
+#       Acute accent:          high   closing or opening  U2019, U201D
 #       See #*# ACUTE
 #
-#       Diaeresis:    low            opening              U201A, U201E
+#       Diaeresis:             low    opening             U201A, U201E
 #       See #*# DIAERESIS
 #
 #   Additionally, some rare quotation marks are also supported, with a dead key
 #   that is not at the base level:
 #
-#       Grave accent: reversed high  opening              U201B, U201F
+#       Grave accent: reversed high   opening              U201B, U201F
 #       See #*# GRAVE
 #
-#       Double grave, or diaeresis&grave: reversed low           U2E42
+#       Double grave: reversed low                                U2E42
+#       Diaeresis&grave: 〃     〃                                  〃
 #       See #^# DOUBLE_GRAVE
 #       See #-# DIAERESIS&GRAVE
 #
@@ -16714,9 +17165,7 @@
 #   dead keys are commented out according to the related policy.
 #   See #=# Multikey equivalents
 #
-#   To palliate the resulting lack of multikey support, the affected set of
-#   most current apostrophe-and-comma-shaped quotation marks is supported by
-#   another facility.
+#   The resulting lack of multikey support is mitigated by another facility.
 #   See #=# Comma-shaped quotation marks
 #
 #
@@ -17070,26 +17519,11 @@
 #   are not cross-platform compatible.
 #
 #
-#=# Enumeration order of dead keys
+#=# Enumeration order
 #
 #   Dead keys in this file are ordered following the AZERTY keyboard layout and
 #   the level-3 ASCII map.
 #   See #=# Proposed dead key layout for AZERTY keyboards
-#
-#   Heading levels are differentiated, in that the dead keys placed on key
-#   positions are prefixed "#*# ", the dead keys virtualized by multiple press
-#   are prefixed "#^# ", dead key combinations without the group dead key are
-#   prefixed "#=# ", and where the group dead key is involved, the prefix is
-#   "#.# ".
-#
-#       #*# Dead key placed on a key position
-#       #^# Dead key virtualized by multiple press
-#       #-# Dead key combination with other dead key(s)
-#       #.# Dead key with group selection
-#
-#       #@# Comment heading level 1
-#       #=# Comment heading level 2
-#       #_# Comment heading level 3
 #
 #   The order of the base characters matters, too, as this file is also used
 #   for documentation: spaces, other symbols and punctuation (including
@@ -17145,7 +17579,7 @@
 #   The group dead key press may be skipped in some instances thanks to
 #   conflictlessness, although it is supported throughout for consistency.
 #   In particular, for V WITH HOOK "Ʋ" U01B2, "ʋ" U028B with diacritics,
-#   group 1 of "V", "v" is also supported, while plain group 1 is "℣" U2123.
+#   group 1 of ‹V›, ‹v› is also supported, while plain group 1 is "℣" U2123.
 #   See #_# VERSICLE and RESPONSE
 #   See #=# Lenient group selection
 #
@@ -17193,18 +17627,19 @@
 #
 #_# Letters in SUPERSCRIPT
 #
-#   In CLDR, French has ordinal indicators "ᵈ", "ᵉ", "ʳ", "ˢ" since v34 (2018).
+#   In CLDR, French has the ordinal indicators "ᵈ", "ᵉ", "ʳ", and "ˢ" since
+#   version 34 (2018).
 #   https://github.com/unicode-org/cldr/blob/release-34/common/main/fr.xml#L1421
 #   https://github.com/unicode-org/cldr/blob/release-42/common/main/fr.xml#L1526
 #
 #   Superscript lowercase letters are most extensively used as abbreviation
-#   indicators in English, French, Italian, Portuguese, Spanish, spoken by one
-#   third of the world’s population. Therefore, these letters are on live keys.
-#   Support for diacriticized abbreviation indicators is straightforward in the
-#   Unicode character encoding model, using combining diacritics.
+#   indicators in English, French, Italian, Portuguese, and Spanish, spoken by
+#   one third of the world’s population. Therefore, these letters are placed on
+#   live keys. Diacriticized abbreviation indicators are supported thanks to
+#   the Unicode character encoding model using combining diacritics.
 #   See #^# Traditional ordinal indicators
 #
-#   Superscript small q is part of Unicode since v14.0 released in 2020.
+#   Superscript small q is part of Unicode since version 14.0 released in 2020.
 #   https://www.unicode.org/L2/L2020/20117-modifier-letter-suppt.pdf
 #   There had been an attempt to encode superscript q in isolation, with a good
 #   rationale based on two street signs photographed in Paris, pointing to the
@@ -19897,7 +20332,7 @@
 #   combination of two diacritics: “originally a misconstrual of a caron-acute
 #   sequence in Croatian dialectology”, so that “for Croatian dialectology use
 #   the sequence 030C ◌̌ 0301 ◌́, instead”. Consistently, "᪳" U1AB3 is not
-#   supported as an arrow by "2", but by asciicircum and "W" instead.
+#   supported as an arrow by ‹2›, but by asciicircum and "W" instead.
 #   https://www.unicode.org/charts/nameslist/n_1AB0.html
 #
 #   By contrast, "᫙" U1AD9 COMBINING SHARP SIGN has numbersign as a mnemonic
@@ -22527,8 +22962,8 @@
 #
 #   The level-3 tilde dead key was the straightforward pick to jump in when the
 #   format controls in symbol group 10 were replaced with visible symbols for a
-#   consistent user experience across the symbol groups (not sooner than v6.1.0
-#   when the dead key data started being transpiled).
+#   consistent user experience across the symbol groups (not sooner than in
+#   version 6.1.0).
 #
 #   ‹EuroSign› and ‹quotedbl› (D03) yield the emoji style variation selector
 #   UFE0F, and so does ‹asciitilde› (D05) for text style UFE0E, with alphabetic
@@ -25323,7 +25758,7 @@
 #_# Tacks in COMBINING_BELOW
 #
 #   Consistently with the tacks above, their older counterparts below have
-#   digits and "T", "t" as base characters, with graphic, modifier key and
+#   digits and ‹T›, ‹t› as base characters, with graphic, modifier key and
 #   numpad mnemonics.
 #   See #_# Tacks in COMBINING_ABOVE
 #
@@ -25338,21 +25773,21 @@
 #   Digit 7 is used for the up tack because 8 is used for "͚" U035A.
 #
 #   Tacks by digits work along the lines of what is done for the spacing tacks
-#   "˔" U02D4, "˕" U02D5, "꭪" UAB6A, "꭫" UAB6B in dead_tilde.
+#   "˔" U02D4, "˕" U02D5, "꭪" UAB6A, "꭫" UAB6B in ‹dead_tilde›.
 #   See #*# TILDE
-#   See #_# Tacks in dead_tilde
+#   See #_# Tacks in TILDE
 #
 #
 #_# Centralization strokes in COMBINING_BELOW
 #
-#   Slash goes for "᪹" U1AB9 COMBINING LIGHT CENTRALIZATION STROKE BELOW, and
-#   period, for "᪺" U1ABA COMBINING STRONG CENTRALIZATION STROKE BELOW.
+#   ‹slash› goes for "᪹" U1AB9 COMBINING LIGHT CENTRALIZATION STROKE BELOW, and
+#   ‹period›, for "᪺" U1ABA COMBINING STRONG CENTRALIZATION STROKE BELOW.
 #
 #
 #_# Paired punctuation in COMBINING_BELOW
 #
 #   The opening and closing parentheses are base characters for "᫃" U1AC3 and
-#   "᫄" U1AC4, while single "᪽" U1ABD are yielded by bar, dollar and "1",
+#   "᫄" U1AC4, while single "᪽" U1ABD are yielded by ‹bar›, ‹dollar› and ‹1›,
 #   consistently with "᫁" U1AC1, "᫂" U1AC2, "᪻" U1ABB in the absence of double.
 #   https://www.unicode.org/charts/nameslist/n_1AB0.html
 #
@@ -25366,20 +25801,20 @@
 #
 #   So does the asterisk "͙" U0359.
 #
-#   Left and right arrowheads below "͔" U0354 "͕" U0355 use less and greater as
-#   base characters.
+#   Left and right arrowheads below "͔" U0354 "͕" U0355 use ‹less› and ‹greater›
+#   as base characters.
 #
 #   "͖" U0356 COMBINING RIGHT ARROWHEAD AND UP ARROWHEAD BELOW has the base
-#   character asciicircum consistent with its second part. By contrast,
-#   "᷿" U1DFF COMBINING RIGHT ARROWHEAD AND DOWN ARROWHEAD BELOW is by "V".
+#   character ‹asciicircum› consistent with its second part. By contrast,
+#   "᷿" U1DFF COMBINING RIGHT ARROWHEAD AND DOWN ARROWHEAD BELOW is by ‹V›.
 #
-#   The COMBINING DOUBLE RIGHTWARDS ARROW BELOW "͢" U0362 has percent as a base
-#   character, with a mnemonic using the percent sign as carrying a "double"
-#   mnemonic, consistently with its counterpart above, "᫫" U1AEB.
+#   The COMBINING DOUBLE RIGHTWARDS ARROW BELOW "͢" U0362 has ‹percent› as a
+#   base character, with a mnemonic using the percent sign as carrying a
+#   "double" mnemonic, consistently with its counterpart above, "᫫" U1AEB.
 #   https://en.wikipedia.org/wiki/Percent_sign
 #
-#   "͍" U034D is by "5" consistently with the arrow layout used in this project
-#   when using the numeric keypad, while "͎" U034E is by "9", because "8" is
+#   "͍" U034D is by ‹5› consistently with the arrow layout used in this project
+#   when using the numeric keypad, while "͎" U034E is by ‹9›, because "8" is
 #   used for "͚" U035A COMBINING DOUBLE RING BELOW with a shape-based mnemonic.
 #
 #
@@ -26205,8 +26640,8 @@
 #
 #   As a diacritic, "̡" U0321 COMBINING PALATALIZED HOOK BELOW is included, and
 #   as a spacing modifier letter, "˞" U02DE MODIFIER LETTER RHOTIC HOOK, based
-#   on "ɝ" U025D supported in dead_hook by "e". The rhotic hook in isolation is
-#   also in the letter group 2 by case-insensitive "r".
+#   on "ɝ" U025D supported in ‹dead_hook› by "e". The rhotic hook in isolation
+#   is also in the letter group 2 by case-insensitive ‹r›.
 #   See #+# GROUP_2
 #
 #
@@ -26525,10 +26960,10 @@
 #   "ʕ" U0295 is required for "Ɋ" U024A, "ɋ" U024B.
 #
 #   For consistency, the EGYPTOLOGICAL AIN "Ꜥ" UA724, "ꜥ" UA725 is supported as
-#   well, by "H", "h" by lack of any better base letter remaining, and with a
+#   well, by "H", ‹h› by lack of any better base letter remaining, and with a
 #   mnemonic upside by immediately preceding the base letter "i" of "ᴥ" U1D25;
 #   and for completeness, the EGYPTOLOGICAL ALEF "Ꜣ" UA722, "ꜣ" UA723 by "A",
-#   "a", even though these do not feature any curl, while being somewhat curly
+#   ‹a›, even though these do not feature any curl, while being somewhat curly
 #   by themselves.
 #
 #
@@ -26906,7 +27341,7 @@
 #   "ʋ" U028B, and there is no "v" with retroflex hook.
 #
 #   A shortcut for "Ꝕ" UA754, "ꝕ" UA755 P WITH SQUIRREL TAIL is provided for
-#   convenience and ease of input, thanks to the availability of the "P", "p"
+#   convenience and ease of input, thanks to the availability of the ‹P›, ‹p›
 #   base characters.
 #   See #^# FLOURISH
 #
@@ -27471,9 +27906,9 @@
 #   *dead_group UEFD0
 #   Multikey: ¦#
 #
-#   The content of the group dead key is reunited in part 3, compose-3.yml, in
-#   order to maintain the displayability of compose-2.yml on github.com, since
-#   v2.3.0.
+#   The content of the group dead key is grouped together in compose-3.yml for
+#   consistency (and also to manage the file size of compose-2.yml under the
+#   github.com file size restriction).
 #   See #*# GROUP_1
 #
 #
@@ -27493,10 +27928,10 @@
 #   See #^# CURRENCY_EXTENDED
 #   See #^# Currency symbols
 #
-#   Letters "J", "j", "Q", "q", "V", "v", "X", "x", "Z", "z" are unused in
+#   Letters ‹J›, ‹j›, ‹Q›, ‹q›, ‹V›, ‹v›, ‹X›, ‹x›, ‹Z›, ‹z› are unused in
 #   en_US.UTF-8/Compose dead_currency, while nine symbols are left over among
 #   support by Latin base letters. In en_US.UTF-8/Compose, the BENGALI RUPEE
-#   MARK "৲" U09F2 requires a thorn live key, as "T", "t" base letters are used
+#   MARK "৲" U09F2 requires a thorn live key, as ‹T›, ‹t› base letters are used
 #   up for "₮" U20AE, "৳" U09F3, while the INDIAN RUPEE SIGN "₹" U20b9 is
 #   supported only by multikey « ¦=R » sequences. The other seven symbols are
 #   unsupported in en_US.UTF-8/Compose.
@@ -29064,9 +29499,9 @@
 #   Unicode 17.0. Less consistently, the modifier letters are arrowheads, with
 #   a rationale based on the laterality of the AltFr and AltGr modifiers
 #   involved in typing "˂" U02C2 and "˃" U02C3. To complete the set, "˄" U02C4
-#   and "˅" U02C5 are mapped to mnemonic, case-insensitive letters "A" and "V".
+#   and "˅" U02C5 are mapped to mnemonic, case-insensitive letters ‹A› and ‹V›.
 #   Additionally, along the lines of what is done on dead_caron double press,
-#   "C", "G", "W" can be used to input "˂" U02C2, and "D", "M", "P", "R" are
+#   ‹C›, ‹G›, ‹W› can be used to input "˂" U02C2, and ‹D›, ‹M›, ‹P›, ‹R› are
 #   for "˃" U02C3.
 #   See #^# HACEK_BELOW
 #
@@ -29142,7 +29577,7 @@
 #
 #   The bottom notch in "𝽼" U1DF7C, "𝽽" U1DF7D new for Unicode 18.0 qualifies
 #   this casing pair of the English Phonotypic Alphabet for support in this
-#   dead key, be it in group 1 due to the "U", "u" baseletter.
+#   dead key, be it in group 1 due to the ‹U›, ‹u› baseletter.
 #
 #   HORN could also be used as an easier alternative for the belt diacritic.
 #   It is not, to prevent HORN from becoming an unmnemonic holdall.
@@ -29239,9 +29674,9 @@
 <dead_horn>                                                                                 <KP_1> : "↙" U2199 # SOUTH WEST ARROW emoji
 #   Multikey conflicts with Alt + numpad emulation.                                         <KP_1> : "↙" U2199 # SOUTH WEST ARROW emoji
 <dead_horn>                                                                                    <2> : "↓" U2193 # DOWNWARDS ARROW
-#   Multikey conflicts with "⨧" U2A27.                                                         <2> : "↓" U2193 # DOWNWARDS ARROW
+#   Multikey conflicts with "⨧" U2A27 and Alt + numpad emulation.                              <2> : "↓" U2193 # DOWNWARDS ARROW
 <dead_horn>                                                                                 <KP_2> : "↓" U2193 # DOWNWARDS ARROW
-#   Multikey conflicts with "⨧" U2A27.                                                      <KP_2> : "↓" U2193 # DOWNWARDS ARROW
+#   Multikey conflicts with "⨧" U2A27 and Alt + numpad emulation.                           <KP_2> : "↓" U2193 # DOWNWARDS ARROW
 <dead_horn>                                                                                    <3> : "↘" U2198 # SOUTH EAST ARROW emoji
 #   Multikey conflicts with Alt + numpad emulation.                                            <3> : "↘" U2198 # SOUTH EAST ARROW emoji
 <dead_horn>                                                                                 <KP_3> : "↘" U2198 # SOUTH EAST ARROW emoji
@@ -29616,8 +30051,8 @@
 #   Long leg is not obsolete, however, when it occurs on "x", as in "ꭗ" UAB57,
 #   and in "ꭘ" UAB58 with an additional right ring, and therefore supported in
 #   the uppercase slot for convenience, additionally to their support in letter
-#   groups, by "x" and "X" as base characters, because dead_abovering by "x"
-#   and "X" is used up by "ꭔ" UAB54 and "ꭖ" UAB56 featuring normal-length legs.
+#   groups, by "x" and ‹X› as base characters, because ‹dead_abovering› by "x"
+#   and ‹X› is used up by "ꭔ" UAB54 and "ꭖ" UAB56 featuring normal-length legs.
 #   See #+# GROUP_5
 #   See #+# GROUP_3
 #
@@ -29725,6 +30160,7 @@
 #   a shortcut in ‹dead_diaeresis› double press with a join-two-dots-into-a-bar
 #   mnemonic. This is consistent with the virtual dead key scheme triggered by
 #   pressing dead keys repeatedly, and its associated transform logic.
+#   See #^# DIAERESIS_DIAERESIS
 #
 #   Chaining is only supported with the group dead key.
 #
@@ -30806,7 +31242,7 @@
 #   glottal stop is in group 1 of ‹Q›, ‹q›.
 #   See #=# Glottal stops
 #
-#   Followed by "7", ‹dead_acute› is another shortcut for unicase "ʔ" U0294,
+#   Followed by ‹7›, ‹dead_acute› is another shortcut for unicase "ʔ" U0294,
 #   with a mnemonic based on this glottal stop ASCII alias.
 #   https://en.wikipedia.org/wiki/Glottal_stop#Writing
 #
@@ -32311,8 +32747,8 @@
 #
 #   Asterisk symbols "⁎" U204E, "⁑" U2051, "⁂" U2042 are also supported, with
 #   the related digits as base characters, and so are the asterisk operator
-#   "∗" U2217, by "5" with mnemonics based on the centered alignment of this
-#   operator, and the star operator "⋆" U22C6 by "8". (But there is no room
+#   "∗" U2217, by ‹5› with mnemonics based on the centered alignment of this
+#   operator, and the star operator "⋆" U22C6 by ‹8›. (But there is no room
 #   left for stars "★" U2605 and "☆" U2606, that have easy support in group 1.)
 #
 #
@@ -32765,7 +33201,7 @@
 #   In en_US.UTF-8/Compose, that the superscript digits by ‹dead_circumflex›
 #   feature comes from, the superscript dead key is missing, due to keysymdef.h
 #   lacking a *dead_superscript ‹UEFD1› or equivalent keysym.
-#   See #=# Notes on Unicode support
+#   See #=# Notes on Latin script support
 #   See #=# Introducing new-school input composition
 #
 #   However, the multikey equivalents of this way to input superscript digits
@@ -33462,10 +33898,10 @@
 #   For convenience, an alternative input method is provided for the circumflex
 #   below, while dead_circumflex double press is used as a facility for háček
 #   to meet potential user expectations.
+#   See #^# CIRCUMFLEX_BELOW
 #
 #   For usability of the documentation and maintainability of the code, this
 #   dead key content is grouped in a single place.
-#   See #^# CIRCUMFLEX_BELOW
 #   See #=# Notes about documentation
 #
 #
@@ -33546,17 +33982,17 @@
 #   the háček dead key is also triggered by a ‹dead_circumflex› double press.
 #   This extends the logic that pressing a dead key repeatedly may result in a
 #   transformed diacritic, including the mnemonic of turning it upside down.
+#   See #*# HACEK
 #
 #   The remaining base letters are used to duplicate the letter group 1, with
 #   respect to backwards-compatible AZERTY keyboard layouts lacking the level-1
 #   instance of the group dead key, but featuring the level-1 instance of the
 #   circumflex dead key.
+#   See #+# GROUP_1
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 #   For usability of the documentation and maintainability of the code, this
 #   dead key content is dispatched in three places.
-#   See #*# HACEK
-#   See #+# GROUP_1
-#   See #=# Shortcuts by ‹dead_circumflex› double press
 #   See #=# Notes about documentation
 #
 #
@@ -33893,7 +34329,7 @@
 #   See "᪰" U1AB0
 #
 #
-#_# Shortcuts by ‹dead_circumflex› double press
+#_# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 #   For ease of access, and in an attempt to meet potential user expectations,
 #   a subset of the háček dead key output is supported by ‹dead_circumflex›
@@ -33904,7 +34340,7 @@
 #   Dead key chains involving ‹dead_caron›, however, are supported only with
 #   the group dead key.
 #
-#   By contrast, "a", "A" and "o", "O" as well as other base letters are used
+#   By contrast, ‹a›, ‹A› and ‹o›, ‹O› as well as other base letters are used
 #   to duplicate the letter group 1 by ‹dead_circumflex› double press.
 #   See #+# GROUP_1
 #
@@ -33925,8 +34361,8 @@
 #   See #+# GROUP_1
 #
 #   The rationale for supporting "℣" U2123 and "℟" U211F by ‹ccedilla› and
-#   ‹agrave› is that ‹dead_circumflex› double press uses "V", "v" instead of
-#   "C", "c" as base characters for "Ɔ" U0186, "ɔ" U0254.
+#   ‹agrave› is that ‹dead_circumflex› double press uses ‹V›, ‹v› instead of
+#   ‹C›, ‹c› as base characters for "Ɔ" U0186, "ɔ" U0254.
 #
 #   The two remaining similar slots are used for "➔" U2794 by ‹egrave›, and
 #   its round-tipped counterpart "➜" U279C by ‹eacute›, with a shape-based
@@ -33936,7 +34372,7 @@
 #
 #   Consistently, this feature is extended to support a subset of the symbol
 #   group 1.
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 #   For portability, the full dead key content including the multikey
 #   equivalents is supported, even though multikey does not make sense in these
@@ -34443,9 +34879,9 @@
 #   As of alphabetic dead key content, by lack of precomposed letters with a
 #   háček below, the full set of low arrowheads is mapped to mnemonic,
 #   case insensitive base letters, rather than to the conflicting ‹less› and
-#   ‹greater›: "A" for "˰" U02F0; "C", "G", "L", "W" for "˱" U02F1; "D", "M",
-#   "P", "R" for "˲" U02F2; "V" for "˯" U02EF; consistently with what is done
-#   for high arrowheads on *dead_bar triple press.
+#   ‹greater›: ‹A› for "˰" U02F0; ‹C›, ‹G›, ‹L›, ‹W› for "˱" U02F1; ‹D›, ‹M›,
+#   ‹P›, ‹R› for "˲" U02F2; ‹V› for "˯" U02EF; consistently with what is done
+#   for high arrowheads in *dead_bar ‹UEFD8› triple press.
 #   See #^# HIGH_BAR
 #
 <dead_caron><dead_caron>                                                                   <space> : "̬" U032C # COMBINING CARON BELOW
@@ -36658,7 +37094,7 @@
 #   https://fr.wikipedia.org/wiki/%C5%96
 #
 #   As a consequence, the cuatrillo with comma "Ꜯ" UA72E, "ꜯ" UA72F cannot be
-#   by "K", "k". So it is by "C", "c", by "F", "f" and by "Q", "q" instead,
+#   by ‹K›, ‹k›. So it is by ‹C›, ‹c›, by ‹F›, ‹f› and by ‹Q›, ‹q› instead,
 #   with Spanish, English and French mnemonics based on the numeral.
 #
 #
@@ -36930,17 +37366,17 @@
 #   unshifted position. Hence its use for various shortcuts.
 #
 #   By diacriticized base letters, ‹dead_diaeresis› yields "Ǜ" U01DB, "ǜ" U01DC
-#   by "Ù", "ù", but also "Å" U00C5, "å" U00E5 by "À", "à", and "Ø" U00D8,
-#   "ø" U00F8 by "Ç", "ç" for convenience.
+#   by ‹Ugrave›, ‹ugrave›, but also "Å" U00C5, "å" U00E5 by ‹Agrave›, ‹agrave›,
+#   and "Ø" U00D8, "ø" U00F8 by ‹Ccedilla›, ‹ccedilla› for convenience.
 #   See #=# Oslash for Danish, Norwegian and other languages
 #
-#   The long s "ſ" U017F has shortcuts by "z" and by "$", and the sharp s
-#   "ẞ" U1E9E, "ß" U00DF has one by "S", "s" because it may be expected in
-#   ‹dead_diaeresis›, additionally to being in group 1 of "S", "s" and thus
-#   well supported, unlike the long s, in group 3 of "s" due to its
+#   The long s "ſ" U017F has shortcuts by ‹z› and by ‹dollar›, and the sharp s
+#   "ẞ" U1E9E, "ß" U00DF has one by ‹S›, ‹s› because it may be expected in
+#   ‹dead_diaeresis›, additionally to being in group 1 of ‹S›, ‹s› and thus
+#   well supported, unlike the long s, in group 3 of ‹s› due to its
 #   antiquation.
 #
-#   The "≠" U2260 has a shortcut by "Z" with a graphic mnemonic, and so has the
+#   The "≠" U2260 has a shortcut by ‹Z› with a graphic mnemonic, and so has the
 #   horizontal ellipsis "…" U2026 by ‹period›, although it is on live key.
 #   See dispocla.cpp key <AC11>
 #
@@ -37254,10 +37690,10 @@
 #   For convenience, an alternative input method is provided for the diaeresis
 #   below, since dead_diaeresis double press is used as a facility for macron
 #   to meet potential user expectations.
+#   See #^# DIAERESIS_BELOW
 #
 #   For usability of the documentation and maintainability of the code, this
 #   dead key content is grouped in a single place.
-#   See #^# DIAERESIS_BELOW
 #   See #=# Notes about documentation
 #
 #
@@ -37298,14 +37734,14 @@
 #   dead_diaeresis double press
 #   Multikey: ¦::
 #
-#   For ease of access, and to address potential user expectations, this dead
-#   key is also triggered by a ‹dead_diaeresis› double press. This extends the
+#   For ease of access, and to address potential user expectations,
+#   ‹dead_macron› is also triggered by a ‹dead_diaeresis› double press. This extends the
 #   logic that pressing a dead key repeatedly may result in a transformed
 #   diacritic, including the mnemonic of joining two dots into a bar.
+#   See #*# MACRON
 #
 #   For usability of the documentation and maintainability of the code, this
 #   dead key content is grouped in a single place.
-#   See #*# MACRON
 #   See #=# Notes about documentation
 #
 #
@@ -37919,10 +38355,12 @@
 #   Multikey: ¦#
 #
 #   The group activated by a single dead key press is group 1, not group 2 nor
-#   “secondary group”, as the base layout is numbered group 0, not “primary
-#   group” like in ISO/IEC 9995. This change is required for consistency, as
-#   skipping it for the sake of standards conformance would screw up the
-#   documentation
+#   “secondary group”, given that the base layout is numbered group 0, not
+#   “primary group” like in ISO/IEC 9995.
+#
+#   This change is required for consistency, as skipping it for the sake of
+#   standards conformance would screw up the documentation and worsen the user
+#   experience.
 #
 #   A group dead key double press activates group 2, not group 3, consistently
 #   with the number of group dead key presses. Triple press is also supported,
@@ -37989,19 +38427,21 @@
 #
 #=# Oslash for Danish, Norwegian and other languages
 #
-#   While ISO layouts have "Ø", "ø" in group 1 of "O", "o", and "Œ", "œ" in
-#   group 1 of "E", "e", for intuitiveness and predictability both letters "Æ",
-#   "æ" and "Œ", "œ" are in group 1 of "A", "a" and "O", "o" in this layout,
+#   While ISO layouts have "Ø", "ø" in group 1 of ‹O›, ‹o›, and "Œ", "œ" in
+#   group 1 of ‹E›, ‹e›, for intuitiveness and predictability both letters "Æ",
+#   "æ" and "Œ", "œ" are in group 1 of ‹A›, ‹a› and ‹O›, ‹o› in this layout,
 #   leaving no room for Oslash.
 #
-#   Oslash has normal support in dead_stroke, but as a convenience for Danish
-#   and other languages, Oslash is in group 1 of Ccedilla and Odiaeresis.
-#   On AZERTY, Ccedilla is above the "O" key, while Swiss QWERTZ has also an
-#   Odiaeresis live key. In an effort to mitigate the inconvenience of not
-#   having "Ø", "ø" in group 1 of "O", "o", Oslash is additionally in
-#   dead_diaeresis, with Ccedilla as a base character again, and good mnemonics
-#   based on Danish Oslash’s phonetic equivalence to Swedish Odiaeresis, and
-#   the Ccedilla key’s E09 location above the "O" key.
+#   ‹Oslash› has normal support in ‹dead_stroke›, but as a convenience for
+#   Danish and other languages, ‹Oslash› is in group 1 of ‹Ccedilla› and
+#   ‹Odiaeresis›. On AZERTY, ‹Ccedilla› is on E09 above the "O" key D09, while
+#   Swiss QWERTZ has also an ‹Odiaeresis› live key.
+#
+#   In an effort to mitigate the inconvenience of not having "Ø" U00D8,
+#   "ø" U00E8 in group 1 of ‹O›, ‹o›, these are additionally in
+#   ‹dead_diaeresis›, with ‹Ccedilla›, ‹ccedilla› as base characters again, and
+#   good mnemonics based on Danish ‹Oslash›’s phonetic equivalence to Swedish
+#   ‹Odiaeresis›, and the ‹Ccedilla› key’s E09 location above the "O" key.
 #   See #*# DIAERESIS
 #
 <UEFD0>                                                                                 <Ccedilla> : "Ø" U00D8 # LATIN CAPITAL LETTER O WITH STROKE shortcut
@@ -38961,16 +39401,12 @@
 #   https://www.futurity.org/emoji-countries-1328712-2-2/
 #
 #
-#=# Shortcuts by ‹dead_circumflex› double press
+#=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 #   For the backward-compatible AZERTY CDS (lacking the level-1 instance of the
 #   group dead key), ‹dead_circumflex› double press is extended to support the
 #   ASCII symbols traditionally placed at levels 1 and 2, because AZERTY CDS
 #   cannot support any level-1 instance of the group dead key.
-#
-#   ‹dead_circumflex› double press does not, however, support the ASCII symbols
-#   found at level 3, as these are in synergy with the level-3 instance of the
-#   group dead key.
 #
 #   For usability of the documentation and maintainability of the code, this
 #   dead key content is defined together with the group dead key content.
@@ -38987,14 +39423,20 @@
 #   See #=# B09 colon
 #   See #=# B10 exclam, section
 #
+#   ‹dead_circumflex› double press does not, however, support those ASCII
+#   symbols that are placed at level 3, given that these are in synergy with
+#   the level-3 instance of the group dead key.
+#
 #
 #=# Extra symbol group
 #
-#   Three symbols, namely dollar, asciitilde and grave, have an extra group for
-#   the non-emoji "☼" U263C and the emoji "☠" U2620 and "❄" U2744. The latter
-#   benefit from the BMP full-support policy, but the scull-and-crossbones are
-#   intrinsically prone to misuse beyond the assumed original intent of warning
-#   about life threats, and the snowflake is hijacked based on a slang meaning.
+	#   The three symbols ‹dollar›, ‹asciitilde› and ‹grave›, have an
+#   extra group for the emoji "☠" U2620 and "❄" U2744, and for the non-emoji
+#   "☼" U263C.
+#
+#   The scull-and-crossbones are intrinsically prone to misuse beyond the
+#   assumed original intent of warning against life threats, and the snowflake
+#   is hijacked based on a slang meaning.
 #   https://www.francetvinfo.fr/replay-radio/le-choix-franceinfo/pizza-pilule-bleue-ou-rouge-c-ur-violet-le-sens-cache-de-ces-emojis-que-vous-utilisez-souvent-sur-les-reseaux-sociaux_7130340.html
 #   See #=# C02 dollar
 #   See #=# Skull and crossbones emoji
@@ -39004,8 +39446,8 @@
 #   See #=# B06 grave
 #   See "❆" U2746
 #
-#   The extra sequence constituent is dead_tilde, typed right before the base character
-#   and right after the group dead key or its multikey equivalent.
+#   The extra sequence constituent is ‹dead_tilde›, typed right before the base
+#   character and right after the group dead key.
 #
 #   In French, this extra group is called "groupe 1 bis", with a Latin word for
 #   "twice", in English "group 1a". Consistently, in this code, the extra group
@@ -39130,7 +39572,7 @@
 #   See #*# ACUTE
 #   See #*# DIAERESIS
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                  <percent> : "☆" U2606 # WHITE STAR math
 <Multi_key><numbersign>                                                                  <percent> : "☆" U2606 # WHITE STAR math
@@ -39305,10 +39747,8 @@
 #   See #*# RETROFLEX_HOOK
 #   See #*# DOT_ABOVE
 #
-#   Since v6.0.0, periodcentered is mapped at level 1 instead of backslash
-#   on B10 except on remapped variants. The backslash is supported on D04_3.
-#   As a consequence, for the symbol groups, periodcentered works as an alias
-#   base character.
+#   The alias ‹periodcentered› is supported since version 6.0.0 when it
+#   replaced the level-1 instance of ‹backslash› on B10 of unremapped variants.
 #
 <UEFD0>                                                                                <backslash> : "√" U221A # SQUARE ROOT math
 <Multi_key><numbersign>                                                                <backslash> : "√" U221A # SQUARE ROOT math
@@ -39489,11 +39929,9 @@
 #   https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-3/#G2459
 #   https://www.unicode.org/versions/Unicode15.0.0/UnicodeStandard-15.0.pdf#page=132&zoom=100,0,410
 #
-#   Since v1.7.0, dead_greek is also placed at level 3 instead of the at sign
-#   on D06_3. The at sign is supported on E11_1, making its D06_3 instance
-#   redundant, so that this position is available for an easy dead_greek
-#   duplicate. As a consequence, for the symbol groups, dead_greek is supported
-#   as an alias base character.
+#   The ‹at› alias status of ‹dead_greek› started in version 1.7.0 when the
+#   greek-or-circled dead key was duplicated at level 3 instead of the at sign
+#   on D06_3, given the E11_1 place of ‹at›.
 #
 #   Given that "⚪" U26AA is the dead character and dead key identifier of the
 #   Greek-or-circled dead key, it has an easy shortcut by ‹dead_greek› triple
@@ -39604,7 +40042,7 @@
 #   negative kerning in Segoe UI fonts, whereas "⧸" U29F8 looks better and is
 #   therefore picked to prevent widespread disappointment.
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                               <underscore> : "⧸" U29F8 # BIG SOLIDUS math
 <Multi_key><numbersign>                                                               <underscore> : "⧸" U29F8 # BIG SOLIDUS math
@@ -39689,7 +40127,7 @@
 #   This adds to the support of bullets by multikey.
 #   See #^# Bullets
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                <ampersand> : "•" U2022 # BULLET
 <Multi_key><numbersign>                                                                <ampersand> : "•" U2022 # BULLET
@@ -39962,7 +40400,7 @@
 #   See #=# Sun emoji
 #   See #=# Extra symbol group
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                   <dollar> : "␣" U2423 # OPEN BOX, space character
 <Multi_key><numbersign>                                                                   <dollar> : "␣" U2423 # OPEN BOX, space character
@@ -40564,7 +41002,7 @@
 #   See #=# C01 numbersign
 #   See #=# Square emoji
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                    <slash> : "✘" U2718 # HEAVY BALLOT X
 <Multi_key><numbersign>                                                                    <slash> : "✘" U2718 # HEAVY BALLOT X
@@ -40628,7 +41066,7 @@
 #   See #=# B01 slash
 #   See dispocla.cpp ## Level-5 numpad
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                 <asterisk> : "✗" U2717 # BALLOT X
 <Multi_key><numbersign>                                                                 <asterisk> : "✗" U2717 # BALLOT X
@@ -40691,7 +41129,7 @@
 #   Scissors "✂" U2702, "✀" U2700 are more extensively supported by multikey.
 #   See #=# Scissors
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                     <less> : "✓" U2713 # CHECK MARK
 <Multi_key><numbersign>                                                                     <less> : "✓" U2713 # CHECK MARK
@@ -40747,7 +41185,7 @@
 #
 #=# B04 greater
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                  <greater> : "✔" U2714 # HEAVY CHECK MARK emoji
 <Multi_key><numbersign>                                                                  <greater> : "✔" U2714 # HEAVY CHECK MARK emoji
@@ -40994,7 +41432,7 @@
 #
 #=# B07_3 question
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                 <question> : "¿" U00BF # INVERTED QUESTION MARK
 <Multi_key><numbersign>                                                                 <question> : "¿" U00BF # INVERTED QUESTION MARK
@@ -41066,7 +41504,7 @@
 #   "⋅" U22C5 DOT OPERATOR is also more conveniently in group 1 of colon.
 #   See #=# B09 colon
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                   <period> : "‧" U2027 # HYPHENATION POINT
 <Multi_key><numbersign>                                                                   <period> : "‧" U2027 # HYPHENATION POINT
@@ -41128,7 +41566,7 @@
 #   "⁛" U205B FOUR DOT MARK is a highlighter mark used by scribes in the margin
 #   and is annotated as such in the Unicode Code Charts.
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                <semicolon> : "ː" U02D0 # MODIFIER LETTER TRIANGULAR COLON
 <Multi_key><numbersign>                                                                <semicolon> : "ː" U02D0 # MODIFIER LETTER TRIANGULAR COLON
@@ -41202,7 +41640,7 @@
 #   See #*# DIAERESIS
 #   See #=# Symbols for multikey
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                    <colon> : "⋅" U22C5 # DOT OPERATOR math
 <Multi_key><numbersign>                                                                    <colon> : "⋅" U22C5 # DOT OPERATOR math
@@ -41265,12 +41703,11 @@
 #   keys that made it into the Windows layout driver source code by Ian James
 #   as LOYA and ROYA, but not into ISO/IEC 9995.
 #
-#   Since v1.0.0, section is placed at level 3 of B10, consistently with the
-#   legacy keycap and in synergy with the level-3 digits. The exclam is placed
-#   here in ASCII mode since v6.0.0. As a consequence, for the symbol groups,
-#   section works as an alias base character.
+#   ‹section› is a B10_3 alias since version 1.0.0, consistently with the fr-FR
+#   AZERTY PC level-2 keycap legend and in synergy with the level-3 digits,
+#   while in ASCII mode, this place is for ‹exclam› (since version 6.0.0).
 #
-#   See #=# Shortcuts by ‹dead_circumflex› double press
+#   See #=# Shortcuts in CIRCUMFLEX_CIRCUMFLEX
 #
 <UEFD0>                                                                                   <exclam> : "¡" U00A1 # INVERTED EXCLAMATION MARK
 <Multi_key><numbersign>                                                                   <exclam> : "¡" U00A1 # INVERTED EXCLAMATION MARK
@@ -41614,12 +42051,12 @@
 #
 #   Letters with hook "Ƒ" U0191, "ƒ" U0192, "Ɲ" U019D, "ɲ" U0272, "Ʋ" U01B2,
 #   "ʋ" U028B are supported for convenience as a subset of those supported by
-#   dead_hook. "Ʋ" U01B2, "ʋ" U028B with "U", "u" as a base character is a
-#   shortcut for the same with "V", "v" as a base character in group 3, while
-#   "Ɲ" U019D, "ɲ" U0272 is regularly supported with "N", "n" as a base letter,
+#   ‹dead_hook›. "Ʋ" U01B2, "ʋ" U028B with ‹U›, ‹u› as base characters is a
+#   shortcut for the same with ‹V›, ‹v› as a base character in group 3, while
+#   "Ɲ" U019D, "ɲ" U0272 is regularly supported with ‹N›, ‹n› as a base letter,
 #   as opposed to "Ŋ" U014A, "ŋ" U014B, likewise used in Bambara, and supported
-#   by a group-1 shortcut with intuitive "G", "g" as a base letter,
-#   additionally to its regular support with "N", "n" as a base character in
+#   by a group-1 shortcut with intuitive ‹G›, ‹g› as a base letter,
+#   additionally to its regular support with ‹N›, ‹n› as a base letter in
 #   group 2.
 #   https://en.wikipedia.org/wiki/Bambara_language
 #   See #*# HOOK
@@ -41629,13 +42066,13 @@
 #
 #   These base letters are also used for composed letters in the diacritical
 #   dead keys, where they need to be synced whenever this list is edited (as
-#   it was for v4.19.0 on 2025-01-25).
+#   it was for version 4.19.0 on 2025-01-25).
 #   See  : Languages in Togo
 #   See #=# Composed letters for languages in Togo
 #
-#   "X", "x" are the base characters of "Ɛ" U0190, "ɛ" U025B, not "Ʃ" U01A9,
-#   "ʃ" U0283, for the sake of proximity to "C" and "V" supporting "Ɔ" U0186, 
-#   "ɔ" U0254, while "W" is moved around between row B (AZERTY) and row D.
+#   ‹X›, ‹x› are the base characters of "Ɛ" U0190, "ɛ" U025B, not "Ʃ" U01A9,
+#   "ʃ" U0283, for the sake of proximity to ‹C› and ‹V› supporting "Ɔ" U0186, 
+#   "ɔ" U0254, while ‹W› is moved around between row B (AZERTY) and row D.
 #
 #
 #_# VERSICLE and RESPONSE
@@ -41919,7 +42356,7 @@
 #
 #   Letters with hook "Ƈ" U0187, "ƈ" U0188, "Ƙ" U0198, "ƙ" U0199, "Ƥ" U01A4,
 #   "ƥ" U01A5, "Ƴ" U01B3, "ƴ" U01B4 are supported for convenience as a subset
-#   of those supported by dead_hook.
+#   of those supported by ‹dead_hook›.
 #   See #*# HOOK
 #
 #   "Ƴ" U01B3, "ƴ" U01B4 in particular is used in Niger and Senegal.
@@ -42056,7 +42493,7 @@
 #
 #   Letters with hook "Ɓ" U0181, "ɓ" U0253, "Ɦ" UA7AA, "ɦ" U0266, "Ʋ" U01B2,
 #   "ʋ" U028B are supported for convenience as a subset of those supported by
-#   dead_hook.
+#   ‹dead_hook›.
 #   See #*# HOOK
 #
 <UEFD0><3>                                                                                     <A> : "Ɑ" U2C6D # LATIN CAPITAL LETTER ALPHA
