@@ -52,7 +52,7 @@
 #=# Notes on Latin script support
 #
 #   Starting with version 7.1.0-beta.12 (2026-12-04), the Latin script is fully
-#   supported as of Unicode 18.0 (released on 2025-09-16).
+#   supported as for Unicode 18.0 (released on 2025-09-16).
 #   https://www.unicode.org/versions/Unicode18.0.0/
 #
 #   The extended Latin F & G blocks in the SMP started being supported on
@@ -11554,7 +11554,7 @@
 #
 #   This is 100% sideways-compatible with en_US.UTF-8/Compose, except for the
 #   double press, used to activate the CURRENCY_EXTENDED dead key, rather than
-#   to yield the generic currency sign "¤" U00A4, output on triple press as of
+#   to yield the generic currency sign "¤" U00A4, output on triple press as for
 #   multipress support.
 #   See #^# CURRENCY_DK_ID
 #
@@ -13718,7 +13718,7 @@
 #_# Currency symbols in MACRON
 #
 #   Cedi "₵" U20B5 and Cent "¢" U00A2 signs are supported by lack of C with
-#   macron, and for consistency with en_US.UTF-8/Compose as of the multikey
+#   macron, and for consistency with en_US.UTF-8/Compose as for the multikey
 #   equivalents.
 #
 #   This extends dead_macron to a vertical bar dead key, as opposed to the
@@ -15403,7 +15403,7 @@
 #
 #_# Diacritics in DOUBLE_ACUTE_EMULATION
 #
-#   In an attempt to meet straightforward user expectations as of dead key
+#   In an attempt to meet straightforward user expectations as for dead key
 #   multiple press, " U1ACB # COMBINING TRIPLE ACUTE ACCENT is supported on
 #   triple press, consistently with "̋" U030B # COMBINING DOUBLE ACUTE ACCENT
 #   on double press followed by space.

@@ -117,9 +117,9 @@
 #   See #=# Introducing new-school input composition
 #
 #   However, the multikey equivalents of this way to input superscript digits
-#   cannot be supported, due to conflicts with "❤" U2764 as of "³" U00B3, or
-#   with the less frequent "♥" U2665, as of "⁸" U2078 if using the new sequence
-#   ‹Multi_key›‹less›‹8› introduced for the support of "♥" U2665.
+#   cannot be supported, due to conflicts with "❤" U2764 as for "³" U00B3, or
+#   with the less frequent "♥" U2665, as for "⁸" U2078 if using the new
+#   sequence ‹Multi_key›‹less›‹8› introduced for the support of "♥" U2665.
 #   See #=# Heart emoji
 #   See #=# Multikey equivalents
 #
@@ -5153,8 +5153,8 @@
 #
 #   Usually, however, the scope of the group dead key is limited to a handy set
 #   of base characters including the Latin base alphabet, the 10 digits and the
-#   set of ASCII symbols mapped at level 3 as of 30 symbols, and at level 1 as
-#   of period and comma, plus ordinary space and common no-break space.
+#   set of ASCII symbols mapped at level 3 as for 30 symbols, and at level 1 as
+#   for period and comma, plus ordinary space and common no-break space.
 #
 #   The resulting letter groups and symbol groups make up the main content of a
 #   standard group dead key as used on this keyboard layout, with support for a
@@ -5252,7 +5252,7 @@
 #   or the respective group number could be avoided for ease of maintenance.
 #
 #   However, for clarification with respect to combining diacritics, the group
-#   number or its unity (as of group 11, for cross-platform compatibility) is
+#   number or its unity (as for group 11, for cross-platform compatibility) is
 #   output in the few empty instances in groups 3..5, 11, without any mention
 #   in the documentation. To achieve this, the keyword "available"/"Available"
 #   must be present in the EOL comment of these instances.
@@ -5531,8 +5531,8 @@
 #     angle quotation marks", as they are always similar in shape to two
 #     "<" U003C LESS-THAN SIGNs or ">" U003E GREATER-THAN SIGNs, while their
 #     other attributes (left, right, opening, closing) depend on the context
-#     they are used in: a left-to-right script or a right-to-left script as of
-#     the pointing direction, and the language as of the opening/closing
+#     they are used in: a left-to-right script or a right-to-left script as for
+#     the pointing direction, and the language as for the opening/closing
 #     semantics. The same holds true with single symbols for the single angle
 #     quotation marks "‹" U2039 and "›" U203A.
 #
@@ -5637,7 +5637,7 @@
 #   double-struck ("𝟘" U1D7D8..) and sans-serif ("𝟢" U1D7E2..).
 #
 #   So, groups 9, 11 and 12 are used for additional arrow sets: triangle-headed
-#   to bar ("⭰" U2B70..) as of BMP arrows, and the wide-headed light arrows
+#   to bar ("⭰" U2B70..) as for BMP arrows, and the wide-headed light arrows
 #   ("🡠" U1F860..) and very heavy arrows ("🢀" U1F880..) in the SMP.
 #
 #   The sans-serif set "🡐" U1F850.. is skipped as not providing enough added
@@ -6247,8 +6247,8 @@
 #@# Space and symbol groups
 #
 #   The base characters in this section are mapped at level 3, or on unshifted
-#   positions as of comma and period. Symbols and punctuation mapped at level 3
-#   assume using the group dead key in synergy at the same level.
+#   positions as for comma and period. Symbols and punctuation mapped at
+#   level 3 assume using the group dead key in synergy at the same level.
 #
 #   This section is ordered by keys rather than by groups, although each ASCII
 #   symbol supports the 12 groups.
@@ -9025,7 +9025,7 @@
 #   See #*# HACEK
 #
 #   This table shows the resulting ‹dead_circumflex› single or double press
-#   output by the base alphabet as of the letter group 1 content. (Where
+#   output by the base alphabet as for the letter group 1 content. (Where
 #   "Group 1" is defined, the "Output" is defined in the háček dead key.)
 #
 #                    Legend

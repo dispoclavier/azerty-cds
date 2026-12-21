@@ -1,5 +1,5 @@
 # START_additions_XCompose_Dispoclavier (please do not edit this keyword - ne pas modifier ce mot-clé s.v.p.)
-#                       Date: 2026-12-20T1934+0100
+#                       Date: 2026-12-21T1148+0100
 #                    Version: See #=# Output of version number
 <UEFA0>                     : "version 7.1.0+29" # See #   End of line comments
 #       Operating file name*: .XCompose or Compose
@@ -139,7 +139,7 @@
 #                               duplicate period in ASCII mode on the graphic numpad’s keys
 #                               B07 and B08 were due to a desperate attempt to stay backwards
 #                               compatible as far as possible, until God helped to notice the
-#                               valuable UX improvement due to moving Left Shift closer as of
+#                               valuable UX improvement due to moving Left Shift closer as for
 #                               B07..B10 in ASCII mode compared to French mode, hence v5.0.
 #                               Bottomline: Development was delayed since 2016 when a workable
 #                               solution was overdue, until 2026 when NF Z71-300 released in
@@ -1186,7 +1186,7 @@
 #
 #   Sequences starting with "#@" are designed to compensate Windows users for a
 #   defective dead key implementation which disregards the official Unicode
-#   recommendation as of supporting composed letters by dead keys. These
+#   recommendation as for supporting composed letters by dead keys. These
 #   sequences are defined in this file, so that all sequences live in a
 #   single place, while in the HTML tables the Windows-specific sequences are
 #   conveniently highlighted and annotated in tooltips.
@@ -1213,9 +1213,10 @@
 #   "º" U00BA MASCULINE ORDINAL INDICATOR are still in active use despite their
 #   limited usability compared to the preformatted superscript small letters
 #   which can be used as ordinal indicators in Italian, Portuguese and Spanish
-#   as of "ᵃ" U1D43, "ᵉ" U1D49, "ⁱ" U2071, "ᵒ" U1D52, "ˢ" U02E2 supporting both
-#   singular and plural forms, while the singular-only ordinal indicators cover
-#   the most frequent use cases under the 8-bit charset code space constraint.
+#   as for "ᵃ" U1D43, "ᵉ" U1D49, "ⁱ" U2071, "ᵒ" U1D52, "ˢ" U02E2 supporting
+#   both singular and plural forms, while the singular-only ordinal indicators
+#   cover the most frequent use cases under the 8-bit charset code space
+#   constraint.
 #
 #   Consistently, preformatted superscripts support French ordinal indicators,
 #   too: "ᵈ" U1D48, "ᵉ" U1D49, "ʳ" U02B3, "ˢ" U02E2.
@@ -2739,8 +2740,8 @@
 #   length of the em dash as 4 hyphens.
 #
 #   This new multikey sequence is not the most user-friendly, but this is only
-#   about multikey support. U2013, U2014, and U2015 on part of the variants,
-#   are placed on level-2 live key positions.
+#   about multikey support. U2013, U2014, and U2015 on some variants, are
+#   placed on level-2 live key positions.
 #   See dispocla.cpp key <AE03>
 #   See dispocla.cpp key <AE04>
 #   See dispocla.cpp key <AE08>
@@ -2781,35 +2782,41 @@
 #   the minus sign as a math symbol – implicitly ruling out the duplicate.
 #   https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/#G58950
 #
-#   The Unicode Character Database in XML shows that U2010 is a duplicate of
-#   U002D, encoded for an extrinsic undocumented reason discussed below.
+#   This excerpt from the Unicode Character Database in XML shows that U2010 is
+#   a duplicate of U002D, encoded for an extrinsic undocumented reason
+#   (discussed below).
 #   https://www.unicode.org/Public/18.0.0/ucdxml/ucd.nounihan.flat.zip
 #   https://www.unicode.org/reports/tr42/
 #   See #_# Discussion of the hyphen encoding
 #
 #       <char cp="002D" age="1.1" na="HYPHEN-MINUS" gc="Pd" ea="Na" lb="HY" SB="SC" blk="ASCII"      />
-#       <char cp="2010" age="1.1" na="HYPHEN"       gc="Pd" ea="A"  lb="BA" SB="XX" blk="Punctuation"/>
+#       <char cp="2010" age="1.1" na="HYPHEN"       gc="Pd" ea="A"  lb="HH" SB="XX" blk="Punctuation"/>
 #
 #   Noticeable differences are in East Asian width, in the line break class and
 #   in the sentence break property.
 #
 #   The Unicode Line Breaking Algorithm UAX #14 does not require an extra
-#   hyphen for non-numerical contexts, and "HY[phen]" is "B[reak ]A[fter]".
+#   hyphen for non-numerical contexts, given that Unambiguous Hyphen "HH" is
+#   ruled by the exact same line breaking rules as "HY[phen]" except LB25,
+#   which forbids breaking numbers, also by prohibiting a line break between
+#   HY[phen] and NU[mber] (HY × NU). Not applying this rule to HH is pointless.
+#   https://unicode.org/reports/tr14/#HH
 #   https://unicode.org/reports/tr14/#HY
+#   https://unicode.org/reports/tr14/#LB25
 #
-#   East Asian width [ea] neither warrants a duplicate hyphen, because Unicode
+#   Nor does East Asian width [ea] warrant a duplicate hyphen, because Unicode
 #   includes UFF0D FULLWIDTH HYPHEN-MINUS, and HYPHEN as "Ambiguous" resolves
 #   to "Narrow".
 #
-#   As of text segmentation, HYPHEN is unspecified, rather than "SC[ontinue]"
+#   As for text segmentation, HYPHEN is unspecified, rather than "SC[ontinue]"
 #   like HYPHEN-MINUS, and the related specification skips "XX" entirely.
 #   https://unicode.org/reports/tr29/#SContinue
 #
 #   Bottom line: U2010 is a useless duplicate of U002D and should be prevented
-#   from fully deploying its adverse effects by taking up a live key position,
-#   or even only an easy-access dead key input method like in group 1 of U002D.
-#   Else, U2010 would screw things up, from undeliverable email to broken links
-#   to parse errors.
+#   from fully deploying its adverse effects by taking up a live key position
+#   or an easy-access dead key input method like in group 1 of U002D. Else,
+#   U2010 would screw things up, from undeliverable email to broken links to
+#   parse errors.
 #   See #_# Keyboard support for hyphens
 #
 #
@@ -2842,14 +2849,14 @@
 #   complete the mathematical base operators beyond U002B PLUS, then why not
 #   call U002A *ASTERISK-MULTIPLY, and U002F *SOLIDUS-DIVIDE? Only "MINUS" was
 #   appended with a hyphen, prompting people to figure out the (non-existing)
-#   reason behind, and to guess that this HYPHEN-MINUS might eventually not be
-#   a genuine hyphen. Yet it is, and it is repurposed in programming like so
-#   many other symbols. That is most probably how Unicode was fooled into
+#   reason behind it and to guess that this HYPHEN-MINUS might eventually not
+#   be a genuine hyphen. Yet it is, and it is repurposed in programming like
+#   so many other symbols. That is most probably how Unicode was fooled into
 #   encoding an extra hyphen, not noticing that the hyphen was already there.
 #
 #   Even the most complete Latin ISO charset ISO/IEC 6937, including PLUS-MINUS
-#   and other math operators and even HORIZONTAL BAR, does not feature any of
-#   hyphen and minus sign other than the well-established 0x2D, despite several
+#   and other math operators and even HORIZONTAL BAR, does not feature any
+#   hyphen or minus sign other than the well-established 0x2D, despite several
 #   unallocated code points. There was no need for backward compatibility.
 #   https://en.wikipedia.org/wiki/T.51/ISO/IEC_6937#Codepage_layout
 #
@@ -2860,18 +2867,19 @@
 #   might have been misled by the Core Specification’s point about
 #   “Loose vs. Precise Semantics” stating:
 #
-#       Some ASCII characters have multiple uses, either through ambiguity in the original standards or
-#       through accumulated reinterpretations of a limited codeset. For example,
-#       27 hex is defined in ANSI X3.4 as apostrophe (closing single quotation
-#       mark; acute accent), and 2D hex as hyphen minus. In general, the Unicode
-#       standard provides the same interpretation for the equivalent code values,
-#       without adding to or subtracting from their semantics. The Unicode standard
-#       supplies unambiguous codes elsewhere for the most useful particular
+#       Some ASCII characters have multiple uses, either through ambiguity in
+#       the original standards or through accumulated reinterpretations of a
+#       limited codeset. For example, 27 hex is defined in ANSI X3.4 as
+#       apostrophe (closing single quotation mark; acute accent), and 2D hex
+#       as hyphen minus. In general, the Unicode standard provides the same
+#       interpretation for the equivalent code values, without adding to or
+#       subtracting from their semantics. The Unicode standard supplies
+#       unambiguous codes elsewhere for the most useful particular
 #       interpretations of these ASCII values; the corresponding unambiguous
-#       characters are cross-referenced in the character names list for this block.
-#       In a few cases, the Unicode standard indicates the generic interpretation
-#       of an ASCII code in the name of the corresponding Unicode character, for
-#       example U+0027 is APOSTROPHE-QUOTE ’.
+#       characters are cross-referenced in the character names list for this
+#       block. In a few cases, the Unicode standard indicates the generic
+#       interpretation of an ASCII code in the name of the corresponding
+#       Unicode character, for example U+0027 is APOSTROPHE-QUOTE ’.
 #
 #   https://www.unicode.org/versions/Unicode1.0.0/ch03_1.pdf
 #
@@ -2944,10 +2952,10 @@
 #
 #   As a consequence, keyboard layout design should not take this extra hyphen
 #   U2010 seriously, in order to prevent adverse effects when attempting to
-#   support it on live key or by a premium dead key such as group 1 of ‹minus›.
-#   There, "∓" U2213 MINUS-OR-PLUS SIGN is supported instead, while HYPHEN is
-#   in group 10, almost like the outdated legacy ordinal indicators "ª" U00AA,
-#   "º" U00BA are in group 12 of ‹asciicircum› and ‹braceleft›, respectively.
+#   support it on a live key or by a premium dead key such as group 1 of
+#   ‹minus›. There, "∓" U2213 MINUS-OR-PLUS SIGN is supported instead, while
+#   HYPHEN is in group 10, almost like the outdated legacy ordinal indicators
+#   "ª" U00AA, "º" U00BA are in group 12 of ‹asciicircum› and ‹braceleft›, respectively.
 #   See #^# Traditional ordinal indicators
 #   See #=# C05 minus
 #   See #=# D01 asciicircum
@@ -3017,12 +3025,12 @@
 #
 #   9         FIGURE DASH U2012 tabular minus, for typesetting, like U2007, U2008
 #
-#   Nearly half of these are supported on live keys, as "‑" U2011 NON-BREAKING
-#   HYPHEN is at level 2 of E06, where French AZERTY has "-" U002D HYPHEN-MINUS
-#   at level 1, and other level-2 positions are allocated to "–" U2013 EN DASH
-#   on E03 with a code point based numeric mnemonic, to "—" U2014 EM DASH on
-#   E04 with a mnemonic based on its 4/4-em length, and to "―" U2015 HORIZONTAL
-#   BAR on E08 with a keycap based mnemonic using level-1 underscore.
+#   Nearly half of these are placed on live keys: "‑" U2011 NON-BREAKING HYPHEN
+#   is on E06_2, where French AZERTY has "-" U002D HYPHEN-MINUS at level 1; and
+#   other level-2 positions are allocated to "–" U2013 EN DASH on E03_2 with a
+#   code-point-based numeric mnemonic, to "—" U2014 EM DASH on E04_2 with a
+#   mnemonic based on its 4/4-em length, and to "―" U2015 HORIZONTAL BAR on
+#   E08_2 with a keycap-based mnemonic, given that ‹underscore› is at level 1.
 #
 <Multi_key><0>                                                                             <minus> : "­" U00AD # SOFT HYPHEN
 <Multi_key><KP_0>                                                                    <KP_Subtract> : "­" U00AD # SOFT HYPHEN
@@ -3049,17 +3057,17 @@
 #
 #=# Ellipses and leaders
 #
-#   "…" U2026 HORIZONTAL ELLIPSIS is on live key, in synergy with brackets. Its
-#   en_US.UTF-8/Compose sequence ‹Multi_key›‹period›‹period› conflicts with the
-#   redesigned sequence below.
+#   "…" U2026 HORIZONTAL ELLIPSIS is on a live key, in synergy with brackets.
+#   Its en_US.UTF-8/Compose sequence ‹Multi_key›‹period›‹period› conflicts with
+#   the redesigned sequence below.
 #   See dispocla.cpp key <AC11>
 #
 #   This underscore-terminated multikey scheme also supports the one dot leader
 #   "․" U2024 and the two dot leader "‥" U2025.
 #
-<Multi_key><period><underscore>                                                                    : "․" U2024 # ONE DOT LEADER
-<Multi_key><period><period><underscore>                                                            : "‥" U2025 # TWO DOT LEADER
-<Multi_key><period><period><period><underscore>                                                    : "…" U2026 # HORIZONTAL ELLIPSIS
+<Multi_key><period>                                                                   <underscore> : "․" U2024 # ONE DOT LEADER
+<Multi_key><period><period>                                                           <underscore> : "‥" U2025 # TWO DOT LEADER
+<Multi_key><period><period><period>                                                   <underscore> : "…" U2026 # HORIZONTAL ELLIPSIS
 #
 #   For consistency and ease of input, space termination is skipped for the
 #   mathematical ellipses "⋯" U22EF, "⋮" U22EE, "⋰" U22F0, "⋱" U22F1, too.
@@ -4831,7 +4839,7 @@
 #   https://www.w3.org/TR/xml-entity-names/025.html
 #
 #   Box drawings are supported by multikey only, for technical consistency as
-#   of not mixing up dead keys and multikey.
+#   for not mixing up dead keys and multikey.
 #   See #=# Circled by leading parenthesis
 #
 #   The mnemonic uses the leading ‹parenright›, as ‹parenright› is on C04 "F",
@@ -16416,7 +16424,7 @@
 #=# Notes on Latin script support
 #
 #   Starting with version 7.1.0-beta.12 (2026-12-04), the Latin script is fully
-#   supported as of Unicode 18.0 (released on 2025-09-16).
+#   supported as for Unicode 18.0 (released on 2025-09-16).
 #   https://www.unicode.org/versions/Unicode18.0.0/
 #
 #   The extended Latin F & G blocks in the SMP started being supported on
@@ -27918,7 +27926,7 @@
 #
 #   This is 100% sideways-compatible with en_US.UTF-8/Compose, except for the
 #   double press, used to activate the CURRENCY_EXTENDED dead key, rather than
-#   to yield the generic currency sign "¤" U00A4, output on triple press as of
+#   to yield the generic currency sign "¤" U00A4, output on triple press as for
 #   multipress support.
 #   See #^# CURRENCY_DK_ID
 #
@@ -30082,7 +30090,7 @@
 #_# Currency symbols in MACRON
 #
 #   Cedi "₵" U20B5 and Cent "¢" U00A2 signs are supported by lack of C with
-#   macron, and for consistency with en_US.UTF-8/Compose as of the multikey
+#   macron, and for consistency with en_US.UTF-8/Compose as for the multikey
 #   equivalents.
 #
 #   This extends dead_macron to a vertical bar dead key, as opposed to the
@@ -31767,7 +31775,7 @@
 #
 #_# Diacritics in DOUBLE_ACUTE_EMULATION
 #
-#   In an attempt to meet straightforward user expectations as of dead key
+#   In an attempt to meet straightforward user expectations as for dead key
 #   multiple press, " U1ACB # COMBINING TRIPLE ACUTE ACCENT is supported on
 #   triple press, consistently with "̋" U030B # COMBINING DOUBLE ACUTE ACCENT
 #   on double press followed by space.
@@ -33205,9 +33213,9 @@
 #   See #=# Introducing new-school input composition
 #
 #   However, the multikey equivalents of this way to input superscript digits
-#   cannot be supported, due to conflicts with "❤" U2764 as of "³" U00B3, or
-#   with the less frequent "♥" U2665, as of "⁸" U2078 if using the new sequence
-#   ‹Multi_key›‹less›‹8› introduced for the support of "♥" U2665.
+#   cannot be supported, due to conflicts with "❤" U2764 as for "³" U00B3, or
+#   with the less frequent "♥" U2665, as for "⁸" U2078 if using the new
+#   sequence ‹Multi_key›‹less›‹8› introduced for the support of "♥" U2665.
 #   See #=# Heart emoji
 #   See #=# Multikey equivalents
 #
@@ -38241,8 +38249,8 @@
 #
 #   Usually, however, the scope of the group dead key is limited to a handy set
 #   of base characters including the Latin base alphabet, the 10 digits and the
-#   set of ASCII symbols mapped at level 3 as of 30 symbols, and at level 1 as
-#   of period and comma, plus ordinary space and common no-break space.
+#   set of ASCII symbols mapped at level 3 as for 30 symbols, and at level 1 as
+#   for period and comma, plus ordinary space and common no-break space.
 #
 #   The resulting letter groups and symbol groups make up the main content of a
 #   standard group dead key as used on this keyboard layout, with support for a
@@ -38340,7 +38348,7 @@
 #   or the respective group number could be avoided for ease of maintenance.
 #
 #   However, for clarification with respect to combining diacritics, the group
-#   number or its unity (as of group 11, for cross-platform compatibility) is
+#   number or its unity (as for group 11, for cross-platform compatibility) is
 #   output in the few empty instances in groups 3..5, 11, without any mention
 #   in the documentation. To achieve this, the keyword "available"/"Available"
 #   must be present in the EOL comment of these instances.
@@ -38619,8 +38627,8 @@
 #     angle quotation marks", as they are always similar in shape to two
 #     "<" U003C LESS-THAN SIGNs or ">" U003E GREATER-THAN SIGNs, while their
 #     other attributes (left, right, opening, closing) depend on the context
-#     they are used in: a left-to-right script or a right-to-left script as of
-#     the pointing direction, and the language as of the opening/closing
+#     they are used in: a left-to-right script or a right-to-left script as for
+#     the pointing direction, and the language as for the opening/closing
 #     semantics. The same holds true with single symbols for the single angle
 #     quotation marks "‹" U2039 and "›" U203A.
 #
@@ -38725,7 +38733,7 @@
 #   double-struck ("𝟘" U1D7D8..) and sans-serif ("𝟢" U1D7E2..).
 #
 #   So, groups 9, 11 and 12 are used for additional arrow sets: triangle-headed
-#   to bar ("⭰" U2B70..) as of BMP arrows, and the wide-headed light arrows
+#   to bar ("⭰" U2B70..) as for BMP arrows, and the wide-headed light arrows
 #   ("🡠" U1F860..) and very heavy arrows ("🢀" U1F880..) in the SMP.
 #
 #   The sans-serif set "🡐" U1F850.. is skipped as not providing enough added
@@ -39335,8 +39343,8 @@
 #@# Space and symbol groups
 #
 #   The base characters in this section are mapped at level 3, or on unshifted
-#   positions as of comma and period. Symbols and punctuation mapped at level 3
-#   assume using the group dead key in synergy at the same level.
+#   positions as for comma and period. Symbols and punctuation mapped at
+#   level 3 assume using the group dead key in synergy at the same level.
 #
 #   This section is ordered by keys rather than by groups, although each ASCII
 #   symbol supports the 12 groups.
@@ -42113,7 +42121,7 @@
 #   See #*# HACEK
 #
 #   This table shows the resulting ‹dead_circumflex› single or double press
-#   output by the base alphabet as of the letter group 1 content. (Where
+#   output by the base alphabet as for the letter group 1 content. (Where
 #   "Group 1" is defined, the "Output" is defined in the háček dead key.)
 #
 #                    Legend
