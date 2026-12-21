@@ -1,7 +1,7 @@
 # START_additions_XCompose_Dispoclavier (please do not edit this keyword - ne pas modifier ce mot-clé s.v.p.)
-#                       Date: 2026-12-21T1148+0100
+#                       Date: 2026-12-21T1941+0100
 #                    Version: See #=# Output of version number
-<UEFA0>                     : "version 7.1.0+29" # See #   End of line comments
+<UEFA0>                     : "version 7.1.0+29" # See #_# End of line comments
 #       Operating file name*: .XCompose or Compose
 #                   Encoding: UTF-8
 #                Description: Multicharacter, multikey and dead key definitions
@@ -740,7 +740,7 @@
 #   key feature.
 #   See dispocla.cpp ## Level-5 numpad
 #
-<UEF6D> : "00" # See #   End of line comments
+<UEF6D> : "00" # See #_# End of line comments
 #
 #   A triple zero key is useful only on the dedicated numpad. On the level-5
 #   numpad, a triple zero is easily input by simultaneously hitting single and
@@ -2606,7 +2606,7 @@
 #   support of turned punctuation in symbol group 1, with the unspaced upright
 #   marks as base characters.
 #   See #=# B07_3 question
-#   See #=# B10 exclam, section
+#   See #=# B10 exclam
 #
 #   Additionally, the spaced-out exclamation or question mark all-in-one output
 #   strings ‹UEF60› and ‹UEF63› are supported as base characters.
@@ -2951,11 +2951,11 @@
 #   not behaving as expected.
 #
 #   As a consequence, keyboard layout design should not take this extra hyphen
-#   U2010 seriously, in order to prevent adverse effects when attempting to
-#   support it on a live key or by a premium dead key such as group 1 of
-#   ‹minus›. There, "∓" U2213 MINUS-OR-PLUS SIGN is supported instead, while
-#   HYPHEN is in group 10, almost like the outdated legacy ordinal indicators
-#   "ª" U00AA, "º" U00BA are in group 12 of ‹asciicircum› and ‹braceleft›, respectively.
+#   U2010 too seriously, in order to prevent adverse effects when attempting to
+#   support it on a live key or by a premium dead key like group 1 of ‹minus›.
+#   There, "∓" U2213 MINUS-OR-PLUS SIGN is supported instead, while HYPHEN is
+#   in group 10, almost like the traditional ordinal indicators "ª" U00AA and
+#   "º" U00BA are in group 12 of ‹asciicircum› and ‹braceleft›, respectively.
 #   See #^# Traditional ordinal indicators
 #   See #=# C05 minus
 #   See #=# D01 asciicircum
@@ -2963,9 +2963,9 @@
 #   See #=# Fallback input methods for HORIZONTAL BAR
 #
 #   In any event, as a matter of leaving nobody stranded, HYPHEN has an easy,
-#   two-handed shortcut in ‹dead_acute› by minus (since v6.2.3 (2026-02-23)).
-#   This works on the standard layout (D12, E06) and on remapped variants (E04, C12)
-#   likewise.
+#   two-handed shortcut in ‹dead_acute› followed by ‹minus›. This works on
+#   standard layouts: D12_1 and E06_1; as well as on remapped variants: E04_1
+#   and C12_1 (since v6.2.3, 2026-02-23).
 #
 #   By contrast, "‑" U2011 NON-BREAKING HYPHEN is so important that it is on
 #   live key E06_2.
@@ -2976,8 +2976,8 @@
 #
 #   The dashes based on multiples of the em dash encompass 8 characters listed
 #   below. Out of these, seven – all but the ASCII hyphen – are supported by a
-#   digit-based multikey scheme with leading minus and trailing digit except
-#   for the soft hyphen, supporting ten dashes and hyphens, defined below.
+#   digit-based multikey scheme with leading minus and trailing digit,
+#   supporting ten dashes and hyphens.
 #
 #   This adds to partial support in groups and diacritical dead keys.
 #   See #=# Long dashes
@@ -2995,7 +2995,7 @@
 #   The mnemonic of "6" for U2011 NON-BREAKING HYPHEN is the thumbs-up shape of
 #   the digit in appreciation of NON-BREAKING HYPHEN’s extraordinary usefulness
 #   in preventing orthographic hyphens from being treated as line break
-#   opportunities when they are not.
+#   opportunities when they are not intended as such.
 #
 #   By contrast, the "9" mnemonic for U2012 FIGURE DASH is the exact opposite,
 #   the thumbs-down shape symbolic when considering that consistently with its
@@ -3008,33 +3008,32 @@
 #   https://web.archive.org/web/20210224183416/http://www.technicalauthoring.com/wiki/index.php/Figure_dash
 #
 #
-#   #                NAME UCODE description
+#   Digit            NAME UCODE description
 #
-#            HYPHEN-MINUS U002D quarter dash (French "tiret quart-de-cadratin")
+#            HYPHEN-MINUS U002D quarter dash, French "tiret quart-de-cadratin"
+#   0         SOFT HYPHEN U00AD break opportunity with hyphenation unlike U200B
+#   4              HYPHEN U2010 quarter dash, French "tiret quart-de-cadratin"
+#   6 NON-BREAKING HYPHEN U2011 quarter dash, French "tiret quart-de-cadratin"
+#   9         FIGURE DASH U2012 tabular minus for typesetting like U2007, U2008
+#   5             EN DASH U2013 half dash, French "tiret demi-cadratin"
+#   1             EM DASH U2014 full dash, French "tiret cadratin"
+#   7      HORIZONTAL BAR U2015 three-quarter dash or conjoining full dash
+#   2         TWO-EM DASH U2E3A double dash: missing letters, missing word
+#   3       THREE-EM DASH U2E3B triple dash: missing word, author name repetition
+#   8       DOUBLE HYPHEN U2E40 denotes hyphen not due to line break
 #
-#   4              HYPHEN U2010 quarter dash (French "tiret quart-de-cadratin")
-#   6 NON-BREAKING HYPHEN U2011 quarter dash (French "tiret quart-de-cadratin")
-#   5             EN DASH U2013 half dash (French "tiret demi-cadratin")
-#   7      HORIZONTAL BAR U2015 three-quarter dash (or conjoining full dash)
-#   1             EM DASH U2014 full dash (French "tiret cadratin")
-#   2         TWO-EM DASH U2E3A double dash: missing letters; missing word
-#   3       THREE-EM DASH U2E3B triple dash: missing word; author name repetition
-#
-#   0         SOFT HYPHEN U00AD break opportunity with hyphenation, unlike U200B
-#   8       DOUBLE HYPHEN U2E40 marks a hyphen that is not due to the line break
-#
-#   9         FIGURE DASH U2012 tabular minus, for typesetting, like U2007, U2008
 #
 #   Nearly half of these are placed on live keys: "‑" U2011 NON-BREAKING HYPHEN
-#   is on E06_2, where French AZERTY has "-" U002D HYPHEN-MINUS at level 1; and
+#   is on E06_2, where French AZERTY has "-" U002D HYPHEN-MINUS at level 1;
 #   other level-2 positions are allocated to "–" U2013 EN DASH on E03_2 with a
 #   code-point-based numeric mnemonic, to "—" U2014 EM DASH on E04_2 with a
 #   mnemonic based on its 4/4-em length, and to "―" U2015 HORIZONTAL BAR on
-#   E08_2 with a keycap-based mnemonic, given that ‹underscore› is at level 1.
+#   E08_2 with a keycap-based mnemonic, given that on French AZERTY, underscore
+#   is there at level 1.
 #
-<Multi_key><0>                                                                             <minus> : "­" U00AD # SOFT HYPHEN
-<Multi_key><KP_0>                                                                    <KP_Subtract> : "­" U00AD # SOFT HYPHEN
 #
+<Multi_key><minus>                                                                             <0> : "­" U00AD # SOFT HYPHEN
+<Multi_key><KP_Subtract>                                                                    <KP_0> : "­" U00AD # SOFT HYPHEN
 <Multi_key><minus>                                                                             <1> : "—" U2014 # EM DASH
 <Multi_key><KP_Subtract>                                                                    <KP_1> : "—" U2014 # EM DASH
 <Multi_key><minus>                                                                             <2> : "⸺" U2E3A # TWO-EM DASH
@@ -3058,8 +3057,7 @@
 #=# Ellipses and leaders
 #
 #   "…" U2026 HORIZONTAL ELLIPSIS is on a live key, in synergy with brackets.
-#   Its en_US.UTF-8/Compose sequence ‹Multi_key›‹period›‹period› conflicts with
-#   the redesigned sequence below.
+#   Its en_US.UTF-8/Compose sequence « ¦.. » conflicts with the sequence below.
 #   See dispocla.cpp key <AC11>
 #
 #   This underscore-terminated multikey scheme also supports the one dot leader
@@ -3076,8 +3074,10 @@
 #
 #=# Proofreading mark
 #
-#   This only supports the close-up mark. The proofreading marks "‸" U2038 and
-#   "⁁" U2041 are supported in group 11 of "^" and of "@" on "Y".
+#   This only supports the close-up mark.
+#
+#   The proofreading marks "‸" U2038 and "⁁" U2041 are supported in group 11 of
+#   ‹asciicircum› (D01 "A") and ‹at› or ‹dead_greek› (D06 "Y").
 #   See #=# D01 asciicircum
 #   See #=# D06 at
 #
@@ -9172,36 +9172,20 @@
 <Multi_key><section><greater><3>                                                                   : "⤋" U290B # DOWNWARDS TRIPLE ARROW
 <Multi_key><exclam><greater><KP_3>                                                                 : "⤋" U290B # DOWNWARDS TRIPLE ARROW
 <Multi_key><section><greater><KP_3>                                                                : "⤋" U290B # DOWNWARDS TRIPLE ARROW
-<Multi_key><less><minus><0><minus>                                                         <space> : "⤌" U290C # LEFTWARDS DOUBLE DASH ARROW
-<Multi_key><less><minus><0><minus>                                                  <nobreakspace> : "⤌" U290C # LEFTWARDS DOUBLE DASH ARROW
-<Multi_key><less><minus><KP_0><KP_Subtract>                                                <space> : "⤌" U290C # LEFTWARDS DOUBLE DASH ARROW
-<Multi_key><less><minus><KP_0><KP_Subtract>                                         <nobreakspace> : "⤌" U290C # LEFTWARDS DOUBLE DASH ARROW
-<Multi_key><less><KP_Subtract><KP_0><KP_Subtract>                                          <space> : "⤌" U290C # LEFTWARDS DOUBLE DASH ARROW
-<Multi_key><less><KP_Subtract><KP_0><KP_Subtract>                                   <nobreakspace> : "⤌" U290C # LEFTWARDS DOUBLE DASH ARROW
-<Multi_key><minus><0><minus><greater>                                                              : "⤍" U290D # RIGHTWARDS DOUBLE DASH ARROW
-<Multi_key><minus><KP_0><KP_Subtract><greater>                                                     : "⤍" U290D # RIGHTWARDS DOUBLE DASH ARROW
-<Multi_key><KP_Subtract><KP_0><KP_Subtract><greater>                                               : "⤍" U290D # RIGHTWARDS DOUBLE DASH ARROW
-#Multi_key><less><minus><0><minus><0><minus>                                                       : "⤎" U290E # LEFTWARDS TRIPLE DASH ARROW
-<Multi_key><less><minus><0><minus><0>                                                              : "⤎" U290E # LEFTWARDS TRIPLE DASH ARROW
-<Multi_key><less><minus><KP_0><KP_Subtract><KP_0>                                                  : "⤎" U290E # LEFTWARDS TRIPLE DASH ARROW
-<Multi_key><less><KP_Subtract><KP_0><KP_Subtract><KP_0>                                            : "⤎" U290E # LEFTWARDS TRIPLE DASH ARROW
-<Multi_key><minus><0><minus><0><minus><greater>                                            <space> : "⤏" U290F # RIGHTWARDS TRIPLE DASH ARROW
-<Multi_key><minus><0><minus><0><minus><greater>                                     <nobreakspace> : "⤏" U290F # RIGHTWARDS TRIPLE DASH ARROW
-<Multi_key><minus><KP_0><KP_Subtract><KP_0><KP_Subtract><greater>                          <space> : "⤏" U290F # RIGHTWARDS TRIPLE DASH ARROW
-<Multi_key><minus><KP_0><KP_Subtract><KP_0><KP_Subtract><greater>                   <nobreakspace> : "⤏" U290F # RIGHTWARDS TRIPLE DASH ARROW
-<Multi_key><KP_Subtract><KP_0><KP_Subtract><KP_0><KP_Subtract><greater>                    <space> : "⤏" U290F # RIGHTWARDS TRIPLE DASH ARROW
-<Multi_key><KP_Subtract><KP_0><KP_Subtract><KP_0><KP_Subtract><greater>             <nobreakspace> : "⤏" U290F # RIGHTWARDS TRIPLE DASH ARROW
+<Multi_key><less><minus><comma><minus>                                                     <space> : "⤌" U290C # LEFTWARDS DOUBLE DASH ARROW
+<Multi_key><less><minus><comma><minus>                                              <nobreakspace> : "⤌" U290C # LEFTWARDS DOUBLE DASH ARROW
+<Multi_key><minus><comma><minus><greater>                                                          : "⤍" U290D # RIGHTWARDS DOUBLE DASH ARROW
+#Multi_key><less><minus><comma><minus><comma><minus>                                               : "⤎" U290E # LEFTWARDS TRIPLE DASH ARROW
+<Multi_key><less><minus><comma><minus><comma>                                                      : "⤎" U290E # LEFTWARDS TRIPLE DASH ARROW
+<Multi_key><minus><comma><minus><comma><minus><greater>                                    <space> : "⤏" U290F # RIGHTWARDS TRIPLE DASH ARROW
+<Multi_key><minus><comma><minus><comma><minus><greater>                             <nobreakspace> : "⤏" U290F # RIGHTWARDS TRIPLE DASH ARROW
 #
 #   The sequences for "⤐" U2910 without tail as intended per the character name
 #   are completed with a font-dependent tail (DejaVu Serif).
 #
-<Multi_key><minus><0><minus><0><minus><greater><greater>                                           : "⤐" U2910 # RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
-<Multi_key><minus><KP_0><KP_Subtract><KP_0><KP_Subtract><greater><greater>                         : "⤐" U2910 # RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
-<Multi_key><KP_Subtract><KP_0><KP_Subtract><KP_0><KP_Subtract><greater><greater>                   : "⤐" U2910 # RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
-#Multi_key><greater><minus><0><minus><0><minus><greater><greater>                                  : "⤐" U2910 # RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
-<Multi_key><greater><minus><0>                                                                     : "⤐" U2910 # RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
-<Multi_key><greater><minus><KP_0>                                                                  : "⤐" U2910 # RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
-<Multi_key><greater><KP_Subtract><KP_0>                                                            : "⤐" U2910 # RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
+<Multi_key><minus><comma><minus><comma><minus><greater><greater>                                   : "⤐" U2910 # RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
+#Multi_key><greater><minus><comma><minus><comma><minus><greater><greater>                          : "⤐" U2910 # RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
+<Multi_key><greater><minus><comma>                                                                 : "⤐" U2910 # RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
 <Multi_key><period><period><greater>                                                               : "⤑" U2911 # RIGHTWARDS ARROW WITH DOTTED STEM
 <Multi_key><period><period><period><greater>                                                       : "⤑" U2911 # RIGHTWARDS ARROW WITH DOTTED STEM
 <Multi_key><bar><less><exclam>                                                                     : "⤒" U2912 # UPWARDS ARROW TO BAR
@@ -10968,10 +10952,9 @@
 #   were not streamlined.
 #
 #   Mirror of "⤐" U2910.
-#Multi_key><less><less><minus><0><minus><0><minus>                                                 : "⬷" U2B37 # LEFTWARDS TWO-HEADED TRIPLE DASH ARROW
-#Multi_key><less><less><minus><0><minus><0><minus><less>                                           : "⬷" U2B37 # LEFTWARDS TWO-HEADED TRIPLE DASH ARROW
-<Multi_key><less><less><minus><0>                                                                  : "⬷" U2B37 # LEFTWARDS TWO-HEADED TRIPLE DASH ARROW
-<Multi_key><less><less><minus><KP_0>                                                               : "⬷" U2B37 # LEFTWARDS TWO-HEADED TRIPLE DASH ARROW
+#Multi_key><less><less><minus><comma><minus><comma><minus>                                         : "⬷" U2B37 # LEFTWARDS TWO-HEADED TRIPLE DASH ARROW
+#Multi_key><less><less><minus><comma><minus><comma><minus><less>                                   : "⬷" U2B37 # LEFTWARDS TWO-HEADED TRIPLE DASH ARROW
+<Multi_key><less><less><minus><comma>                                                              : "⬷" U2B37 # LEFTWARDS TWO-HEADED TRIPLE DASH ARROW
 <Multi_key><less><period><period>                                                                  : "⬸" U2B38 # LEFTWARDS ARROW WITH DOTTED STEM
 #   Mirror of "⤑" U2911.
 <Multi_key><period><period><less>                                                                  : "⬸" U2B38 # LEFTWARDS ARROW WITH DOTTED STEM
@@ -11231,7 +11214,7 @@
 <Multi_key><less><minus><O><minus>                                                                 : "🣘" U1F8D8 # LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
 <Multi_key><less><minus><0><minus><greater>                                                        : "🣘" U1F8D8 # LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
 <Multi_key><less><minus><KP_0><minus><greater>                                                     : "🣘" U1F8D8 # LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
-<Multi_key><less><minus><comma><minus>                                                             : "🣘" U1F8D8 # LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
+<Multi_key><less><minus><comma><minus><greater>                                                    : "🣘" U1F8D8 # LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
 #
 #
 #=# LaTeX codes
@@ -30142,8 +30125,8 @@
 #   See #=# D09 braceleft
 #
 #   For consistency and mnemonics, the MINUS-OR-PLUS SIGN "∓" U2213 is
-#   supported by plus, consistently with its non-inverted counterpart in
-#   dead_belowmacron.
+#   supported by ‹plus›, consistently with its non-inverted counterpart in
+#   ‹dead_belowmacron›.
 #
 #
 #_# Diacritics in MACRON
@@ -30970,8 +30953,8 @@
 #   on B07_3 (and B07_5), yields "⩣" U2A63, bar yields "⫨" U2AE8.
 #
 #   For consistency and mnemonics, the PLUS-MINUS SIGN "±" U00B1 is supported
-#   by plus, consistently with its inverted counterpart "∓" U2213 in
-#   dead_macron.
+#   by ‹plus›, consistently with its inverted counterpart "∓" U2213 in
+#   ‹dead_macron›.
 #
 #
 #_# Diacritics in MACRON_BELOW
@@ -38405,7 +38388,7 @@
 #   These are primarily supported in the symbol group 1 with the unspaced
 #   upright marks as base characters.
 #   See #=# B07_3 question
-#   See #=# B10 exclam, section
+#   See #=# B10 exclam
 #
 #   However, as these punctuation marks are supported on live keys both in
 #   isolation and with regular French spacing, the spaced-out punctuation marks
@@ -39429,7 +39412,7 @@
 #   See #=# B07_3 question
 #   See #=# B08_3 semicolon
 #   See #=# B09 colon
-#   See #=# B10 exclam, section
+#   See #=# B10 exclam
 #
 #   ‹dead_circumflex› double press does not, however, support those ASCII
 #   symbols that are placed at level 3, given that these are in synergy with
@@ -39438,9 +39421,8 @@
 #
 #=# Extra symbol group
 #
-	#   The three symbols ‹dollar›, ‹asciitilde› and ‹grave›, have an
-#   extra group for the emoji "☠" U2620 and "❄" U2744, and for the non-emoji
-#   "☼" U263C.
+#   The three symbols ‹dollar›, ‹asciitilde› and ‹grave›, have an extra group
+#   for the emoji "☠" U2620 and "❄" U2744, and for the non-emoji "☼" U263C.
 #
 #   The scull-and-crossbones are intrinsically prone to misuse beyond the
 #   assumed original intent of warning against life threats, and the snowflake
@@ -39636,12 +39618,13 @@
 #
 #=# D03 quotedbl, EuroSign
 #
-#   As quotedbl is placed on the E key in order to be replaced with EuroSign
-#   for compliance with the related recommendation from the European Commission
-#   to map € on AltGr + E, EuroSign works as a base character as well.
+#   As ‹quotedbl› is intended for key D03_3 "E" in order to be replaced with
+#   ‹EuroSign› for compliance with the related recommendation from the
+#   European Commission to map "€" on AltGr + "E", ‹EuroSign› is the primary
+#   base character.
 #   See dispocla.cpp ## Note about EURO SIGN
 #
-#   "〃" U3003 DITTO MARK is also used in Western contexts.
+#   The CJK "〃" U3003 DITTO MARK is also used in Western contexts.
 #   https://github.com/ampproject/amp-wp/pull/4984#discussion_r451953172
 #
 <UEFD0>                                                                                 <EuroSign> : "★" U2605 # BLACK STAR math
@@ -41702,7 +41685,7 @@
 <Multi_key><numbersign><KP_2>                                                              <colon> : "‖" U2016 # DOUBLE VERTICAL LINE math
 #
 #
-#=# B10 exclam, section
+#=# B10 exclam
 #
 #   "⟰" U27F0 is proposed as the level-5 modifier symbol, with the rationale
 #   that this key increments by 4 the level index. Called AltFr on this layout

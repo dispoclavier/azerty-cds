@@ -13770,8 +13770,8 @@
 #   See #=# D09 braceleft
 #
 #   For consistency and mnemonics, the MINUS-OR-PLUS SIGN "∓" U2213 is
-#   supported by plus, consistently with its non-inverted counterpart in
-#   dead_belowmacron.
+#   supported by ‹plus›, consistently with its non-inverted counterpart in
+#   ‹dead_belowmacron›.
 #
 #
 #_# Diacritics in MACRON
@@ -14598,8 +14598,8 @@
 #   on B07_3 (and B07_5), yields "⩣" U2A63, bar yields "⫨" U2AE8.
 #
 #   For consistency and mnemonics, the PLUS-MINUS SIGN "±" U00B1 is supported
-#   by plus, consistently with its inverted counterpart "∓" U2213 in
-#   dead_macron.
+#   by ‹plus›, consistently with its inverted counterpart "∓" U2213 in
+#   ‹dead_macron›.
 #
 #
 #_# Diacritics in MACRON_BELOW

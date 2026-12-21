@@ -5309,7 +5309,7 @@
 #   These are primarily supported in the symbol group 1 with the unspaced
 #   upright marks as base characters.
 #   See #=# B07_3 question
-#   See #=# B10 exclam, section
+#   See #=# B10 exclam
 #
 #   However, as these punctuation marks are supported on live keys both in
 #   isolation and with regular French spacing, the spaced-out punctuation marks
@@ -6333,7 +6333,7 @@
 #   See #=# B07_3 question
 #   See #=# B08_3 semicolon
 #   See #=# B09 colon
-#   See #=# B10 exclam, section
+#   See #=# B10 exclam
 #
 #   ‹dead_circumflex› double press does not, however, support those ASCII
 #   symbols that are placed at level 3, given that these are in synergy with
@@ -6342,9 +6342,8 @@
 #
 #=# Extra symbol group
 #
-	#   The three symbols ‹dollar›, ‹asciitilde› and ‹grave›, have an
-#   extra group for the emoji "☠" U2620 and "❄" U2744, and for the non-emoji
-#   "☼" U263C.
+#   The three symbols ‹dollar›, ‹asciitilde› and ‹grave›, have an extra group
+#   for the emoji "☠" U2620 and "❄" U2744, and for the non-emoji "☼" U263C.
 #
 #   The scull-and-crossbones are intrinsically prone to misuse beyond the
 #   assumed original intent of warning against life threats, and the snowflake
@@ -6540,12 +6539,13 @@
 #
 #=# D03 quotedbl, EuroSign
 #
-#   As quotedbl is placed on the E key in order to be replaced with EuroSign
-#   for compliance with the related recommendation from the European Commission
-#   to map € on AltGr + E, EuroSign works as a base character as well.
+#   As ‹quotedbl› is intended for key D03_3 "E" in order to be replaced with
+#   ‹EuroSign› for compliance with the related recommendation from the
+#   European Commission to map "€" on AltGr + "E", ‹EuroSign› is the primary
+#   base character.
 #   See dispocla.cpp ## Note about EURO SIGN
 #
-#   "〃" U3003 DITTO MARK is also used in Western contexts.
+#   The CJK "〃" U3003 DITTO MARK is also used in Western contexts.
 #   https://github.com/ampproject/amp-wp/pull/4984#discussion_r451953172
 #
 <UEFD0>                                                                                 <EuroSign> : "★" U2605 # BLACK STAR math
@@ -8606,7 +8606,7 @@
 <Multi_key><numbersign><KP_2>                                                              <colon> : "‖" U2016 # DOUBLE VERTICAL LINE math
 #
 #
-#=# B10 exclam, section
+#=# B10 exclam
 #
 #   "⟰" U27F0 is proposed as the level-5 modifier symbol, with the rationale
 #   that this key increments by 4 the level index. Called AltFr on this layout

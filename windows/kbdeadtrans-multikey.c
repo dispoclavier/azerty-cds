@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Update                                  7.1.0+29.2 Mon 2026-12-21T2007+0100
 * Simplify and correct sequences          7.1.0+27.0 Wed 2026-12-16T2013+0100
 * Update                                  7.1.0+25.3 Sun 2026-12-06T2319+0100
 * Update                                  7.1.0+25.0 Sat 2026-12-05T1947+0100
@@ -1968,12 +1969,12 @@
 /*<!M><%greater><%minus><%bar><%minus><%greater><%greater>         */ DEADTRANS( L'>'	,0xE643	,0x2917	,0x0000), // ">" ➔ "⤗" U+2917 RIGHTWARDS TWO-HEADED ARROW WITH TAIL WITH VERTICAL STROKE
 /*<!M><%greater><%minus><%bar><%minus><%greater><~nbspace>         */ DEADTRANS( 0x00A0	,0xE643	,0x2914	,0x0000), // " " ➔ "⤔" U+2914 RIGHTWARDS ARROW WITH TAIL WITH VERTICAL STROKE
 /*<!M><%greater><%minus><%bar><%minus><%greater><~space>           */ DEADTRANS( L' '	,0xE643	,0x2914	,0x0000), // " " ➔ "⤔" U+2914 RIGHTWARDS ARROW WITH TAIL WITH VERTICAL STROKE
+/*<!M><%greater><%minus><%comma>                                   */ DEADTRANS( L','	,0xE63B	,0x2910	,0x0000), // "," ➔ "⤐" U+2910 RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
 /*<!M><%greater><%minus><%greater>                                 */ DEADTRANS( L'>'	,0xE63B	,0xE644	,0x0001), // Intermediate multikey chain link
 /*<!M><%greater><%minus><%greater><%greater>                       */ DEADTRANS( L'>'	,0xE644	,0x2916	,0x0000), // ">" ➔ "⤖" U+2916 RIGHTWARDS TWO-HEADED ARROW WITH TAIL
 /*<!M><%greater><%minus><%greater><~nbspace>                       */ DEADTRANS( 0x00A0	,0xE644	,0x21A3	,0x0000), // " " ➔ "↣" U+21A3 RIGHTWARDS ARROW WITH TAIL
 /*<!M><%greater><%minus><%greater><~space>                         */ DEADTRANS( L' '	,0xE644	,0x21A3	,0x0000), // " " ➔ "↣" U+21A3 RIGHTWARDS ARROW WITH TAIL
 /*<!M><%greater><%minus><%underscore>                              */ DEADTRANS( L'_'	,0xE63B	,0x2AAD	,0x0000), // "_" ➔ "⪭" U+2AAD LARGER THAN OR EQUAL TO
-/*<!M><%greater><%minus><0>                                        */ DEADTRANS( L'0'	,0xE63B	,0x2910	,0x0000), // "0" ➔ "⤐" U+2910 RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
 /*<!M><%greater><%minus><c>                                        */ DEADTRANS( L'c'	,0xE63B	,0x2B44	,0x0000), // "c" ➔ "⭄" U+2B44 RIGHTWARDS ARROW THROUGH SUPERSET
 /*<!M><%greater><%minus><~nbspace>                                 */ DEADTRANS( 0x00A0	,0xE63B	,0x291A	,0x0000), // " " ➔ "⤚" U+291A RIGHTWARDS ARROW-TAIL
 /*<!M><%greater><%minus><~space>                                   */ DEADTRANS( L' '	,0xE63B	,0x291A	,0x0000), // " " ➔ "⤚" U+291A RIGHTWARDS ARROW-TAIL
@@ -2337,8 +2338,8 @@
 /*<!M><%less><%less><%minus><%bar><%minus><~space>                 */ DEADTRANS( L' '	,0xE6D8	,0x2B34	,0x0000), // " " ➔ "⬴" U+2B34 LEFTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE
 /*<!M><%less><%less><%minus><%bar><~nbspace>                       */ DEADTRANS( 0x00A0	,0xE6D5	,0x2B36	,0x0000), // " " ➔ "⬶" U+2B36 LEFTWARDS TWO-HEADED ARROW FROM BAR
 /*<!M><%less><%less><%minus><%bar><~space>                         */ DEADTRANS( L' '	,0xE6D5	,0x2B36	,0x0000), // " " ➔ "⬶" U+2B36 LEFTWARDS TWO-HEADED ARROW FROM BAR
+/*<!M><%less><%less><%minus><%comma>                               */ DEADTRANS( L','	,0xE6D4	,0x2B37	,0x0000), // "," ➔ "⬷" U+2B37 LEFTWARDS TWO-HEADED TRIPLE DASH ARROW
 /*<!M><%less><%less><%minus><%less>                                */ DEADTRANS( L'<'	,0xE6D4	,0x2B3B	,0x0000), // "<" ➔ "⬻" U+2B3B LEFTWARDS TWO-HEADED ARROW WITH TAIL
-/*<!M><%less><%less><%minus><0>                                    */ DEADTRANS( L'0'	,0xE6D4	,0x2B37	,0x0000), // "0" ➔ "⬷" U+2B37 LEFTWARDS TWO-HEADED TRIPLE DASH ARROW
 /*<!M><%less><%less><%minus><~nbspace>                             */ DEADTRANS( 0x00A0	,0xE6D4	,0x219E	,0x0000), // " " ➔ "↞" U+219E LEFTWARDS TWO HEADED ARROW
 /*<!M><%less><%less><%minus><~space>                               */ DEADTRANS( L' '	,0xE6D4	,0x219E	,0x0000), // " " ➔ "↞" U+219E LEFTWARDS TWO HEADED ARROW
 /*<!M><%less><%less><%parenleft>                                   */ DEADTRANS( L'('	,0xE6C8	,0x2ABB	,0x0000), // "(" ➔ "⪻" U+2ABB DOUBLE PRECEDES
@@ -2367,182 +2368,183 @@
 /*<!M><%less><%minus><%comma>                                      */ DEADTRANS( L','	,0xE6D9	,0xE6DE	,0x0001), // Intermediate multikey chain link
 /*<!M><%less><%minus><%comma><%exclam>                             */ DEADTRANS( L'!'	,0xE6DE	,0x2936	,0x0000), // "!" ➔ "⤶" U+2936 ARROW POINTING DOWNWARDS THEN CURVING LEFTWARDS
 /*<!M><%less><%minus><%comma><%excsection>                         */ DEADTRANS( 0x00A7	,0xE6DE	,0x2936	,0x0000), // "§" ➔ "⤶" U+2936 ARROW POINTING DOWNWARDS THEN CURVING LEFTWARDS
-/*<!M><%less><%minus><%comma><%minus>                              */ DEADTRANS( L'-'	,0xE6DE	,0xDCD8	,0x0000), // High surrogate: D83E; "-" ➔ "🣘" U+1F8D8 LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
+/*<!M><%less><%minus><%comma><%minus>                              */ DEADTRANS( L'-'	,0xE6DE	,0xE6DF	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><%comma><%minus><%comma>                      */ DEADTRANS( L','	,0xE6DF	,0x290E	,0x0000), // "," ➔ "⤎" U+290E LEFTWARDS TRIPLE DASH ARROW
+/*<!M><%less><%minus><%comma><%minus><%greater>                    */ DEADTRANS( L'>'	,0xE6DF	,0xDCD8	,0x0000), // High surrogate: D83E; ">" ➔ "🣘" U+1F8D8 LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
+/*<!M><%less><%minus><%comma><%minus><~nbspace>                    */ DEADTRANS( 0x00A0	,0xE6DF	,0x290C	,0x0000), // " " ➔ "⤌" U+290C LEFTWARDS DOUBLE DASH ARROW
+/*<!M><%less><%minus><%comma><%minus><~space>                      */ DEADTRANS( L' '	,0xE6DF	,0x290C	,0x0000), // " " ➔ "⤌" U+290C LEFTWARDS DOUBLE DASH ARROW
 /*<!M><%less><%minus><%exclam>                                     */ DEADTRANS( L'!'	,0xE6D9	,0x21B0	,0x0000), // "!" ➔ "↰" U+21B0 UPWARDS ARROW WITH TIP LEFTWARDS
 /*<!M><%less><%minus><%excsection>                                 */ DEADTRANS( 0x00A7	,0xE6D9	,0x21B0	,0x0000), // "§" ➔ "↰" U+21B0 UPWARDS ARROW WITH TIP LEFTWARDS
 /*<!M><%less><%minus><%greater>                                    */ DEADTRANS( L'>'	,0xE6D9	,0x2194	,0x0000), // ">" ➔ "↔" U+2194 LEFT RIGHT ARROW
-/*<!M><%less><%minus><%less>                                       */ DEADTRANS( L'<'	,0xE6D9	,0xE6DF	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%minus><%less><%minus>                               */ DEADTRANS( L'-'	,0xE6DF	,0xE6E0	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%minus><%less><%minus><%less>                        */ DEADTRANS( L'<'	,0xE6E0	,0x2B31	,0x0000), // "<" ➔ "⬱" U+2B31 THREE LEFTWARDS ARROWS
-/*<!M><%less><%minus><%less><%minus><~nbspace>                     */ DEADTRANS( 0x00A0	,0xE6E0	,0x21C7	,0x0000), // " " ➔ "⇇" U+21C7 LEFTWARDS PAIRED ARROWS
-/*<!M><%less><%minus><%less><%minus><~space>                       */ DEADTRANS( L' '	,0xE6E0	,0x21C7	,0x0000), // " " ➔ "⇇" U+21C7 LEFTWARDS PAIRED ARROWS
-/*<!M><%less><%minus><%less><~nbspace>                             */ DEADTRANS( 0x00A0	,0xE6DF	,0x21A2	,0x0000), // " " ➔ "↢" U+21A2 LEFTWARDS ARROW WITH TAIL
-/*<!M><%less><%minus><%less><~space>                               */ DEADTRANS( L' '	,0xE6DF	,0x21A2	,0x0000), // " " ➔ "↢" U+21A2 LEFTWARDS ARROW WITH TAIL
-/*<!M><%less><%minus><%minus>                                      */ DEADTRANS( L'-'	,0xE6D9	,0xE6E1	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%minus><%minus><%bar>                                */ DEADTRANS( L'|'	,0xE6E1	,0x27FB	,0x0000), // "|" ➔ "⟻" U+27FB LONG LEFTWARDS ARROW FROM BAR
-/*<!M><%less><%minus><%minus><%greater>                            */ DEADTRANS( L'>'	,0xE6E1	,0x21C6	,0x0000), // ">" ➔ "⇆" U+21C6 LEFTWARDS ARROW OVER RIGHTWARDS ARROW
-/*<!M><%less><%minus><%minus><~nbspace>                            */ DEADTRANS( 0x00A0	,0xE6E1	,0x27F5	,0x0000), // " " ➔ "⟵" U+27F5 LONG LEFTWARDS ARROW
-/*<!M><%less><%minus><%minus><~space>                              */ DEADTRANS( L' '	,0xE6E1	,0x27F5	,0x0000), // " " ➔ "⟵" U+27F5 LONG LEFTWARDS ARROW
+/*<!M><%less><%minus><%less>                                       */ DEADTRANS( L'<'	,0xE6D9	,0xE6E0	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><%less><%minus>                               */ DEADTRANS( L'-'	,0xE6E0	,0xE6E1	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><%less><%minus><%less>                        */ DEADTRANS( L'<'	,0xE6E1	,0x2B31	,0x0000), // "<" ➔ "⬱" U+2B31 THREE LEFTWARDS ARROWS
+/*<!M><%less><%minus><%less><%minus><~nbspace>                     */ DEADTRANS( 0x00A0	,0xE6E1	,0x21C7	,0x0000), // " " ➔ "⇇" U+21C7 LEFTWARDS PAIRED ARROWS
+/*<!M><%less><%minus><%less><%minus><~space>                       */ DEADTRANS( L' '	,0xE6E1	,0x21C7	,0x0000), // " " ➔ "⇇" U+21C7 LEFTWARDS PAIRED ARROWS
+/*<!M><%less><%minus><%less><~nbspace>                             */ DEADTRANS( 0x00A0	,0xE6E0	,0x21A2	,0x0000), // " " ➔ "↢" U+21A2 LEFTWARDS ARROW WITH TAIL
+/*<!M><%less><%minus><%less><~space>                               */ DEADTRANS( L' '	,0xE6E0	,0x21A2	,0x0000), // " " ➔ "↢" U+21A2 LEFTWARDS ARROW WITH TAIL
+/*<!M><%less><%minus><%minus>                                      */ DEADTRANS( L'-'	,0xE6D9	,0xE6E2	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><%minus><%bar>                                */ DEADTRANS( L'|'	,0xE6E2	,0x27FB	,0x0000), // "|" ➔ "⟻" U+27FB LONG LEFTWARDS ARROW FROM BAR
+/*<!M><%less><%minus><%minus><%greater>                            */ DEADTRANS( L'>'	,0xE6E2	,0x21C6	,0x0000), // ">" ➔ "⇆" U+21C6 LEFTWARDS ARROW OVER RIGHTWARDS ARROW
+/*<!M><%less><%minus><%minus><~nbspace>                            */ DEADTRANS( 0x00A0	,0xE6E2	,0x27F5	,0x0000), // " " ➔ "⟵" U+27F5 LONG LEFTWARDS ARROW
+/*<!M><%less><%minus><%minus><~space>                              */ DEADTRANS( L' '	,0xE6E2	,0x27F5	,0x0000), // " " ➔ "⟵" U+27F5 LONG LEFTWARDS ARROW
 /*<!M><%less><%minus><%parenright>                                 */ DEADTRANS( L')'	,0xE6D9	,0x21A9	,0x0000), // ")" ➔ "↩" U+21A9 LEFTWARDS ARROW WITH HOOK
 /*<!M><%less><%minus><%period>                                     */ DEADTRANS( L'.'	,0xE6D9	,0x2943	,0x0000), // "." ➔ "⥃" U+2943 LEFTWARDS ARROW ABOVE SHORT RIGHTWARDS ARROW
 /*<!M><%less><%minus><%plus>                                       */ DEADTRANS( L'+'	,0xE6D9	,0x2946	,0x0000), // "+" ➔ "⥆" U+2946 LEFTWARDS ARROW WITH PLUS BELOW
-/*<!M><%less><%minus><%slash>                                      */ DEADTRANS( L'/'	,0xE6D9	,0xE6E2	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%minus><%slash><%minus>                              */ DEADTRANS( L'-'	,0xE6E2	,0x21AE	,0x0000), // "-" ➔ "↮" U+21AE LEFT RIGHT ARROW WITH STROKE
-/*<!M><%less><%minus><%slash><~nbspace>                            */ DEADTRANS( 0x00A0	,0xE6E2	,0x219A	,0x0000), // " " ➔ "↚" U+219A LEFTWARDS ARROW WITH STROKE
-/*<!M><%less><%minus><%slash><~space>                              */ DEADTRANS( L' '	,0xE6E2	,0x219A	,0x0000), // " " ➔ "↚" U+219A LEFTWARDS ARROW WITH STROKE
-/*<!M><%less><%minus><%tilde>                                      */ DEADTRANS( L'~'	,0xE6D9	,0xE6E3	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%minus><%tilde><%backslash>                          */ DEADTRANS( L'\\'	,0xE6E3	,0x2B4B	,0x0000), // "\" ➔ "⭋" U+2B4B LEFTWARDS ARROW ABOVE REVERSE TILDE OPERATOR
-/*<!M><%less><%minus><%tilde><%baperiodcentered>                   */ DEADTRANS( 0x00B7	,0xE6E3	,0x2B4B	,0x0000), // "·" ➔ "⭋" U+2B4B LEFTWARDS ARROW ABOVE REVERSE TILDE OPERATOR
-/*<!M><%less><%minus><%tilde><%tilde>                              */ DEADTRANS( L'~'	,0xE6E3	,0xE6E4	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%minus><%tilde><%tilde><%backslash>                  */ DEADTRANS( L'\\'	,0xE6E4	,0x2B42	,0x0000), // "\" ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
-/*<!M><%less><%minus><%tilde><%tilde><%baperiodcentered>           */ DEADTRANS( 0x00B7	,0xE6E4	,0x2B42	,0x0000), // "·" ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
-/*<!M><%less><%minus><%tilde><%tilde><~nbspace>                    */ DEADTRANS( 0x00A0	,0xE6E4	,0x2B4A	,0x0000), // " " ➔ "⭊" U+2B4A LEFTWARDS ARROW ABOVE ALMOST EQUAL TO
-/*<!M><%less><%minus><%tilde><%tilde><~space>                      */ DEADTRANS( L' '	,0xE6E4	,0x2B4A	,0x0000), // " " ➔ "⭊" U+2B4A LEFTWARDS ARROW ABOVE ALMOST EQUAL TO
-/*<!M><%less><%minus><%tilde><~nbspace>                            */ DEADTRANS( 0x00A0	,0xE6E3	,0x2B3F	,0x0000), // " " ➔ "⬿" U+2B3F WAVE ARROW POINTING DIRECTLY LEFT
-/*<!M><%less><%minus><%tilde><~space>                              */ DEADTRANS( L' '	,0xE6E3	,0x2B3F	,0x0000), // " " ➔ "⬿" U+2B3F WAVE ARROW POINTING DIRECTLY LEFT
+/*<!M><%less><%minus><%slash>                                      */ DEADTRANS( L'/'	,0xE6D9	,0xE6E3	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><%slash><%minus>                              */ DEADTRANS( L'-'	,0xE6E3	,0x21AE	,0x0000), // "-" ➔ "↮" U+21AE LEFT RIGHT ARROW WITH STROKE
+/*<!M><%less><%minus><%slash><~nbspace>                            */ DEADTRANS( 0x00A0	,0xE6E3	,0x219A	,0x0000), // " " ➔ "↚" U+219A LEFTWARDS ARROW WITH STROKE
+/*<!M><%less><%minus><%slash><~space>                              */ DEADTRANS( L' '	,0xE6E3	,0x219A	,0x0000), // " " ➔ "↚" U+219A LEFTWARDS ARROW WITH STROKE
+/*<!M><%less><%minus><%tilde>                                      */ DEADTRANS( L'~'	,0xE6D9	,0xE6E4	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><%tilde><%backslash>                          */ DEADTRANS( L'\\'	,0xE6E4	,0x2B4B	,0x0000), // "\" ➔ "⭋" U+2B4B LEFTWARDS ARROW ABOVE REVERSE TILDE OPERATOR
+/*<!M><%less><%minus><%tilde><%baperiodcentered>                   */ DEADTRANS( 0x00B7	,0xE6E4	,0x2B4B	,0x0000), // "·" ➔ "⭋" U+2B4B LEFTWARDS ARROW ABOVE REVERSE TILDE OPERATOR
+/*<!M><%less><%minus><%tilde><%tilde>                              */ DEADTRANS( L'~'	,0xE6E4	,0xE6E5	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><%tilde><%tilde><%backslash>                  */ DEADTRANS( L'\\'	,0xE6E5	,0x2B42	,0x0000), // "\" ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
+/*<!M><%less><%minus><%tilde><%tilde><%baperiodcentered>           */ DEADTRANS( 0x00B7	,0xE6E5	,0x2B42	,0x0000), // "·" ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
+/*<!M><%less><%minus><%tilde><%tilde><~nbspace>                    */ DEADTRANS( 0x00A0	,0xE6E5	,0x2B4A	,0x0000), // " " ➔ "⭊" U+2B4A LEFTWARDS ARROW ABOVE ALMOST EQUAL TO
+/*<!M><%less><%minus><%tilde><%tilde><~space>                      */ DEADTRANS( L' '	,0xE6E5	,0x2B4A	,0x0000), // " " ➔ "⭊" U+2B4A LEFTWARDS ARROW ABOVE ALMOST EQUAL TO
+/*<!M><%less><%minus><%tilde><~nbspace>                            */ DEADTRANS( 0x00A0	,0xE6E4	,0x2B3F	,0x0000), // " " ➔ "⬿" U+2B3F WAVE ARROW POINTING DIRECTLY LEFT
+/*<!M><%less><%minus><%tilde><~space>                              */ DEADTRANS( L' '	,0xE6E4	,0x2B3F	,0x0000), // " " ➔ "⬿" U+2B3F WAVE ARROW POINTING DIRECTLY LEFT
 /*<!M><%less><%minus><%underscore>                                 */ DEADTRANS( L'_'	,0xE6D9	,0x2AAC	,0x0000), // "_" ➔ "⪬" U+2AAC SMALLER THAN OR EQUAL TO
-/*<!M><%less><%minus><0>                                           */ DEADTRANS( L'0'	,0xE6D9	,0xE6E5	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%minus><0><%minus>                                   */ DEADTRANS( L'-'	,0xE6E5	,0xE6E6	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%minus><0><%minus><%greater>                         */ DEADTRANS( L'>'	,0xE6E6	,0xDCD8	,0x0000), // High surrogate: D83E; ">" ➔ "🣘" U+1F8D8 LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
-/*<!M><%less><%minus><0><%minus><0>                                */ DEADTRANS( L'0'	,0xE6E6	,0x290E	,0x0000), // "0" ➔ "⤎" U+290E LEFTWARDS TRIPLE DASH ARROW
-/*<!M><%less><%minus><0><%minus><~nbspace>                         */ DEADTRANS( 0x00A0	,0xE6E6	,0x290C	,0x0000), // " " ➔ "⤌" U+290C LEFTWARDS DOUBLE DASH ARROW
-/*<!M><%less><%minus><0><%minus><~space>                           */ DEADTRANS( L' '	,0xE6E6	,0x290C	,0x0000), // " " ➔ "⤌" U+290C LEFTWARDS DOUBLE DASH ARROW
+/*<!M><%less><%minus><0>                                           */ DEADTRANS( L'0'	,0xE6D9	,0xE6E6	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><0><%minus>                                   */ DEADTRANS( L'-'	,0xE6E6	,0xE6E7	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><0><%minus><%greater>                         */ DEADTRANS( L'>'	,0xE6E7	,0xDCD8	,0x0000), // High surrogate: D83E; ">" ➔ "🣘" U+1F8D8 LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
 /*<!M><%less><%minus><3>                                           */ DEADTRANS( L'3'	,0xE6D9	,0x21DA	,0x0000), // "3" ➔ "⇚" U+21DA LEFTWARDS TRIPLE ARROW
 /*<!M><%less><%minus><4>                                           */ DEADTRANS( L'4'	,0xE6D9	,0x2B45	,0x0000), // "4" ➔ "⭅" U+2B45 LEFTWARDS QUADRUPLE ARROW
 /*<!M><%less><%minus><c>                                           */ DEADTRANS( L'c'	,0xE6D9	,0x297A	,0x0000), // "c" ➔ "⥺" U+297A LEFTWARDS ARROW THROUGH SUBSET
-/*<!M><%less><%minus><o>                                           */ DEADTRANS( L'o'	,0xE6D9	,0xE6E7	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%minus><O>                                           */ DEADTRANS( L'O'	,0xE6D9	,0xE6E8	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%minus><o><%minus>                                   */ DEADTRANS( L'-'	,0xE6E7	,0xE6E9	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%minus><O><%minus>                                   */ DEADTRANS( L'-'	,0xE6E8	,0xDCD8	,0x0000), // High surrogate: D83E; "-" ➔ "🣘" U+1F8D8 LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
-/*<!M><%less><%minus><o><%minus><%greater>                         */ DEADTRANS( L'>'	,0xE6E9	,0x2948	,0x0000), // ">" ➔ "⥈" U+2948 LEFT RIGHT ARROW THROUGH SMALL CIRCLE
-/*<!M><%less><%minus><o><%minus><~nbspace>                         */ DEADTRANS( 0x00A0	,0xE6E9	,0x2B30	,0x0000), // " " ➔ "⬰" U+2B30 LEFT ARROW WITH SMALL CIRCLE
-/*<!M><%less><%minus><o><%minus><~space>                           */ DEADTRANS( L' '	,0xE6E9	,0x2B30	,0x0000), // " " ➔ "⬰" U+2B30 LEFT ARROW WITH SMALL CIRCLE
-/*<!M><%less><%minus><o><%plus>                                    */ DEADTRANS( L'+'	,0xE6E7	,0x2B32	,0x0000), // "+" ➔ "⬲" U+2B32 LEFT ARROW WITH CIRCLED PLUS
-/*<!M><%less><%minus><O><%plus>                                    */ DEADTRANS( L'+'	,0xE6E8	,0x2B32	,0x0000), // "+" ➔ "⬲" U+2B32 LEFT ARROW WITH CIRCLED PLUS
-/*<!M><%less><%minus><O><%slash>                                   */ DEADTRANS( L'/'	,0xE6E8	,0x29B4	,0x0000), // "/" ➔ "⦴" U+29B4 EMPTY SET WITH LEFT ARROW ABOVE
-/*<!M><%less><%minus><o><~nbspace>                                 */ DEADTRANS( 0x00A0	,0xE6E7	,0x21AB	,0x0000), // " " ➔ "↫" U+21AB LEFTWARDS ARROW WITH LOOP
-/*<!M><%less><%minus><O><~nbspace>                                 */ DEADTRANS( 0x00A0	,0xE6E8	,0x21AB	,0x0000), // " " ➔ "↫" U+21AB LEFTWARDS ARROW WITH LOOP
-/*<!M><%less><%minus><o><~space>                                   */ DEADTRANS( L' '	,0xE6E7	,0x21AB	,0x0000), // " " ➔ "↫" U+21AB LEFTWARDS ARROW WITH LOOP
-/*<!M><%less><%minus><O><~space>                                   */ DEADTRANS( L' '	,0xE6E8	,0x21AB	,0x0000), // " " ➔ "↫" U+21AB LEFTWARDS ARROW WITH LOOP
+/*<!M><%less><%minus><o>                                           */ DEADTRANS( L'o'	,0xE6D9	,0xE6E8	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><O>                                           */ DEADTRANS( L'O'	,0xE6D9	,0xE6E9	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><o><%minus>                                   */ DEADTRANS( L'-'	,0xE6E8	,0xE6EA	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%minus><O><%minus>                                   */ DEADTRANS( L'-'	,0xE6E9	,0xDCD8	,0x0000), // High surrogate: D83E; "-" ➔ "🣘" U+1F8D8 LONG LEFT RIGHT ARROW WITH DEPENDENT LOBE
+/*<!M><%less><%minus><o><%minus><%greater>                         */ DEADTRANS( L'>'	,0xE6EA	,0x2948	,0x0000), // ">" ➔ "⥈" U+2948 LEFT RIGHT ARROW THROUGH SMALL CIRCLE
+/*<!M><%less><%minus><o><%minus><~nbspace>                         */ DEADTRANS( 0x00A0	,0xE6EA	,0x2B30	,0x0000), // " " ➔ "⬰" U+2B30 LEFT ARROW WITH SMALL CIRCLE
+/*<!M><%less><%minus><o><%minus><~space>                           */ DEADTRANS( L' '	,0xE6EA	,0x2B30	,0x0000), // " " ➔ "⬰" U+2B30 LEFT ARROW WITH SMALL CIRCLE
+/*<!M><%less><%minus><o><%plus>                                    */ DEADTRANS( L'+'	,0xE6E8	,0x2B32	,0x0000), // "+" ➔ "⬲" U+2B32 LEFT ARROW WITH CIRCLED PLUS
+/*<!M><%less><%minus><O><%plus>                                    */ DEADTRANS( L'+'	,0xE6E9	,0x2B32	,0x0000), // "+" ➔ "⬲" U+2B32 LEFT ARROW WITH CIRCLED PLUS
+/*<!M><%less><%minus><O><%slash>                                   */ DEADTRANS( L'/'	,0xE6E9	,0x29B4	,0x0000), // "/" ➔ "⦴" U+29B4 EMPTY SET WITH LEFT ARROW ABOVE
+/*<!M><%less><%minus><o><~nbspace>                                 */ DEADTRANS( 0x00A0	,0xE6E8	,0x21AB	,0x0000), // " " ➔ "↫" U+21AB LEFTWARDS ARROW WITH LOOP
+/*<!M><%less><%minus><O><~nbspace>                                 */ DEADTRANS( 0x00A0	,0xE6E9	,0x21AB	,0x0000), // " " ➔ "↫" U+21AB LEFTWARDS ARROW WITH LOOP
+/*<!M><%less><%minus><o><~space>                                   */ DEADTRANS( L' '	,0xE6E8	,0x21AB	,0x0000), // " " ➔ "↫" U+21AB LEFTWARDS ARROW WITH LOOP
+/*<!M><%less><%minus><O><~space>                                   */ DEADTRANS( L' '	,0xE6E9	,0x21AB	,0x0000), // " " ➔ "↫" U+21AB LEFTWARDS ARROW WITH LOOP
 /*<!M><%less><%minus><x>                                           */ DEADTRANS( L'x'	,0xE6D9	,0x2B3E	,0x0000), // "x" ➔ "⬾" U+2B3E LEFTWARDS ARROW THROUGH X
 /*<!M><%less><%minus><X>                                           */ DEADTRANS( L'X'	,0xE6D9	,0x2B3E	,0x0000), // "X" ➔ "⬾" U+2B3E LEFTWARDS ARROW THROUGH X
 /*<!M><%less><%minus><~nbspace>                                    */ DEADTRANS( 0x00A0	,0xE6D9	,0x2190	,0x0000), // " " ➔ "←" U+2190 LEFTWARDS ARROW
 /*<!M><%less><%minus><~space>                                      */ DEADTRANS( L' '	,0xE6D9	,0x2190	,0x0000), // " " ➔ "←" U+2190 LEFTWARDS ARROW
-/*<!M><%less><%parenleft>                                          */ DEADTRANS( L'('	,0xE67D	,0xE6EA	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%at>                                     */ DEADTRANS( L'@'	,0xE6EA	,0xE6EB	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%at><%exclam>                            */ DEADTRANS( L'!'	,0xE6EB	,0xE6EC	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%at><%excsection>                        */ DEADTRANS( 0x00A7	,0xE6EB	,0xE6ED	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%exclam>                                 */ DEADTRANS( L'!'	,0xE6EA	,0xE6EE	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%exclam><%at>                            */ DEADTRANS( L'@'	,0xE6EE	,0xE6EF	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%excsection>                             */ DEADTRANS( 0x00A7	,0xE6EA	,0xE6F0	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%excsection><%at>                        */ DEADTRANS( L'@'	,0xE6F0	,0xE6F1	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%parenright>                             */ DEADTRANS( L')'	,0xE6EA	,0xE6F2	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%parenright><%bracketleft>               */ DEADTRANS( L'['	,0xE6F2	,0x29FC	,0x0000), // "[" ➔ "⧼" U+29FC LEFT-POINTING CURVED ANGLE BRACKET
-/*<!M><%less><%parenleft><%parenright><%bracketright>              */ DEADTRANS( L']'	,0xE6F2	,0x29FC	,0x0000), // "]" ➔ "⧼" U+29FC LEFT-POINTING CURVED ANGLE BRACKET
-/*<!M><%less><%parenleft><%parenright><%equal>                     */ DEADTRANS( L'='	,0xE6F2	,0xE6F3	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%parenright><%equal><%slash>             */ DEADTRANS( L'/'	,0xE6F3	,0x2AB5	,0x0000), // "/" ➔ "⪵" U+2AB5 PRECEDES ABOVE NOT EQUAL TO
-/*<!M><%less><%parenleft><%parenright><%equal><~nbspace>           */ DEADTRANS( 0x00A0	,0xE6F3	,0x2AB3	,0x0000), // " " ➔ "⪳" U+2AB3 PRECEDES ABOVE EQUALS SIGN
-/*<!M><%less><%parenleft><%parenright><%equal><~space>             */ DEADTRANS( L' '	,0xE6F3	,0x2AB3	,0x0000), // " " ➔ "⪳" U+2AB3 PRECEDES ABOVE EQUALS SIGN
-/*<!M><%less><%parenleft><%parenright><%slash>                     */ DEADTRANS( L'/'	,0xE6F2	,0x2280	,0x0000), // "/" ➔ "⊀" U+2280 DOES NOT PRECEDE
-/*<!M><%less><%parenleft><%parenright><%tilde>                     */ DEADTRANS( L'~'	,0xE6F2	,0xE6F4	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%parenright><%tilde><%slash>             */ DEADTRANS( L'/'	,0xE6F4	,0x22E8	,0x0000), // "/" ➔ "⋨" U+22E8 PRECEDES BUT NOT EQUIVALENT TO
-/*<!M><%less><%parenleft><%parenright><%tilde><%tilde>             */ DEADTRANS( L'~'	,0xE6F4	,0xE6F5	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%parenright><%tilde><%tilde><%slash>     */ DEADTRANS( L'/'	,0xE6F5	,0x2AB9	,0x0000), // "/" ➔ "⪹" U+2AB9 PRECEDES ABOVE NOT ALMOST EQUAL TO
-/*<!M><%less><%parenleft><%parenright><%tilde><%tilde><~nbspace>   */ DEADTRANS( 0x00A0	,0xE6F5	,0x2AB7	,0x0000), // " " ➔ "⪷" U+2AB7 PRECEDES ABOVE ALMOST EQUAL TO
-/*<!M><%less><%parenleft><%parenright><%tilde><%tilde><~space>     */ DEADTRANS( L' '	,0xE6F5	,0x2AB7	,0x0000), // " " ➔ "⪷" U+2AB7 PRECEDES ABOVE ALMOST EQUAL TO
-/*<!M><%less><%parenleft><%parenright><%tilde><~nbspace>           */ DEADTRANS( 0x00A0	,0xE6F4	,0x227E	,0x0000), // " " ➔ "≾" U+227E PRECEDES OR EQUIVALENT TO
-/*<!M><%less><%parenleft><%parenright><%tilde><~space>             */ DEADTRANS( L' '	,0xE6F4	,0x227E	,0x0000), // " " ➔ "≾" U+227E PRECEDES OR EQUIVALENT TO
-/*<!M><%less><%parenleft><%parenright><%underscore>                */ DEADTRANS( L'_'	,0xE6F2	,0xE6F6	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenleft><%parenright><%underscore><%slash>        */ DEADTRANS( L'/'	,0xE6F6	,0x2AB1	,0x0000), // "/" ➔ "⪱" U+2AB1 PRECEDES ABOVE SINGLE-LINE NOT EQUAL TO
-/*<!M><%less><%parenleft><%parenright><%underscore><~nbspace>      */ DEADTRANS( 0x00A0	,0xE6F6	,0x2AAF	,0x0000), // " " ➔ "⪯" U+2AAF PRECEDES ABOVE SINGLE-LINE EQUALS SIGN
-/*<!M><%less><%parenleft><%parenright><%underscore><~space>        */ DEADTRANS( L' '	,0xE6F6	,0x2AAF	,0x0000), // " " ➔ "⪯" U+2AAF PRECEDES ABOVE SINGLE-LINE EQUALS SIGN
-/*<!M><%less><%parenleft><%parenright><~nbspace>                   */ DEADTRANS( 0x00A0	,0xE6F2	,0x227A	,0x0000), // " " ➔ "≺" U+227A PRECEDES
-/*<!M><%less><%parenleft><%parenright><~space>                     */ DEADTRANS( L' '	,0xE6F2	,0x227A	,0x0000), // " " ➔ "≺" U+227A PRECEDES
-/*<!M><%less><%parenleft><%plus>                                   */ DEADTRANS( L'+'	,0xE6EA	,0x293D	,0x0000), // "+" ➔ "⤽" U+293D TOP ARC ANTICLOCKWISE ARROW WITH PLUS
-/*<!M><%less><%parenleft><~nbspace>                                */ DEADTRANS( 0x00A0	,0xE6EA	,0x2993	,0x0000), // " " ➔ "⦓" U+2993 LEFT ARC LESS-THAN BRACKET
-/*<!M><%less><%parenleft><~space>                                  */ DEADTRANS( L' '	,0xE6EA	,0x2993	,0x0000), // " " ➔ "⦓" U+2993 LEFT ARC LESS-THAN BRACKET
-/*<!M><%less><%parenright>                                         */ DEADTRANS( L')'	,0xE67D	,0xE6F7	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%at>                                    */ DEADTRANS( L'@'	,0xE6F7	,0xE6F8	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%at><%exclam>                           */ DEADTRANS( L'!'	,0xE6F8	,0xE6F9	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%at><%excsection>                       */ DEADTRANS( 0x00A7	,0xE6F8	,0xE6FA	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%exclam>                                */ DEADTRANS( L'!'	,0xE6F7	,0xE6FB	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%exclam><%at>                           */ DEADTRANS( L'@'	,0xE6FB	,0xE6FC	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%excsection>                            */ DEADTRANS( 0x00A7	,0xE6F7	,0xE6FD	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%excsection><%at>                       */ DEADTRANS( L'@'	,0xE6FD	,0xE6FE	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%parenleft>                             */ DEADTRANS( L'('	,0xE6F7	,0xE6FF	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%parenleft><%bracketleft>               */ DEADTRANS( L'['	,0xE6FF	,0x29FC	,0x0000), // "[" ➔ "⧼" U+29FC LEFT-POINTING CURVED ANGLE BRACKET
-/*<!M><%less><%parenright><%parenleft><%bracketright>              */ DEADTRANS( L']'	,0xE6FF	,0x29FC	,0x0000), // "]" ➔ "⧼" U+29FC LEFT-POINTING CURVED ANGLE BRACKET
-/*<!M><%less><%parenright><%parenleft><%equal>                     */ DEADTRANS( L'='	,0xE6FF	,0xE700	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%parenleft><%equal><%slash>             */ DEADTRANS( L'/'	,0xE700	,0x2AB5	,0x0000), // "/" ➔ "⪵" U+2AB5 PRECEDES ABOVE NOT EQUAL TO
-/*<!M><%less><%parenright><%parenleft><%equal><~nbspace>           */ DEADTRANS( 0x00A0	,0xE700	,0x2AB3	,0x0000), // " " ➔ "⪳" U+2AB3 PRECEDES ABOVE EQUALS SIGN
-/*<!M><%less><%parenright><%parenleft><%equal><~space>             */ DEADTRANS( L' '	,0xE700	,0x2AB3	,0x0000), // " " ➔ "⪳" U+2AB3 PRECEDES ABOVE EQUALS SIGN
-/*<!M><%less><%parenright><%parenleft><%slash>                     */ DEADTRANS( L'/'	,0xE6FF	,0x2280	,0x0000), // "/" ➔ "⊀" U+2280 DOES NOT PRECEDE
-/*<!M><%less><%parenright><%parenleft><%tilde>                     */ DEADTRANS( L'~'	,0xE6FF	,0xE701	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%parenleft><%tilde><%slash>             */ DEADTRANS( L'/'	,0xE701	,0x22E8	,0x0000), // "/" ➔ "⋨" U+22E8 PRECEDES BUT NOT EQUIVALENT TO
-/*<!M><%less><%parenright><%parenleft><%tilde><%tilde>             */ DEADTRANS( L'~'	,0xE701	,0xE702	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%parenleft><%tilde><%tilde><%slash>     */ DEADTRANS( L'/'	,0xE702	,0x2AB9	,0x0000), // "/" ➔ "⪹" U+2AB9 PRECEDES ABOVE NOT ALMOST EQUAL TO
-/*<!M><%less><%parenright><%parenleft><%tilde><%tilde><~nbspace>   */ DEADTRANS( 0x00A0	,0xE702	,0x2AB7	,0x0000), // " " ➔ "⪷" U+2AB7 PRECEDES ABOVE ALMOST EQUAL TO
-/*<!M><%less><%parenright><%parenleft><%tilde><%tilde><~space>     */ DEADTRANS( L' '	,0xE702	,0x2AB7	,0x0000), // " " ➔ "⪷" U+2AB7 PRECEDES ABOVE ALMOST EQUAL TO
-/*<!M><%less><%parenright><%parenleft><%tilde><~nbspace>           */ DEADTRANS( 0x00A0	,0xE701	,0x227E	,0x0000), // " " ➔ "≾" U+227E PRECEDES OR EQUIVALENT TO
-/*<!M><%less><%parenright><%parenleft><%tilde><~space>             */ DEADTRANS( L' '	,0xE701	,0x227E	,0x0000), // " " ➔ "≾" U+227E PRECEDES OR EQUIVALENT TO
-/*<!M><%less><%parenright><%parenleft><%underscore>                */ DEADTRANS( L'_'	,0xE6FF	,0xE703	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%parenright><%parenleft><%underscore><%slash>        */ DEADTRANS( L'/'	,0xE703	,0x2AB1	,0x0000), // "/" ➔ "⪱" U+2AB1 PRECEDES ABOVE SINGLE-LINE NOT EQUAL TO
-/*<!M><%less><%parenright><%parenleft><%underscore><~nbspace>      */ DEADTRANS( 0x00A0	,0xE703	,0x2AAF	,0x0000), // " " ➔ "⪯" U+2AAF PRECEDES ABOVE SINGLE-LINE EQUALS SIGN
-/*<!M><%less><%parenright><%parenleft><%underscore><~space>        */ DEADTRANS( L' '	,0xE703	,0x2AAF	,0x0000), // " " ➔ "⪯" U+2AAF PRECEDES ABOVE SINGLE-LINE EQUALS SIGN
-/*<!M><%less><%parenright><%parenleft><~nbspace>                   */ DEADTRANS( 0x00A0	,0xE6FF	,0x227A	,0x0000), // " " ➔ "≺" U+227A PRECEDES
-/*<!M><%less><%parenright><%parenleft><~space>                     */ DEADTRANS( L' '	,0xE6FF	,0x227A	,0x0000), // " " ➔ "≺" U+227A PRECEDES
-/*<!M><%less><%parenright><%parenright>                            */ DEADTRANS( L')'	,0xE6F7	,0x2996	,0x0000), // ")" ➔ "⦖" U+2996 DOUBLE RIGHT ARC LESS-THAN BRACKET
-/*<!M><%less><%parenright><%underscore>                            */ DEADTRANS( L'_'	,0xE6F7	,0x2AA8	,0x0000), // "_" ➔ "⪨" U+2AA8 LESS-THAN CLOSED BY CURVE ABOVE SLANTED EQUAL
-/*<!M><%less><%period>                                             */ DEADTRANS( L'.'	,0xE67D	,0xE704	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%period><%greater>                                   */ DEADTRANS( L'>'	,0xE704	,0x27D0	,0x0000), // ">" ➔ "⟐" U+27D0 WHITE DIAMOND WITH CENTRED DOT
-/*<!M><%less><%period><%period>                                    */ DEADTRANS( L'.'	,0xE704	,0x2B38	,0x0000), // "." ➔ "⬸" U+2B38 LEFTWARDS ARROW WITH DOTTED STEM
-/*<!M><%less><%period><%underscore>                                */ DEADTRANS( L'_'	,0xE704	,0x2A83	,0x0000), // "_" ➔ "⪃" U+2A83 LESS-THAN OR SLANTED EQUAL TO WITH DOT ABOVE RIGHT
-/*<!M><%less><%period><~nbspace>                                   */ DEADTRANS( 0x00A0	,0xE704	,0x22D6	,0x0000), // " " ➔ "⋖" U+22D6 LESS-THAN WITH DOT
-/*<!M><%less><%period><~space>                                     */ DEADTRANS( L' '	,0xE704	,0x22D6	,0x0000), // " " ➔ "⋖" U+22D6 LESS-THAN WITH DOT
+/*<!M><%less><%parenleft>                                          */ DEADTRANS( L'('	,0xE67D	,0xE6EB	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%at>                                     */ DEADTRANS( L'@'	,0xE6EB	,0xE6EC	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%at><%exclam>                            */ DEADTRANS( L'!'	,0xE6EC	,0xE6ED	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%at><%excsection>                        */ DEADTRANS( 0x00A7	,0xE6EC	,0xE6EE	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%exclam>                                 */ DEADTRANS( L'!'	,0xE6EB	,0xE6EF	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%exclam><%at>                            */ DEADTRANS( L'@'	,0xE6EF	,0xE6F0	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%excsection>                             */ DEADTRANS( 0x00A7	,0xE6EB	,0xE6F1	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%excsection><%at>                        */ DEADTRANS( L'@'	,0xE6F1	,0xE6F2	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%parenright>                             */ DEADTRANS( L')'	,0xE6EB	,0xE6F3	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%parenright><%bracketleft>               */ DEADTRANS( L'['	,0xE6F3	,0x29FC	,0x0000), // "[" ➔ "⧼" U+29FC LEFT-POINTING CURVED ANGLE BRACKET
+/*<!M><%less><%parenleft><%parenright><%bracketright>              */ DEADTRANS( L']'	,0xE6F3	,0x29FC	,0x0000), // "]" ➔ "⧼" U+29FC LEFT-POINTING CURVED ANGLE BRACKET
+/*<!M><%less><%parenleft><%parenright><%equal>                     */ DEADTRANS( L'='	,0xE6F3	,0xE6F4	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%parenright><%equal><%slash>             */ DEADTRANS( L'/'	,0xE6F4	,0x2AB5	,0x0000), // "/" ➔ "⪵" U+2AB5 PRECEDES ABOVE NOT EQUAL TO
+/*<!M><%less><%parenleft><%parenright><%equal><~nbspace>           */ DEADTRANS( 0x00A0	,0xE6F4	,0x2AB3	,0x0000), // " " ➔ "⪳" U+2AB3 PRECEDES ABOVE EQUALS SIGN
+/*<!M><%less><%parenleft><%parenright><%equal><~space>             */ DEADTRANS( L' '	,0xE6F4	,0x2AB3	,0x0000), // " " ➔ "⪳" U+2AB3 PRECEDES ABOVE EQUALS SIGN
+/*<!M><%less><%parenleft><%parenright><%slash>                     */ DEADTRANS( L'/'	,0xE6F3	,0x2280	,0x0000), // "/" ➔ "⊀" U+2280 DOES NOT PRECEDE
+/*<!M><%less><%parenleft><%parenright><%tilde>                     */ DEADTRANS( L'~'	,0xE6F3	,0xE6F5	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%parenright><%tilde><%slash>             */ DEADTRANS( L'/'	,0xE6F5	,0x22E8	,0x0000), // "/" ➔ "⋨" U+22E8 PRECEDES BUT NOT EQUIVALENT TO
+/*<!M><%less><%parenleft><%parenright><%tilde><%tilde>             */ DEADTRANS( L'~'	,0xE6F5	,0xE6F6	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%parenright><%tilde><%tilde><%slash>     */ DEADTRANS( L'/'	,0xE6F6	,0x2AB9	,0x0000), // "/" ➔ "⪹" U+2AB9 PRECEDES ABOVE NOT ALMOST EQUAL TO
+/*<!M><%less><%parenleft><%parenright><%tilde><%tilde><~nbspace>   */ DEADTRANS( 0x00A0	,0xE6F6	,0x2AB7	,0x0000), // " " ➔ "⪷" U+2AB7 PRECEDES ABOVE ALMOST EQUAL TO
+/*<!M><%less><%parenleft><%parenright><%tilde><%tilde><~space>     */ DEADTRANS( L' '	,0xE6F6	,0x2AB7	,0x0000), // " " ➔ "⪷" U+2AB7 PRECEDES ABOVE ALMOST EQUAL TO
+/*<!M><%less><%parenleft><%parenright><%tilde><~nbspace>           */ DEADTRANS( 0x00A0	,0xE6F5	,0x227E	,0x0000), // " " ➔ "≾" U+227E PRECEDES OR EQUIVALENT TO
+/*<!M><%less><%parenleft><%parenright><%tilde><~space>             */ DEADTRANS( L' '	,0xE6F5	,0x227E	,0x0000), // " " ➔ "≾" U+227E PRECEDES OR EQUIVALENT TO
+/*<!M><%less><%parenleft><%parenright><%underscore>                */ DEADTRANS( L'_'	,0xE6F3	,0xE6F7	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenleft><%parenright><%underscore><%slash>        */ DEADTRANS( L'/'	,0xE6F7	,0x2AB1	,0x0000), // "/" ➔ "⪱" U+2AB1 PRECEDES ABOVE SINGLE-LINE NOT EQUAL TO
+/*<!M><%less><%parenleft><%parenright><%underscore><~nbspace>      */ DEADTRANS( 0x00A0	,0xE6F7	,0x2AAF	,0x0000), // " " ➔ "⪯" U+2AAF PRECEDES ABOVE SINGLE-LINE EQUALS SIGN
+/*<!M><%less><%parenleft><%parenright><%underscore><~space>        */ DEADTRANS( L' '	,0xE6F7	,0x2AAF	,0x0000), // " " ➔ "⪯" U+2AAF PRECEDES ABOVE SINGLE-LINE EQUALS SIGN
+/*<!M><%less><%parenleft><%parenright><~nbspace>                   */ DEADTRANS( 0x00A0	,0xE6F3	,0x227A	,0x0000), // " " ➔ "≺" U+227A PRECEDES
+/*<!M><%less><%parenleft><%parenright><~space>                     */ DEADTRANS( L' '	,0xE6F3	,0x227A	,0x0000), // " " ➔ "≺" U+227A PRECEDES
+/*<!M><%less><%parenleft><%plus>                                   */ DEADTRANS( L'+'	,0xE6EB	,0x293D	,0x0000), // "+" ➔ "⤽" U+293D TOP ARC ANTICLOCKWISE ARROW WITH PLUS
+/*<!M><%less><%parenleft><~nbspace>                                */ DEADTRANS( 0x00A0	,0xE6EB	,0x2993	,0x0000), // " " ➔ "⦓" U+2993 LEFT ARC LESS-THAN BRACKET
+/*<!M><%less><%parenleft><~space>                                  */ DEADTRANS( L' '	,0xE6EB	,0x2993	,0x0000), // " " ➔ "⦓" U+2993 LEFT ARC LESS-THAN BRACKET
+/*<!M><%less><%parenright>                                         */ DEADTRANS( L')'	,0xE67D	,0xE6F8	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%at>                                    */ DEADTRANS( L'@'	,0xE6F8	,0xE6F9	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%at><%exclam>                           */ DEADTRANS( L'!'	,0xE6F9	,0xE6FA	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%at><%excsection>                       */ DEADTRANS( 0x00A7	,0xE6F9	,0xE6FB	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%exclam>                                */ DEADTRANS( L'!'	,0xE6F8	,0xE6FC	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%exclam><%at>                           */ DEADTRANS( L'@'	,0xE6FC	,0xE6FD	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%excsection>                            */ DEADTRANS( 0x00A7	,0xE6F8	,0xE6FE	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%excsection><%at>                       */ DEADTRANS( L'@'	,0xE6FE	,0xE6FF	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%parenleft>                             */ DEADTRANS( L'('	,0xE6F8	,0xE700	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%parenleft><%bracketleft>               */ DEADTRANS( L'['	,0xE700	,0x29FC	,0x0000), // "[" ➔ "⧼" U+29FC LEFT-POINTING CURVED ANGLE BRACKET
+/*<!M><%less><%parenright><%parenleft><%bracketright>              */ DEADTRANS( L']'	,0xE700	,0x29FC	,0x0000), // "]" ➔ "⧼" U+29FC LEFT-POINTING CURVED ANGLE BRACKET
+/*<!M><%less><%parenright><%parenleft><%equal>                     */ DEADTRANS( L'='	,0xE700	,0xE701	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%parenleft><%equal><%slash>             */ DEADTRANS( L'/'	,0xE701	,0x2AB5	,0x0000), // "/" ➔ "⪵" U+2AB5 PRECEDES ABOVE NOT EQUAL TO
+/*<!M><%less><%parenright><%parenleft><%equal><~nbspace>           */ DEADTRANS( 0x00A0	,0xE701	,0x2AB3	,0x0000), // " " ➔ "⪳" U+2AB3 PRECEDES ABOVE EQUALS SIGN
+/*<!M><%less><%parenright><%parenleft><%equal><~space>             */ DEADTRANS( L' '	,0xE701	,0x2AB3	,0x0000), // " " ➔ "⪳" U+2AB3 PRECEDES ABOVE EQUALS SIGN
+/*<!M><%less><%parenright><%parenleft><%slash>                     */ DEADTRANS( L'/'	,0xE700	,0x2280	,0x0000), // "/" ➔ "⊀" U+2280 DOES NOT PRECEDE
+/*<!M><%less><%parenright><%parenleft><%tilde>                     */ DEADTRANS( L'~'	,0xE700	,0xE702	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%parenleft><%tilde><%slash>             */ DEADTRANS( L'/'	,0xE702	,0x22E8	,0x0000), // "/" ➔ "⋨" U+22E8 PRECEDES BUT NOT EQUIVALENT TO
+/*<!M><%less><%parenright><%parenleft><%tilde><%tilde>             */ DEADTRANS( L'~'	,0xE702	,0xE703	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%parenleft><%tilde><%tilde><%slash>     */ DEADTRANS( L'/'	,0xE703	,0x2AB9	,0x0000), // "/" ➔ "⪹" U+2AB9 PRECEDES ABOVE NOT ALMOST EQUAL TO
+/*<!M><%less><%parenright><%parenleft><%tilde><%tilde><~nbspace>   */ DEADTRANS( 0x00A0	,0xE703	,0x2AB7	,0x0000), // " " ➔ "⪷" U+2AB7 PRECEDES ABOVE ALMOST EQUAL TO
+/*<!M><%less><%parenright><%parenleft><%tilde><%tilde><~space>     */ DEADTRANS( L' '	,0xE703	,0x2AB7	,0x0000), // " " ➔ "⪷" U+2AB7 PRECEDES ABOVE ALMOST EQUAL TO
+/*<!M><%less><%parenright><%parenleft><%tilde><~nbspace>           */ DEADTRANS( 0x00A0	,0xE702	,0x227E	,0x0000), // " " ➔ "≾" U+227E PRECEDES OR EQUIVALENT TO
+/*<!M><%less><%parenright><%parenleft><%tilde><~space>             */ DEADTRANS( L' '	,0xE702	,0x227E	,0x0000), // " " ➔ "≾" U+227E PRECEDES OR EQUIVALENT TO
+/*<!M><%less><%parenright><%parenleft><%underscore>                */ DEADTRANS( L'_'	,0xE700	,0xE704	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%parenright><%parenleft><%underscore><%slash>        */ DEADTRANS( L'/'	,0xE704	,0x2AB1	,0x0000), // "/" ➔ "⪱" U+2AB1 PRECEDES ABOVE SINGLE-LINE NOT EQUAL TO
+/*<!M><%less><%parenright><%parenleft><%underscore><~nbspace>      */ DEADTRANS( 0x00A0	,0xE704	,0x2AAF	,0x0000), // " " ➔ "⪯" U+2AAF PRECEDES ABOVE SINGLE-LINE EQUALS SIGN
+/*<!M><%less><%parenright><%parenleft><%underscore><~space>        */ DEADTRANS( L' '	,0xE704	,0x2AAF	,0x0000), // " " ➔ "⪯" U+2AAF PRECEDES ABOVE SINGLE-LINE EQUALS SIGN
+/*<!M><%less><%parenright><%parenleft><~nbspace>                   */ DEADTRANS( 0x00A0	,0xE700	,0x227A	,0x0000), // " " ➔ "≺" U+227A PRECEDES
+/*<!M><%less><%parenright><%parenleft><~space>                     */ DEADTRANS( L' '	,0xE700	,0x227A	,0x0000), // " " ➔ "≺" U+227A PRECEDES
+/*<!M><%less><%parenright><%parenright>                            */ DEADTRANS( L')'	,0xE6F8	,0x2996	,0x0000), // ")" ➔ "⦖" U+2996 DOUBLE RIGHT ARC LESS-THAN BRACKET
+/*<!M><%less><%parenright><%underscore>                            */ DEADTRANS( L'_'	,0xE6F8	,0x2AA8	,0x0000), // "_" ➔ "⪨" U+2AA8 LESS-THAN CLOSED BY CURVE ABOVE SLANTED EQUAL
+/*<!M><%less><%period>                                             */ DEADTRANS( L'.'	,0xE67D	,0xE705	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%period><%greater>                                   */ DEADTRANS( L'>'	,0xE705	,0x27D0	,0x0000), // ">" ➔ "⟐" U+27D0 WHITE DIAMOND WITH CENTRED DOT
+/*<!M><%less><%period><%period>                                    */ DEADTRANS( L'.'	,0xE705	,0x2B38	,0x0000), // "." ➔ "⬸" U+2B38 LEFTWARDS ARROW WITH DOTTED STEM
+/*<!M><%less><%period><%underscore>                                */ DEADTRANS( L'_'	,0xE705	,0x2A83	,0x0000), // "_" ➔ "⪃" U+2A83 LESS-THAN OR SLANTED EQUAL TO WITH DOT ABOVE RIGHT
+/*<!M><%less><%period><~nbspace>                                   */ DEADTRANS( 0x00A0	,0xE705	,0x22D6	,0x0000), // " " ➔ "⋖" U+22D6 LESS-THAN WITH DOT
+/*<!M><%less><%period><~space>                                     */ DEADTRANS( L' '	,0xE705	,0x22D6	,0x0000), // " " ➔ "⋖" U+22D6 LESS-THAN WITH DOT
 /*<!M><%less><%plus>                                               */ DEADTRANS( L'+'	,0xE67D	,0x2A23	,0x0000), // "+" ➔ "⨣" U+2A23 PLUS SIGN WITH CIRCUMFLEX ACCENT ABOVE
 /*<!M><%less><%question>                                           */ DEADTRANS( L'?'	,0xE67D	,0xFFFD	,0x0000), // "?" ➔ "�" U+FFFD REPLACEMENT CHARACTER
-/*<!M><%less><%slash>                                              */ DEADTRANS( L'/'	,0xE67D	,0xE705	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%slash><%equal>                                      */ DEADTRANS( L'='	,0xE705	,0x21D9	,0x0000), // "=" ➔ "⇙" U+21D9 SOUTH WEST DOUBLE ARROW
-/*<!M><%less><%slash><%greater>                                    */ DEADTRANS( L'>'	,0xE705	,0x2922	,0x0000), // ">" ➔ "⤢" U+2922 NORTH EAST AND SOUTH WEST ARROW
-/*<!M><%less><%slash><%parenleft>                                  */ DEADTRANS( L'('	,0xE705	,0x29AF	,0x0000), // "(" ➔ "⦯" U+29AF MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING LEFT AND DOWN
-/*<!M><%less><%slash><%parenright>                                 */ DEADTRANS( L')'	,0xE705	,0x2926	,0x0000), // ")" ➔ "⤦" U+2926 SOUTH WEST ARROW WITH HOOK
-/*<!M><%less><%slash><%tilde>                                      */ DEADTRANS( L'~'	,0xE705	,0x2274	,0x0000), // "~" ➔ "≴" U+2274 NEITHER LESS-THAN NOR EQUIVALENT TO
-/*<!M><%less><%slash><%underscore>                                 */ DEADTRANS( L'_'	,0xE705	,0x2270	,0x0000), // "_" ➔ "≰" U+2270 NEITHER LESS-THAN NOR EQUAL TO
-/*<!M><%less><%slash><2>                                           */ DEADTRANS( L'2'	,0xE705	,0x21D9	,0x0000), // "2" ➔ "⇙" U+21D9 SOUTH WEST DOUBLE ARROW
-/*<!M><%less><%slash><~nbspace>                                    */ DEADTRANS( 0x00A0	,0xE705	,0x2199	,0x0000), // " " ➔ "↙" U+2199 SOUTH WEST ARROW
-/*<!M><%less><%slash><~space>                                      */ DEADTRANS( L' '	,0xE705	,0x2199	,0x0000), // " " ➔ "↙" U+2199 SOUTH WEST ARROW
-/*<!M><%less><%tilde>                                              */ DEADTRANS( L'~'	,0xE67D	,0xE706	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%tilde><%greater>                                    */ DEADTRANS( L'>'	,0xE706	,0x2A8F	,0x0000), // ">" ➔ "⪏" U+2A8F LESS-THAN ABOVE SIMILAR ABOVE GREATER-THAN
-/*<!M><%less><%tilde><%minus>                                      */ DEADTRANS( L'-'	,0xE706	,0x2A8D	,0x0000), // "-" ➔ "⪍" U+2A8D LESS-THAN ABOVE SIMILAR OR EQUAL
-/*<!M><%less><%tilde><%slash>                                      */ DEADTRANS( L'/'	,0xE706	,0x22E6	,0x0000), // "/" ➔ "⋦" U+22E6 LESS-THAN BUT NOT EQUIVALENT TO
-/*<!M><%less><%tilde><%tilde>                                      */ DEADTRANS( L'~'	,0xE706	,0xE707	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%tilde><%tilde><%slash>                              */ DEADTRANS( L'/'	,0xE707	,0x2A89	,0x0000), // "/" ➔ "⪉" U+2A89 LESS-THAN AND NOT APPROXIMATE
-/*<!M><%less><%tilde><%tilde><%tilde>                              */ DEADTRANS( L'~'	,0xE707	,0x2B33	,0x0000), // "~" ➔ "⬳" U+2B33 LONG LEFTWARDS SQUIGGLE ARROW
-/*<!M><%less><%tilde><%tilde><~nbspace>                            */ DEADTRANS( 0x00A0	,0xE707	,0x2A85	,0x0000), // " " ➔ "⪅" U+2A85 LESS-THAN OR APPROXIMATE
-/*<!M><%less><%tilde><%tilde><~space>                              */ DEADTRANS( L' '	,0xE707	,0x2A85	,0x0000), // " " ➔ "⪅" U+2A85 LESS-THAN OR APPROXIMATE
-/*<!M><%less><%tilde><%underscore>                                 */ DEADTRANS( L'_'	,0xE706	,0x2A8D	,0x0000), // "_" ➔ "⪍" U+2A8D LESS-THAN ABOVE SIMILAR OR EQUAL
-/*<!M><%less><%tilde><~nbspace>                                    */ DEADTRANS( 0x00A0	,0xE706	,0x219C	,0x0000), // " " ➔ "↜" U+219C LEFTWARDS WAVE ARROW
-/*<!M><%less><%tilde><~space>                                      */ DEADTRANS( L' '	,0xE706	,0x219C	,0x0000), // " " ➔ "↜" U+219C LEFTWARDS WAVE ARROW
-/*<!M><%less><%underscore>                                         */ DEADTRANS( L'_'	,0xE67D	,0xE708	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%underscore><%grave>                                 */ DEADTRANS( L'`'	,0xE708	,0x2A7D	,0x0000), // "`" ➔ "⩽" U+2A7D LESS-THAN OR SLANTED EQUAL TO
-/*<!M><%less><%underscore><%greater>                               */ DEADTRANS( L'>'	,0xE708	,0xE709	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%underscore><%greater><%underscore>                  */ DEADTRANS( L'_'	,0xE709	,0x2A93	,0x0000), // "_" ➔ "⪓" U+2A93 LESS-THAN ABOVE SLANTED EQUAL ABOVE GREATER-THAN ABOVE SLANTED EQUAL
-/*<!M><%less><%underscore><%greater><~nbspace>                     */ DEADTRANS( 0x00A0	,0xE709	,0x22DA	,0x0000), // " " ➔ "⋚" U+22DA LESS-THAN EQUAL TO OR GREATER-THAN
-/*<!M><%less><%underscore><%greater><~space>                       */ DEADTRANS( L' '	,0xE709	,0x22DA	,0x0000), // " " ➔ "⋚" U+22DA LESS-THAN EQUAL TO OR GREATER-THAN
-/*<!M><%less><%underscore><%parenleft>                             */ DEADTRANS( L'('	,0xE708	,0xE70A	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%underscore><%parenleft><%parenright>                */ DEADTRANS( L')'	,0xE70A	,0xE70B	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%underscore><%parenleft><%parenright><%slash>        */ DEADTRANS( L'/'	,0xE70B	,0x22E0	,0x0000), // "/" ➔ "⋠" U+22E0 DOES NOT PRECEDE OR EQUAL
-/*<!M><%less><%underscore><%parenleft><%parenright><~nbspace>      */ DEADTRANS( 0x00A0	,0xE70B	,0x227C	,0x0000), // " " ➔ "≼" U+227C PRECEDES OR EQUAL TO
-/*<!M><%less><%underscore><%parenleft><%parenright><~space>        */ DEADTRANS( L' '	,0xE70B	,0x227C	,0x0000), // " " ➔ "≼" U+227C PRECEDES OR EQUAL TO
-/*<!M><%less><%underscore><%parenright>                            */ DEADTRANS( L')'	,0xE708	,0xE70C	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%underscore><%parenright><%parenleft>                */ DEADTRANS( L'('	,0xE70C	,0xE70D	,0x0001), // Intermediate multikey chain link
-/*<!M><%less><%underscore><%parenright><%parenleft><%slash>        */ DEADTRANS( L'/'	,0xE70D	,0x22E0	,0x0000), // "/" ➔ "⋠" U+22E0 DOES NOT PRECEDE OR EQUAL
-/*<!M><%less><%underscore><%parenright><%parenleft><~nbspace>      */ DEADTRANS( 0x00A0	,0xE70D	,0x227C	,0x0000), // " " ➔ "≼" U+227C PRECEDES OR EQUAL TO
-/*<!M><%less><%underscore><%parenright><%parenleft><~space>        */ DEADTRANS( L' '	,0xE70D	,0x227C	,0x0000), // " " ➔ "≼" U+227C PRECEDES OR EQUAL TO
-/*<!M><%less><%underscore><%period>                                */ DEADTRANS( L'.'	,0xE708	,0x2A7F	,0x0000), // "." ➔ "⩿" U+2A7F LESS-THAN OR SLANTED EQUAL TO WITH DOT INSIDE
-/*<!M><%less><%underscore><%slash>                                 */ DEADTRANS( L'/'	,0xE708	,0x2A87	,0x0000), // "/" ➔ "⪇" U+2A87 LESS-THAN AND SINGLE-LINE NOT EQUAL TO
-/*<!M><%less><%underscore><~nbspace>                               */ DEADTRANS( 0x00A0	,0xE708	,0x2264	,0x0000), // " " ➔ "≤" U+2264 LESS-THAN OR EQUAL TO
-/*<!M><%less><%underscore><~space>                                 */ DEADTRANS( L' '	,0xE708	,0x2264	,0x0000), // " " ➔ "≤" U+2264 LESS-THAN OR EQUAL TO
+/*<!M><%less><%slash>                                              */ DEADTRANS( L'/'	,0xE67D	,0xE706	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%slash><%equal>                                      */ DEADTRANS( L'='	,0xE706	,0x21D9	,0x0000), // "=" ➔ "⇙" U+21D9 SOUTH WEST DOUBLE ARROW
+/*<!M><%less><%slash><%greater>                                    */ DEADTRANS( L'>'	,0xE706	,0x2922	,0x0000), // ">" ➔ "⤢" U+2922 NORTH EAST AND SOUTH WEST ARROW
+/*<!M><%less><%slash><%parenleft>                                  */ DEADTRANS( L'('	,0xE706	,0x29AF	,0x0000), // "(" ➔ "⦯" U+29AF MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING LEFT AND DOWN
+/*<!M><%less><%slash><%parenright>                                 */ DEADTRANS( L')'	,0xE706	,0x2926	,0x0000), // ")" ➔ "⤦" U+2926 SOUTH WEST ARROW WITH HOOK
+/*<!M><%less><%slash><%tilde>                                      */ DEADTRANS( L'~'	,0xE706	,0x2274	,0x0000), // "~" ➔ "≴" U+2274 NEITHER LESS-THAN NOR EQUIVALENT TO
+/*<!M><%less><%slash><%underscore>                                 */ DEADTRANS( L'_'	,0xE706	,0x2270	,0x0000), // "_" ➔ "≰" U+2270 NEITHER LESS-THAN NOR EQUAL TO
+/*<!M><%less><%slash><2>                                           */ DEADTRANS( L'2'	,0xE706	,0x21D9	,0x0000), // "2" ➔ "⇙" U+21D9 SOUTH WEST DOUBLE ARROW
+/*<!M><%less><%slash><~nbspace>                                    */ DEADTRANS( 0x00A0	,0xE706	,0x2199	,0x0000), // " " ➔ "↙" U+2199 SOUTH WEST ARROW
+/*<!M><%less><%slash><~space>                                      */ DEADTRANS( L' '	,0xE706	,0x2199	,0x0000), // " " ➔ "↙" U+2199 SOUTH WEST ARROW
+/*<!M><%less><%tilde>                                              */ DEADTRANS( L'~'	,0xE67D	,0xE707	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%tilde><%greater>                                    */ DEADTRANS( L'>'	,0xE707	,0x2A8F	,0x0000), // ">" ➔ "⪏" U+2A8F LESS-THAN ABOVE SIMILAR ABOVE GREATER-THAN
+/*<!M><%less><%tilde><%minus>                                      */ DEADTRANS( L'-'	,0xE707	,0x2A8D	,0x0000), // "-" ➔ "⪍" U+2A8D LESS-THAN ABOVE SIMILAR OR EQUAL
+/*<!M><%less><%tilde><%slash>                                      */ DEADTRANS( L'/'	,0xE707	,0x22E6	,0x0000), // "/" ➔ "⋦" U+22E6 LESS-THAN BUT NOT EQUIVALENT TO
+/*<!M><%less><%tilde><%tilde>                                      */ DEADTRANS( L'~'	,0xE707	,0xE708	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%tilde><%tilde><%slash>                              */ DEADTRANS( L'/'	,0xE708	,0x2A89	,0x0000), // "/" ➔ "⪉" U+2A89 LESS-THAN AND NOT APPROXIMATE
+/*<!M><%less><%tilde><%tilde><%tilde>                              */ DEADTRANS( L'~'	,0xE708	,0x2B33	,0x0000), // "~" ➔ "⬳" U+2B33 LONG LEFTWARDS SQUIGGLE ARROW
+/*<!M><%less><%tilde><%tilde><~nbspace>                            */ DEADTRANS( 0x00A0	,0xE708	,0x2A85	,0x0000), // " " ➔ "⪅" U+2A85 LESS-THAN OR APPROXIMATE
+/*<!M><%less><%tilde><%tilde><~space>                              */ DEADTRANS( L' '	,0xE708	,0x2A85	,0x0000), // " " ➔ "⪅" U+2A85 LESS-THAN OR APPROXIMATE
+/*<!M><%less><%tilde><%underscore>                                 */ DEADTRANS( L'_'	,0xE707	,0x2A8D	,0x0000), // "_" ➔ "⪍" U+2A8D LESS-THAN ABOVE SIMILAR OR EQUAL
+/*<!M><%less><%tilde><~nbspace>                                    */ DEADTRANS( 0x00A0	,0xE707	,0x219C	,0x0000), // " " ➔ "↜" U+219C LEFTWARDS WAVE ARROW
+/*<!M><%less><%tilde><~space>                                      */ DEADTRANS( L' '	,0xE707	,0x219C	,0x0000), // " " ➔ "↜" U+219C LEFTWARDS WAVE ARROW
+/*<!M><%less><%underscore>                                         */ DEADTRANS( L'_'	,0xE67D	,0xE709	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%underscore><%grave>                                 */ DEADTRANS( L'`'	,0xE709	,0x2A7D	,0x0000), // "`" ➔ "⩽" U+2A7D LESS-THAN OR SLANTED EQUAL TO
+/*<!M><%less><%underscore><%greater>                               */ DEADTRANS( L'>'	,0xE709	,0xE70A	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%underscore><%greater><%underscore>                  */ DEADTRANS( L'_'	,0xE70A	,0x2A93	,0x0000), // "_" ➔ "⪓" U+2A93 LESS-THAN ABOVE SLANTED EQUAL ABOVE GREATER-THAN ABOVE SLANTED EQUAL
+/*<!M><%less><%underscore><%greater><~nbspace>                     */ DEADTRANS( 0x00A0	,0xE70A	,0x22DA	,0x0000), // " " ➔ "⋚" U+22DA LESS-THAN EQUAL TO OR GREATER-THAN
+/*<!M><%less><%underscore><%greater><~space>                       */ DEADTRANS( L' '	,0xE70A	,0x22DA	,0x0000), // " " ➔ "⋚" U+22DA LESS-THAN EQUAL TO OR GREATER-THAN
+/*<!M><%less><%underscore><%parenleft>                             */ DEADTRANS( L'('	,0xE709	,0xE70B	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%underscore><%parenleft><%parenright>                */ DEADTRANS( L')'	,0xE70B	,0xE70C	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%underscore><%parenleft><%parenright><%slash>        */ DEADTRANS( L'/'	,0xE70C	,0x22E0	,0x0000), // "/" ➔ "⋠" U+22E0 DOES NOT PRECEDE OR EQUAL
+/*<!M><%less><%underscore><%parenleft><%parenright><~nbspace>      */ DEADTRANS( 0x00A0	,0xE70C	,0x227C	,0x0000), // " " ➔ "≼" U+227C PRECEDES OR EQUAL TO
+/*<!M><%less><%underscore><%parenleft><%parenright><~space>        */ DEADTRANS( L' '	,0xE70C	,0x227C	,0x0000), // " " ➔ "≼" U+227C PRECEDES OR EQUAL TO
+/*<!M><%less><%underscore><%parenright>                            */ DEADTRANS( L')'	,0xE709	,0xE70D	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%underscore><%parenright><%parenleft>                */ DEADTRANS( L'('	,0xE70D	,0xE70E	,0x0001), // Intermediate multikey chain link
+/*<!M><%less><%underscore><%parenright><%parenleft><%slash>        */ DEADTRANS( L'/'	,0xE70E	,0x22E0	,0x0000), // "/" ➔ "⋠" U+22E0 DOES NOT PRECEDE OR EQUAL
+/*<!M><%less><%underscore><%parenright><%parenleft><~nbspace>      */ DEADTRANS( 0x00A0	,0xE70E	,0x227C	,0x0000), // " " ➔ "≼" U+227C PRECEDES OR EQUAL TO
+/*<!M><%less><%underscore><%parenright><%parenleft><~space>        */ DEADTRANS( L' '	,0xE70E	,0x227C	,0x0000), // " " ➔ "≼" U+227C PRECEDES OR EQUAL TO
+/*<!M><%less><%underscore><%period>                                */ DEADTRANS( L'.'	,0xE709	,0x2A7F	,0x0000), // "." ➔ "⩿" U+2A7F LESS-THAN OR SLANTED EQUAL TO WITH DOT INSIDE
+/*<!M><%less><%underscore><%slash>                                 */ DEADTRANS( L'/'	,0xE709	,0x2A87	,0x0000), // "/" ➔ "⪇" U+2A87 LESS-THAN AND SINGLE-LINE NOT EQUAL TO
+/*<!M><%less><%underscore><~nbspace>                               */ DEADTRANS( 0x00A0	,0xE709	,0x2264	,0x0000), // " " ➔ "≤" U+2264 LESS-THAN OR EQUAL TO
+/*<!M><%less><%underscore><~space>                                 */ DEADTRANS( L' '	,0xE709	,0x2264	,0x0000), // " " ➔ "≤" U+2264 LESS-THAN OR EQUAL TO
 /*<!M><%less><0>                                                   */ DEADTRANS( L'0'	,0xE67D	,0x27A3	,0x0000), // "0" ➔ "➣" U+27A3 THREE-D BOTTOM-LIGHTED RIGHTWARDS ARROWHEAD
 /*<!M><%less><1>                                                   */ DEADTRANS( L'1'	,0xE67D	,0x2022	,0x0000), // "1" ➔ "•" U+2022 BULLET
 /*<!M><%less><2>                                                   */ DEADTRANS( L'2'	,0xE67D	,0x25E6	,0x0000), // "2" ➔ "◦" U+25E6 WHITE BULLET
@@ -2558,287 +2560,287 @@
 /*<!M><%less><n>                                                   */ DEADTRANS( L'n'	,0xE67D	,0x21B6	,0x0000), // "n" ➔ "↶" U+21B6 ANTICLOCKWISE TOP SEMICIRCLE ARROW
 /*<!M><%less><O>                                                   */ DEADTRANS( L'O'	,0xE67D	,0x2940	,0x0000), // "O" ➔ "⥀" U+2940 ANTICLOCKWISE CLOSED CIRCLE ARROW
 /*<!M><%less><o>                                                   */ DEADTRANS( L'o'	,0xE67D	,0x2A79	,0x0000), // "o" ➔ "⩹" U+2A79 LESS-THAN WITH CIRCLE INSIDE
-/*<!M><%minus>                                                     */ DEADTRANS( L'-'	,0x00A6	,0xE70E	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%apostrophe>                                        */ DEADTRANS( L'\''	,0xE70E	,0xE70F	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%apostrophe><%apostrophe>                           */ DEADTRANS( L'\''	,0xE70F	,0x22B9	,0x0000), // "'" ➔ "⊹" U+22B9 HERMITIAN CONJUGATE MATRIX
-/*<!M><%minus><%apostrophe><%bar>                                  */ DEADTRANS( L'|'	,0xE70F	,0x2957	,0x0000), // "|" ➔ "⥗" U+2957 RIGHTWARDS HARPOON WITH BARB DOWN TO BAR
-/*<!M><%minus><%apostrophe><%circum>                               */ DEADTRANS( L'^'	,0xE70F	,0x2A3C	,0x0000), // "^" ➔ "⨼" U+2A3C INTERIOR PRODUCT
-/*<!M><%minus><%apostrophe><%grave>                                */ DEADTRANS( L'`'	,0xE70F	,0x2969	,0x0000), // "`" ➔ "⥩" U+2969 RIGHTWARDS HARPOON WITH BARB DOWN ABOVE LEFTWARDS HARPOON WITH BARB DOWN
-/*<!M><%minus><%apostrophe><%minus>                                */ DEADTRANS( L'-'	,0xE70F	,0x2AE0	,0x0000), // "-" ➔ "⫠" U+2AE0 SHORT UP TACK
-/*<!M><%minus><%apostrophe><~nbspace>                              */ DEADTRANS( 0x00A0	,0xE70F	,0x21C1	,0x0000), // " " ➔ "⇁" U+21C1 RIGHTWARDS HARPOON WITH BARB DOWNWARDS
-/*<!M><%minus><%apostrophe><~space>                                */ DEADTRANS( L' '	,0xE70F	,0x21C1	,0x0000), // " " ➔ "⇁" U+21C1 RIGHTWARDS HARPOON WITH BARB DOWNWARDS
-/*<!M><%minus><%aprightsingquotmark>                               */ DEADTRANS( 0x2019	,0xE70E	,0xE710	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%aprightsingquotmark><%aprightsingquotmark>         */ DEADTRANS( 0x2019	,0xE710	,0x22B9	,0x0000), // "’" ➔ "⊹" U+22B9 HERMITIAN CONJUGATE MATRIX
-/*<!M><%minus><%aprightsingquotmark><%bar>                         */ DEADTRANS( L'|'	,0xE710	,0x2957	,0x0000), // "|" ➔ "⥗" U+2957 RIGHTWARDS HARPOON WITH BARB DOWN TO BAR
-/*<!M><%minus><%aprightsingquotmark><%grave>                       */ DEADTRANS( L'`'	,0xE710	,0x2969	,0x0000), // "`" ➔ "⥩" U+2969 RIGHTWARDS HARPOON WITH BARB DOWN ABOVE LEFTWARDS HARPOON WITH BARB DOWN
-/*<!M><%minus><%aprightsingquotmark><%minus>                       */ DEADTRANS( L'-'	,0xE710	,0x2AE0	,0x0000), // "-" ➔ "⫠" U+2AE0 SHORT UP TACK
-/*<!M><%minus><%aprightsingquotmark><~nbspace>                     */ DEADTRANS( 0x00A0	,0xE710	,0x21C1	,0x0000), // " " ➔ "⇁" U+21C1 RIGHTWARDS HARPOON WITH BARB DOWNWARDS
-/*<!M><%minus><%aprightsingquotmark><~space>                       */ DEADTRANS( L' '	,0xE710	,0x21C1	,0x0000), // " " ➔ "⇁" U+21C1 RIGHTWARDS HARPOON WITH BARB DOWNWARDS
-/*<!M><%minus><%backslash>                                         */ DEADTRANS( L'\\'	,0xE70E	,0xE711	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%backslash><~nbspace>                               */ DEADTRANS( 0x00A0	,0xE711	,0x29A6	,0x0000), // " " ➔ "⦦" U+29A6 OBLIQUE ANGLE OPENING UP
-/*<!M><%minus><%backslash><~space>                                 */ DEADTRANS( L' '	,0xE711	,0x29A6	,0x0000), // " " ➔ "⦦" U+29A6 OBLIQUE ANGLE OPENING UP
-/*<!M><%minus><%baperiodcentered>                                  */ DEADTRANS( 0x00B7	,0xE70E	,0xE712	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%baperiodcentered><~nbspace>                        */ DEADTRANS( 0x00A0	,0xE712	,0x29A6	,0x0000), // " " ➔ "⦦" U+29A6 OBLIQUE ANGLE OPENING UP
-/*<!M><%minus><%baperiodcentered><~space>                          */ DEADTRANS( L' '	,0xE712	,0x29A6	,0x0000), // " " ➔ "⦦" U+29A6 OBLIQUE ANGLE OPENING UP
-/*<!M><%minus><%bar>                                               */ DEADTRANS( L'|'	,0xE70E	,0xE713	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%bar>                                         */ DEADTRANS( L'|'	,0xE713	,0xE714	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%bar><%bar>                                   */ DEADTRANS( L'|'	,0xE714	,0x2AF5	,0x0000), // "|" ➔ "⫵" U+2AF5 TRIPLE VERTICAL BAR WITH HORIZONTAL STROKE
-/*<!M><%minus><%bar><%bar><%greater>                               */ DEADTRANS( L'>'	,0xE714	,0xE715	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%bar><%greater><%greater>                     */ DEADTRANS( L'>'	,0xE715	,0x2901	,0x0000), // ">" ➔ "⤁" U+2901 RIGHTWARDS TWO-HEADED ARROW WITH DOUBLE VERTICAL STROKE
-/*<!M><%minus><%bar><%bar><%greater><~nbspace>                     */ DEADTRANS( 0x00A0	,0xE715	,0x21FB	,0x0000), // " " ➔ "⇻" U+21FB RIGHTWARDS ARROW WITH DOUBLE VERTICAL STROKE
-/*<!M><%minus><%bar><%bar><%greater><~space>                       */ DEADTRANS( L' '	,0xE715	,0x21FB	,0x0000), // " " ➔ "⇻" U+21FB RIGHTWARDS ARROW WITH DOUBLE VERTICAL STROKE
-/*<!M><%minus><%bar><%bar><%less>                                  */ DEADTRANS( L'<'	,0xE714	,0xE716	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%bar><%less><%less>                           */ DEADTRANS( L'<'	,0xE716	,0x2B35	,0x0000), // "<" ➔ "⬵" U+2B35 LEFTWARDS TWO-HEADED ARROW WITH DOUBLE VERTICAL STROKE
-/*<!M><%minus><%bar><%bar><%minus>                                 */ DEADTRANS( L'-'	,0xE714	,0xE717	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%bar><%minus><%greater>                       */ DEADTRANS( L'>'	,0xE717	,0xE718	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%bar><%minus><%greater><%greater>             */ DEADTRANS( L'>'	,0xE718	,0x2901	,0x0000), // ">" ➔ "⤁" U+2901 RIGHTWARDS TWO-HEADED ARROW WITH DOUBLE VERTICAL STROKE
-/*<!M><%minus><%bar><%bar><%minus><%greater><~nbspace>             */ DEADTRANS( 0x00A0	,0xE718	,0x21FB	,0x0000), // " " ➔ "⇻" U+21FB RIGHTWARDS ARROW WITH DOUBLE VERTICAL STROKE
-/*<!M><%minus><%bar><%bar><%minus><%greater><~space>               */ DEADTRANS( L' '	,0xE718	,0x21FB	,0x0000), // " " ➔ "⇻" U+21FB RIGHTWARDS ARROW WITH DOUBLE VERTICAL STROKE
-/*<!M><%minus><%bar><%bar><%minus><%less>                          */ DEADTRANS( L'<'	,0xE717	,0xE719	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%bar><%minus><%less><%less>                   */ DEADTRANS( L'<'	,0xE719	,0x2B35	,0x0000), // "<" ➔ "⬵" U+2B35 LEFTWARDS TWO-HEADED ARROW WITH DOUBLE VERTICAL STROKE
-/*<!M><%minus><%bar><%bar><%minus><~nbspace>                       */ DEADTRANS( 0x00A0	,0xE717	,0x27DB	,0x0000), // " " ➔ "⟛" U+27DB LEFT AND RIGHT TACK
-/*<!M><%minus><%bar><%bar><%minus><~space>                         */ DEADTRANS( L' '	,0xE717	,0x27DB	,0x0000), // " " ➔ "⟛" U+27DB LEFT AND RIGHT TACK
-/*<!M><%minus><%bar><%bar><~nbspace>                               */ DEADTRANS( 0x00A0	,0xE714	,0x2AE3	,0x0000), // " " ➔ "⫣" U+2AE3 DOUBLE VERTICAL BAR LEFT TURNSTILE
-/*<!M><%minus><%bar><%bar><~space>                                 */ DEADTRANS( L' '	,0xE714	,0x2AE3	,0x0000), // " " ➔ "⫣" U+2AE3 DOUBLE VERTICAL BAR LEFT TURNSTILE
-/*<!M><%minus><%bar><%greater>                                     */ DEADTRANS( L'>'	,0xE713	,0xE71A	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%greater><%greater>                           */ DEADTRANS( L'>'	,0xE71A	,0x2900	,0x0000), // ">" ➔ "⤀" U+2900 RIGHTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE
-/*<!M><%minus><%bar><%greater><~nbspace>                           */ DEADTRANS( 0x00A0	,0xE71A	,0x21FE	,0x0000), // " " ➔ "⇾" U+21FE RIGHTWARDS OPEN-HEADED ARROW
-/*<!M><%minus><%bar><%greater><~space>                             */ DEADTRANS( L' '	,0xE71A	,0x21FE	,0x0000), // " " ➔ "⇾" U+21FE RIGHTWARDS OPEN-HEADED ARROW
-/*<!M><%minus><%bar><%less>                                        */ DEADTRANS( L'<'	,0xE713	,0xE71B	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%less><%less>                                 */ DEADTRANS( L'<'	,0xE71B	,0x2B34	,0x0000), // "<" ➔ "⬴" U+2B34 LEFTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE
-/*<!M><%minus><%bar><%minus>                                       */ DEADTRANS( L'-'	,0xE713	,0xE71C	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%minus><%greater>                             */ DEADTRANS( L'>'	,0xE71C	,0xE71D	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%minus><%greater><%greater>                   */ DEADTRANS( L'>'	,0xE71D	,0x2900	,0x0000), // ">" ➔ "⤀" U+2900 RIGHTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE
-/*<!M><%minus><%bar><%minus><%greater><~nbspace>                   */ DEADTRANS( 0x00A0	,0xE71D	,0x21F8	,0x0000), // " " ➔ "⇸" U+21F8 RIGHTWARDS ARROW WITH VERTICAL STROKE
-/*<!M><%minus><%bar><%minus><%greater><~space>                     */ DEADTRANS( L' '	,0xE71D	,0x21F8	,0x0000), // " " ➔ "⇸" U+21F8 RIGHTWARDS ARROW WITH VERTICAL STROKE
-/*<!M><%minus><%bar><%minus><%less>                                */ DEADTRANS( L'<'	,0xE71C	,0xE71E	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%bar><%minus><%less><%less>                         */ DEADTRANS( L'<'	,0xE71E	,0x2B34	,0x0000), // "<" ➔ "⬴" U+2B34 LEFTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE
-/*<!M><%minus><%bar><o>                                            */ DEADTRANS( L'o'	,0xE713	,0x2AF1	,0x0000), // "o" ➔ "⫱" U+2AF1 DOWN TACK WITH CIRCLE BELOW
-/*<!M><%minus><%bar><O>                                            */ DEADTRANS( L'O'	,0xE713	,0x2AF1	,0x0000), // "O" ➔ "⫱" U+2AF1 DOWN TACK WITH CIRCLE BELOW
-/*<!M><%minus><%bar><~nbspace>                                     */ DEADTRANS( 0x00A0	,0xE713	,0x2ADE	,0x0000), // " " ➔ "⫞" U+2ADE SHORT LEFT TACK
-/*<!M><%minus><%bar><~space>                                       */ DEADTRANS( L' '	,0xE713	,0x2ADE	,0x0000), // " " ➔ "⫞" U+2ADE SHORT LEFT TACK
-/*<!M><%minus><%braceleft>                                         */ DEADTRANS( L'{'	,0xE70E	,0xE71F	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceleft><%braceleft>                             */ DEADTRANS( L'{'	,0xE71F	,0xE720	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceleft><%braceleft><%hash>                      */ DEADTRANS( L'#'	,0xE720	,0xE721	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceleft><%braceleft><%hash><%hash>               */ DEADTRANS( L'#'	,0xE721	,0xE722	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceleft><%braceleft><%minus>                     */ DEADTRANS( L'-'	,0xE720	,0xE723	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceleft><%braceleft><%minus><%hash>              */ DEADTRANS( L'#'	,0xE723	,0xE724	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceleft><%hash>                                  */ DEADTRANS( L'#'	,0xE71F	,0xE725	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceleft><%hash><%hash>                           */ DEADTRANS( L'#'	,0xE725	,0xE726	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceleft><%minus>                                 */ DEADTRANS( L'-'	,0xE71F	,0xE727	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceleft><%minus><%braceleft>                     */ DEADTRANS( L'{'	,0xE727	,0xE728	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceleft><%minus><%braceleft><%hash>              */ DEADTRANS( L'#'	,0xE728	,0xE729	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceright>                                        */ DEADTRANS( L'}'	,0xE70E	,0xE72A	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%braceright><%braceright>                           */ DEADTRANS( L'}'	,0xE72A	,0xE72B	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%circum>                                            */ DEADTRANS( L'^'	,0xE70E	,0xE72C	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%circum><%hash>                                     */ DEADTRANS( L'#'	,0xE72C	,0xE72D	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%circum><%minus>                                    */ DEADTRANS( L'-'	,0xE72C	,0xE72E	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%circum><%minus><%hash>                             */ DEADTRANS( L'#'	,0xE72E	,0xE72F	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%circum><%minus><%hash><%hash>                      */ DEADTRANS( L'#'	,0xE72F	,0xE730	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%circum><%minus><%minus>                            */ DEADTRANS( L'-'	,0xE72E	,0xE731	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%circum><%percent>                                  */ DEADTRANS( L'%'	,0xE72C	,0xE732	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%circum><~nbspace>                                  */ DEADTRANS( 0x00A0	,0xE72C	,0x207B	,0x0000), // " " ➔ "⁻" U+207B SUPERSCRIPT MINUS
-/*<!M><%minus><%circum><~space>                                    */ DEADTRANS( L' '	,0xE72C	,0x207B	,0x0000), // " " ➔ "⁻" U+207B SUPERSCRIPT MINUS
-/*<!M><%minus><%colon>                                             */ DEADTRANS( L':'	,0xE70E	,0x2239	,0x0000), // ":" ➔ "∹" U+2239 EXCESS
-/*<!M><%minus><%comma>                                             */ DEADTRANS( L','	,0xE70E	,0xE733	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%comma><%exclam>                                    */ DEADTRANS( L'!'	,0xE733	,0xE734	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%comma><%exclam><%greater>                          */ DEADTRANS( L'>'	,0xE734	,0x2935	,0x0000), // ">" ➔ "⤵" U+2935 ARROW POINTING RIGHTWARDS THEN CURVING DOWNWARDS
-/*<!M><%minus><%comma><%excsection>                                */ DEADTRANS( 0x00A7	,0xE733	,0xE735	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%comma><%excsection><%greater>                      */ DEADTRANS( L'>'	,0xE735	,0x2935	,0x0000), // ">" ➔ "⤵" U+2935 ARROW POINTING RIGHTWARDS THEN CURVING DOWNWARDS
-/*<!M><%minus><%comma><%less>                                      */ DEADTRANS( L'<'	,0xE733	,0xE736	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%comma><%less><%exclam>                             */ DEADTRANS( L'!'	,0xE736	,0x2934	,0x0000), // "!" ➔ "⤴" U+2934 ARROW POINTING RIGHTWARDS THEN CURVING UPWARDS
-/*<!M><%minus><%comma><%less><%excsection>                         */ DEADTRANS( 0x00A7	,0xE736	,0x2934	,0x0000), // "§" ➔ "⤴" U+2934 ARROW POINTING RIGHTWARDS THEN CURVING UPWARDS
-/*<!M><%minus><%equal>                                             */ DEADTRANS( L'='	,0xE70E	,0xE737	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%equal><%bar>                                       */ DEADTRANS( L'|'	,0xE737	,0xE738	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%equal><%bar><%bar>                                 */ DEADTRANS( L'|'	,0xE738	,0xE739	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%equal><%bar><%bar><%bar>                           */ DEADTRANS( L'|'	,0xE739	,0x2A69	,0x0000), // "|" ➔ "⩩" U+2A69 TRIPLE HORIZONTAL BAR WITH TRIPLE VERTICAL STROKE
-/*<!M><%minus><%equal><%bar><%bar><~nbspace>                       */ DEADTRANS( 0x00A0	,0xE739	,0x2A68	,0x0000), // " " ➔ "⩨" U+2A68 TRIPLE HORIZONTAL BAR WITH DOUBLE VERTICAL STROKE
-/*<!M><%minus><%equal><%bar><%bar><~space>                         */ DEADTRANS( L' '	,0xE739	,0x2A68	,0x0000), // " " ➔ "⩨" U+2A68 TRIPLE HORIZONTAL BAR WITH DOUBLE VERTICAL STROKE
-/*<!M><%minus><%equal><%minus>                                     */ DEADTRANS( L'-'	,0xE737	,0x2263	,0x0000), // "-" ➔ "≣" U+2263 STRICTLY EQUIVALENT TO
-/*<!M><%minus><%equal><%slash>                                     */ DEADTRANS( L'/'	,0xE737	,0xE73A	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%equal><%slash><%slash>                             */ DEADTRANS( L'/'	,0xE73A	,0x29E5	,0x0000), // "/" ➔ "⧥" U+29E5 IDENTICAL TO AND SLANTED PARALLEL
-/*<!M><%minus><%equal><%slash><~nbspace>                           */ DEADTRANS( 0x00A0	,0xE73A	,0x2262	,0x0000), // " " ➔ "≢" U+2262 NOT IDENTICAL TO
-/*<!M><%minus><%equal><%slash><~space>                             */ DEADTRANS( L' '	,0xE73A	,0x2262	,0x0000), // " " ➔ "≢" U+2262 NOT IDENTICAL TO
-/*<!M><%minus><%equal><~nbspace>                                   */ DEADTRANS( 0x00A0	,0xE737	,0x2261	,0x0000), // " " ➔ "≡" U+2261 IDENTICAL TO
-/*<!M><%minus><%equal><~space>                                     */ DEADTRANS( L' '	,0xE737	,0x2261	,0x0000), // " " ➔ "≡" U+2261 IDENTICAL TO
-/*<!M><%minus><%grave>                                             */ DEADTRANS( L'`'	,0xE70E	,0xE73B	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%grave><%apostrophe>                                */ DEADTRANS( L'\''	,0xE73B	,0x2968	,0x0000), // "'" ➔ "⥨" U+2968 RIGHTWARDS HARPOON WITH BARB UP ABOVE LEFTWARDS HARPOON WITH BARB UP
-/*<!M><%minus><%grave><%aprightsingquotmark>                       */ DEADTRANS( 0x2019	,0xE73B	,0x2968	,0x0000), // "’" ➔ "⥨" U+2968 RIGHTWARDS HARPOON WITH BARB UP ABOVE LEFTWARDS HARPOON WITH BARB UP
-/*<!M><%minus><%grave><%bar>                                       */ DEADTRANS( L'|'	,0xE73B	,0x2953	,0x0000), // "|" ➔ "⥓" U+2953 RIGHTWARDS HARPOON WITH BARB UP TO BAR
-/*<!M><%minus><%grave><%grave>                                     */ DEADTRANS( L'`'	,0xE73B	,0xE73C	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%grave><%grave><%minus>                             */ DEADTRANS( L'-'	,0xE73C	,0xE73D	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%grave><%grave><%minus><%minus>                     */ DEADTRANS( L'-'	,0xE73D	,0xDCD3	,0x0000), // High surrogate: D83E; "-" ➔ "🣓" U+1F8D3 SHORT RIGHTWARDS HARPOON ABOVE LONG LEFTWARDS HARPOON
-/*<!M><%minus><%grave><%grave><%minus><~nbspace>                   */ DEADTRANS( 0x00A0	,0xE73D	,0x21CC	,0x0000), // " " ➔ "⇌" U+21CC RIGHTWARDS HARPOON OVER LEFTWARDS HARPOON
-/*<!M><%minus><%grave><%grave><%minus><~space>                     */ DEADTRANS( L' '	,0xE73D	,0x21CC	,0x0000), // " " ➔ "⇌" U+21CC RIGHTWARDS HARPOON OVER LEFTWARDS HARPOON
-/*<!M><%minus><%grave><%minus>                                     */ DEADTRANS( L'-'	,0xE73B	,0xE73E	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%grave><%minus><%apostrophe>                        */ DEADTRANS( L'\''	,0xE73E	,0x2964	,0x0000), // "'" ➔ "⥤" U+2964 RIGHTWARDS HARPOON WITH BARB UP ABOVE RIGHTWARDS HARPOON WITH BARB DOWN
-/*<!M><%minus><%grave><%minus><%aprightsingquotmark>               */ DEADTRANS( 0x2019	,0xE73E	,0x2964	,0x0000), // "’" ➔ "⥤" U+2964 RIGHTWARDS HARPOON WITH BARB UP ABOVE RIGHTWARDS HARPOON WITH BARB DOWN
-/*<!M><%minus><%grave><%underscore>                                */ DEADTRANS( L'_'	,0xE73B	,0x296C	,0x0000), // "_" ➔ "⥬" U+296C RIGHTWARDS HARPOON WITH BARB UP ABOVE LONG DASH
-/*<!M><%minus><%grave><~nbspace>                                   */ DEADTRANS( 0x00A0	,0xE73B	,0x21C0	,0x0000), // " " ➔ "⇀" U+21C0 RIGHTWARDS HARPOON WITH BARB UPWARDS
-/*<!M><%minus><%grave><~space>                                     */ DEADTRANS( L' '	,0xE73B	,0x21C0	,0x0000), // " " ➔ "⇀" U+21C0 RIGHTWARDS HARPOON WITH BARB UPWARDS
-/*<!M><%minus><%greater>                                           */ DEADTRANS( L'>'	,0xE70E	,0xE73F	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%greater><%bar>                                     */ DEADTRANS( L'|'	,0xE73F	,0x21E5	,0x0000), // "|" ➔ "⇥" U+21E5 RIGHTWARDS ARROW TO BAR
-/*<!M><%minus><%greater><%greater>                                 */ DEADTRANS( L'>'	,0xE73F	,0xE740	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%greater><%greater><~nbspace>                       */ DEADTRANS( 0x00A0	,0xE740	,0x21A0	,0x0000), // " " ➔ "↠" U+21A0 RIGHTWARDS TWO HEADED ARROW
-/*<!M><%minus><%greater><%greater><~space>                         */ DEADTRANS( L' '	,0xE740	,0x21A0	,0x0000), // " " ➔ "↠" U+21A0 RIGHTWARDS TWO HEADED ARROW
-/*<!M><%minus><%greater><%less>                                    */ DEADTRANS( L'<'	,0xE73F	,0xE741	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%greater><%less><%greater>                          */ DEADTRANS( L'>'	,0xE741	,0x291E	,0x0000), // ">" ➔ "⤞" U+291E RIGHTWARDS ARROW TO BLACK DIAMOND
-/*<!M><%minus><%greater><%less><%minus>                            */ DEADTRANS( L'-'	,0xE741	,0x21C4	,0x0000), // "-" ➔ "⇄" U+21C4 RIGHTWARDS ARROW OVER LEFTWARDS ARROW
-/*<!M><%minus><%greater><%less><%parenleft>                        */ DEADTRANS( L'('	,0xE741	,0x27E2	,0x0000), // "(" ➔ "⟢" U+27E2 WHITE CONCAVE-SIDED DIAMOND WITH LEFTWARDS TICK
-/*<!M><%minus><%greater><%less><%parenright>                       */ DEADTRANS( L')'	,0xE741	,0x27E2	,0x0000), // ")" ➔ "⟢" U+27E2 WHITE CONCAVE-SIDED DIAMOND WITH LEFTWARDS TICK
-/*<!M><%minus><%greater><%less><%period>                           */ DEADTRANS( L'.'	,0xE741	,0x2942	,0x0000), // "." ➔ "⥂" U+2942 RIGHTWARDS ARROW ABOVE SHORT LEFTWARDS ARROW
-/*<!M><%minus><%greater><%minus>                                   */ DEADTRANS( L'-'	,0xE73F	,0xE742	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%greater><%minus><%greater>                         */ DEADTRANS( L'>'	,0xE742	,0xE743	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%greater><%minus><%greater><%minus>                 */ DEADTRANS( L'-'	,0xE743	,0x21F6	,0x0000), // "-" ➔ "⇶" U+21F6 THREE RIGHTWARDS ARROWS
-/*<!M><%minus><%greater><%minus><%greater><~nbspace>               */ DEADTRANS( 0x00A0	,0xE743	,0x21C9	,0x0000), // " " ➔ "⇉" U+21C9 RIGHTWARDS PAIRED ARROWS
-/*<!M><%minus><%greater><%minus><%greater><~space>                 */ DEADTRANS( L' '	,0xE743	,0x21C9	,0x0000), // " " ➔ "⇉" U+21C9 RIGHTWARDS PAIRED ARROWS
-/*<!M><%minus><%greater><%plus>                                    */ DEADTRANS( L'+'	,0xE73F	,0x2945	,0x0000), // "+" ➔ "⥅" U+2945 RIGHTWARDS ARROW WITH PLUS BELOW
-/*<!M><%minus><%greater><%tilde>                                   */ DEADTRANS( L'~'	,0xE73F	,0xE744	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%greater><%tilde><%backslash>                       */ DEADTRANS( L'\\'	,0xE744	,0x2B4C	,0x0000), // "\" ➔ "⭌" U+2B4C RIGHTWARDS ARROW ABOVE REVERSE TILDE OPERATOR
-/*<!M><%minus><%greater><%tilde><%baperiodcentered>                */ DEADTRANS( 0x00B7	,0xE744	,0x2B4C	,0x0000), // "·" ➔ "⭌" U+2B4C RIGHTWARDS ARROW ABOVE REVERSE TILDE OPERATOR
-/*<!M><%minus><%greater><%tilde><%tilde>                           */ DEADTRANS( L'~'	,0xE744	,0xE745	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%greater><%tilde><%tilde><%backslash>               */ DEADTRANS( L'\\'	,0xE745	,0x2B48	,0x0000), // "\" ➔ "⭈" U+2B48 RIGHTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
-/*<!M><%minus><%greater><%tilde><%tilde><%baperiodcentered>        */ DEADTRANS( 0x00B7	,0xE745	,0x2B48	,0x0000), // "·" ➔ "⭈" U+2B48 RIGHTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
-/*<!M><%minus><%greater><%tilde><%tilde><~nbspace>                 */ DEADTRANS( 0x00A0	,0xE745	,0x2975	,0x0000), // " " ➔ "⥵" U+2975 RIGHTWARDS ARROW ABOVE ALMOST EQUAL TO
-/*<!M><%minus><%greater><%tilde><%tilde><~space>                   */ DEADTRANS( L' '	,0xE745	,0x2975	,0x0000), // " " ➔ "⥵" U+2975 RIGHTWARDS ARROW ABOVE ALMOST EQUAL TO
-/*<!M><%minus><%greater><%tilde><~nbspace>                         */ DEADTRANS( 0x00A0	,0xE744	,0x2974	,0x0000), // " " ➔ "⥴" U+2974 RIGHTWARDS ARROW ABOVE TILDE OPERATOR
-/*<!M><%minus><%greater><%tilde><~space>                           */ DEADTRANS( L' '	,0xE744	,0x2974	,0x0000), // " " ➔ "⥴" U+2974 RIGHTWARDS ARROW ABOVE TILDE OPERATOR
-/*<!M><%minus><%greater><3>                                        */ DEADTRANS( L'3'	,0xE73F	,0x21DB	,0x0000), // "3" ➔ "⇛" U+21DB RIGHTWARDS TRIPLE ARROW
-/*<!M><%minus><%greater><4>                                        */ DEADTRANS( L'4'	,0xE73F	,0x2B46	,0x0000), // "4" ➔ "⭆" U+2B46 RIGHTWARDS QUADRUPLE ARROW
-/*<!M><%minus><%greater><O>                                        */ DEADTRANS( L'O'	,0xE73F	,0x29B3	,0x0000), // "O" ➔ "⦳" U+29B3 EMPTY SET WITH RIGHT ARROW ABOVE
-/*<!M><%minus><%greater><~nbspace>                                 */ DEADTRANS( 0x00A0	,0xE73F	,0x2192	,0x0000), // " " ➔ "→" U+2192 RIGHTWARDS ARROW
-/*<!M><%minus><%greater><~space>                                   */ DEADTRANS( L' '	,0xE73F	,0x2192	,0x0000), // " " ➔ "→" U+2192 RIGHTWARDS ARROW
-/*<!M><%minus><%hash>                                              */ DEADTRANS( L'#'	,0xE70E	,0xE746	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%hash><%hash>                                       */ DEADTRANS( L'#'	,0xE746	,0xE747	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%hash><%hash><%hash>                                */ DEADTRANS( L'#'	,0xE747	,0xE748	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%hash><%hash><%hash><%hash>                         */ DEADTRANS( L'#'	,0xE748	,0xE749	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%hash><3>                                           */ DEADTRANS( L'3'	,0xE746	,0xE74A	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%hash><4>                                           */ DEADTRANS( L'4'	,0xE746	,0xE74B	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%less>                                              */ DEADTRANS( L'<'	,0xE70E	,0xE74C	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%less><%greater>                                    */ DEADTRANS( L'>'	,0xE74C	,0x27E2	,0x0000), // ">" ➔ "⟢" U+27E2 WHITE CONCAVE-SIDED DIAMOND WITH LEFTWARDS TICK
-/*<!M><%minus><%less><%less>                                       */ DEADTRANS( L'<'	,0xE74C	,0x291B	,0x0000), // "<" ➔ "⤛" U+291B LEFTWARDS DOUBLE ARROW-TAIL
-/*<!M><%minus><%less><%tilde>                                      */ DEADTRANS( L'~'	,0xE74C	,0xE74D	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%less><%tilde><%tilde>                              */ DEADTRANS( L'~'	,0xE74D	,0xE74E	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%less><%tilde><%tilde><%backslash>                  */ DEADTRANS( L'\\'	,0xE74E	,0x2B42	,0x0000), // "\" ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
-/*<!M><%minus><%less><%tilde><%tilde><%baperiodcentered>           */ DEADTRANS( 0x00B7	,0xE74E	,0x2B42	,0x0000), // "·" ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
-/*<!M><%minus><%less><%tilde><%tilde><~nbspace>                    */ DEADTRANS( 0x00A0	,0xE74E	,0x2B42	,0x0000), // " " ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
-/*<!M><%minus><%less><%tilde><%tilde><~space>                      */ DEADTRANS( L' '	,0xE74E	,0x2B42	,0x0000), // " " ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
-/*<!M><%minus><%less><~nbspace>                                    */ DEADTRANS( 0x00A0	,0xE74C	,0x2919	,0x0000), // " " ➔ "⤙" U+2919 LEFTWARDS ARROW-TAIL
-/*<!M><%minus><%less><~space>                                      */ DEADTRANS( L' '	,0xE74C	,0x2919	,0x0000), // " " ➔ "⤙" U+2919 LEFTWARDS ARROW-TAIL
-/*<!M><%minus><%minus>                                             */ DEADTRANS( L'-'	,0xE70E	,0xE74F	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%bar>                                       */ DEADTRANS( L'|'	,0xE74F	,0x22A3	,0x0000), // "|" ➔ "⊣" U+22A3 LEFT TACK
-/*<!M><%minus><%minus><%braceleft>                                 */ DEADTRANS( L'{'	,0xE74F	,0xE750	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%braceleft><%braceleft>                     */ DEADTRANS( L'{'	,0xE750	,0xE751	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%braceleft><%braceleft><%hash>              */ DEADTRANS( L'#'	,0xE751	,0xE752	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%circum>                                    */ DEADTRANS( L'^'	,0xE74F	,0xE753	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%circum><%hash>                             */ DEADTRANS( L'#'	,0xE753	,0xE754	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%circum><%hash><%hash>                      */ DEADTRANS( L'#'	,0xE754	,0xE755	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%circum><%minus>                            */ DEADTRANS( L'-'	,0xE753	,0xE756	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%grave>                                     */ DEADTRANS( L'`'	,0xE74F	,0xE757	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%grave><%grave>                             */ DEADTRANS( L'`'	,0xE757	,0xE758	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%grave><%grave><%minus>                     */ DEADTRANS( L'-'	,0xE758	,0xE759	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%grave><%grave><%minus><%minus>             */ DEADTRANS( L'-'	,0xE759	,0xDCD1	,0x0000), // High surrogate: D83E; "-" ➔ "🣑" U+1F8D1 LONG RIGHTWARDS HARPOON OVER LONG LEFTWARDS HARPOON
-/*<!M><%minus><%minus><%grave><%grave><%minus><~nbspace>           */ DEADTRANS( 0x00A0	,0xE759	,0xDCD2	,0x0000), // High surrogate: D83E; " " ➔ "🣒" U+1F8D2 LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
-/*<!M><%minus><%minus><%grave><%grave><%minus><~space>             */ DEADTRANS( L' '	,0xE759	,0xDCD2	,0x0000), // High surrogate: D83E; " " ➔ "🣒" U+1F8D2 LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
-/*<!M><%minus><%minus><%greater>                                   */ DEADTRANS( L'>'	,0xE74F	,0xE75A	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%greater><%less>                            */ DEADTRANS( L'<'	,0xE75A	,0xDCD0	,0x0000), // High surrogate: D83E; "<" ➔ "🣐" U+1F8D0 LONG RIGHTWARDS ARROW OVER LONG LEFTWARDS ARROW
-/*<!M><%minus><%minus><%greater><~nbspace>                         */ DEADTRANS( 0x00A0	,0xE75A	,0x27F6	,0x0000), // " " ➔ "⟶" U+27F6 LONG RIGHTWARDS ARROW
-/*<!M><%minus><%minus><%greater><~space>                           */ DEADTRANS( L' '	,0xE75A	,0x27F6	,0x0000), // " " ➔ "⟶" U+27F6 LONG RIGHTWARDS ARROW
-/*<!M><%minus><%minus><%hash>                                      */ DEADTRANS( L'#'	,0xE74F	,0xE75B	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%minus>                                     */ DEADTRANS( L'-'	,0xE74F	,0xE75C	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%minus><%bar>                               */ DEADTRANS( L'|'	,0xE75C	,0x27DE	,0x0000), // "|" ➔ "⟞" U+27DE LONG LEFT TACK
-/*<!M><%minus><%minus><%minus><%circum>                            */ DEADTRANS( L'^'	,0xE75C	,0xE75D	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%minus><%grave>                             */ DEADTRANS( L'`'	,0xE75C	,0xE75E	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%minus><%grave><%grave>                     */ DEADTRANS( L'`'	,0xE75E	,0xE75F	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%minus><%grave><%grave><%minus>             */ DEADTRANS( L'-'	,0xE75F	,0xE760	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%minus><%grave><%grave><%minus><%minus>     */ DEADTRANS( L'-'	,0xE760	,0xDCD1	,0x0000), // High surrogate: D83E; "-" ➔ "🣑" U+1F8D1 LONG RIGHTWARDS HARPOON OVER LONG LEFTWARDS HARPOON
-/*<!M><%minus><%minus><%minus><%grave><%grave><%minus><~nbspace>   */ DEADTRANS( 0x00A0	,0xE760	,0xDCD2	,0x0000), // High surrogate: D83E; " " ➔ "🣒" U+1F8D2 LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
-/*<!M><%minus><%minus><%minus><%grave><%grave><%minus><~space>     */ DEADTRANS( L' '	,0xE760	,0xDCD2	,0x0000), // High surrogate: D83E; " " ➔ "🣒" U+1F8D2 LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
-/*<!M><%minus><%minus><%minus><%greater>                           */ DEADTRANS( L'>'	,0xE75C	,0xE761	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><%minus><%greater><%less>                    */ DEADTRANS( L'<'	,0xE761	,0xDCD0	,0x0000), // High surrogate: D83E; "<" ➔ "🣐" U+1F8D0 LONG RIGHTWARDS ARROW OVER LONG LEFTWARDS ARROW
-/*<!M><%minus><%minus><%minus><%minus>                             */ DEADTRANS( L'-'	,0xE75C	,0x2014	,0x0000), // "-" ➔ "—" U+2014 EM DASH
-/*<!M><%minus><%minus><A>                                          */ DEADTRANS( L'A'	,0xE74F	,0x2A5E	,0x0000), // "A" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
-/*<!M><%minus><%minus><a>                                          */ DEADTRANS( L'a'	,0xE74F	,0x2A5E	,0x0000), // "a" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
-/*<!M><%minus><%minus><v>                                          */ DEADTRANS( L'v'	,0xE74F	,0xE762	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><V>                                          */ DEADTRANS( L'V'	,0xE74F	,0xE763	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%minus><v><%backslash>                              */ DEADTRANS( L'\\'	,0xE762	,0x2A5E	,0x0000), // "\" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
-/*<!M><%minus><%minus><V><%backslash>                              */ DEADTRANS( L'\\'	,0xE763	,0x2A5E	,0x0000), // "\" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
-/*<!M><%minus><%minus><v><%baperiodcentered>                       */ DEADTRANS( 0x00B7	,0xE762	,0x2A5E	,0x0000), // "·" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
-/*<!M><%minus><%minus><V><%baperiodcentered>                       */ DEADTRANS( 0x00B7	,0xE763	,0x2A5E	,0x0000), // "·" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
-/*<!M><%minus><%minus><v><%percent>                                */ DEADTRANS( L'%'	,0xE762	,0x2A5E	,0x0000), // "%" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
-/*<!M><%minus><%minus><V><%percent>                                */ DEADTRANS( L'%'	,0xE763	,0x2A5E	,0x0000), // "%" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
-/*<!M><%minus><%minus><v><~nbspace>                                */ DEADTRANS( 0x00A0	,0xE762	,0x2A62	,0x0000), // " " ➔ "⩢" U+2A62 LOGICAL OR WITH DOUBLE OVERBAR
-/*<!M><%minus><%minus><V><~nbspace>                                */ DEADTRANS( 0x00A0	,0xE763	,0x2A62	,0x0000), // " " ➔ "⩢" U+2A62 LOGICAL OR WITH DOUBLE OVERBAR
-/*<!M><%minus><%minus><v><~space>                                  */ DEADTRANS( L' '	,0xE762	,0x2A62	,0x0000), // " " ➔ "⩢" U+2A62 LOGICAL OR WITH DOUBLE OVERBAR
-/*<!M><%minus><%minus><V><~space>                                  */ DEADTRANS( L' '	,0xE763	,0x2A62	,0x0000), // " " ➔ "⩢" U+2A62 LOGICAL OR WITH DOUBLE OVERBAR
-/*<!M><%minus><%parenleft>                                         */ DEADTRANS( L'('	,0xE70E	,0xE764	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%parenleft><%less>                                  */ DEADTRANS( L'<'	,0xE764	,0x29AB	,0x0000), // "<" ➔ "⦫" U+29AB MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING DOWN AND LEFT
-/*<!M><%minus><%parenleft><%parenleft>                             */ DEADTRANS( L'('	,0xE764	,0xDEFB	,0x0000), // High surrogate: D833; "(" ➔ "𜻻" U+1CEFB MEASURED ANGLE WITH DOUBLE CONCAVE ARC
-/*<!M><%minus><%parenleft><%parenright>                            */ DEADTRANS( L')'	,0xE764	,0x29FF	,0x0000), // ")" ➔ "⧿" U+29FF MINY
-/*<!M><%minus><%parenleft><%slash>                                 */ DEADTRANS( L'/'	,0xE764	,0xDEFA	,0x0000), // High surrogate: D833; "/" ➔ "𜻺" U+1CEFA MEASURED ANGLE WITH CONCAVE ARC
-/*<!M><%minus><%parenright>                                        */ DEADTRANS( L')'	,0xE70E	,0xE765	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%parenright><%parenleft>                            */ DEADTRANS( L'('	,0xE765	,0x29FF	,0x0000), // "(" ➔ "⧿" U+29FF MINY
-/*<!M><%minus><%parenright><%parenright>                           */ DEADTRANS( L')'	,0xE765	,0xDEF9	,0x0000), // High surrogate: D833; ")" ➔ "𜻹" U+1CEF9 MEASURED ANGLE WITH DOUBLE ARC
-/*<!M><%minus><%parenright><%slash>                                */ DEADTRANS( L'/'	,0xE765	,0xE766	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%parenright><%slash><%greater>                      */ DEADTRANS( L'>'	,0xE766	,0x29A8	,0x0000), // ">" ➔ "⦨" U+29A8 MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING UP AND RIGHT
-/*<!M><%minus><%parenright><%slash><~nbspace>                      */ DEADTRANS( 0x00A0	,0xE766	,0x2221	,0x0000), // " " ➔ "∡" U+2221 MEASURED ANGLE
-/*<!M><%minus><%parenright><%slash><~space>                        */ DEADTRANS( L' '	,0xE766	,0x2221	,0x0000), // " " ➔ "∡" U+2221 MEASURED ANGLE
-/*<!M><%minus><%percent>                                           */ DEADTRANS( L'%'	,0xE70E	,0xE767	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%percent><%circum>                                  */ DEADTRANS( L'^'	,0xE767	,0xE768	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%percent><%hash>                                    */ DEADTRANS( L'#'	,0xE767	,0xE769	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%period>                                            */ DEADTRANS( L'.'	,0xE70E	,0xE76A	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%period><~nbspace>                                  */ DEADTRANS( 0x00A0	,0xE76A	,0x2A2A	,0x0000), // " " ➔ "⨪" U+2A2A MINUS SIGN WITH DOT BELOW
-/*<!M><%minus><%period><~space>                                    */ DEADTRANS( L' '	,0xE76A	,0x2A2A	,0x0000), // " " ➔ "⨪" U+2A2A MINUS SIGN WITH DOT BELOW
-/*<!M><%minus><%plus>                                              */ DEADTRANS( L'+'	,0xE70E	,0x2213	,0x0000), // "+" ➔ "∓" U+2213 MINUS-OR-PLUS SIGN
-/*<!M><%minus><%slash>                                             */ DEADTRANS( L'/'	,0xE70E	,0xE76B	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%slash><%bar>                                       */ DEADTRANS( L'|'	,0xE76B	,0x27C0	,0x0000), // "|" ➔ "⟀" U+27C0 THREE DIMENSIONAL ANGLE
-/*<!M><%minus><%slash><%slash>                                     */ DEADTRANS( L'/'	,0xE76B	,0xDCD7	,0x0000), // High surrogate: D83E; "/" ➔ "🣗" U+1F8D7 LONG RIGHTWARDS ARROW WITH DOUBLE SLASH
-/*<!M><%minus><%slash><%underscore>                                */ DEADTRANS( L'_'	,0xE76B	,0x29A4	,0x0000), // "_" ➔ "⦤" U+29A4 ANGLE WITH UNDERBAR
-/*<!M><%minus><%slash><s>                                          */ DEADTRANS( L's'	,0xE76B	,0x299E	,0x0000), // "s" ➔ "⦞" U+299E ANGLE WITH S INSIDE
-/*<!M><%minus><%slash><S>                                          */ DEADTRANS( L'S'	,0xE76B	,0x299E	,0x0000), // "S" ➔ "⦞" U+299E ANGLE WITH S INSIDE
-/*<!M><%minus><%slash><~nbspace>                                   */ DEADTRANS( 0x00A0	,0xE76B	,0x2220	,0x0000), // " " ➔ "∠" U+2220 ANGLE
-/*<!M><%minus><%slash><~space>                                     */ DEADTRANS( L' '	,0xE76B	,0x2220	,0x0000), // " " ➔ "∠" U+2220 ANGLE
-/*<!M><%minus><%tilde>                                             */ DEADTRANS( L'~'	,0xE70E	,0x2242	,0x0000), // "~" ➔ "≂" U+2242 MINUS TILDE
-/*<!M><%minus><%underscore>                                        */ DEADTRANS( L'_'	,0xE70E	,0xE76C	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><%underscore><~nbspace>                              */ DEADTRANS( 0x00A0	,0xE76C	,0x208B	,0x0000), // " " ➔ "₋" U+208B SUBSCRIPT MINUS
-/*<!M><%minus><%underscore><~space>                                */ DEADTRANS( L' '	,0xE76C	,0x208B	,0x0000), // " " ➔ "₋" U+208B SUBSCRIPT MINUS
-/*<!M><%minus><0>                                                  */ DEADTRANS( L'0'	,0xE70E	,0xE76D	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><0><%minus>                                          */ DEADTRANS( L'-'	,0xE76D	,0xE76E	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><0><%minus><%greater>                                */ DEADTRANS( L'>'	,0xE76E	,0x290D	,0x0000), // ">" ➔ "⤍" U+290D RIGHTWARDS DOUBLE DASH ARROW
-/*<!M><%minus><0><%minus><0>                                       */ DEADTRANS( L'0'	,0xE76E	,0xE76F	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><0><%minus><0><%minus>                               */ DEADTRANS( L'-'	,0xE76F	,0xE770	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><0><%minus><0><%minus><%greater>                     */ DEADTRANS( L'>'	,0xE770	,0xE771	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><0><%minus><0><%minus><%greater><%greater>           */ DEADTRANS( L'>'	,0xE771	,0x2910	,0x0000), // ">" ➔ "⤐" U+2910 RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
-/*<!M><%minus><0><%minus><0><%minus><%greater><~nbspace>           */ DEADTRANS( 0x00A0	,0xE771	,0x290F	,0x0000), // " " ➔ "⤏" U+290F RIGHTWARDS TRIPLE DASH ARROW
-/*<!M><%minus><0><%minus><0><%minus><%greater><~space>             */ DEADTRANS( L' '	,0xE771	,0x290F	,0x0000), // " " ➔ "⤏" U+290F RIGHTWARDS TRIPLE DASH ARROW
-/*<!M><%minus><1>                                                  */ DEADTRANS( L'1'	,0xE70E	,0x2014	,0x0000), // "1" ➔ "—" U+2014 EM DASH
-/*<!M><%minus><2>                                                  */ DEADTRANS( L'2'	,0xE70E	,0x2E3A	,0x0000), // "2" ➔ "⸺" U+2E3A TWO-EM DASH
-/*<!M><%minus><3>                                                  */ DEADTRANS( L'3'	,0xE70E	,0x2E3B	,0x0000), // "3" ➔ "⸻" U+2E3B THREE-EM DASH
-/*<!M><%minus><4>                                                  */ DEADTRANS( L'4'	,0xE70E	,0x2010	,0x0000), // "4" ➔ "‐" U+2010 HYPHEN
-/*<!M><%minus><5>                                                  */ DEADTRANS( L'5'	,0xE70E	,0x2013	,0x0000), // "5" ➔ "–" U+2013 EN DASH
-/*<!M><%minus><6>                                                  */ DEADTRANS( L'6'	,0xE70E	,0x2011	,0x0000), // "6" ➔ "‑" U+2011 NON-BREAKING HYPHEN
-/*<!M><%minus><7>                                                  */ DEADTRANS( L'7'	,0xE70E	,0x2015	,0x0000), // "7" ➔ "―" U+2015 HORIZONTAL BAR
-/*<!M><%minus><8>                                                  */ DEADTRANS( L'8'	,0xE70E	,0x2E40	,0x0000), // "8" ➔ "⹀" U+2E40 DOUBLE HYPHEN
-/*<!M><%minus><9>                                                  */ DEADTRANS( L'9'	,0xE70E	,0x2012	,0x0000), // "9" ➔ "‒" U+2012 FIGURE DASH
-/*<!M><%minus><e>                                                  */ DEADTRANS( L'e'	,0xE70E	,0x22F2	,0x0000), // "e" ➔ "⋲" U+22F2 ELEMENT OF WITH LONG HORIZONTAL STROKE
-/*<!M><%minus><j>                                                  */ DEADTRANS( L'j'	,0xE70E	,0x297D	,0x0000), // "j" ➔ "⥽" U+297D RIGHT FISH TAIL
-/*<!M><%minus><J>                                                  */ DEADTRANS( L'J'	,0xE70E	,0x297D	,0x0000), // "J" ➔ "⥽" U+297D RIGHT FISH TAIL
-/*<!M><%minus><o>                                                  */ DEADTRANS( L'o'	,0xE70E	,0xE772	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus>                                                     */ DEADTRANS( L'-'	,0x00A6	,0xE70F	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%apostrophe>                                        */ DEADTRANS( L'\''	,0xE70F	,0xE710	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%apostrophe><%apostrophe>                           */ DEADTRANS( L'\''	,0xE710	,0x22B9	,0x0000), // "'" ➔ "⊹" U+22B9 HERMITIAN CONJUGATE MATRIX
+/*<!M><%minus><%apostrophe><%bar>                                  */ DEADTRANS( L'|'	,0xE710	,0x2957	,0x0000), // "|" ➔ "⥗" U+2957 RIGHTWARDS HARPOON WITH BARB DOWN TO BAR
+/*<!M><%minus><%apostrophe><%circum>                               */ DEADTRANS( L'^'	,0xE710	,0x2A3C	,0x0000), // "^" ➔ "⨼" U+2A3C INTERIOR PRODUCT
+/*<!M><%minus><%apostrophe><%grave>                                */ DEADTRANS( L'`'	,0xE710	,0x2969	,0x0000), // "`" ➔ "⥩" U+2969 RIGHTWARDS HARPOON WITH BARB DOWN ABOVE LEFTWARDS HARPOON WITH BARB DOWN
+/*<!M><%minus><%apostrophe><%minus>                                */ DEADTRANS( L'-'	,0xE710	,0x2AE0	,0x0000), // "-" ➔ "⫠" U+2AE0 SHORT UP TACK
+/*<!M><%minus><%apostrophe><~nbspace>                              */ DEADTRANS( 0x00A0	,0xE710	,0x21C1	,0x0000), // " " ➔ "⇁" U+21C1 RIGHTWARDS HARPOON WITH BARB DOWNWARDS
+/*<!M><%minus><%apostrophe><~space>                                */ DEADTRANS( L' '	,0xE710	,0x21C1	,0x0000), // " " ➔ "⇁" U+21C1 RIGHTWARDS HARPOON WITH BARB DOWNWARDS
+/*<!M><%minus><%aprightsingquotmark>                               */ DEADTRANS( 0x2019	,0xE70F	,0xE711	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%aprightsingquotmark><%aprightsingquotmark>         */ DEADTRANS( 0x2019	,0xE711	,0x22B9	,0x0000), // "’" ➔ "⊹" U+22B9 HERMITIAN CONJUGATE MATRIX
+/*<!M><%minus><%aprightsingquotmark><%bar>                         */ DEADTRANS( L'|'	,0xE711	,0x2957	,0x0000), // "|" ➔ "⥗" U+2957 RIGHTWARDS HARPOON WITH BARB DOWN TO BAR
+/*<!M><%minus><%aprightsingquotmark><%grave>                       */ DEADTRANS( L'`'	,0xE711	,0x2969	,0x0000), // "`" ➔ "⥩" U+2969 RIGHTWARDS HARPOON WITH BARB DOWN ABOVE LEFTWARDS HARPOON WITH BARB DOWN
+/*<!M><%minus><%aprightsingquotmark><%minus>                       */ DEADTRANS( L'-'	,0xE711	,0x2AE0	,0x0000), // "-" ➔ "⫠" U+2AE0 SHORT UP TACK
+/*<!M><%minus><%aprightsingquotmark><~nbspace>                     */ DEADTRANS( 0x00A0	,0xE711	,0x21C1	,0x0000), // " " ➔ "⇁" U+21C1 RIGHTWARDS HARPOON WITH BARB DOWNWARDS
+/*<!M><%minus><%aprightsingquotmark><~space>                       */ DEADTRANS( L' '	,0xE711	,0x21C1	,0x0000), // " " ➔ "⇁" U+21C1 RIGHTWARDS HARPOON WITH BARB DOWNWARDS
+/*<!M><%minus><%backslash>                                         */ DEADTRANS( L'\\'	,0xE70F	,0xE712	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%backslash><~nbspace>                               */ DEADTRANS( 0x00A0	,0xE712	,0x29A6	,0x0000), // " " ➔ "⦦" U+29A6 OBLIQUE ANGLE OPENING UP
+/*<!M><%minus><%backslash><~space>                                 */ DEADTRANS( L' '	,0xE712	,0x29A6	,0x0000), // " " ➔ "⦦" U+29A6 OBLIQUE ANGLE OPENING UP
+/*<!M><%minus><%baperiodcentered>                                  */ DEADTRANS( 0x00B7	,0xE70F	,0xE713	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%baperiodcentered><~nbspace>                        */ DEADTRANS( 0x00A0	,0xE713	,0x29A6	,0x0000), // " " ➔ "⦦" U+29A6 OBLIQUE ANGLE OPENING UP
+/*<!M><%minus><%baperiodcentered><~space>                          */ DEADTRANS( L' '	,0xE713	,0x29A6	,0x0000), // " " ➔ "⦦" U+29A6 OBLIQUE ANGLE OPENING UP
+/*<!M><%minus><%bar>                                               */ DEADTRANS( L'|'	,0xE70F	,0xE714	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%bar>                                         */ DEADTRANS( L'|'	,0xE714	,0xE715	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%bar><%bar>                                   */ DEADTRANS( L'|'	,0xE715	,0x2AF5	,0x0000), // "|" ➔ "⫵" U+2AF5 TRIPLE VERTICAL BAR WITH HORIZONTAL STROKE
+/*<!M><%minus><%bar><%bar><%greater>                               */ DEADTRANS( L'>'	,0xE715	,0xE716	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%bar><%greater><%greater>                     */ DEADTRANS( L'>'	,0xE716	,0x2901	,0x0000), // ">" ➔ "⤁" U+2901 RIGHTWARDS TWO-HEADED ARROW WITH DOUBLE VERTICAL STROKE
+/*<!M><%minus><%bar><%bar><%greater><~nbspace>                     */ DEADTRANS( 0x00A0	,0xE716	,0x21FB	,0x0000), // " " ➔ "⇻" U+21FB RIGHTWARDS ARROW WITH DOUBLE VERTICAL STROKE
+/*<!M><%minus><%bar><%bar><%greater><~space>                       */ DEADTRANS( L' '	,0xE716	,0x21FB	,0x0000), // " " ➔ "⇻" U+21FB RIGHTWARDS ARROW WITH DOUBLE VERTICAL STROKE
+/*<!M><%minus><%bar><%bar><%less>                                  */ DEADTRANS( L'<'	,0xE715	,0xE717	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%bar><%less><%less>                           */ DEADTRANS( L'<'	,0xE717	,0x2B35	,0x0000), // "<" ➔ "⬵" U+2B35 LEFTWARDS TWO-HEADED ARROW WITH DOUBLE VERTICAL STROKE
+/*<!M><%minus><%bar><%bar><%minus>                                 */ DEADTRANS( L'-'	,0xE715	,0xE718	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%bar><%minus><%greater>                       */ DEADTRANS( L'>'	,0xE718	,0xE719	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%bar><%minus><%greater><%greater>             */ DEADTRANS( L'>'	,0xE719	,0x2901	,0x0000), // ">" ➔ "⤁" U+2901 RIGHTWARDS TWO-HEADED ARROW WITH DOUBLE VERTICAL STROKE
+/*<!M><%minus><%bar><%bar><%minus><%greater><~nbspace>             */ DEADTRANS( 0x00A0	,0xE719	,0x21FB	,0x0000), // " " ➔ "⇻" U+21FB RIGHTWARDS ARROW WITH DOUBLE VERTICAL STROKE
+/*<!M><%minus><%bar><%bar><%minus><%greater><~space>               */ DEADTRANS( L' '	,0xE719	,0x21FB	,0x0000), // " " ➔ "⇻" U+21FB RIGHTWARDS ARROW WITH DOUBLE VERTICAL STROKE
+/*<!M><%minus><%bar><%bar><%minus><%less>                          */ DEADTRANS( L'<'	,0xE718	,0xE71A	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%bar><%minus><%less><%less>                   */ DEADTRANS( L'<'	,0xE71A	,0x2B35	,0x0000), // "<" ➔ "⬵" U+2B35 LEFTWARDS TWO-HEADED ARROW WITH DOUBLE VERTICAL STROKE
+/*<!M><%minus><%bar><%bar><%minus><~nbspace>                       */ DEADTRANS( 0x00A0	,0xE718	,0x27DB	,0x0000), // " " ➔ "⟛" U+27DB LEFT AND RIGHT TACK
+/*<!M><%minus><%bar><%bar><%minus><~space>                         */ DEADTRANS( L' '	,0xE718	,0x27DB	,0x0000), // " " ➔ "⟛" U+27DB LEFT AND RIGHT TACK
+/*<!M><%minus><%bar><%bar><~nbspace>                               */ DEADTRANS( 0x00A0	,0xE715	,0x2AE3	,0x0000), // " " ➔ "⫣" U+2AE3 DOUBLE VERTICAL BAR LEFT TURNSTILE
+/*<!M><%minus><%bar><%bar><~space>                                 */ DEADTRANS( L' '	,0xE715	,0x2AE3	,0x0000), // " " ➔ "⫣" U+2AE3 DOUBLE VERTICAL BAR LEFT TURNSTILE
+/*<!M><%minus><%bar><%greater>                                     */ DEADTRANS( L'>'	,0xE714	,0xE71B	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%greater><%greater>                           */ DEADTRANS( L'>'	,0xE71B	,0x2900	,0x0000), // ">" ➔ "⤀" U+2900 RIGHTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE
+/*<!M><%minus><%bar><%greater><~nbspace>                           */ DEADTRANS( 0x00A0	,0xE71B	,0x21FE	,0x0000), // " " ➔ "⇾" U+21FE RIGHTWARDS OPEN-HEADED ARROW
+/*<!M><%minus><%bar><%greater><~space>                             */ DEADTRANS( L' '	,0xE71B	,0x21FE	,0x0000), // " " ➔ "⇾" U+21FE RIGHTWARDS OPEN-HEADED ARROW
+/*<!M><%minus><%bar><%less>                                        */ DEADTRANS( L'<'	,0xE714	,0xE71C	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%less><%less>                                 */ DEADTRANS( L'<'	,0xE71C	,0x2B34	,0x0000), // "<" ➔ "⬴" U+2B34 LEFTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE
+/*<!M><%minus><%bar><%minus>                                       */ DEADTRANS( L'-'	,0xE714	,0xE71D	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%minus><%greater>                             */ DEADTRANS( L'>'	,0xE71D	,0xE71E	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%minus><%greater><%greater>                   */ DEADTRANS( L'>'	,0xE71E	,0x2900	,0x0000), // ">" ➔ "⤀" U+2900 RIGHTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE
+/*<!M><%minus><%bar><%minus><%greater><~nbspace>                   */ DEADTRANS( 0x00A0	,0xE71E	,0x21F8	,0x0000), // " " ➔ "⇸" U+21F8 RIGHTWARDS ARROW WITH VERTICAL STROKE
+/*<!M><%minus><%bar><%minus><%greater><~space>                     */ DEADTRANS( L' '	,0xE71E	,0x21F8	,0x0000), // " " ➔ "⇸" U+21F8 RIGHTWARDS ARROW WITH VERTICAL STROKE
+/*<!M><%minus><%bar><%minus><%less>                                */ DEADTRANS( L'<'	,0xE71D	,0xE71F	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%bar><%minus><%less><%less>                         */ DEADTRANS( L'<'	,0xE71F	,0x2B34	,0x0000), // "<" ➔ "⬴" U+2B34 LEFTWARDS TWO-HEADED ARROW WITH VERTICAL STROKE
+/*<!M><%minus><%bar><o>                                            */ DEADTRANS( L'o'	,0xE714	,0x2AF1	,0x0000), // "o" ➔ "⫱" U+2AF1 DOWN TACK WITH CIRCLE BELOW
+/*<!M><%minus><%bar><O>                                            */ DEADTRANS( L'O'	,0xE714	,0x2AF1	,0x0000), // "O" ➔ "⫱" U+2AF1 DOWN TACK WITH CIRCLE BELOW
+/*<!M><%minus><%bar><~nbspace>                                     */ DEADTRANS( 0x00A0	,0xE714	,0x2ADE	,0x0000), // " " ➔ "⫞" U+2ADE SHORT LEFT TACK
+/*<!M><%minus><%bar><~space>                                       */ DEADTRANS( L' '	,0xE714	,0x2ADE	,0x0000), // " " ➔ "⫞" U+2ADE SHORT LEFT TACK
+/*<!M><%minus><%braceleft>                                         */ DEADTRANS( L'{'	,0xE70F	,0xE720	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceleft><%braceleft>                             */ DEADTRANS( L'{'	,0xE720	,0xE721	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceleft><%braceleft><%hash>                      */ DEADTRANS( L'#'	,0xE721	,0xE722	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceleft><%braceleft><%hash><%hash>               */ DEADTRANS( L'#'	,0xE722	,0xE723	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceleft><%braceleft><%minus>                     */ DEADTRANS( L'-'	,0xE721	,0xE724	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceleft><%braceleft><%minus><%hash>              */ DEADTRANS( L'#'	,0xE724	,0xE725	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceleft><%hash>                                  */ DEADTRANS( L'#'	,0xE720	,0xE726	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceleft><%hash><%hash>                           */ DEADTRANS( L'#'	,0xE726	,0xE727	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceleft><%minus>                                 */ DEADTRANS( L'-'	,0xE720	,0xE728	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceleft><%minus><%braceleft>                     */ DEADTRANS( L'{'	,0xE728	,0xE729	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceleft><%minus><%braceleft><%hash>              */ DEADTRANS( L'#'	,0xE729	,0xE72A	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceright>                                        */ DEADTRANS( L'}'	,0xE70F	,0xE72B	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%braceright><%braceright>                           */ DEADTRANS( L'}'	,0xE72B	,0xE72C	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%circum>                                            */ DEADTRANS( L'^'	,0xE70F	,0xE72D	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%circum><%hash>                                     */ DEADTRANS( L'#'	,0xE72D	,0xE72E	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%circum><%minus>                                    */ DEADTRANS( L'-'	,0xE72D	,0xE72F	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%circum><%minus><%hash>                             */ DEADTRANS( L'#'	,0xE72F	,0xE730	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%circum><%minus><%hash><%hash>                      */ DEADTRANS( L'#'	,0xE730	,0xE731	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%circum><%minus><%minus>                            */ DEADTRANS( L'-'	,0xE72F	,0xE732	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%circum><%percent>                                  */ DEADTRANS( L'%'	,0xE72D	,0xE733	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%circum><~nbspace>                                  */ DEADTRANS( 0x00A0	,0xE72D	,0x207B	,0x0000), // " " ➔ "⁻" U+207B SUPERSCRIPT MINUS
+/*<!M><%minus><%circum><~space>                                    */ DEADTRANS( L' '	,0xE72D	,0x207B	,0x0000), // " " ➔ "⁻" U+207B SUPERSCRIPT MINUS
+/*<!M><%minus><%colon>                                             */ DEADTRANS( L':'	,0xE70F	,0x2239	,0x0000), // ":" ➔ "∹" U+2239 EXCESS
+/*<!M><%minus><%comma>                                             */ DEADTRANS( L','	,0xE70F	,0xE734	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%comma><%exclam>                                    */ DEADTRANS( L'!'	,0xE734	,0xE735	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%comma><%exclam><%greater>                          */ DEADTRANS( L'>'	,0xE735	,0x2935	,0x0000), // ">" ➔ "⤵" U+2935 ARROW POINTING RIGHTWARDS THEN CURVING DOWNWARDS
+/*<!M><%minus><%comma><%excsection>                                */ DEADTRANS( 0x00A7	,0xE734	,0xE736	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%comma><%excsection><%greater>                      */ DEADTRANS( L'>'	,0xE736	,0x2935	,0x0000), // ">" ➔ "⤵" U+2935 ARROW POINTING RIGHTWARDS THEN CURVING DOWNWARDS
+/*<!M><%minus><%comma><%less>                                      */ DEADTRANS( L'<'	,0xE734	,0xE737	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%comma><%less><%exclam>                             */ DEADTRANS( L'!'	,0xE737	,0x2934	,0x0000), // "!" ➔ "⤴" U+2934 ARROW POINTING RIGHTWARDS THEN CURVING UPWARDS
+/*<!M><%minus><%comma><%less><%excsection>                         */ DEADTRANS( 0x00A7	,0xE737	,0x2934	,0x0000), // "§" ➔ "⤴" U+2934 ARROW POINTING RIGHTWARDS THEN CURVING UPWARDS
+/*<!M><%minus><%comma><%minus>                                     */ DEADTRANS( L'-'	,0xE734	,0xE738	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%comma><%minus><%comma>                             */ DEADTRANS( L','	,0xE738	,0xE739	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%comma><%minus><%comma><%minus>                     */ DEADTRANS( L'-'	,0xE739	,0xE73A	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%comma><%minus><%comma><%minus><%greater>           */ DEADTRANS( L'>'	,0xE73A	,0xE73B	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%comma><%minus><%comma><%minus><%greater><%greater> */ DEADTRANS( L'>'	,0xE73B	,0x2910	,0x0000), // ">" ➔ "⤐" U+2910 RIGHTWARDS TWO-HEADED TRIPLE DASH ARROW
+/*<!M><%minus><%comma><%minus><%comma><%minus><%greater><~nbspace> */ DEADTRANS( 0x00A0	,0xE73B	,0x290F	,0x0000), // " " ➔ "⤏" U+290F RIGHTWARDS TRIPLE DASH ARROW
+/*<!M><%minus><%comma><%minus><%comma><%minus><%greater><~space>   */ DEADTRANS( L' '	,0xE73B	,0x290F	,0x0000), // " " ➔ "⤏" U+290F RIGHTWARDS TRIPLE DASH ARROW
+/*<!M><%minus><%comma><%minus><%greater>                           */ DEADTRANS( L'>'	,0xE738	,0x290D	,0x0000), // ">" ➔ "⤍" U+290D RIGHTWARDS DOUBLE DASH ARROW
+/*<!M><%minus><%equal>                                             */ DEADTRANS( L'='	,0xE70F	,0xE73C	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%equal><%bar>                                       */ DEADTRANS( L'|'	,0xE73C	,0xE73D	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%equal><%bar><%bar>                                 */ DEADTRANS( L'|'	,0xE73D	,0xE73E	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%equal><%bar><%bar><%bar>                           */ DEADTRANS( L'|'	,0xE73E	,0x2A69	,0x0000), // "|" ➔ "⩩" U+2A69 TRIPLE HORIZONTAL BAR WITH TRIPLE VERTICAL STROKE
+/*<!M><%minus><%equal><%bar><%bar><~nbspace>                       */ DEADTRANS( 0x00A0	,0xE73E	,0x2A68	,0x0000), // " " ➔ "⩨" U+2A68 TRIPLE HORIZONTAL BAR WITH DOUBLE VERTICAL STROKE
+/*<!M><%minus><%equal><%bar><%bar><~space>                         */ DEADTRANS( L' '	,0xE73E	,0x2A68	,0x0000), // " " ➔ "⩨" U+2A68 TRIPLE HORIZONTAL BAR WITH DOUBLE VERTICAL STROKE
+/*<!M><%minus><%equal><%minus>                                     */ DEADTRANS( L'-'	,0xE73C	,0x2263	,0x0000), // "-" ➔ "≣" U+2263 STRICTLY EQUIVALENT TO
+/*<!M><%minus><%equal><%slash>                                     */ DEADTRANS( L'/'	,0xE73C	,0xE73F	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%equal><%slash><%slash>                             */ DEADTRANS( L'/'	,0xE73F	,0x29E5	,0x0000), // "/" ➔ "⧥" U+29E5 IDENTICAL TO AND SLANTED PARALLEL
+/*<!M><%minus><%equal><%slash><~nbspace>                           */ DEADTRANS( 0x00A0	,0xE73F	,0x2262	,0x0000), // " " ➔ "≢" U+2262 NOT IDENTICAL TO
+/*<!M><%minus><%equal><%slash><~space>                             */ DEADTRANS( L' '	,0xE73F	,0x2262	,0x0000), // " " ➔ "≢" U+2262 NOT IDENTICAL TO
+/*<!M><%minus><%equal><~nbspace>                                   */ DEADTRANS( 0x00A0	,0xE73C	,0x2261	,0x0000), // " " ➔ "≡" U+2261 IDENTICAL TO
+/*<!M><%minus><%equal><~space>                                     */ DEADTRANS( L' '	,0xE73C	,0x2261	,0x0000), // " " ➔ "≡" U+2261 IDENTICAL TO
+/*<!M><%minus><%grave>                                             */ DEADTRANS( L'`'	,0xE70F	,0xE740	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%grave><%apostrophe>                                */ DEADTRANS( L'\''	,0xE740	,0x2968	,0x0000), // "'" ➔ "⥨" U+2968 RIGHTWARDS HARPOON WITH BARB UP ABOVE LEFTWARDS HARPOON WITH BARB UP
+/*<!M><%minus><%grave><%aprightsingquotmark>                       */ DEADTRANS( 0x2019	,0xE740	,0x2968	,0x0000), // "’" ➔ "⥨" U+2968 RIGHTWARDS HARPOON WITH BARB UP ABOVE LEFTWARDS HARPOON WITH BARB UP
+/*<!M><%minus><%grave><%bar>                                       */ DEADTRANS( L'|'	,0xE740	,0x2953	,0x0000), // "|" ➔ "⥓" U+2953 RIGHTWARDS HARPOON WITH BARB UP TO BAR
+/*<!M><%minus><%grave><%grave>                                     */ DEADTRANS( L'`'	,0xE740	,0xE741	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%grave><%grave><%minus>                             */ DEADTRANS( L'-'	,0xE741	,0xE742	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%grave><%grave><%minus><%minus>                     */ DEADTRANS( L'-'	,0xE742	,0xDCD3	,0x0000), // High surrogate: D83E; "-" ➔ "🣓" U+1F8D3 SHORT RIGHTWARDS HARPOON ABOVE LONG LEFTWARDS HARPOON
+/*<!M><%minus><%grave><%grave><%minus><~nbspace>                   */ DEADTRANS( 0x00A0	,0xE742	,0x21CC	,0x0000), // " " ➔ "⇌" U+21CC RIGHTWARDS HARPOON OVER LEFTWARDS HARPOON
+/*<!M><%minus><%grave><%grave><%minus><~space>                     */ DEADTRANS( L' '	,0xE742	,0x21CC	,0x0000), // " " ➔ "⇌" U+21CC RIGHTWARDS HARPOON OVER LEFTWARDS HARPOON
+/*<!M><%minus><%grave><%minus>                                     */ DEADTRANS( L'-'	,0xE740	,0xE743	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%grave><%minus><%apostrophe>                        */ DEADTRANS( L'\''	,0xE743	,0x2964	,0x0000), // "'" ➔ "⥤" U+2964 RIGHTWARDS HARPOON WITH BARB UP ABOVE RIGHTWARDS HARPOON WITH BARB DOWN
+/*<!M><%minus><%grave><%minus><%aprightsingquotmark>               */ DEADTRANS( 0x2019	,0xE743	,0x2964	,0x0000), // "’" ➔ "⥤" U+2964 RIGHTWARDS HARPOON WITH BARB UP ABOVE RIGHTWARDS HARPOON WITH BARB DOWN
+/*<!M><%minus><%grave><%underscore>                                */ DEADTRANS( L'_'	,0xE740	,0x296C	,0x0000), // "_" ➔ "⥬" U+296C RIGHTWARDS HARPOON WITH BARB UP ABOVE LONG DASH
+/*<!M><%minus><%grave><~nbspace>                                   */ DEADTRANS( 0x00A0	,0xE740	,0x21C0	,0x0000), // " " ➔ "⇀" U+21C0 RIGHTWARDS HARPOON WITH BARB UPWARDS
+/*<!M><%minus><%grave><~space>                                     */ DEADTRANS( L' '	,0xE740	,0x21C0	,0x0000), // " " ➔ "⇀" U+21C0 RIGHTWARDS HARPOON WITH BARB UPWARDS
+/*<!M><%minus><%greater>                                           */ DEADTRANS( L'>'	,0xE70F	,0xE744	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%greater><%bar>                                     */ DEADTRANS( L'|'	,0xE744	,0x21E5	,0x0000), // "|" ➔ "⇥" U+21E5 RIGHTWARDS ARROW TO BAR
+/*<!M><%minus><%greater><%greater>                                 */ DEADTRANS( L'>'	,0xE744	,0xE745	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%greater><%greater><~nbspace>                       */ DEADTRANS( 0x00A0	,0xE745	,0x21A0	,0x0000), // " " ➔ "↠" U+21A0 RIGHTWARDS TWO HEADED ARROW
+/*<!M><%minus><%greater><%greater><~space>                         */ DEADTRANS( L' '	,0xE745	,0x21A0	,0x0000), // " " ➔ "↠" U+21A0 RIGHTWARDS TWO HEADED ARROW
+/*<!M><%minus><%greater><%less>                                    */ DEADTRANS( L'<'	,0xE744	,0xE746	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%greater><%less><%greater>                          */ DEADTRANS( L'>'	,0xE746	,0x291E	,0x0000), // ">" ➔ "⤞" U+291E RIGHTWARDS ARROW TO BLACK DIAMOND
+/*<!M><%minus><%greater><%less><%minus>                            */ DEADTRANS( L'-'	,0xE746	,0x21C4	,0x0000), // "-" ➔ "⇄" U+21C4 RIGHTWARDS ARROW OVER LEFTWARDS ARROW
+/*<!M><%minus><%greater><%less><%parenleft>                        */ DEADTRANS( L'('	,0xE746	,0x27E2	,0x0000), // "(" ➔ "⟢" U+27E2 WHITE CONCAVE-SIDED DIAMOND WITH LEFTWARDS TICK
+/*<!M><%minus><%greater><%less><%parenright>                       */ DEADTRANS( L')'	,0xE746	,0x27E2	,0x0000), // ")" ➔ "⟢" U+27E2 WHITE CONCAVE-SIDED DIAMOND WITH LEFTWARDS TICK
+/*<!M><%minus><%greater><%less><%period>                           */ DEADTRANS( L'.'	,0xE746	,0x2942	,0x0000), // "." ➔ "⥂" U+2942 RIGHTWARDS ARROW ABOVE SHORT LEFTWARDS ARROW
+/*<!M><%minus><%greater><%minus>                                   */ DEADTRANS( L'-'	,0xE744	,0xE747	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%greater><%minus><%greater>                         */ DEADTRANS( L'>'	,0xE747	,0xE748	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%greater><%minus><%greater><%minus>                 */ DEADTRANS( L'-'	,0xE748	,0x21F6	,0x0000), // "-" ➔ "⇶" U+21F6 THREE RIGHTWARDS ARROWS
+/*<!M><%minus><%greater><%minus><%greater><~nbspace>               */ DEADTRANS( 0x00A0	,0xE748	,0x21C9	,0x0000), // " " ➔ "⇉" U+21C9 RIGHTWARDS PAIRED ARROWS
+/*<!M><%minus><%greater><%minus><%greater><~space>                 */ DEADTRANS( L' '	,0xE748	,0x21C9	,0x0000), // " " ➔ "⇉" U+21C9 RIGHTWARDS PAIRED ARROWS
+/*<!M><%minus><%greater><%plus>                                    */ DEADTRANS( L'+'	,0xE744	,0x2945	,0x0000), // "+" ➔ "⥅" U+2945 RIGHTWARDS ARROW WITH PLUS BELOW
+/*<!M><%minus><%greater><%tilde>                                   */ DEADTRANS( L'~'	,0xE744	,0xE749	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%greater><%tilde><%backslash>                       */ DEADTRANS( L'\\'	,0xE749	,0x2B4C	,0x0000), // "\" ➔ "⭌" U+2B4C RIGHTWARDS ARROW ABOVE REVERSE TILDE OPERATOR
+/*<!M><%minus><%greater><%tilde><%baperiodcentered>                */ DEADTRANS( 0x00B7	,0xE749	,0x2B4C	,0x0000), // "·" ➔ "⭌" U+2B4C RIGHTWARDS ARROW ABOVE REVERSE TILDE OPERATOR
+/*<!M><%minus><%greater><%tilde><%tilde>                           */ DEADTRANS( L'~'	,0xE749	,0xE74A	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%greater><%tilde><%tilde><%backslash>               */ DEADTRANS( L'\\'	,0xE74A	,0x2B48	,0x0000), // "\" ➔ "⭈" U+2B48 RIGHTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
+/*<!M><%minus><%greater><%tilde><%tilde><%baperiodcentered>        */ DEADTRANS( 0x00B7	,0xE74A	,0x2B48	,0x0000), // "·" ➔ "⭈" U+2B48 RIGHTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
+/*<!M><%minus><%greater><%tilde><%tilde><~nbspace>                 */ DEADTRANS( 0x00A0	,0xE74A	,0x2975	,0x0000), // " " ➔ "⥵" U+2975 RIGHTWARDS ARROW ABOVE ALMOST EQUAL TO
+/*<!M><%minus><%greater><%tilde><%tilde><~space>                   */ DEADTRANS( L' '	,0xE74A	,0x2975	,0x0000), // " " ➔ "⥵" U+2975 RIGHTWARDS ARROW ABOVE ALMOST EQUAL TO
+/*<!M><%minus><%greater><%tilde><~nbspace>                         */ DEADTRANS( 0x00A0	,0xE749	,0x2974	,0x0000), // " " ➔ "⥴" U+2974 RIGHTWARDS ARROW ABOVE TILDE OPERATOR
+/*<!M><%minus><%greater><%tilde><~space>                           */ DEADTRANS( L' '	,0xE749	,0x2974	,0x0000), // " " ➔ "⥴" U+2974 RIGHTWARDS ARROW ABOVE TILDE OPERATOR
+/*<!M><%minus><%greater><3>                                        */ DEADTRANS( L'3'	,0xE744	,0x21DB	,0x0000), // "3" ➔ "⇛" U+21DB RIGHTWARDS TRIPLE ARROW
+/*<!M><%minus><%greater><4>                                        */ DEADTRANS( L'4'	,0xE744	,0x2B46	,0x0000), // "4" ➔ "⭆" U+2B46 RIGHTWARDS QUADRUPLE ARROW
+/*<!M><%minus><%greater><O>                                        */ DEADTRANS( L'O'	,0xE744	,0x29B3	,0x0000), // "O" ➔ "⦳" U+29B3 EMPTY SET WITH RIGHT ARROW ABOVE
+/*<!M><%minus><%greater><~nbspace>                                 */ DEADTRANS( 0x00A0	,0xE744	,0x2192	,0x0000), // " " ➔ "→" U+2192 RIGHTWARDS ARROW
+/*<!M><%minus><%greater><~space>                                   */ DEADTRANS( L' '	,0xE744	,0x2192	,0x0000), // " " ➔ "→" U+2192 RIGHTWARDS ARROW
+/*<!M><%minus><%hash>                                              */ DEADTRANS( L'#'	,0xE70F	,0xE74B	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%hash><%hash>                                       */ DEADTRANS( L'#'	,0xE74B	,0xE74C	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%hash><%hash><%hash>                                */ DEADTRANS( L'#'	,0xE74C	,0xE74D	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%hash><%hash><%hash><%hash>                         */ DEADTRANS( L'#'	,0xE74D	,0xE74E	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%hash><3>                                           */ DEADTRANS( L'3'	,0xE74B	,0xE74F	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%hash><4>                                           */ DEADTRANS( L'4'	,0xE74B	,0xE750	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%less>                                              */ DEADTRANS( L'<'	,0xE70F	,0xE751	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%less><%greater>                                    */ DEADTRANS( L'>'	,0xE751	,0x27E2	,0x0000), // ">" ➔ "⟢" U+27E2 WHITE CONCAVE-SIDED DIAMOND WITH LEFTWARDS TICK
+/*<!M><%minus><%less><%less>                                       */ DEADTRANS( L'<'	,0xE751	,0x291B	,0x0000), // "<" ➔ "⤛" U+291B LEFTWARDS DOUBLE ARROW-TAIL
+/*<!M><%minus><%less><%tilde>                                      */ DEADTRANS( L'~'	,0xE751	,0xE752	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%less><%tilde><%tilde>                              */ DEADTRANS( L'~'	,0xE752	,0xE753	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%less><%tilde><%tilde><%backslash>                  */ DEADTRANS( L'\\'	,0xE753	,0x2B42	,0x0000), // "\" ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
+/*<!M><%minus><%less><%tilde><%tilde><%baperiodcentered>           */ DEADTRANS( 0x00B7	,0xE753	,0x2B42	,0x0000), // "·" ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
+/*<!M><%minus><%less><%tilde><%tilde><~nbspace>                    */ DEADTRANS( 0x00A0	,0xE753	,0x2B42	,0x0000), // " " ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
+/*<!M><%minus><%less><%tilde><%tilde><~space>                      */ DEADTRANS( L' '	,0xE753	,0x2B42	,0x0000), // " " ➔ "⭂" U+2B42 LEFTWARDS ARROW ABOVE REVERSE ALMOST EQUAL TO
+/*<!M><%minus><%less><~nbspace>                                    */ DEADTRANS( 0x00A0	,0xE751	,0x2919	,0x0000), // " " ➔ "⤙" U+2919 LEFTWARDS ARROW-TAIL
+/*<!M><%minus><%less><~space>                                      */ DEADTRANS( L' '	,0xE751	,0x2919	,0x0000), // " " ➔ "⤙" U+2919 LEFTWARDS ARROW-TAIL
+/*<!M><%minus><%minus>                                             */ DEADTRANS( L'-'	,0xE70F	,0xE754	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%bar>                                       */ DEADTRANS( L'|'	,0xE754	,0x22A3	,0x0000), // "|" ➔ "⊣" U+22A3 LEFT TACK
+/*<!M><%minus><%minus><%braceleft>                                 */ DEADTRANS( L'{'	,0xE754	,0xE755	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%braceleft><%braceleft>                     */ DEADTRANS( L'{'	,0xE755	,0xE756	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%braceleft><%braceleft><%hash>              */ DEADTRANS( L'#'	,0xE756	,0xE757	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%circum>                                    */ DEADTRANS( L'^'	,0xE754	,0xE758	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%circum><%hash>                             */ DEADTRANS( L'#'	,0xE758	,0xE759	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%circum><%hash><%hash>                      */ DEADTRANS( L'#'	,0xE759	,0xE75A	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%circum><%minus>                            */ DEADTRANS( L'-'	,0xE758	,0xE75B	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%grave>                                     */ DEADTRANS( L'`'	,0xE754	,0xE75C	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%grave><%grave>                             */ DEADTRANS( L'`'	,0xE75C	,0xE75D	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%grave><%grave><%minus>                     */ DEADTRANS( L'-'	,0xE75D	,0xE75E	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%grave><%grave><%minus><%minus>             */ DEADTRANS( L'-'	,0xE75E	,0xDCD1	,0x0000), // High surrogate: D83E; "-" ➔ "🣑" U+1F8D1 LONG RIGHTWARDS HARPOON OVER LONG LEFTWARDS HARPOON
+/*<!M><%minus><%minus><%grave><%grave><%minus><~nbspace>           */ DEADTRANS( 0x00A0	,0xE75E	,0xDCD2	,0x0000), // High surrogate: D83E; " " ➔ "🣒" U+1F8D2 LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
+/*<!M><%minus><%minus><%grave><%grave><%minus><~space>             */ DEADTRANS( L' '	,0xE75E	,0xDCD2	,0x0000), // High surrogate: D83E; " " ➔ "🣒" U+1F8D2 LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
+/*<!M><%minus><%minus><%greater>                                   */ DEADTRANS( L'>'	,0xE754	,0xE75F	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%greater><%less>                            */ DEADTRANS( L'<'	,0xE75F	,0xDCD0	,0x0000), // High surrogate: D83E; "<" ➔ "🣐" U+1F8D0 LONG RIGHTWARDS ARROW OVER LONG LEFTWARDS ARROW
+/*<!M><%minus><%minus><%greater><~nbspace>                         */ DEADTRANS( 0x00A0	,0xE75F	,0x27F6	,0x0000), // " " ➔ "⟶" U+27F6 LONG RIGHTWARDS ARROW
+/*<!M><%minus><%minus><%greater><~space>                           */ DEADTRANS( L' '	,0xE75F	,0x27F6	,0x0000), // " " ➔ "⟶" U+27F6 LONG RIGHTWARDS ARROW
+/*<!M><%minus><%minus><%hash>                                      */ DEADTRANS( L'#'	,0xE754	,0xE760	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%minus>                                     */ DEADTRANS( L'-'	,0xE754	,0xE761	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%minus><%bar>                               */ DEADTRANS( L'|'	,0xE761	,0x27DE	,0x0000), // "|" ➔ "⟞" U+27DE LONG LEFT TACK
+/*<!M><%minus><%minus><%minus><%circum>                            */ DEADTRANS( L'^'	,0xE761	,0xE762	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%minus><%grave>                             */ DEADTRANS( L'`'	,0xE761	,0xE763	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%minus><%grave><%grave>                     */ DEADTRANS( L'`'	,0xE763	,0xE764	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%minus><%grave><%grave><%minus>             */ DEADTRANS( L'-'	,0xE764	,0xE765	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%minus><%grave><%grave><%minus><%minus>     */ DEADTRANS( L'-'	,0xE765	,0xDCD1	,0x0000), // High surrogate: D83E; "-" ➔ "🣑" U+1F8D1 LONG RIGHTWARDS HARPOON OVER LONG LEFTWARDS HARPOON
+/*<!M><%minus><%minus><%minus><%grave><%grave><%minus><~nbspace>   */ DEADTRANS( 0x00A0	,0xE765	,0xDCD2	,0x0000), // High surrogate: D83E; " " ➔ "🣒" U+1F8D2 LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
+/*<!M><%minus><%minus><%minus><%grave><%grave><%minus><~space>     */ DEADTRANS( L' '	,0xE765	,0xDCD2	,0x0000), // High surrogate: D83E; " " ➔ "🣒" U+1F8D2 LONG RIGHTWARDS HARPOON ABOVE SHORT LEFTWARDS HARPOON
+/*<!M><%minus><%minus><%minus><%greater>                           */ DEADTRANS( L'>'	,0xE761	,0xE766	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><%minus><%greater><%less>                    */ DEADTRANS( L'<'	,0xE766	,0xDCD0	,0x0000), // High surrogate: D83E; "<" ➔ "🣐" U+1F8D0 LONG RIGHTWARDS ARROW OVER LONG LEFTWARDS ARROW
+/*<!M><%minus><%minus><%minus><%minus>                             */ DEADTRANS( L'-'	,0xE761	,0x2014	,0x0000), // "-" ➔ "—" U+2014 EM DASH
+/*<!M><%minus><%minus><A>                                          */ DEADTRANS( L'A'	,0xE754	,0x2A5E	,0x0000), // "A" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
+/*<!M><%minus><%minus><a>                                          */ DEADTRANS( L'a'	,0xE754	,0x2A5E	,0x0000), // "a" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
+/*<!M><%minus><%minus><v>                                          */ DEADTRANS( L'v'	,0xE754	,0xE767	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><V>                                          */ DEADTRANS( L'V'	,0xE754	,0xE768	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%minus><v><%backslash>                              */ DEADTRANS( L'\\'	,0xE767	,0x2A5E	,0x0000), // "\" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
+/*<!M><%minus><%minus><V><%backslash>                              */ DEADTRANS( L'\\'	,0xE768	,0x2A5E	,0x0000), // "\" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
+/*<!M><%minus><%minus><v><%baperiodcentered>                       */ DEADTRANS( 0x00B7	,0xE767	,0x2A5E	,0x0000), // "·" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
+/*<!M><%minus><%minus><V><%baperiodcentered>                       */ DEADTRANS( 0x00B7	,0xE768	,0x2A5E	,0x0000), // "·" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
+/*<!M><%minus><%minus><v><%percent>                                */ DEADTRANS( L'%'	,0xE767	,0x2A5E	,0x0000), // "%" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
+/*<!M><%minus><%minus><V><%percent>                                */ DEADTRANS( L'%'	,0xE768	,0x2A5E	,0x0000), // "%" ➔ "⩞" U+2A5E LOGICAL AND WITH DOUBLE OVERBAR
+/*<!M><%minus><%minus><v><~nbspace>                                */ DEADTRANS( 0x00A0	,0xE767	,0x2A62	,0x0000), // " " ➔ "⩢" U+2A62 LOGICAL OR WITH DOUBLE OVERBAR
+/*<!M><%minus><%minus><V><~nbspace>                                */ DEADTRANS( 0x00A0	,0xE768	,0x2A62	,0x0000), // " " ➔ "⩢" U+2A62 LOGICAL OR WITH DOUBLE OVERBAR
+/*<!M><%minus><%minus><v><~space>                                  */ DEADTRANS( L' '	,0xE767	,0x2A62	,0x0000), // " " ➔ "⩢" U+2A62 LOGICAL OR WITH DOUBLE OVERBAR
+/*<!M><%minus><%minus><V><~space>                                  */ DEADTRANS( L' '	,0xE768	,0x2A62	,0x0000), // " " ➔ "⩢" U+2A62 LOGICAL OR WITH DOUBLE OVERBAR
+/*<!M><%minus><%parenleft>                                         */ DEADTRANS( L'('	,0xE70F	,0xE769	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%parenleft><%less>                                  */ DEADTRANS( L'<'	,0xE769	,0x29AB	,0x0000), // "<" ➔ "⦫" U+29AB MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING DOWN AND LEFT
+/*<!M><%minus><%parenleft><%parenleft>                             */ DEADTRANS( L'('	,0xE769	,0xDEFB	,0x0000), // High surrogate: D833; "(" ➔ "𜻻" U+1CEFB MEASURED ANGLE WITH DOUBLE CONCAVE ARC
+/*<!M><%minus><%parenleft><%parenright>                            */ DEADTRANS( L')'	,0xE769	,0x29FF	,0x0000), // ")" ➔ "⧿" U+29FF MINY
+/*<!M><%minus><%parenleft><%slash>                                 */ DEADTRANS( L'/'	,0xE769	,0xDEFA	,0x0000), // High surrogate: D833; "/" ➔ "𜻺" U+1CEFA MEASURED ANGLE WITH CONCAVE ARC
+/*<!M><%minus><%parenright>                                        */ DEADTRANS( L')'	,0xE70F	,0xE76A	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%parenright><%parenleft>                            */ DEADTRANS( L'('	,0xE76A	,0x29FF	,0x0000), // "(" ➔ "⧿" U+29FF MINY
+/*<!M><%minus><%parenright><%parenright>                           */ DEADTRANS( L')'	,0xE76A	,0xDEF9	,0x0000), // High surrogate: D833; ")" ➔ "𜻹" U+1CEF9 MEASURED ANGLE WITH DOUBLE ARC
+/*<!M><%minus><%parenright><%slash>                                */ DEADTRANS( L'/'	,0xE76A	,0xE76B	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%parenright><%slash><%greater>                      */ DEADTRANS( L'>'	,0xE76B	,0x29A8	,0x0000), // ">" ➔ "⦨" U+29A8 MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING UP AND RIGHT
+/*<!M><%minus><%parenright><%slash><~nbspace>                      */ DEADTRANS( 0x00A0	,0xE76B	,0x2221	,0x0000), // " " ➔ "∡" U+2221 MEASURED ANGLE
+/*<!M><%minus><%parenright><%slash><~space>                        */ DEADTRANS( L' '	,0xE76B	,0x2221	,0x0000), // " " ➔ "∡" U+2221 MEASURED ANGLE
+/*<!M><%minus><%percent>                                           */ DEADTRANS( L'%'	,0xE70F	,0xE76C	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%percent><%circum>                                  */ DEADTRANS( L'^'	,0xE76C	,0xE76D	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%percent><%hash>                                    */ DEADTRANS( L'#'	,0xE76C	,0xE76E	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%period>                                            */ DEADTRANS( L'.'	,0xE70F	,0xE76F	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%period><~nbspace>                                  */ DEADTRANS( 0x00A0	,0xE76F	,0x2A2A	,0x0000), // " " ➔ "⨪" U+2A2A MINUS SIGN WITH DOT BELOW
+/*<!M><%minus><%period><~space>                                    */ DEADTRANS( L' '	,0xE76F	,0x2A2A	,0x0000), // " " ➔ "⨪" U+2A2A MINUS SIGN WITH DOT BELOW
+/*<!M><%minus><%plus>                                              */ DEADTRANS( L'+'	,0xE70F	,0x2213	,0x0000), // "+" ➔ "∓" U+2213 MINUS-OR-PLUS SIGN
+/*<!M><%minus><%slash>                                             */ DEADTRANS( L'/'	,0xE70F	,0xE770	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%slash><%bar>                                       */ DEADTRANS( L'|'	,0xE770	,0x27C0	,0x0000), // "|" ➔ "⟀" U+27C0 THREE DIMENSIONAL ANGLE
+/*<!M><%minus><%slash><%slash>                                     */ DEADTRANS( L'/'	,0xE770	,0xDCD7	,0x0000), // High surrogate: D83E; "/" ➔ "🣗" U+1F8D7 LONG RIGHTWARDS ARROW WITH DOUBLE SLASH
+/*<!M><%minus><%slash><%underscore>                                */ DEADTRANS( L'_'	,0xE770	,0x29A4	,0x0000), // "_" ➔ "⦤" U+29A4 ANGLE WITH UNDERBAR
+/*<!M><%minus><%slash><s>                                          */ DEADTRANS( L's'	,0xE770	,0x299E	,0x0000), // "s" ➔ "⦞" U+299E ANGLE WITH S INSIDE
+/*<!M><%minus><%slash><S>                                          */ DEADTRANS( L'S'	,0xE770	,0x299E	,0x0000), // "S" ➔ "⦞" U+299E ANGLE WITH S INSIDE
+/*<!M><%minus><%slash><~nbspace>                                   */ DEADTRANS( 0x00A0	,0xE770	,0x2220	,0x0000), // " " ➔ "∠" U+2220 ANGLE
+/*<!M><%minus><%slash><~space>                                     */ DEADTRANS( L' '	,0xE770	,0x2220	,0x0000), // " " ➔ "∠" U+2220 ANGLE
+/*<!M><%minus><%tilde>                                             */ DEADTRANS( L'~'	,0xE70F	,0x2242	,0x0000), // "~" ➔ "≂" U+2242 MINUS TILDE
+/*<!M><%minus><%underscore>                                        */ DEADTRANS( L'_'	,0xE70F	,0xE771	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><%underscore><~nbspace>                              */ DEADTRANS( 0x00A0	,0xE771	,0x208B	,0x0000), // " " ➔ "₋" U+208B SUBSCRIPT MINUS
+/*<!M><%minus><%underscore><~space>                                */ DEADTRANS( L' '	,0xE771	,0x208B	,0x0000), // " " ➔ "₋" U+208B SUBSCRIPT MINUS
+/*<!M><%minus><0>                                                  */ DEADTRANS( L'0'	,0xE70F	,0x00AD	,0x0000), // "0" ➔ "­" U+00AD SOFT HYPHEN
+/*<!M><%minus><1>                                                  */ DEADTRANS( L'1'	,0xE70F	,0x2014	,0x0000), // "1" ➔ "—" U+2014 EM DASH
+/*<!M><%minus><2>                                                  */ DEADTRANS( L'2'	,0xE70F	,0x2E3A	,0x0000), // "2" ➔ "⸺" U+2E3A TWO-EM DASH
+/*<!M><%minus><3>                                                  */ DEADTRANS( L'3'	,0xE70F	,0x2E3B	,0x0000), // "3" ➔ "⸻" U+2E3B THREE-EM DASH
+/*<!M><%minus><4>                                                  */ DEADTRANS( L'4'	,0xE70F	,0x2010	,0x0000), // "4" ➔ "‐" U+2010 HYPHEN
+/*<!M><%minus><5>                                                  */ DEADTRANS( L'5'	,0xE70F	,0x2013	,0x0000), // "5" ➔ "–" U+2013 EN DASH
+/*<!M><%minus><6>                                                  */ DEADTRANS( L'6'	,0xE70F	,0x2011	,0x0000), // "6" ➔ "‑" U+2011 NON-BREAKING HYPHEN
+/*<!M><%minus><7>                                                  */ DEADTRANS( L'7'	,0xE70F	,0x2015	,0x0000), // "7" ➔ "―" U+2015 HORIZONTAL BAR
+/*<!M><%minus><8>                                                  */ DEADTRANS( L'8'	,0xE70F	,0x2E40	,0x0000), // "8" ➔ "⹀" U+2E40 DOUBLE HYPHEN
+/*<!M><%minus><9>                                                  */ DEADTRANS( L'9'	,0xE70F	,0x2012	,0x0000), // "9" ➔ "‒" U+2012 FIGURE DASH
+/*<!M><%minus><e>                                                  */ DEADTRANS( L'e'	,0xE70F	,0x22F2	,0x0000), // "e" ➔ "⋲" U+22F2 ELEMENT OF WITH LONG HORIZONTAL STROKE
+/*<!M><%minus><j>                                                  */ DEADTRANS( L'j'	,0xE70F	,0x297D	,0x0000), // "j" ➔ "⥽" U+297D RIGHT FISH TAIL
+/*<!M><%minus><J>                                                  */ DEADTRANS( L'J'	,0xE70F	,0x297D	,0x0000), // "J" ➔ "⥽" U+297D RIGHT FISH TAIL
+/*<!M><%minus><o>                                                  */ DEADTRANS( L'o'	,0xE70F	,0xE772	,0x0001), // Intermediate multikey chain link
 /*<!M><%minus><o><%minus>                                          */ DEADTRANS( L'-'	,0xE772	,0x2256	,0x0000), // "-" ➔ "≖" U+2256 RING IN EQUAL TO
 /*<!M><%minus><o><~nbspace>                                        */ DEADTRANS( 0x00A0	,0xE772	,0x22B8	,0x0000), // " " ➔ "⊸" U+22B8 MULTIMAP
 /*<!M><%minus><o><~space>                                          */ DEADTRANS( L' '	,0xE772	,0x22B8	,0x0000), // " " ➔ "⊸" U+22B8 MULTIMAP
-/*<!M><%minus><s>                                                  */ DEADTRANS( L's'	,0xE70E	,0x299E	,0x0000), // "s" ➔ "⦞" U+299E ANGLE WITH S INSIDE
-/*<!M><%minus><S>                                                  */ DEADTRANS( L'S'	,0xE70E	,0x299E	,0x0000), // "S" ➔ "⦞" U+299E ANGLE WITH S INSIDE
-/*<!M><%minus><x>                                                  */ DEADTRANS( L'x'	,0xE70E	,0xE773	,0x0001), // Intermediate multikey chain link
-/*<!M><%minus><X>                                                  */ DEADTRANS( L'X'	,0xE70E	,0xE774	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><s>                                                  */ DEADTRANS( L's'	,0xE70F	,0x299E	,0x0000), // "s" ➔ "⦞" U+299E ANGLE WITH S INSIDE
+/*<!M><%minus><S>                                                  */ DEADTRANS( L'S'	,0xE70F	,0x299E	,0x0000), // "S" ➔ "⦞" U+299E ANGLE WITH S INSIDE
+/*<!M><%minus><x>                                                  */ DEADTRANS( L'x'	,0xE70F	,0xE773	,0x0001), // Intermediate multikey chain link
+/*<!M><%minus><X>                                                  */ DEADTRANS( L'X'	,0xE70F	,0xE774	,0x0001), // Intermediate multikey chain link
 /*<!M><%minus><x><%colon>                                          */ DEADTRANS( L':'	,0xE773	,0x22C7	,0x0000), // ":" ➔ "⋇" U+22C7 DIVISION TIMES
 /*<!M><%minus><X><%colon>                                          */ DEADTRANS( L':'	,0xE774	,0x22C7	,0x0000), // ":" ➔ "⋇" U+22C7 DIVISION TIMES
 /*<!M><%minus><x><%minus>                                          */ DEADTRANS( L'-'	,0xE773	,0xDCD6	,0x0000), // High surrogate: D83E; "-" ➔ "🣖" U+1F8D6 LONG RIGHTWARDS ARROW THROUGH X
 /*<!M><%minus><X><%minus>                                          */ DEADTRANS( L'-'	,0xE774	,0xDCD6	,0x0000), // High surrogate: D83E; "-" ➔ "🣖" U+1F8D6 LONG RIGHTWARDS ARROW THROUGH X
-/*<!M><%minus><Y>                                                  */ DEADTRANS( L'Y'	,0xE70E	,0x297D	,0x0000), // "Y" ➔ "⥽" U+297D RIGHT FISH TAIL
-/*<!M><%minus><y>                                                  */ DEADTRANS( L'y'	,0xE70E	,0x297D	,0x0000), // "y" ➔ "⥽" U+297D RIGHT FISH TAIL
-/*<!M><%minus><~nbspace>                                           */ DEADTRANS( 0x00A0	,0xE70E	,0x2212	,0x0000), // " " ➔ "−" U+2212 MINUS SIGN
-/*<!M><%minus><~space>                                             */ DEADTRANS( L' '	,0xE70E	,0x2212	,0x0000), // " " ➔ "−" U+2212 MINUS SIGN
+/*<!M><%minus><Y>                                                  */ DEADTRANS( L'Y'	,0xE70F	,0x297D	,0x0000), // "Y" ➔ "⥽" U+297D RIGHT FISH TAIL
+/*<!M><%minus><y>                                                  */ DEADTRANS( L'y'	,0xE70F	,0x297D	,0x0000), // "y" ➔ "⥽" U+297D RIGHT FISH TAIL
+/*<!M><%minus><~nbspace>                                           */ DEADTRANS( 0x00A0	,0xE70F	,0x2212	,0x0000), // " " ➔ "−" U+2212 MINUS SIGN
+/*<!M><%minus><~space>                                             */ DEADTRANS( L' '	,0xE70F	,0x2212	,0x0000), // " " ➔ "−" U+2212 MINUS SIGN
 /*<!M><%parenleft>                                                 */ DEADTRANS( L'('	,0x00A6	,0xE775	,0x0001), // Intermediate multikey chain link
 /*<!M><%parenleft><%apostrophe>                                    */ DEADTRANS( L'\''	,0xE775	,0xE776	,0x0001), // Intermediate multikey chain link
 /*<!M><%parenleft><%apostrophe><%at>                               */ DEADTRANS( L'@'	,0xE776	,0xE777	,0x0001), // Intermediate multikey chain link
@@ -4559,7 +4561,6 @@
 /*<!M><0>                                                          */ DEADTRANS( L'0'	,0x00A6	,0xEA13	,0x0001), // Intermediate multikey chain link
 /*<!M><0><%asterisk>                                               */ DEADTRANS( L'*'	,0xEA13	,0x00B0	,0x0000), // "*" ➔ "°" U+00B0 DEGREE SIGN
 /*<!M><0><%hash>                                                   */ DEADTRANS( L'#'	,0xEA13	,0x266E	,0x0000), // "#" ➔ "♮" U+266E MUSIC NATURAL SIGN
-/*<!M><0><%minus>                                                  */ DEADTRANS( L'-'	,0xEA13	,0x00AD	,0x0000), // "-" ➔ "­" U+00AD SOFT HYPHEN
 /*<!M><0><%percent>                                                */ DEADTRANS( L'%'	,0xEA13	,0x2030	,0x0000), // "%" ➔ "‰" U+2030 PER MILLE SIGN
 /*<!M><0><%slash>                                                  */ DEADTRANS( L'/'	,0xEA13	,0x2189	,0x0000), // "/" ➔ "↉" U+2189 VULGAR FRACTION ZERO THIRDS
 /*<!M><0><0>                                                       */ DEADTRANS( L'0'	,0xEA13	,0x2031	,0x0000), // "0" ➔ "‱" U+2031 PER TEN THOUSAND SIGN

@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Update                                  7.1.0+29.2 Mon 2026-12-21T2007+0100
 * Remove "ř" by dead_circumflex           7.1.0+28.0 Thu 2026-12-17T1114+0100
 * Complete and correct sequences          7.1.0+27.0 Wed 2026-12-16T2018+0100
 * Update                                  7.1.0+25.3 Sun 2026-12-06T2301+0100
