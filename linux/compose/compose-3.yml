@@ -12,7 +12,7 @@
 #
 #
 #*# CIRCUMFLEX
-#   dead_circumflex
+#   ‹dead_circumflex›
 #   Multikey: ¦<
 #
 #   Unlike en_US.UTF-8/Compose misled by the caret’s character name to make it
@@ -213,7 +213,7 @@
 #
 #   Further, less and greater yield the slanted "⩽" U2A7D and "⩾" U2A7E as a
 #   convenience for French usage. and equal yields "≦" U2266 consistently with
-#   dead_caron yielding "≧" U2267 by the same base character.
+#   ‹dead_caron› yielding "≧" U2267 by the same base character.
 #
 #   Followed by ‹bracketleft› or ‹braceleft›, ‹dead_circumflex› is a shortcut
 #   for the mathematical "⟨" U27E8, and by ‹bracketright› or ‹braceright›, for
@@ -887,7 +887,7 @@
 #
 #^# CIRCUMFLEX_CIRCUMFLEX
 #   HACEK and GROUP_1 input facilities
-#   dead_circumflex double press
+#   ‹dead_circumflex› double press
 #   Multikey: ¦<<
 #
 #   For ease of access, and to address potential user expectations, a subset of
@@ -910,7 +910,7 @@
 #
 #^# CIRCUMFLEX_BELOW
 #   dead_belowcircumflex
-#   dead_circumflex triple press
+#   ‹dead_circumflex› triple press
 #   Multikey: ¦<<<
 #
 #   Although the circumflex accent below is extremely rare, Unicode has 6 pairs
@@ -926,7 +926,7 @@
 #
 #   "˿" U02FF MODIFIER LETTER LOW LEFT ARROW is also supported, with the
 #   rationale that it is low, and that its arrowhead matches the
-#   dead_circumflex multikey equivalent. Its base characters are ‹quotedbl› and
+#   ‹dead_circumflex› multikey equivalent. Its base characters are ‹quotedbl› and
 #   ‹EuroSign›.
 #
 #
@@ -1180,7 +1180,7 @@
 #
 #
 #^# CIRCUMFLEX_DK_ID
-#   dead_circumflex quadruple press
+#   ‹dead_circumflex› quadruple press
 #   Multikey: ¦<<<<
 #
 #   See #=# Dead characters
@@ -1190,7 +1190,7 @@
 #
 #
 #*# HACEK
-#   dead_caron
+#   ‹dead_caron›
 #   Multikey: ¦>
 #
 #   For consistency with undiacriticized Czech spelling "háček" following
@@ -1780,7 +1780,7 @@
 #
 #
 #^# HACEK_BELOW
-#   dead_caron double press
+#   ‹dead_caron› double press
 #   Multikey: ¦>>
 #
 #   This is supported for consistency so as to provide an input method for
@@ -1788,7 +1788,7 @@
 #
 #   As a spacing clone, "ˬ" U02EC MODIFIER LETTER VOICING is a good fit.
 #
-#   As of alphabetic dead key content, by lack of precomposed letters with a
+#   As for alphabetic dead key content, by lack of precomposed letters with a
 #   háček below, the full set of low arrowheads is mapped to mnemonic,
 #   case insensitive base letters, rather than to the conflicting ‹less› and
 #   ‹greater›: ‹A› for "˰" U02F0; ‹C›, ‹G›, ‹L›, ‹W› for "˱" U02F1; ‹D›, ‹M›,
@@ -1847,7 +1847,7 @@
 #
 #
 #^# HACEK_DK_ID
-#   dead_caron triple press
+#   ‹dead_caron› triple press
 #   Multikey: ¦>>>
 #
 #   See #=# Dead characters
@@ -1902,7 +1902,7 @@
 #   In en_US.UTF-8/Compose, sequences starting with « ¦= » conflict with
 #   currency symbols and with double acute, given that en_US.UTF-8/Compose uses
 #   « ¦" », not « ¦: », for diaeresis, and so cannot use « ¦" » for
-#   dead_doubleacute, and uses « ¦= » instead. Removing currency symbol
+#   ‹dead_doubleacute›, and uses « ¦= » instead. Removing currency symbol
 #   sequences starting with EQUALS SIGN, and leaving only those ending with
 #   EQUALS SIGN, solves this issue.
 #   See #^# Currency symbols
@@ -3427,13 +3427,13 @@
 #
 #
 #*# GRAVE
-#   dead_grave
+#   ‹dead_grave›
 #   Multikey: ¦`
 #
 #_# Quotation marks in GRAVE
 #
 #   Followed by quotedbl, EuroSign, apostrophe or rightsinglequotemark,
-#   dead_grave yields reversed high, opening curly quotation marks U201B,
+#   ‹dead_grave› yields reversed high, opening curly quotation marks U201B,
 #   U201F. A conflicting multikey equivalent is commented out and replaced with
 #   a dedicated sequence.
 #   See #=# Quotation mark input method
@@ -3463,7 +3463,7 @@
 #
 #   Followed by case-insensitive "s", dead_grave is a shortcut for "ſ" U017F,
 #   as an alternative to this small-letter-only character’s shortcut in
-#   dead_diaeresis by dollar.
+#   ‹dead_diaeresis› by dollar.
 #
 #
 #_# Grave accent below in GRAVE
@@ -3701,7 +3701,7 @@
 #
 #^# DOUBLE_GRAVE
 #   dead_doublegrave
-#   dead_grave double press
+#   ‹dead_grave› double press
 #   Multikey: ¦``
 #
 #   The precomposed letters with double grave accent require this virtual dead
@@ -3758,7 +3758,7 @@
 #
 #
 #^# GRAVE_DK_ID
-#   dead_grave triple press
+#   ‹dead_grave› triple press
 #   Multikey: ¦```
 #
 #   See #=# Dead characters
@@ -3768,7 +3768,7 @@
 #
 #
 #*# CEDILLA
-#   dead_cedilla
+#   ‹dead_cedilla›
 #   Multikey: ¦,
 #
 #   Cedilla has no reported usage beyond Unicode precomposed letters.
@@ -3944,7 +3944,7 @@
 #
 #
 #^# CEDILLA_ABOVE
-#   dead_cedilla double press
+#   ‹dead_cedilla› double press
 #   Multikey: ¦,,
 #
 #   The only purpose of this virtual dead key is to support the combining
@@ -3966,7 +3966,7 @@
 #
 #
 #^# CEDILLA_DK_ID
-#   dead_cedilla triple press
+#   ‹dead_cedilla› triple press
 #   Multikey: ¦,,,
 #
 #   See #=# Dead characters
@@ -3976,7 +3976,7 @@
 #
 #
 #*# COMMA_BELOW
-#   dead_belowcomma
+#   ‹dead_belowcomma›
 #   Multikey: ¦;
 #
 #_# Cedilla or COMMA_BELOW
@@ -4196,7 +4196,7 @@
 #
 #^# COMMA_ABOVE
 #   dead_abovecomma
-#   dead_belowcomma double press
+#   ‹dead_belowcomma› double press
 #   Multikey: ¦;;
 #
 #   This yields mainly the glottal letters "Ꞻ" UA7BA, "ꞻ" UA7BB, "Ꞽ" UA7BC,
@@ -4242,7 +4242,7 @@
 #
 #
 #^# COMMA_BELOW_DK_ID
-#   dead_belowcomma triple press
+#   ‹dead_belowcomma› triple press
 #   Multikey: ¦;;;
 #
 #   See #=# Dead characters
@@ -4252,7 +4252,7 @@
 #
 #
 #*# DIAERESIS
-#   dead_diaeresis
+#   ‹dead_diaeresis›
 #   Multikey: ¦:
 #
 #   As this is the second most outstanding dead key on French keyboard layouts,
@@ -4643,7 +4643,7 @@
 #
 #^# DIAERESIS_DIAERESIS
 #   MACRON input facility
-#   dead_diaeresis double press
+#   ‹dead_diaeresis› double press
 #   Multikey: ¦::
 #
 #   For ease of access, and to address potential user expectations,
@@ -4659,7 +4659,7 @@
 #
 #^# DIAERESIS_BELOW
 #   dead_belowdiaeresis
-#   dead_diaeresis triple press
+#   ‹dead_diaeresis› triple press
 #   Multikey: ¦:::
 #
 #   This is required for one precomposed letter that also exists with diaeresis
@@ -4772,7 +4772,7 @@
 #
 #
 #^# DIAERESIS_DK_ID
-#   dead_diaeresis quadruple press
+#   ‹dead_diaeresis› quadruple press
 #   Multikey: ¦::::
 #
 #   See #=# Dead characters
@@ -4782,7 +4782,7 @@
 #
 #
 #*# DOT_BELOW
-#   dead_belowdot
+#   ‹dead_belowdot›
 #   Multikey: ¦!
 #   Multikey: ¦§
 #
@@ -5059,7 +5059,7 @@
 #
 #^# VERTICAL_LINE_BELOW
 #   dead_belowverticalline
-#   dead_belowdot double press
+#   ‹dead_belowdot› double press
 #   Multikey: ¦!!
 #   Multikey: ¦§§
 #
@@ -5128,7 +5128,7 @@
 #
 #
 #^# DOT_BELOW_DK_ID
-#   dead_belowdot triple press
+#   ‹dead_belowdot› triple press
 #   Multikey: ¦!!!
 #   Multikey: ¦§§§
 #
@@ -6845,9 +6845,8 @@
 #   greek-or-circled dead key was duplicated at level 3 instead of the at sign
 #   on D06_3, given the E11_1 place of ‹at›.
 #
-#   Given that "⚪" U26AA is the dead character and dead key identifier of the
-#   Greek-or-circled dead key, it has an easy shortcut by ‹dead_greek› triple
-#   press.
+#   As "⚪" U26AA is the dead key identifier of the Greek-or-circled dead key,
+#   it has a shortcut by ‹dead_greek› triple press.
 #   See #^# GREEK_OR_CIRCLED_DK_ID
 #
 <UEFD0>                                                                                       <at> : "◌" U25CC # DOTTED CIRCLE, generic base character for combining diacritics
@@ -7617,10 +7616,10 @@
 #   See #*# RING_ABOVE
 #
 #   With respect to mathematical symbols that need to be negated, the positions
-#   in groups 11 and 12 are used for "∣" U2223 DIVIDES, negated as "∤" U2224, and
-#   "∥" U2225 PARALLEL TO, negated as "∦" U2226. As of "‖" U2016 DOUBLE VERTICAL
-#   LINE, it is in the same group of colon, preventing a potential accessibility
-#   bias leading to misuse "∥" U2225 as "‖" U2016.
+#   in groups 11 and 12 are used for "∣" U2223 DIVIDES, negated as "∤" U2224,
+#   and "∥" U2225 PARALLEL TO, negated as "∦" U2226. As for "‖" U2016 DOUBLE
+#   VERTICAL LINE, it is in the same group of colon, preventing a potential
+#   accessibility bias leading to misuse "∥" U2225 as "‖" U2016.
 #   See #.# STROKE&GROUP_1
 #   See #.# STROKE&GROUP_2
 #   See #.# STROKE&GROUP_11
@@ -9282,7 +9281,7 @@
 #   https://commons.wikimedia.org/wiki/File:Latin_Lambda.svg
 #
 #   The deprecated "l" with middle dot "Ŀ" U013F, "ŀ" U0140 is supported in the
-#   dead_abovedot dead key, not in any group, the less as it is nearly unused,
+#   ‹dead_abovedot› dead key, not in any group, the less as it is nearly unused,
 #   as opposed to "l" followed by the middle dot "·" U00B7 that is supported in
 #   groups 1 and 5.
 #   https://forum.glyphsapp.com/t/ldotaccent-takes-periodcentered-not-dot-accent/1058/3

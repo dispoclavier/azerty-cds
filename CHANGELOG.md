@@ -445,6 +445,9 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 			* Supprimer "ꭒ" U+AB52, qui va dans crosse. ibidem
 			* Supprimer "ʄ" U+0284, qui est dans crosse. ibidem
 		* Paraphe : Ajouter "𝼷" U+1DF37. compose-2.yml [38d1e63](https://github.com/dispoclavier/azerty-cds/commit/38d1e630ac6eeaa7d888a02d30b1aa48dda22dc6)
+	* Tilde-et-accolade :
+		* Mettre à jour le caractère de base de "︤" U+FE24 de ‹M› vers ‹J›.
+		* Mettre à jour le caractère de base de "︥" U+FE25 de ‹m› vers ‹j›.
 	* Symbole monétaire :
 		* Ajouter "⹠" U+2E60 par "!". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 		* Symbole monétaire étendu :

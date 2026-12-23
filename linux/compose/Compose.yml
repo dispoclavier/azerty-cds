@@ -1,7 +1,7 @@
 # START_additions_XCompose_Dispoclavier (please do not edit this keyword - ne pas modifier ce mot-clé s.v.p.)
-#                       Date: 2026-12-21T1941+0100
+#                       Date: 2026-12-23T2322+0100
 #                    Version: See #=# Output of version number
-<UEFA0>                     : "version 7.1.0+29" # See #_# End of line comments
+<UEFA0>                     : "version 7.1.0+30" # See #_# End of line comments
 #       Operating file name*: .XCompose or Compose
 #                   Encoding: UTF-8
 #                Description: Multicharacter, multikey and dead key definitions
@@ -262,9 +262,28 @@
 #   keysymdef.h.
 #   https://fossies.org/linux/tk/xlib/X11/keysymdef.h
 #
+#   These keysyms are often bracketed with single angle quotation marks for
+#   clarity, rather than by backticks or the ASCII angle brackets used in the
+#   working code and in commented-out code:
+#   ‹A›, ‹ampersand›, ‹dead_abovedot›
+#
+#   However, for clarity, only those keysyms that are actively used in this
+#   file are marked up that way; keysyms virtualized by multiple dead key press
+#   and cited for reference only are left unbracketed.
+#
+#   Proposed dead keysyms are prefixed with an asterisk, following the
+#   convention for undefined identifiers. Also, in most instances, they are
+#   followed by their current generic keysym:
+#   *dead_bar ‹UEFD8›
+#
+#   Keycaps, by contrast, are cited using letters in double quotes and ISO key
+#   codes:
+#   group 12 of "^" on key "A"
+#
 #   For external documentation, generic X11 keysyms for Unicode characters need
-#   to be converted to Unicode code points by adding the plus sign next to the
-#   leading "U".
+#   to be converted to the official Unicode code point notation by adding the
+#   plus sign next to the leading "U":
+#   U0020 ➔ U+0020
 #   See #=# Notes about documentation
 #
 #   For development, maintenance and reference, UnicodeData.txt is formatted by
@@ -272,7 +291,7 @@
 #   https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt
 #   https://github.com/dispoclavier/azerty-cds/blob/main/linux/outils/format-UnicodeData-txt.pl
 #
-#   The URL scheme used for the Unicode Code Charts is consistent with the
+#   For the Unicode Code Charts, Unicode uses a URL scheme consistent with the
 #   omission of the plus sign in X11 keysyms.
 #   https://www.unicode.org/charts/PDF/
 #   https://www.unicode.org/charts/PDF/U0000.pdf
@@ -663,7 +682,7 @@
 #
 #_# Input method for NBTSP in association
 #
-#   As of punctuation spacing automation while writing, there is a feedback
+#   As for punctuation spacing automation while writing, there is a feedback
 #   item submitted while commenting an LDML extension designed for SIL/Keyman:
 #   “PRI #367: Automated punctuation spacing”
 #   https://unicode-org.atlassian.net/browse/CLDR-10904
@@ -2962,7 +2981,7 @@
 #   See #=# D09 braceleft
 #   See #=# Fallback input methods for HORIZONTAL BAR
 #
-#   In any event, as a matter of leaving nobody stranded, HYPHEN has an easy,
+#   In any event, so as to leave nobody stranded, HYPHEN has an easy,
 #   two-handed shortcut in ‹dead_acute› followed by ‹minus›. This works on
 #   standard layouts: D12_1 and E06_1; as well as on remapped variants: E04_1
 #   and C12_1 (since v6.2.3, 2026-02-23).
@@ -2998,7 +3017,7 @@
 #   opportunities when they are not intended as such.
 #
 #   By contrast, the "9" mnemonic for U2012 FIGURE DASH is the exact opposite,
-#   the thumbs-down shape symbolic when considering that consistently with its
+#   the thumbs-down shape symbolic, considering that consistently with its
 #   white-space counterparts U2007 FIGURE SPACE and U2008 PUNCTUATION SPACE,
 #   FIGURE DASH serves literally no purpose unless negative digits are to be
 #   indented. The advice to use FIGURE DASH for interval notation disregards
@@ -3060,8 +3079,8 @@
 #   Its en_US.UTF-8/Compose sequence « ¦.. » conflicts with the sequence below.
 #   See dispocla.cpp key <AC11>
 #
-#   This underscore-terminated multikey scheme also supports the one dot leader
-#   "․" U2024 and the two dot leader "‥" U2025.
+#   This underscore-terminated multikey scheme also supports the one-dot leader
+#   "․" U2024 and the two-dot leader "‥" U2025.
 #
 <Multi_key><period>                                                                   <underscore> : "․" U2024 # ONE DOT LEADER
 <Multi_key><period><period>                                                           <underscore> : "‥" U2025 # TWO DOT LEADER
@@ -11316,7 +11335,7 @@
 #   https://www.opoudjis.net/unicode/unicode_gkbkgd.html#oxia
 #
 #   However, for any eventuality, tonos as such is also supported, using
-#   dead_doubleacute, on the "E" key D03, with additional alphabetic mnemonic
+#   ‹dead_doubleacute›, on the "E" key D03, with additional alphabetic mnemonic
 #   based on the initial of Elliniká:
 #
 #       dead_doubleacute        tonos
@@ -16585,28 +16604,28 @@
 #   See #*# STROKE
 #   See #*# BAR
 #
-#   As of the keysym, in X11 keysymdef.h, dead_stroke was initially meant to be
-#   used both for the diagonal dash overlay and for the horizontal dash overlay
-#   also known as bar. Yet, in practice, one single dead key is not enough to
-#   support both "/"-shaped and "-"-shaped diacritics, let alone when the slant
-#   may be both steep and moderate.
+#   As for the keysym, in X11 keysymdef.h, ‹dead_stroke› was initially meant to
+#   be used both for the diagonal dash overlay and for the horizontal dash
+#   overlay also known as bar. Yet, in practice, one single dead key is not
+#   enough to accommodate for both "/"-shaped and "-"-shaped diacritics, let
+#   alone when the slant may be either steep or moderate.
 #   See "Ꟍ" UA7CC
 #   See "Ꞩ" UA7A8
 #   See #^# OBLIQUE_STROKE
 #
 #   To cater for Karl Pentzlin’s new German T3 layout issued in DIN 2137:2012,
-#   dead_longsolidusoverlay was added based on the name of the diacritic used
+#   ‹dead_longsolidusoverlay› was added based on the name of the diacritic used
 #   to decompose negated math symbols: "̸" U0338 COMBINING LONG SOLIDUS OVERLAY
 #   (given that Oslash "Ø" U00D8 LATIN CAPITAL LETTER O WITH STROKE and similar
 #   letters are not decomposed). T3 also required another three new keysyms:
-#   dead_aboveverticalline, dead_belowverticalline, dead_lowline, although none
-#   of these has any precomposed letters, and Windows’ DEADTRANS macro only
-#   supports one single code unit output instead of 2, 5 or more, and as a
-#   consequence, decomposed (NFD/NFKD) letters cannot be input by dead key like
-#   precomposed letters. But the stroke versus bar distinction made a good
-#   point for adding the “extra dead elements for German T3 layout” alongside
-#   the use of vertical line below and its alternate representation vertical
-#   line above in Yoruba and in other languages.
+#   ‹dead_aboveverticalline›, ‹dead_belowverticalline›, and ‹dead_lowline›,
+#   although none of these has any precomposed letters, and Windows’ DEADTRANS
+#   macro only supports one single code unit output instead of 2, 5 or more,
+#   and as a consequence, decomposed (NFD/NFKD) letters cannot be input by dead
+#   key like precomposed letters. But the "stroke" versus "bar" distinction
+#   made a good point for adding the “extra dead elements for German T3 layout”
+#   alongside the use of vertical line below and its alternate representation
+#   vertical line above in Yoruba and in other languages.
 #   See #^# VERTICAL_LINE_BELOW
 #   See #^# VERTICAL_LINE_ABOVE
 #
@@ -16616,13 +16635,13 @@
 #   https://web.archive.org/web/20240716031022/https://bugs.freedesktop.org/attachment.cgi?id=85370
 #
 #   Alas, en_US.UTF-8/Compose has not been updated in the wake. One decade down
-#   the road, while dead_longsolidusoverlay was (expectedly) in use at least in
-#   Cimbali’s partial implementation (skipping unsupported dead key content) of
-#   the newly standardized (NF Z71-300) French AZERTY https://norme-azerty.fr/
-#   in /usr/share/X11/symbols/fr(afnor), that explicitly supports "Ł" U0141 and
+#   the road, while ‹dead_longsolidusoverlay› was (expectedly) in use at least
+#   in Cimbali’s partial implementation (skipping unsupported dead key content)
+#   of the new NF Z71-300 French AZERTY (https://norme-azerty.fr/) in
+#   /usr/share/X11/symbols/fr(afnor), that explicitly supports "Ł" U0141 and
 #   "ł" U0142 as well as "Ƚ" U023D and "ƚ" U019A (another casing letter pair is
 #   less completely enumerated in the standard), Ghost User (@ghost) managed to
-#   toss dead_longsolidusoverlay out of keysymdef.h.
+#   toss ‹dead_longsolidusoverlay› out of keysymdef.h.
 #   https://gitlab.freedesktop.org/xorg/proto/xorgproto/-/merge_requests/70
 #   https://web.archive.org/web/20240520104930/https://gitlab.freedesktop.org/xorg/proto/xorgproto/-/merge_requests/70
 #   https://gitlab.freedesktop.org/xorg/proto/xorgproto/-/commit/6d4acb0e3a6568a8faaa651d4e3d32f917b9067b
@@ -16633,8 +16652,8 @@
 #   https://web.archive.org/web/20231029124125/https://lists.freedesktop.org/archives/wayland-devel/2023-October/043121.html
 #   https://www.reddit.com/r/openSUSE/comments/17guwgm/comment/k6p6ul2/
 #
-#   Consistently, in Cimbali’s French AFNOR layout, dead_longsolidusoverlay
-#   ended up as a second instance of dead_stroke, and none of the two French
+#   Consistently, in Cimbali’s French AFNOR layout, ‹dead_longsolidusoverlay›
+#   ended up as a second instance of ‹dead_stroke›, and none of the two French
 #   standard layouts could be implemented anymore using XKB named keysyms only.
 #
 #   Fortunately, the mismanaged branch did not make it into main, given that
@@ -16647,10 +16666,10 @@
 #   https://fossies.org/diffs/tk/8.6.14_vs_8.6.15/xlib/X11/keysymdef.h-diff.html
 #
 #   The outcome is that in the meantime, due to assuming that the changes were
-#   effective, the instances of dead_longsolidusoverlay have been replaced with
-#   dead_stroke in this file, and *dead_bar has been assigned UEFD8, the ninth
-#   Private Use Area keysym used for dead keys in this file, resulting in more
-#   consistency of dead keysyms with names of diacritics.
+#   effective, the instances of ‹dead_longsolidusoverlay› have been replaced
+#   with ‹dead_stroke› in this file, and *dead_bar has been assigned UEFD8, the
+#   ninth Private Use Area keysym used for dead keys in this file, resulting in
+#   more consistency of dead keysyms with names of diacritics.
 #   See #=# Proposed additional dead keysyms
 #
 #
@@ -16684,7 +16703,7 @@
 #   issues under lowercase letters with descender.)
 #
 #
-#=# Hook, hook above and retroflex hook
+#=# Hook, hook above, and retroflex hook
 #
 #   In en_US.UTF-8/Compose, dead_hook is used both for hook and hook above.
 #   The consequence is that en_US.UTF-8/Compose is unable to support "Ƴ" U01B3
@@ -16726,32 +16745,33 @@
 #         See #*# RETROFLEX_HOOK
 #      ** Press 2 × for palatal hook
 #         See #^# PALATAL_HOOK
-#      ** Press 3 × for swash tail (or the tail and palatal hook "𝼷" U1DF37)
+#      ** Press 3 × for swash tail or the tail and palatal hook "𝼷" U1DF37
 #         See #^# SWASH_TAIL
 #
 #
 #=# Proposed additional dead keysyms
 #
-#   These 8 additional dead keys are required for supporting the Latin script,
-#   and also for consistency with the 30 ASCII symbols and punctuation mapped
-#   at level 3 of the keys in rows B..D, columns 1..10.
+#   These eight additional dead keys are required both for supporting the Latin
+#   script, and for a set of dead keys consistent with the 30 ASCII symbols and
+#   punctuation marks placed at level 3 of the keys in rows B..D,
+#   columns 1..10.
 #
 #   *dead_group
 #   See #@# Group dead key introduction
 #   See #*# GROUP_1
 #
-#   *dead_superscript (used as modifier letter and abbreviation indicator)
+#   *dead_superscript (used as a modifier letter and an abbreviation indicator)
 #   See #*# SUPERSCRIPT
 #
-#   *dead_subscript (smallcap when the base letter is uppercase)
+#   *dead_subscript (small capitals with uppercase base letters)
 #   See #*# SUBSCRIPT
 #
 #   *dead_abovehook
-#   See #=# Hook, hook above and retroflex hook
+#   See #=# Hook, hook above, and retroflex hook
 #   See #*# HOOK_ABOVE
 #
 #   *dead_retroflexhook
-#   See #=# Hook, hook above and retroflex hook
+#   See #=# Hook, hook above, and retroflex hook
 #   See #*# RETROFLEX_HOOK
 #
 #   *dead_turned (~70); inverted (20) or sideways (8) on double press
@@ -16770,7 +16790,7 @@
 #   An alias for a virtual dead key is also proposed, consistently with many
 #   XKB keysyms used for dead keys virtualized by double press in this layout,
 #   such as dead_belowcircumflex:
-#   *dead_circled for dead_greek double press
+#   *dead_circled for ‹dead_greek› double press
 #   See #^# CIRCLED
 #
 #
@@ -17023,22 +17043,23 @@
 #
 #=# Single-character dead keys
 #
-#   Some virtual dead keys exist for the sake of one single letter, and so
-#   offer the opportunity to be streamlined by dropping the base character.
+#   Some virtual dead keys existing for the sake of one single letter are
+#   streamlined by dropping the base character.
 #   See #   As this dead key exists for
 #   See #=# Design of multikey sequences
 #
 #   As a result, the letter is output as soon as the dead key combination is
-#   complete, without waiting for the base character, given the lack of
-#   multiple options.
+#   complete, without waiting for the base character, consistently with the
+#   lack of multiple options.
 #   See #-# SUPERSCRIPT&SUBSCRIPT&BAR
 #   See #-# COMBINING_ABOVE&CEDILLA
 #   See #-# SUPERSCRIPT&STROKE
 #
-#   One multikey equivalent, however, is not included in the scheme, because it
-#   conflicts with the math symbol "⟌" U27CC and thus requires the base letter
-#   as a terminator.
-#   See #-# SUPERSCRIPT&SUBSCRIPT&BREVE_BELOW
+#   One multikey equivalent for "𐞜" U1079C, however, is not included in the
+#   scheme, because it conflicts with the math symbol "⟌" U27CC and thus
+#   requires base letter termination, whereas the sequence for "⟌" U27CC is
+#   space-terminated.
+#   See #-# SUPERSCRIPT&SUBSCRIPT&BREVE
 #
 #   This feature is part of the streamlined user experience set as an implicit
 #   design goal.
@@ -17299,7 +17320,7 @@
 #   ‹dead_breve›                                        "ŏ" U014F LATIN SMALL LETTER O WITH BREVE
 #   ‹dead_caron›                                        "ȟ" U021F LATIN SMALL LETTER H WITH CARON
 #
-#       The dead character for dead_caron is mnemonic for háček.
+#       The dead character for ‹dead_caron› is mnemonic for "háček".
 #       See #*# HACEK
 #
 #   ‹dead_cedilla›                                      "ç" U00E7 LATIN SMALL LETTER C WITH CEDILLA
@@ -17340,26 +17361,26 @@
 #   For natively unsupported dead keys, a keysym candidate is proposed as well.
 #   See #=# Dead keys not included in keysymdef.h
 #
-#   ‹UEFD0›                    dead_group               "①" U2460 CIRCLED DIGIT ONE
-#   ‹UEFD0›‹UEFD0›             dead_group2              "②" U2461 CIRCLED DIGIT TWO
-#   ‹UEFD0›‹3›                 dead_group3              "③" U2462 CIRCLED DIGIT THREE
-#   ‹UEFD0›‹4›                 dead_group4              "④" U2463 CIRCLED DIGIT FOUR
-#   ‹UEFD0›‹5›                 dead_group5              "⑤" U2464 CIRCLED DIGIT FIVE
-#   ‹UEFD0›‹6›                 dead_group6              "⑥" U2465 CIRCLED DIGIT SIX
-#   ‹UEFD0›‹7›                 dead_group7              "⑦" U2466 CIRCLED DIGIT SEVEN
-#   ‹UEFD0›‹8›                 dead_group8              "⑧" U2467 CIRCLED DIGIT EIGHT
-#   ‹UEFD0›‹9›                 dead_group9              "⑨" U2468 CIRCLED DIGIT NINE
-#   ‹UEFD0›‹0›                 dead_group10             "⑩" U2469 CIRCLED NUMBER TEN
-#   ‹UEFD0›‹1›                 dead_group11             "⑪" U246A CIRCLED NUMBER ELEVEN
-#   ‹UEFD0›‹2›                 dead_group12             "⑫" U246B CIRCLED NUMBER TWELVE
-#   ‹UEFD1›                    dead_superscript         "^" U005E CIRCUMFLEX ACCENT
-#   ‹UEFD2›                    dead_subscript           "_" U005F LOW LINE
-#   ‹UEFD3›                    dead_abovehook           "ỏ" U1ECF LATIN SMALL LETTER O WITH HOOK ABOVE
-#   ‹UEFD4›                    dead_retroflexhook       "ɽ" U027D LATIN SMALL LETTER R WITH TAIL
-#   ‹UEFD5›                    dead_turned              "ɐ" U0250 LATIN SMALL LETTER TURNED A
-#   ‹UEFD6›                    dead_reversed            "ᴙ" U1D19 LATIN LETTER SMALL CAPITAL REVERSED R
-#   ‹UEFD7›                    dead_flag                "⚐" U2690 WHITE FLAG
-#   ‹UEFD8›                    dead_bar                 "ɍ" U024D LATIN SMALL LETTER R WITH STROKE
+#   ‹UEFD0›                    *dead_group              "①" U2460 CIRCLED DIGIT ONE
+#   ‹UEFD0›‹UEFD0›             *dead_group2             "②" U2461 CIRCLED DIGIT TWO
+#   ‹UEFD0›‹3›                 *dead_group3             "③" U2462 CIRCLED DIGIT THREE
+#   ‹UEFD0›‹4›                 *dead_group4             "④" U2463 CIRCLED DIGIT FOUR
+#   ‹UEFD0›‹5›                 *dead_group5             "⑤" U2464 CIRCLED DIGIT FIVE
+#   ‹UEFD0›‹6›                 *dead_group6             "⑥" U2465 CIRCLED DIGIT SIX
+#   ‹UEFD0›‹7›                 *dead_group7             "⑦" U2466 CIRCLED DIGIT SEVEN
+#   ‹UEFD0›‹8›                 *dead_group8             "⑧" U2467 CIRCLED DIGIT EIGHT
+#   ‹UEFD0›‹9›                 *dead_group9             "⑨" U2468 CIRCLED DIGIT NINE
+#   ‹UEFD0›‹0›                 *dead_group10            "⑩" U2469 CIRCLED NUMBER TEN
+#   ‹UEFD0›‹1›                 *dead_group11            "⑪" U246A CIRCLED NUMBER ELEVEN
+#   ‹UEFD0›‹2›                 *dead_group12            "⑫" U246B CIRCLED NUMBER TWELVE
+#   ‹UEFD1›                    *dead_superscript        "↑" U2191 # UPWARDS ARROW
+#   ‹UEFD2›                    *dead_subscript          "↓" U2193 # DOWNWARDS ARROW
+#   ‹UEFD3›                    *dead_abovehook          "ỏ" U1ECF LATIN SMALL LETTER O WITH HOOK ABOVE
+#   ‹UEFD4›                    *dead_retroflexhook      "ɽ" U027D LATIN SMALL LETTER R WITH TAIL
+#   ‹UEFD5›                    *dead_turned             "ɐ" U0250 LATIN SMALL LETTER TURNED A
+#   ‹UEFD6›                    *dead_reversed           "ᴙ" U1D19 LATIN LETTER SMALL CAPITAL REVERSED R
+#   ‹UEFD7›                    *dead_flag               "⚐" U2690 WHITE FLAG
+#   ‹UEFD8›                    *dead_bar                "ɍ" U024D LATIN SMALL LETTER R WITH STROKE
 #
 #       The bar dead key has "ɍ" U024D as a base character for French mnemonics
 #       based on "raie", the French word for "bar", and "rayé", French for the
@@ -17367,20 +17388,19 @@
 #       often mistranslated as “barré” meaning "with stroke".
 #       See #*# BAR
 #
-#   ‹UEFD8›‹UEFD8›             dead_bar dead_bar        "ⱡ" U2C61 LATIN SMALL LETTER L WITH DOUBLE BAR
-#   ‹UEFD9›                    dead_legacytilde         "~" U007E TILDE
-#   ‹UEFDA›                    dead_legacygrave         "`" U0060 GRAVE ACCENT
+#   ‹UEFD8›‹UEFD8›             *dead_bar dead_bar       "ⱡ" U2C61 LATIN SMALL LETTER L WITH DOUBLE BAR
+#   ‹UEFD9›                    *dead_legacytilde        "~" U007E TILDE
+#   ‹UEFDA›                    *dead_legacygrave        "`" U0060 GRAVE ACCENT
 #
 #
-#   Chained dead keys require as many dead characters as dead keys involved.
+#   Chained dead keys require each one its own dead character.
 #   These are set in the transpiler, and a few outstanding examples are
 #   provided here.
 #   See windows/outils/dead-key-convert.pl
 #
 #   The multikey sequences by contrast are built using generic dead characters
 #   in a private use area, because there are too many of them, and it is better
-#   to have a .notdef box output on failure rather than an unintended character
-#   or two of them (on Windows).
+#   to have a .notdef box output on failure rather than unintended characters.
 #
 #
 #=# Combining diacritics
@@ -17411,16 +17431,17 @@
 #   used in phonetics, also supported using Praat with sequences like multikey:
 #   https://www.fon.hum.uva.nl/praat/manual/Phonetic_symbols__diacritics.html
 #
-#   In en_US.UTF-8/Compose, combining diacritics are supported using the base
-#   character nobreakspace, while space yields a legacy spacing character if
-#   available (not for dead_hook, dead_belowcomma, dead_doubleacute properly).
-#
 #
 #_# Input method for combining diacritics
 #
+#   In en_US.UTF-8/Compose, combining diacritics are supported using the base
+#   character ‹nobreakspace›, while ‹space› yields a legacy spacing character
+#   if available. For dead keys like ‹dead_hook›, ‹dead_belowcomma›, and
+#   ‹dead_doubleacute› there is no exactly matching spacing clone.
+#
 #   In ISO/IEC 9995-11:2026, combining diacritics are supported using dead key
-#   double press, while space yields a legacy spacing character if available,
-#   and if not, another useful and mnemonic spacing character, as specified.
+#   double press, while ‹space› yields a legacy spacing character if available,
+#   and if not, another useful and mnemonic spacing character as specified.
 #   https://en.wikipedia.org/w/index.php?title=ISO/IEC_9995&diff=next&oldid=1319186841#Functionality
 #   https://en.wikipedia.org/w/index.php?title=ISO/IEC_9995&diff=next&oldid=1319186841#Dead_keys_on_space:_Spacing_variants_of_the_diacritical_marks
 #
@@ -17467,14 +17488,15 @@
 #   See #^# VERTICAL_LINE_ABOVE
 #   See #^# VERTICAL_LINE_BELOW
 #
-#   Hence it is proposed to use space as a base character to get the combining
-#   diacritic throughout, following Michael Langlois and J. ‘Mach’ Wust.
+#   Hence it is proposed to use ‹space› as a base character to get the
+#   combining diacritic throughout, following Michael Langlois (2009) and
+#   J. ‘Mach’ Wust (2010).
 #
-#     • since 2009: Michael Langlois, Clavier français diacrité 1.1
+#     • Since 2009: Michael Langlois, Clavier français diacrité 1.1
 #       https://michaellanglois.fr/it/french-keyboard-with-diacritics-11-windows_clavier-francais-diacrite-11-windows/
 #       https://michaellanglois.fr/it/french-keyboard-with-diacritics-11-mac_clavier-francais-diacrite-11-mac/
 #
-#     • since 2010: J. ‘Mach’ Wust, US Custom keyboard layout for macOS
+#     • Since 2010: J. ‘Mach’ Wust, US Custom keyboard layout for macOS
 #       https://uscustom.sourceforge.net/
 #       https://sourceforge.net/projects/uscustom/
 #
@@ -17497,8 +17519,8 @@
 #   Composed letters must be defined as literal strings without keysyms.
 #
 #   In en_US.UTF-8/Compose, the only composed Latin letter is the uppercase and
-#   lowercase "j" with acute accent by dead_acute or by multikey with prepended
-#   or appended ASCII apostrophe or Latin-1 acute:
+#   lowercase "j" with acute accent by ‹dead_acute› or by multikey with prepended
+#   or appended ASCII ‹apostrophe› or Latin-1 acute:
 #
 #       "J́"   # LATIN CAPITAL LETTER J U004A with COMBINING ACUTE ACCENT U0301
 #       "j́"   # LATIN SMALL LETTER J U006A with COMBINING ACUTE ACCENT U0301
@@ -17602,7 +17624,7 @@
 #
 #
 #*# SUPERSCRIPT
-#   *dead_superscript UEFD1
+#   *dead_superscript ‹UEFD1›
 #   Multikey: ¦^
 #
 #   Unlike en_US.UTF-8/Compose’s superscript support hitchhiking the circumflex
@@ -17688,9 +17710,9 @@
 #
 #_# Vertical line in SUPERSCRIPT
 #
-#   Followed by apostrophe or rightsinglequotemark, dead_superscript yields
-#   modifier letter vertical line "ˈ" U02C8 consistently with its combining
-#   counterpart "̍" U030D in double press.
+#   Followed by ‹apostrophe› or ‹rightsinglequotemark›, ‹dead_superscript›
+#   yields modifier letter vertical line "ˈ" U02C8 consistently with its
+#   combining counterpart "̍" U030D in double press.
 #   See "ˈ" U02C8
 #   See #^# COMBINING_ABOVE
 #   See "̍" U030D
@@ -17698,9 +17720,9 @@
 #
 #_# Double apostrophe in SUPERSCRIPT
 #
-#   Followed by quotedbl or EuroSign, dead_superscript yields modifier letter
-#   double apostrophe, that unlike its single counterpart is not supported in
-#   the symbol groups.
+#   Followed by ‹quotedbl› or ‹EuroSign›, ‹dead_superscript› yields the
+#   modifier letter double apostrophe, that unlike its single counterpart is
+#   not supported in the symbol groups.
 #   See "ˮ" U02EE
 #   See #^# COMBINING_ABOVE
 #   See "̎" U030E
@@ -17717,11 +17739,11 @@
 #
 #_# Overlines in SUPERSCRIPT
 #
-#   Followed by underscore, *dead_superscript ‹UEFD1› provides an intuitive
+#   Followed by ‹underscore›, *dead_superscript ‹UEFD1› provides an intuitive
 #   shortcut for the overline "‾" U203E, which is also supported on live key.
 #   See dispocla.cpp ## Overscore
 #
-#   Followed by asciitilde, *dead_superscript ‹UEFD1› provides an intuitive
+#   Followed by ‹asciitilde›, *dead_superscript ‹UEFD1› provides an intuitive
 #   shortcut for "﹋" UFE4B WAVY OVERLINE.
 #
 #
@@ -18682,8 +18704,8 @@
 #
 #   The fraction slash is supported alongside as a workaround for incomplete
 #   keyboard layouts lacking a live key position for U2044. Other input methods
-#   are included in the slash-shaped set supported by dead_stroke (in slot 4),
-#   in the superscript and subscript dead keys, and in multikey.
+#   are included in the slash-shaped set supported by ‹dead_stroke› (in
+#   slot 4), in the superscript and subscript dead keys, and in multikey.
 #   See #*# STROKE
 #   See #*# SUPERSCRIPT
 #   See #*# SUBSCRIPT
@@ -18822,12 +18844,13 @@
 #-# SUPERSCRIPT&SUBSCRIPT&BREVE_BELOW
 #
 #   As this dead key exists for "𐞜" U1079C only, it is streamlined by dropping
-#   the base character, except for one multikey equivalent conflicting with
-#   "⟌" U27CC.
+#   the base character.
 #   See #=# Single-character dead keys
 #
-#   Commenting out is due to streamlining.
+#   Commenting out is due to streamlining by lenient dead key press.
+#   See #-# SUPERSCRIPT&SUBSCRIPT&BREVE
 #   See #_# Streamlining
+#   See #=# Lenient dead key press
 #
 #UEFD1><UEFD2><dead_breve><dead_breve>                                                         <L> : "𐞜" U1079C # MODIFIER LETTER SMALL CAPITAL L WITH BELT
 #UEFD1><UEFD2><dead_breve><dead_breve>                                                             : "𐞜" U1079C # MODIFIER LETTER SMALL CAPITAL L WITH BELT
@@ -18880,7 +18903,7 @@
 #-# SUPERSCRIPT&HOOK
 #
 #   Empty base letters are filled in with duplicates of superscript with curl,
-#   for a streamlined user experience by skipping one press of dead_hook.
+#   for a streamlined user experience by skipping one press of ‹dead_hook›.
 #   See #-# SUPERSCRIPT&CURL
 #
 #   For this purpose, the dotless j with stroke "𐞘" U10798 is supported as a
@@ -19076,7 +19099,7 @@
 #
 #   Duplicates of "ᶨ" U1DA8, "𝿰" U1DFF0, "𝿢" U1DFE2, "ᶽ" U1DBD are supported by
 #   unused base letters in superscript with hook, for a streamlined user
-#   experience through skipping 1 dead_hook press.
+#   experience through skipping 1 ‹dead_hook› press.
 #   See #-# SUPERSCRIPT&HOOK
 #
 <UEFD1><dead_hook><dead_hook>                                                                  <c> : "ᶝ" U1D9D # MODIFIER LETTER SMALL C WITH CURL
@@ -19638,7 +19661,7 @@
 #   See #-# SUPERSCRIPT&MACRON&RETROFLEX_HOOK&TURNED
 #
 #   The base character is required to prevent a conflict with *dead_superscript
-#   *dead_turned dead_hook *dead_retroflexhook.
+#   *dead_turned ‹dead_hook› *dead_retroflexhook.
 #   See #-# SUPERSCRIPT&TURNED&HOOK&RETROFLEX_HOOK
 #   See #=# Single-character dead keys
 #
@@ -20175,7 +20198,7 @@
 #
 #
 #^# COMBINING_ABOVE
-#   *dead_superscript UEFD1 double press
+#   *dead_superscript ‹UEFD1› double press
 #   Multikey: ¦^^
 #
 #   This is required for the many letter-shaped diacritics that can be placed
@@ -20212,14 +20235,14 @@
 #       "ᷴ" U1DF4      "ü" U00FC    "è" U00E8 near "u"    "ù" U00F9
 #
 #   By contrast, "ᷭ" U1DED COMBINING LATIN SMALL LETTER O WITH LIGHT
-#   CENTRALIZATION STROKE has slash as a mnemonic base character, as well as
+#   CENTRALIZATION STROKE has ‹slash› as a mnemonic base character, as well as
 #   "y" for an alphabetic alternative with a slight shape-based mnemonic.
 #
 #
 #_# Vertical lines above in COMBINING_ABOVE
 #
-#   Single and double vertical lines above use apostrophe and quotedbl and
-#   their aliases rightsinglequotemark and EuroSign as straightforward base
+#   Single and double vertical lines above use ‹apostrophe› and ‹quotedbl› and
+#   their aliases ‹rightsinglequotemark› and ‹EuroSign› as straightforward base
 #   characters.
 #   See "̍" U030D
 #   See "̎" U030E
@@ -20229,8 +20252,8 @@
 #
 #   The left half ring above "͑" U0351 and the right half ring above "͗" U0357
 #   have "D" and "F" as base characters consistently with their counterparts
-#   below "̜" U031C and "̹" U0339 and with the ASCII map parenleft and
-#   parenright.
+#   below "̜" U031C and "̹" U0339 and with the ASCII map ‹parenleft› and
+#   ‹parenright›.
 #   See #_# Half rings in COMBINING_BELOW
 #
 #
@@ -20273,8 +20296,8 @@
 #_# Paired punctuation in COMBINING_ABOVE
 #
 #   The opening and closing parentheses are base characters for "᫁" U1AC1 and
-#   "᫂" U1AC2, while single "᪻" U1ABB are yielded by bar and "1", double
-#   "᪼" U1ABC by dollar and "2".
+#   "᫂" U1AC2, while single "᪻" U1ABB are yielded by ‹bar› and ‹1›, double
+#   "᪼" U1ABC by ‹dollar› and ‹2›.
 #   https://www.unicode.org/charts/nameslist/n_1AB0.html
 #
 #   The opening bracket yields "᫅" U1AC5, while the closing bracket yields
@@ -20290,12 +20313,12 @@
 #   Marks for Symbols block, some of which are used in mathematics (but not
 #   this one).
 #
-#   Also, less and greater yield the arrowheads "᷾" U1DFE and "͐" U0350, while
-#   equal has now "᫨" U1AE8 as a "͇" U0347 counterpart above.
+#   Also, ‹less› and ‹greater› yield the arrowheads "᷾" U1DFE and "͐" U0350,
+#   while ‹equal› has now "᫨" U1AE8 as a "͇" U0347 counterpart above.
 #
-#   The COMBINING DOUBLE RIGHTWARDS ARROW ABOVE "᫫" U1AEB has percent as a base
-#   character, with a mnemonic using the percent sign as carrying a "double"
-#   mnemonic, consistently with its counterpart below, "͢" U0362.
+#   The COMBINING DOUBLE RIGHTWARDS ARROW ABOVE "᫫" U1AEB has ‹percent› as a
+#   base character, with a mnemonic using the percent sign as carrying a
+#   "double" mnemonic, consistently with its counterpart below, "͢" U0362.
 #   https://en.wikipedia.org/wiki/Percent_sign
 #
 #
@@ -20323,10 +20346,10 @@
 #   combination of two diacritics: “originally a misconstrual of a caron-acute
 #   sequence in Croatian dialectology”, so that “for Croatian dialectology use
 #   the sequence 030C ◌̌ 0301 ◌́, instead”. Consistently, "᪳" U1AB3 is not
-#   supported as an arrow by ‹2›, but by asciicircum and "W" instead.
+#   supported as an arrow by ‹2›, but by ‹asciicircum› and ‹W› instead.
 #   https://www.unicode.org/charts/nameslist/n_1AB0.html
 #
-#   By contrast, "᫙" U1AD9 COMBINING SHARP SIGN has numbersign as a mnemonic
+#   By contrast, "᫙" U1AD9 COMBINING SHARP SIGN has ‹numbersign› as a mnemonic
 #   base character, as well as "q" and "Q" with positional mnemonics based on
 #   the level-3 ASCII map:
 #
@@ -20697,7 +20720,7 @@
 #
 #
 #^# SUPERSCRIPT_DK_ID
-#   *dead_superscript ‹UEFD1› UEFD1 triple press
+#   *dead_superscript ‹UEFD1› triple press
 #   Multikey: ¦^^^
 #
 #   See #=# Dead characters
@@ -20708,7 +20731,7 @@
 #
 #*# TURNED
 #   turned, sideways
-#   *dead_turned UEFD5
+#   *dead_turned ‹UEFD5›
 #   Multikey: ¦%
 #
 #   The rotation angle may be 180° as for TURNED, or 90° as for SIDEWAYS.
@@ -20777,15 +20800,15 @@
 #_# Math symbols in TURNED
 #
 #   Consistently with other dead keys supporting diacriticized math symbols,
-#   asciitilde yields "≀" U2240, and digit 8 yields "∞" U221E.
+#   ‹asciitilde› yields "≀" U2240, and ‹8› yields "∞" U221E.
 #
 #
 #_# Diacritic in TURNED
 #
 #   As a diacritic, "̒" U0312 COMBINING TURNED COMMA ABOVE is included, and its
 #   spacing counterpart "ʻ" U02BB MODIFIER LETTER TURNED COMMA alongside (but a
-#   better option for typing a U02BB is using group 1 of grave), with no-break
-#   space or no-break thin space as a base character.
+#   better option for typing a U02BB is using group 1 of ‹grave›), with
+#   <nobreakspace> or no-break thin space <U202F> as a base character.
 #
 #
 <UEFD5>                                                                                    <space> : "̒" U0312 # COMBINING TURNED COMMA ABOVE
@@ -21257,7 +21280,7 @@
 #
 #^# INVERTED
 #   inverted, sideways, more turned
-#   *dead_turned UEFD5 double press
+#   *dead_turned ‹UEFD5› double press
 #   Multikey: ¦%%
 #
 #   This supports the full set of those among the Old Lisu letters that can be
@@ -21456,7 +21479,7 @@
 #
 #
 #^# TURNED_DK_ID
-#   *dead_turned UEFD5 triple press
+#   *dead_turned ‹UEFD5› triple press
 #   Multikey: ¦%%%
 #
 #   See #=# Dead characters
@@ -21466,7 +21489,7 @@
 #
 #
 #*# DOUBLE_ACUTE
-#   dead_doubleacute
+#   ‹dead_doubleacute›
 #   Multikey: ¦"
 #   Multikey: ¦€
 #
@@ -21495,9 +21518,9 @@
 #
 #_# Circled numbers in DOUBLE_ACUTE
 #
-#   With digits, dead_doubleacute acts as a shortcut for double circled numbers
-#   with “double” mnemonic. Double arrows have their mnemonic redundancy on
-#   *dead_flag.
+#   With digits, ‹dead_doubleacute› acts as a shortcut for double circled
+#   numbers with “double” mnemonic. Double arrows have their mnemonic
+#   redundancy on *dead_flag ‹UEFD7›.
 #   See #^# CIRCLED
 #   See #*# FLAG
 #
@@ -21614,7 +21637,7 @@
 #
 #
 #^# TRIPLE_ACUTE
-#   dead_doubleacute double press
+#   ‹dead_doubleacute› double press
 #   Multikey: ¦""
 #   Multikey: ¦€€
 #
@@ -21622,7 +21645,7 @@
 #   triple acute accent in a streamlined manner.
 #
 #   Another input method for "᫋" U1ACB COMBINING TRIPLE ACUTE ACCENT is
-#   provided in dead_acute triple press in an attempt to meet straightforward
+#   provided in ‹dead_acute› triple press in an attempt to meet straightforward
 #   user expectations, at the expense of a streamlined user experience.
 #   See #^# DOUBLE_ACUTE_EMULATION
 #
@@ -21642,7 +21665,7 @@
 #
 #
 #^# DOUBLE_ACUTE_DK_ID
-#   dead_doubleacute triple press
+#   ‹dead_doubleacute› triple press
 #   Multikey: ¦"""
 #   Multikey: ¦€€€
 #
@@ -21670,16 +21693,17 @@
 #   First of all, the dead key chord should encompass 2 dead keys next to each
 #   other that are not usually associated in dead key chains. Additionally,
 #   the pair should be mnemonic. This works based on "emoji", with the default
-#   mapping of dead_doubleacute on key D03 "E", and "reversed", *dead_reversed
-#   being on key D04 "R". Hence an easy (order-insensitive) combination.
+#   mapping of ‹dead_doubleacute› on key D03 "E", and "reversed" because
+#   *dead_reversed ‹UEFD6› is on key D04 "R". Hence an easy, order-insensitive
+#   combination.
 #
 #   The base characters are ordered following the ASCII map of the keyboard
 #   layouts, stable across all locale variants and remapped variants, rather
 #   than by code point, and the aliases are ordered below the ASCII character
-#   they stand for: EuroSign for quotedbl, periodcentered for backslash,
-#   dead_greek for at, rightsinglequotemark for apostrophe, section for exclam.
-#   This order consistent with the actual user experience is most beneficial
-#   for development and maintenance.
+#   they stand for: ‹EuroSign› for ‹quotedbl›, ‹periodcentered› for
+#   ‹backslash›, ‹dead_greek› for ‹at›, ‹rightsinglequotemark› for
+#   ‹apostrophe›, ‹section› for ‹exclam›. This order consistent with the actual
+#   user experience is most beneficial for development and maintenance.
 #   See #=# Proposed dead key layout for AZERTY keyboards
 #   See #_# Dead key layout overview
 #
@@ -22340,7 +22364,7 @@
 #
 #
 #*# REVERSED
-#   *dead_reversed UEFD6
+#   *dead_reversed ‹UEFD6›
 #   Multikey: ¦\
 #
 #   This dead key is required to support about 50 reversed Latin letters, and
@@ -22411,8 +22435,8 @@
 #
 #_# Circled arrow in REVERSED
 #
-#   "⮈" U2B88 is supported with greater as a base character due to the
-#   presence of "⮊" U2B8A in group 11 of greater.
+#   "⮈" U2B88 is supported with ‹greater› as a base character due to the
+#   presence of "⮊" U2B8A in group 11 of ‹greater›.
 #
 #
 #_# Diacritic in REVERSED
@@ -22855,7 +22879,7 @@
 #
 #
 #^# REVERSED_DK_ID
-#   *dead_reversed UEFD6 double press
+#   *dead_reversed ‹UEFD6› double press
 #   Multikey: ¦\\
 #
 #   See #=# Dead characters
@@ -22865,7 +22889,7 @@
 #
 #
 #*# TILDE
-#   dead_tilde
+#   ‹dead_tilde›
 #   Multikey: ¦~
 #
 #   Lithuanian requires a hard dot on i and j. The sequences with dot above are
@@ -22885,7 +22909,7 @@
 #   as with underscore as an ASCII alternative.
 #
 #   As a convenience, "⁑" U2051 TWO ASTERISKS ALIGNED VERTICALLY is supported
-#   by dead_tilde followed by asterisk, like "⁂" U2042 ASTERISM is in
+#   by ‹dead_tilde› followed by ‹asterisk›, like "⁂" U2042 ASTERISM is in
 #   *dead_circumflex, as both have easy mappings on the same key D11.
 #
 #
@@ -22917,23 +22941,23 @@
 #_# Angle brackets in TILDE
 #
 #   Heavy angle bracket ornaments "❰" U2770, "❱" U2771 are supported in
-#   dead_tilde by less and greater in two-handed synergy with the easy-access
-#   instance of dead_tilde, with respect to their use as escape delimiters in
-#   CLDR.
+#   ‹dead_tilde› by less and greater in two-handed synergy with the
+#   easy-access instance of ‹dead_tilde›, with respect to their use as escape
+#   delimiters in CLDR.
 #   https://github.com/unicode-org/cldr/blob/9f25bc73c08d43293a83b7699b73135ef3218769/tools/cldr-code/src/main/java/org/unicode/cldr/util/CodePointEscaper.java#L73
 #   https://github.com/unicode-org/cldr/blob/main/tools/cldr-code/src/main/java/org/unicode/cldr/util/CodePointEscaper.java#L73
 #
 #   Medium angle bracket ornaments "❬" U276C, "❭" U276D are also supported in
-#   dead_tilde by bracketleft and bracketright in one-handed synergy with the
-#   easy-access instance of dead_tilde.
+#   ‹dead_tilde› by ‹bracketleft› and ‹bracketright› in one-handed synergy with
+#   the easy-access instance of ‹dead_tilde›.
 #
 #
 #_# Math symbols in TILDE
 #
 #   Consistently with other dead keys supporting diacriticized math symbols,
-#   plus yields "⨤" U2A24, and numbersign yields "⧤" U29E4, without multikey
-#   equivalents, but multikey support is provided as part of the math symbol
-#   support.
+#   ‹plus› yields "⨤" U2A24, and ‹numbersign› yields "⧤" U29E4, without
+#   multikey equivalents, but multikey support is provided as part of the math
+#   symbol support.
 #   See #=# Supplemental Mathematical Operators of block U2A00
 #   See #=# Miscellaneous Mathematical Symbols-B of block U2980
 #
@@ -22945,7 +22969,7 @@
 #   Combining tilde halves above – "︢" UFE22, "︣" UFE23 – are supported on all
 #   fully available base letters for a streamlined user experience. Halves of
 #   combining diacritics are also supported in a virtual dead key called
-#   "tilde and braceright".
+#   TILDE&BRACERIGHT.
 #   See #-# TILDE&BRACERIGHT
 #
 #
@@ -23506,9 +23530,12 @@
 #
 #-# TILDE&BRACERIGHT
 #
-#   This new virtual dead key uses the synergy of the dead_tilde easy-access
-#   instance, on key D11_3, with braceright on D10_3, according
+#   This new virtual dead key uses the synergy of the ‹dead_tilde› easy-access
+#   instance, on key D11_3, with ‹braceright› on D10_3, according
 #   to the new ASCII symbol map on alphabetic keys.
+#
+#
+#_# Click letters in TILDE&BRACERIGHT
 #
 #   The TILDE&BRACERIGHT dead key is partly dedicated to African click letters
 #   thus hopefully coming into the benefit of a fairly consistent input method,
@@ -23529,40 +23556,58 @@
 #       h, H  "ǂ" U01C2 LATIN LETTER ALVEOLAR CLICK  palatoalveolar click (IPA)
 #       o, O  "ʘ" U0298 LATIN LETTER BILABIAL CLICK
 #
+#
+#_# Combining diacritics in TILDE&BRACERIGHT
+#
 #   Other parts of this dead key are dedicated to combining diacritics.
 #   See #=# Combining Diacritical Marks for Symbols used in mathematics
 #
 #   While the mnemonics based on ASCII symbols are obvious, the mnemonics based
-#   on letters use a new-school French AZERTY and its ASCII symbol map on the
+#   on letters use French AZERTY and its new-school ASCII symbol map on the
 #   alphabetic keys and row-B punctuation keys B01..B10, C01..C10 and D01..D10,
 #   except for the annuity diacritic "⃧" U20E7 mapped to case-insensitive ‹A›.
-#   The list has been reordered alphabetically for consistency, but it started
-#   with "D" and "F" for opening and closing parentheses "᫁" U1AC1, "᫃" U1AC3,
-#   "᫂" U1AC2, "᫄" U1AC4, using uppercase for above, lowercase for below.
 #
-#   Half macrons and tildes start on the keys that their multikey equivalents
-#   "|" and "~" are on, for the variants above: "︤" UFE24, "︥" UFE25, "︢" UFE22
-#   and "︣" UFE23. But for these, the semantics of uppercase/lowercase is used
-#   for the left and right halves, with the rationale that uppercase carries
-#   semantics of start when it is in titlecase position. The variants below are
-#   by a letter whose key is below M or T on the keyboard: "G" for the half
-#   tilde "︩" UFE29 and the half tilde "︪" UFE2A, "N" for the half macron
-#   "︫" UFE2B and the half macron "︬" UFE2C. This assumes a French AZERTY,
-#   where "M" comes after "L", and "N" is the last letter in the row below the
-#   row that "M" is on.
+#   The (non-bidi-mirrored) left and right parentheses above and below
+#   "᫁" U1AC1, "᫂" U1AC2, "᫃" U1AC3, "᫄" U1AC4 are mapped to "D" and "F"
+#   consistently with the level-3 ASCII parentheses, using uppercase for above,
+#   lowercase for below:
 #
-#   The ligature halves below are by "L": "︧" UFE27, "︨" UFE28; while those
-#   above – "︠" UFE20, "︡" UFE21 – are by "P", as the "P" key is nearly above the
-#   "L" key.
+#                               Left                  Right
 #
-#   By contrast, the "᫇" U1AC7 and "᷹" U1DF9 diacritics use graphic mnemonics
-#   by case-insensitive ‹W› and ‹U›.
+#       Parentheses above       ‹D›   "᫁" U1AC1       ‹F›   "᫂" U1AC2
+#       Parentheses below       ‹d›   "᫃" U1AC3       ‹f›   "᫄" U1AC4
 #
-#   As of the combining diacritic, the pick is the most iconic of the already
-#   supported combining diacritics, also matching the ampersand silhouette,
-#   "⃤" U20E4 COMBINING ENCLOSING UPWARD POINTING TRIANGLE; and for the spacing
-#   clone, "△" U25B3 WHITE UP-POINTING TRIANGLE as the closest spacing
-#   counterpart, although the ampersand is gone.
+#   Half macrons and half tildes are mapped to the letters on the keys that
+#   their multikey equivalents ‹bar› and ‹asciitilde› are placed on, and to the
+#   letters on the keys below – assuming a French AZERTY, where "M" comes after
+#   "L", and "N" is the last letter in the row below the one "M" is in.
+#   Ligature mark halves below, in turn, are mapped to ‹L› and ‹l› with an
+#   alphabetic mnemonic, and those above are mapped to ‹P› and ‹p› in the row
+#   above. Uppercase carries the semantics of left halves, based on its
+#   titlecase use, and lowercase carries the semantics of right halves:
+#
+#                               Left                  Right
+#
+#       Ligature above          ‹P›   "︠" UFE20       ‹p›   "︡" UFE21
+#       Macron above            ‹J›   "︤" UFE24       ‹j›   "︥" UFE25
+#       Tilde above             ‹T›   "︢" UFE22       ‹t›   "︣" UFE23
+#
+#       Ligature below          ‹L›   "︧" UFE27       ‹l›   "︨" UFE28
+#       Macron below            ‹N›   "︫" UFE2B       ‹n›   "︬" UFE2C
+#       Tilde below             ‹G›   "︩" UFE29       ‹g›   "︪" UFE2A
+#
+#   By contrast, the inverted double arch and inverted bridge diacritics
+#   "᫇" U1AC7 and "᷹" U1DF9 are mapped to case-insensitive ‹W› for the inverted
+#   double arch above, and ‹U› for the inverted bridge below, with graphic
+#   mnemonics.
+#
+#   As for the combining diacritic output on hitting the space bar, the pick is
+#   the most iconic of the already supported combining diacritics, which also
+#   matches the ampersand silhouette: "⃤" U20E4 COMBINING ENCLOSING UPWARD
+#   POINTING TRIANGLE; and for the spacing clone, "△" U25B3 WHITE UP-POINTING
+#   TRIANGLE as the closest spacing counterpart. That is based on the old place
+#   of the ampersand on key D10_3, before it moved to D08_3 as of version 7.0.0
+#   (2026-09-18), but the ampersand carries a "combining" mnemonic by itself.
 #
 <dead_tilde><braceright>                                                                   <space> : "⃤" U20E4 # COMBINING ENCLOSING UPWARD POINTING TRIANGLE
 <Multi_key><asciitilde><braceright>                                                        <space> : "⃤" U20E4 # COMBINING ENCLOSING UPWARD POINTING TRIANGLE
@@ -23614,14 +23659,14 @@
 <Multi_key><asciitilde><braceright>                                                            <H> : "ǂ" U01C2 # LATIN LETTER ALVEOLAR CLICK
 <dead_tilde><braceright>                                                                       <h> : "ǂ" U01C2 # LATIN LETTER ALVEOLAR CLICK
 <Multi_key><asciitilde><braceright>                                                            <h> : "ǂ" U01C2 # LATIN LETTER ALVEOLAR CLICK
+<dead_tilde><braceright>                                                                       <J> : "︤" UFE24 # COMBINING MACRON LEFT HALF
+<Multi_key><asciitilde><braceright>                                                            <J> : "︤" UFE24 # COMBINING MACRON LEFT HALF
+<dead_tilde><braceright>                                                                       <j> : "︥" UFE25 # COMBINING MACRON RIGHT HALF
+<Multi_key><asciitilde><braceright>                                                            <j> : "︥" UFE25 # COMBINING MACRON RIGHT HALF
 <dead_tilde><braceright>                                                                       <L> : "︧" UFE27 # COMBINING LIGATURE LEFT HALF BELOW
 <Multi_key><asciitilde><braceright>                                                            <L> : "︧" UFE27 # COMBINING LIGATURE LEFT HALF BELOW
 <dead_tilde><braceright>                                                                       <l> : "︨" UFE28 # COMBINING LIGATURE RIGHT HALF BELOW
 <Multi_key><asciitilde><braceright>                                                            <l> : "︨" UFE28 # COMBINING LIGATURE RIGHT HALF BELOW
-<dead_tilde><braceright>                                                                       <M> : "︤" UFE24 # COMBINING MACRON LEFT HALF
-<Multi_key><asciitilde><braceright>                                                            <M> : "︤" UFE24 # COMBINING MACRON LEFT HALF
-<dead_tilde><braceright>                                                                       <m> : "︥" UFE25 # COMBINING MACRON RIGHT HALF
-<Multi_key><asciitilde><braceright>                                                            <m> : "︥" UFE25 # COMBINING MACRON RIGHT HALF
 <dead_tilde><braceright>                                                                       <N> : "︫" UFE2B # COMBINING MACRON LEFT HALF BELOW
 <Multi_key><asciitilde><braceright>                                                            <N> : "︫" UFE2B # COMBINING MACRON LEFT HALF BELOW
 <dead_tilde><braceright>                                                                       <n> : "︬" UFE2C # COMBINING MACRON RIGHT HALF BELOW
@@ -23659,7 +23704,7 @@
 #^# MIDDLE_TILDE
 #   middle tilde, tilde below
 #   dead_belowtilde
-#   dead_tilde double press
+#   ‹dead_tilde› double press
 #   Multikey: ¦~~
 #
 #   This dead key results from the merger of tilde below and middle tilde. But
@@ -23679,11 +23724,11 @@
 #   Combining tilde halves below – "︩" UFE29, "︪" UFE2A – are supported by all
 #   fully available base letters for a streamlined user experience. Halves of
 #   combining diacritics are also supported in a virtual dead key called
-#   "tilde and braceright".
+#   TILDE&BRACERIGHT.
 #   See #-# TILDE&BRACERIGHT
 #
 #   Consistently with other dead keys yielding diacriticized math symbols,
-#   dead_tilde double press followed by colon is a shortcut for "∻" U223B.
+#   ‹dead_tilde› double press followed by colon is a shortcut for "∻" U223B.
 #   
 #
 <dead_tilde><dead_tilde>                                                                   <space> : "̰" U0330 # COMBINING TILDE BELOW
@@ -23789,7 +23834,7 @@
 #
 #
 #^# DOUBLE_MIDDLE_TILDE
-#   dead_tilde triple press
+#   ‹dead_tilde› triple press
 #   Multikey: ¦~~~
 #
 <dead_tilde><dead_tilde><dead_tilde>                                                       <space> : "̴" U0334 # COMBINING TILDE OVERLAY
@@ -23805,7 +23850,7 @@
 #
 #
 #^# TILDE_DK_ID
-#   dead_tilde quadruple press
+#   ‹dead_tilde› quadruple press
 #   Multikey: ¦~~~~
 #
 #   See #=# Dead characters
@@ -23816,7 +23861,7 @@
 #
 #*# GREEK_OR_CIRCLED
 #   Greek letter, circled
-#   dead_greek
+#   ‹dead_greek›
 #   Multikey: ¦@
 #
 #   The Greek letter dead key is present on several layouts and supported by
@@ -24127,7 +24172,7 @@
 #
 #
 #-# CIRCLED_TEEN
-#   dead_greek quotedbl
+#   ‹dead_greek› quotedbl
 #   Multikey: ¦@"
 #
 #   This only supports "⑪" U246A.."⑳" U2473, as circled digits from 0 through 9
@@ -24230,7 +24275,7 @@
 #
 #
 #-# CIRCLED_NEGATIVE
-#   dead_greek backslash
+#   ‹dead_greek› backslash
 #   Multikey: ¦@\
 #
 #   The leading backslash (on D04) is in synergy with the level-3 position of
@@ -24565,7 +24610,7 @@
 #
 #
 #-# CIRCLED_SANS
-#   dead_greek asciitilde
+#   ‹dead_greek› asciitilde
 #   Multikey: ¦@~
 #
 #   The leading asciitilde (on D05) is in synergy with the level-3 position of
@@ -24619,7 +24664,7 @@
 #
 #
 #-# CIRCLED_NEGATIVE_SANS
-#   dead_greek backslash asciitilde
+#   ‹dead_greek› backslash asciitilde
 #   Multikey: ¦@\~
 #
 #   See comment on #-# CIRCLED_NEGATIVE
@@ -24714,7 +24759,7 @@
 #
 #
 #-# SQUARED
-#   dead_greek bracketleft
+#   ‹dead_greek› bracketleft
 #   Multikey: ¦@[
 #
 #   Unlike squared digit emoji, squared letter dingbats are separately encoded.
@@ -24898,7 +24943,7 @@
 #
 #^# CIRCLED
 #   circled, double-circled
-#   dead_greek double press
+#   ‹dead_greek› double press
 #   Multikey: ¦@@
 #
 #   This extends the Greek dead key to a circled dead key. For this, a
@@ -24907,7 +24952,7 @@
 #
 #   This virtual dead key supports double-circled numbers, available from 1
 #   through 10, thanks to the fact that single-circled numbers are supported in
-#   dead_greek single press. As a result, dead_greek triple press is not used.
+#   ‹dead_greek› single press. As a result, dead_greek triple press is not used.
 #   See #-# CIRCLED_TEEN
 #
 #   For an easier alternative, double-circled numbers are in dead_doubleacute,
@@ -25117,7 +25162,7 @@
 #
 #
 #^# GREEK_OR_CIRCLED_DK_ID
-#   dead_greek triple press
+#   ‹dead_greek› triple press
 #   Multikey: ¦@@@
 #
 #   See #=# Dead characters
@@ -26003,7 +26048,7 @@
 #
 #*# DOT_ABOVE
 #   dot above, middle dot, dotless
-#   dead_abovedot
+#   ‹dead_abovedot›
 #   Multikey: ¦.
 #
 #   For L and l, dead_abovedot results in WITH MIDDLE DOT.
@@ -26439,7 +26484,7 @@
 #
 #^# VERTICAL_LINE_ABOVE
 #   dead_aboveverticalline
-#   dead_abovedot double press
+#   ‹dead_abovedot› double press
 #   Multikey: ¦..
 #
 <dead_abovedot><dead_abovedot>                                                             <space> : "̍" U030D # COMBINING VERTICAL LINE ABOVE: Marshallese
@@ -26582,7 +26627,7 @@
 #
 #
 #^# DOT_ABOVE_DK_ID
-#   dead_abovedot triple press
+#   ‹dead_abovedot› triple press
 #   Multikey: ¦...
 #
 #   See #=# Dead characters
@@ -26593,7 +26638,7 @@
 #
 #*# HOOK
 #   hook, fishhook, left hook, hook tail, swash
-#   dead_hook
+#   ‹dead_hook›
 #   Multikey: ¦{
 #
 #   This dead key is centered on literacy, as it supports letters with hook in
@@ -26602,7 +26647,7 @@
 #   map, and ergonomically (D09 "O" is more convenient than D10 "P"), although
 #   when considering shape-based mnemonics, the retroflex hook matches the
 #   bottom tip of a left brace.
-#   See #=# Hook, hook above and retroflex hook
+#   See #=# Hook, hook above, and retroflex hook
 #
 #   In character names, the hook has various designations. Calling it a crook
 #   or a shepherd’s staff is straightforward, and other languages do name it
@@ -26907,12 +26952,12 @@
 #
 #^# CURL
 #   curl, crossed-tail, loop, hook tail, squirrel tail
-#   dead_hook double press
+#   ‹dead_hook› double press
 #   Multikey: ¦{{
 #
 #   This virtual dead key by dead_hook double press supports letters whose hook
 #   is elongated, mostly until crossing itself.
-#   See #=# Hook, hook above and retroflex hook
+#   See #=# Hook, hook above, and retroflex hook
 #
 #   The extension has various names:
 #
@@ -27215,12 +27260,12 @@
 #
 #^# FLOURISH
 #   flourish, mid-height left hook, pigtail at bottom, hook tail, “curl”
-#   dead_hook triple press
+#   ‹dead_hook› triple press
 #   Multikey: ¦{{{
 #
 #   The flourish and the mid-height left hook are merged in a single dead key
 #   thanks to their empty intersection.
-#   See #=# Hook, hook above and retroflex hook
+#   See #=# Hook, hook above, and retroflex hook
 #
 #   The pigtail on "𝽰" U1DF70 LATIN SMALL LETTER I WITH PIGTAIL AT BOTTOM is a
 #   flourish, too.
@@ -27304,7 +27349,7 @@
 #
 #
 #^# HOOK_DK_ID
-#   dead_hook quadruple press
+#   ‹dead_hook› quadruple press
 #   Multikey: ¦{{{{
 #
 #   See #=# Dead characters
@@ -27321,7 +27366,7 @@
 #   This key is dedicated to phonetic transcription systems. The retroflex hook
 #   requires a single-press-dead-key support, as opposed to the obsolete
 #   palatal hook.
-#   See #=# Hook, hook above and retroflex hook
+#   See #=# Hook, hook above, and retroflex hook
 #
 #   A retroflex hook may be referred to as a right hook or, based on anatomy,
 #   as a tail or a hook tail. The “HOOK” below "ʂ" U0282 is a retroflex hook,
@@ -27682,7 +27727,7 @@
 #
 #   The left-facing palatal hook is virtualized by *dead_retroflexhook double
 #   press, for a frequency-matching, association-friendly dead key scheme.
-#   See #=# Hook, hook above and retroflex hook
+#   See #=# Hook, hook above, and retroflex hook
 #
 #   As there are 3 letters with hook and palatal hook ("𝼖" U+1DF16, "𝼭" U+1DF2D
 #   and "𝼹" U+1DF39) versus a single one with retroflex hook and palatal hook
@@ -27856,7 +27901,7 @@
 #   the tail by a hook dead key press in combination with a single or double
 #   retroflex hook dead key press, as this conflicts with "𝼖" U1DF16 LATIN
 #   SMALL LETTER R WITH FISHHOOK AND PALATAL HOOK.
-#   See #=# Hook, hook above and retroflex hook
+#   See #=# Hook, hook above, and retroflex hook
 #
 #   By lack of anything more appropriate, the double breve below is provided as
 #   a diacritic, and the undertie as a spacing clone, although the undertie is
@@ -27904,7 +27949,7 @@
 #
 #
 #*# CURRENCY
-#   dead_currency
+#   ‹dead_currency›
 #   Multikey: ¦$
 #
 #   This is 100% sideways-compatible with en_US.UTF-8/Compose, except for the
@@ -28147,7 +28192,7 @@
 #
 #
 #^# CURRENCY_EXTENDED
-#   dead_currency double press
+#   ‹dead_currency› double press
 #   Multikey: ¦$$
 #
 <dead_currency><dead_currency>                                                             <space> : "৲" U09F2 # BENGALI RUPEE MARK
@@ -28207,7 +28252,7 @@
 #
 #
 #^# CURRENCY_DK_ID
-#   dead_currency triple press
+#   ‹dead_currency› triple press
 #   Multikey: ¦$$$
 #
 #   See #=# Dead characters
@@ -28218,7 +28263,7 @@
 #
 #*# INVERTED_BREVE
 #   inverted breve, trill
-#   dead_invertedbreve
+#   ‹dead_invertedbreve›
 #   Multikey: ¦(
 #
 #   As inverted breve has only 6×2 precomposed letters, it might be virtualized
@@ -28424,7 +28469,7 @@
 #
 #
 #^# INVERTED_BREVE_BELOW
-#   dead_invertedbreve double press
+#   ‹dead_invertedbreve› double press
 #   Multikey: ¦((
 #
 #   For consistency with breve below by dead_breve double press.
@@ -28458,7 +28503,7 @@
 #
 #
 #^# INVERTED_BREVE_DK_ID
-#   dead_invertedbreve triple press
+#   ‹dead_invertedbreve› triple press
 #   Multikey: ¦(((
 #
 #   See #=# Dead characters
@@ -28469,7 +28514,7 @@
 #
 #*# BREVE
 #   breve, without handle, short right leg
-#   dead_breve
+#   ‹dead_breve›
 #   Multikey: ¦)
 #
 #   This also supports a set of truncated letters: "ꭇ" UAB47, "ꭎ" UAB4E,
@@ -28735,7 +28780,7 @@
 #^# BREVE_BELOW
 #   breve below, belt
 #   dead_belowbreve
-#   dead_breve double press
+#   ‹dead_breve› double press
 #   Multikey: ¦))
 #
 #   The rationale for merging the BELT dead key with the BREVE dead key is
@@ -28814,7 +28859,7 @@
 #
 #
 #^# BREVE_DK_ID
-#   dead_breve triple press
+#   ‹dead_breve› triple press
 #   Multikey: ¦)))
 #
 #   See #=# Dead characters
@@ -29550,7 +29595,7 @@
 #
 #*# HORN
 #   horn, notch, low left serif, descender
-#   dead_horn
+#   ‹dead_horn›
 #   Multikey: ¦+
 #
 #   As HORN has no reported usage beyond Unicode precomposed letters, and the
@@ -29627,7 +29672,7 @@
 #   spacing modifier letter.
 #
 #   The other Chinantec tone marks "ꜗ" UA717, "ꜘ" UA718, "ꜙ" UA719 are in
-#   dead_abovedot, and the full set has dedicated multikey support.
+#   ‹dead_abovedot›, and the full set has dedicated multikey support.
 #   See #*# DOT_ABOVE
 #   See #=# Chinantec tone marks
 #
@@ -29921,7 +29966,7 @@
 #
 #
 #^# COMBINING_OVERLAY
-#   dead_horn double press
+#   ‹dead_horn› double press
 #   Multikey: ¦++
 #
 #   Consistently with COMBINING_ABOVE in *dead_superscript ‹UEFD1›, and
@@ -30004,7 +30049,7 @@
 #
 #
 #^# HORN_DK_ID
-#   dead_horn triple press
+#   ‹dead_horn› triple press
 #   Multikey: ¦+++
 #
 #   See #=# Dead characters
@@ -30015,7 +30060,7 @@
 #
 #*# MACRON
 #   macron, topbar, vertical bar, long arm, long leg, stretched, longa
-#   dead_macron
+#   ‹dead_macron›
 #   Multikey: ¦|
 #
 #   Elongated letter forms are merged with macron based on the rationale that
@@ -30056,7 +30101,7 @@
 #
 #   In group 2, the stretched C "ʗ" U0297 is supported by case-insensitive "c"
 #   to meet eventual user expectations based on the extended semantics of
-#   dead_macron including vertical bar and long, additionally to the support in
+#   ‹dead_macron› including vertical bar and long, additionally to the support in
 #   double press of dead_macron, given that in dead_macron single press, both
 #   "C" and "c" are used for currency symbols "₵" U20B5 and "¢" U00A2; and in
 #   group 1, for open o with macron.
@@ -30078,7 +30123,7 @@
 #
 #   This extends dead_macron to a vertical bar dead key, as opposed to the
 #   horizontal bar dead key *dead_bar, and the diagonal/oblique bar dead key
-#   dead_stroke.
+#   ‹dead_stroke›.
 #   See #*# BAR
 #   See #*# STROKE
 #
@@ -30141,7 +30186,7 @@
 #   Combining macron halves above – "︤" UFE24, "︥" UFE25 – are supported on all
 #   unconflicting and fully available base letters for a streamlined user
 #   experience. Halves of combining diacritics are also supported in a virtual
-#   dead key called "tilde and braceright".
+#   dead key called TILDE&BRACERIGHT.
 #   See #-# TILDE&BRACERIGHT
 #
 #
@@ -30917,7 +30962,7 @@
 #^# MACRON_BELOW
 #   macron below, serif
 #   dead_belowmacron
-#   dead_macron double press
+#   ‹dead_macron› double press
 #   Multikey: ¦||
 #
 #   The precomposed letters with macron below have character names containing
@@ -30935,7 +30980,7 @@
 #   "ʗ" U0297 is supported by case-insensitive "c" to meet eventual user
 #   expectations based on the extended semantics of dead_macron including
 #   vertical bar and long, additionally to the support in group 2 of
-#   dead_macron, given that in dead_macron single press, both "C" and "c"
+#   ‹dead_macron›, given that in dead_macron single press, both "C" and "c"
 #   are used for currency symbols "₵" U20B5 and "¢" U00A2.
 #
 #
@@ -30968,7 +31013,7 @@
 #
 #   Combining macron halves below "︫" UFE2B, "︬" UFE2C are supported on "W"
 #   as well as on all other available base letters, consistently with
-#   dead_macron single press, for a streamlined user experience. This is
+#   ‹dead_macron› single press, for a streamlined user experience. This is
 #   redundant with the tilde-and-braceright virtual dead key, that supports
 #   halves of combining diacritics, too.
 #   See #-# TILDE&BRACERIGHT
@@ -31122,7 +31167,7 @@
 #
 #^# LINE_BELOW
 #   dead_lowline
-#   dead_macron triple press
+#   ‹dead_macron› triple press
 #   Multikey: ¦|||
 #
 #   This is required for the letters used with a real line below, rather than a
@@ -31181,7 +31226,7 @@
 #
 #
 #^# MACRON_DK_ID
-#   dead_macron quadruple press
+#   ‹dead_macron› quadruple press
 #   Multikey: ¦||||
 #
 #   See #=# Dead characters
@@ -31191,7 +31236,7 @@
 #
 #
 #*# ACUTE
-#   dead_acute
+#   ‹dead_acute›
 #   Multikey: ¦'
 #
 #   Composed "J" with acute "J́" is in en_US.UTF-8/Compose, but composed "Ĳ"
@@ -31203,7 +31248,7 @@
 #_# Quotation marks in ACUTE
 #
 #   Followed by quotedbl, EuroSign, apostrophe or rightsinglequotemark,
-#   dead_acute yields high curly quotation marks U201D, U2019 (closing or
+#   ‹dead_acute› yields high curly quotation marks U201D, U2019 (closing or
 #   opening). A conflicting multikey equivalent is commented out
 #   and replaced with a dedicated sequence.
 #   See #=# Quotation mark input method
@@ -31315,7 +31360,7 @@
 #_# Symbols for documentation in ACUTE
 #
 #   Outline square brackets "⟦" U27E6, "⟧" U27E7 used in math are supported in
-#   dead_acute by "/" and "\" or "·" U00B7 periodcentered to work around the
+#   ‹dead_acute› by "/" and "\" or "·" U00B7 periodcentered to work around the
 #   special formatting triggered by some ASCII-bracketed strings in Markdown,
 #   when the actual intent is to mark up keycaps in documentation.
 #   https://github.com/dispoclavier/azerty-cds/blob/main/readme.md
@@ -31740,7 +31785,7 @@
 #
 #
 #^# DOUBLE_ACUTE_EMULATION
-#   dead_acute double press
+#   ‹dead_acute› double press
 #   Multikey: ¦''
 #
 #   This virtual dead key is designed to meet widespread user expectations. It
@@ -31799,7 +31844,7 @@
 #
 #
 #^# TRIPLE_ACUTE
-#   dead_acute triple press
+#   ‹dead_acute› triple press
 #   Multikey: ¦'''
 #
 #   The only purpose of this virtual dead key is to support the combining
@@ -31819,7 +31864,7 @@
 #
 #
 #^# ACUTE_DK_ID
-#   dead_acute quadruple press
+#   ‹dead_acute› quadruple press
 #   Multikey: ¦''''
 #
 #   See #=# Dead characters
@@ -31829,7 +31874,7 @@
 #
 #
 #*# OGONEK
-#   dead_ogonek
+#   ‹dead_ogonek›
 #   Multikey: ¦[
 #
 #   In en_US.UTF-8/Compose, ‹dead_ogonek› hitchhikes the multikey equivalents
@@ -32022,7 +32067,7 @@
 #
 #
 #^# OGONEK_ABOVE
-#   dead_ogonek double press
+#   ‹dead_ogonek› double press
 #   Multikey: ¦[[
 #
 #   The only purpose of this virtual dead key is to support the combining
@@ -32042,7 +32087,7 @@
 #
 #
 #^# OGONEK_DK_ID
-#   dead_ogonek triple press
+#   ‹dead_ogonek› triple press
 #   Multikey: ¦[[[
 #
 #   See #=# Dead characters
@@ -32061,7 +32106,7 @@
 #   question may be considered downright inappropriate as a multikey equivalent
 #   picked on the basis of exact match shape mnemonics regardless of the
 #   semantic drawback.
-#   See #=# Hook, hook above and retroflex hook
+#   See #=# Hook, hook above, and retroflex hook
 #
 #   This supports the keycap diacritic  "⃣" U20E3 with dead_ogonek as a base
 #   character, and a mnemonic based on the brackets pair. The multikey
@@ -32212,7 +32257,7 @@
 #*# STROKE
 #   stroke, diagonal stroke, oblique stroke, low slash, bar (lenient)
 #   dead_longsolidusoverlay
-#   dead_stroke
+#   ‹dead_stroke›
 #   Multikey: ¦/
 #
 #_# Keysym for STROKE
@@ -32557,7 +32602,7 @@
 #
 #.# STROKE&GROUP_4
 #
-#   As of "ꬾ" UAB3E, Unicode 16.0 warns that “[t]his letter was encoded based
+#   As for "ꬾ" UAB3E, Unicode 16.0 warns that “[t]his letter was encoded based
 #   on a misinterpretation of a low quality copy of Sievers 1901. It is not
 #   actually used in German dialectology.”
 #
@@ -32626,7 +32671,7 @@
 #
 #
 #^# OBLIQUE_STROKE
-#   dead_stroke double press
+#   ‹dead_stroke› double press
 #   Multikey: ¦//
 #
 #   This double press virtual dead key is dedicated to letters with a slightly
@@ -32671,7 +32716,7 @@
 #
 #
 #^# TRIPLE_STROKE
-#   dead_stroke triple press
+#   ‹dead_stroke› triple press
 #   Multikey: ¦///
 #
 #   This may be useful for the combining deletion mark: "᷻" U1DFB, that
@@ -32689,7 +32734,7 @@
 #
 #
 #^# STROKE_DK_ID
-#   dead_stroke quadruple press
+#   ‹dead_stroke› quadruple press
 #   Multikey: ¦////
 #
 #   See #=# Dead characters
@@ -32700,7 +32745,7 @@
 #
 #*# RING_ABOVE
 #   ring, ring above, circle above, middle ring, low ring inside, low right ring
-#   dead_abovering
+#   ‹dead_abovering›
 #   Multikey: ¦*
 #
 #   Ring above has no reported usage beyond precomposed letters.
@@ -32710,7 +32755,7 @@
 #   RING as a base character, and uppercase "X" is required for "ꭔ" UAB54 LATIN
 #   SMALL LETTER CHI WITH LOW RIGHT RING, consistently with supporting
 #   "ꭘ" UAB58 LATIN SMALL LETTER X WITH LONG LEFT LEG AND LOW RIGHT RING in
-#   dead_macron due to its long leg. This prevents "ꭔ" UAB54 LATIN SMALL LETTER
+#   ‹dead_macron› due to its long leg. This prevents "ꭔ" UAB54 LATIN SMALL LETTER
 #   CHI WITH LOW RIGHT RING from having "q" picked as a base character given
 #   that en_US.UTF-8/Compose used it previously as a base character for Greek
 #   chi, when French-style phonetic mnemonics prevailed over graphic mnemonics.
@@ -33037,7 +33082,7 @@
 #
 #^# RING_BELOW
 #   dead_belowring
-#   dead_abovering double press
+#   ‹dead_abovering› double press
 #   Multikey: ¦**
 #
 #   Consistently with other dead keys supporting diacriticized math symbols,
@@ -33078,7 +33123,7 @@
 #
 #
 #^# RING_ABOVE_DK_ID
-#   dead_abovering triple press
+#   ‹dead_abovering› triple press
 #   Multikey: ¦***
 #
 #   See #=# Dead characters
@@ -33091,7 +33136,7 @@
 #
 #
 #*# CIRCUMFLEX
-#   dead_circumflex
+#   ‹dead_circumflex›
 #   Multikey: ¦<
 #
 #   Unlike en_US.UTF-8/Compose misled by the caret’s character name to make it
@@ -33292,7 +33337,7 @@
 #
 #   Further, less and greater yield the slanted "⩽" U2A7D and "⩾" U2A7E as a
 #   convenience for French usage. and equal yields "≦" U2266 consistently with
-#   dead_caron yielding "≧" U2267 by the same base character.
+#   ‹dead_caron› yielding "≧" U2267 by the same base character.
 #
 #   Followed by ‹bracketleft› or ‹braceleft›, ‹dead_circumflex› is a shortcut
 #   for the mathematical "⟨" U27E8, and by ‹bracketright› or ‹braceright›, for
@@ -33966,7 +34011,7 @@
 #
 #^# CIRCUMFLEX_CIRCUMFLEX
 #   HACEK and GROUP_1 input facilities
-#   dead_circumflex double press
+#   ‹dead_circumflex› double press
 #   Multikey: ¦<<
 #
 #   For ease of access, and to address potential user expectations, a subset of
@@ -33989,7 +34034,7 @@
 #
 #^# CIRCUMFLEX_BELOW
 #   dead_belowcircumflex
-#   dead_circumflex triple press
+#   ‹dead_circumflex› triple press
 #   Multikey: ¦<<<
 #
 #   Although the circumflex accent below is extremely rare, Unicode has 6 pairs
@@ -34005,7 +34050,7 @@
 #
 #   "˿" U02FF MODIFIER LETTER LOW LEFT ARROW is also supported, with the
 #   rationale that it is low, and that its arrowhead matches the
-#   dead_circumflex multikey equivalent. Its base characters are ‹quotedbl› and
+#   ‹dead_circumflex› multikey equivalent. Its base characters are ‹quotedbl› and
 #   ‹EuroSign›.
 #
 #
@@ -34259,7 +34304,7 @@
 #
 #
 #^# CIRCUMFLEX_DK_ID
-#   dead_circumflex quadruple press
+#   ‹dead_circumflex› quadruple press
 #   Multikey: ¦<<<<
 #
 #   See #=# Dead characters
@@ -34269,7 +34314,7 @@
 #
 #
 #*# HACEK
-#   dead_caron
+#   ‹dead_caron›
 #   Multikey: ¦>
 #
 #   For consistency with undiacriticized Czech spelling "háček" following
@@ -34859,7 +34904,7 @@
 #
 #
 #^# HACEK_BELOW
-#   dead_caron double press
+#   ‹dead_caron› double press
 #   Multikey: ¦>>
 #
 #   This is supported for consistency so as to provide an input method for
@@ -34867,7 +34912,7 @@
 #
 #   As a spacing clone, "ˬ" U02EC MODIFIER LETTER VOICING is a good fit.
 #
-#   As of alphabetic dead key content, by lack of precomposed letters with a
+#   As for alphabetic dead key content, by lack of precomposed letters with a
 #   háček below, the full set of low arrowheads is mapped to mnemonic,
 #   case insensitive base letters, rather than to the conflicting ‹less› and
 #   ‹greater›: ‹A› for "˰" U02F0; ‹C›, ‹G›, ‹L›, ‹W› for "˱" U02F1; ‹D›, ‹M›,
@@ -34926,7 +34971,7 @@
 #
 #
 #^# HACEK_DK_ID
-#   dead_caron triple press
+#   ‹dead_caron› triple press
 #   Multikey: ¦>>>
 #
 #   See #=# Dead characters
@@ -34981,7 +35026,7 @@
 #   In en_US.UTF-8/Compose, sequences starting with « ¦= » conflict with
 #   currency symbols and with double acute, given that en_US.UTF-8/Compose uses
 #   « ¦" », not « ¦: », for diaeresis, and so cannot use « ¦" » for
-#   dead_doubleacute, and uses « ¦= » instead. Removing currency symbol
+#   ‹dead_doubleacute›, and uses « ¦= » instead. Removing currency symbol
 #   sequences starting with EQUALS SIGN, and leaving only those ending with
 #   EQUALS SIGN, solves this issue.
 #   See #^# Currency symbols
@@ -36506,13 +36551,13 @@
 #
 #
 #*# GRAVE
-#   dead_grave
+#   ‹dead_grave›
 #   Multikey: ¦`
 #
 #_# Quotation marks in GRAVE
 #
 #   Followed by quotedbl, EuroSign, apostrophe or rightsinglequotemark,
-#   dead_grave yields reversed high, opening curly quotation marks U201B,
+#   ‹dead_grave› yields reversed high, opening curly quotation marks U201B,
 #   U201F. A conflicting multikey equivalent is commented out and replaced with
 #   a dedicated sequence.
 #   See #=# Quotation mark input method
@@ -36542,7 +36587,7 @@
 #
 #   Followed by case-insensitive "s", dead_grave is a shortcut for "ſ" U017F,
 #   as an alternative to this small-letter-only character’s shortcut in
-#   dead_diaeresis by dollar.
+#   ‹dead_diaeresis› by dollar.
 #
 #
 #_# Grave accent below in GRAVE
@@ -36780,7 +36825,7 @@
 #
 #^# DOUBLE_GRAVE
 #   dead_doublegrave
-#   dead_grave double press
+#   ‹dead_grave› double press
 #   Multikey: ¦``
 #
 #   The precomposed letters with double grave accent require this virtual dead
@@ -36837,7 +36882,7 @@
 #
 #
 #^# GRAVE_DK_ID
-#   dead_grave triple press
+#   ‹dead_grave› triple press
 #   Multikey: ¦```
 #
 #   See #=# Dead characters
@@ -36847,7 +36892,7 @@
 #
 #
 #*# CEDILLA
-#   dead_cedilla
+#   ‹dead_cedilla›
 #   Multikey: ¦,
 #
 #   Cedilla has no reported usage beyond Unicode precomposed letters.
@@ -37023,7 +37068,7 @@
 #
 #
 #^# CEDILLA_ABOVE
-#   dead_cedilla double press
+#   ‹dead_cedilla› double press
 #   Multikey: ¦,,
 #
 #   The only purpose of this virtual dead key is to support the combining
@@ -37045,7 +37090,7 @@
 #
 #
 #^# CEDILLA_DK_ID
-#   dead_cedilla triple press
+#   ‹dead_cedilla› triple press
 #   Multikey: ¦,,,
 #
 #   See #=# Dead characters
@@ -37055,7 +37100,7 @@
 #
 #
 #*# COMMA_BELOW
-#   dead_belowcomma
+#   ‹dead_belowcomma›
 #   Multikey: ¦;
 #
 #_# Cedilla or COMMA_BELOW
@@ -37275,7 +37320,7 @@
 #
 #^# COMMA_ABOVE
 #   dead_abovecomma
-#   dead_belowcomma double press
+#   ‹dead_belowcomma› double press
 #   Multikey: ¦;;
 #
 #   This yields mainly the glottal letters "Ꞻ" UA7BA, "ꞻ" UA7BB, "Ꞽ" UA7BC,
@@ -37321,7 +37366,7 @@
 #
 #
 #^# COMMA_BELOW_DK_ID
-#   dead_belowcomma triple press
+#   ‹dead_belowcomma› triple press
 #   Multikey: ¦;;;
 #
 #   See #=# Dead characters
@@ -37331,7 +37376,7 @@
 #
 #
 #*# DIAERESIS
-#   dead_diaeresis
+#   ‹dead_diaeresis›
 #   Multikey: ¦:
 #
 #   As this is the second most outstanding dead key on French keyboard layouts,
@@ -37722,7 +37767,7 @@
 #
 #^# DIAERESIS_DIAERESIS
 #   MACRON input facility
-#   dead_diaeresis double press
+#   ‹dead_diaeresis› double press
 #   Multikey: ¦::
 #
 #   For ease of access, and to address potential user expectations,
@@ -37738,7 +37783,7 @@
 #
 #^# DIAERESIS_BELOW
 #   dead_belowdiaeresis
-#   dead_diaeresis triple press
+#   ‹dead_diaeresis› triple press
 #   Multikey: ¦:::
 #
 #   This is required for one precomposed letter that also exists with diaeresis
@@ -37851,7 +37896,7 @@
 #
 #
 #^# DIAERESIS_DK_ID
-#   dead_diaeresis quadruple press
+#   ‹dead_diaeresis› quadruple press
 #   Multikey: ¦::::
 #
 #   See #=# Dead characters
@@ -37861,7 +37906,7 @@
 #
 #
 #*# DOT_BELOW
-#   dead_belowdot
+#   ‹dead_belowdot›
 #   Multikey: ¦!
 #   Multikey: ¦§
 #
@@ -38138,7 +38183,7 @@
 #
 #^# VERTICAL_LINE_BELOW
 #   dead_belowverticalline
-#   dead_belowdot double press
+#   ‹dead_belowdot› double press
 #   Multikey: ¦!!
 #   Multikey: ¦§§
 #
@@ -38207,7 +38252,7 @@
 #
 #
 #^# DOT_BELOW_DK_ID
-#   dead_belowdot triple press
+#   ‹dead_belowdot› triple press
 #   Multikey: ¦!!!
 #   Multikey: ¦§§§
 #
@@ -39924,9 +39969,8 @@
 #   greek-or-circled dead key was duplicated at level 3 instead of the at sign
 #   on D06_3, given the E11_1 place of ‹at›.
 #
-#   Given that "⚪" U26AA is the dead character and dead key identifier of the
-#   Greek-or-circled dead key, it has an easy shortcut by ‹dead_greek› triple
-#   press.
+#   As "⚪" U26AA is the dead key identifier of the Greek-or-circled dead key,
+#   it has a shortcut by ‹dead_greek› triple press.
 #   See #^# GREEK_OR_CIRCLED_DK_ID
 #
 <UEFD0>                                                                                       <at> : "◌" U25CC # DOTTED CIRCLE, generic base character for combining diacritics
@@ -40696,10 +40740,10 @@
 #   See #*# RING_ABOVE
 #
 #   With respect to mathematical symbols that need to be negated, the positions
-#   in groups 11 and 12 are used for "∣" U2223 DIVIDES, negated as "∤" U2224, and
-#   "∥" U2225 PARALLEL TO, negated as "∦" U2226. As of "‖" U2016 DOUBLE VERTICAL
-#   LINE, it is in the same group of colon, preventing a potential accessibility
-#   bias leading to misuse "∥" U2225 as "‖" U2016.
+#   in groups 11 and 12 are used for "∣" U2223 DIVIDES, negated as "∤" U2224,
+#   and "∥" U2225 PARALLEL TO, negated as "∦" U2226. As for "‖" U2016 DOUBLE
+#   VERTICAL LINE, it is in the same group of colon, preventing a potential
+#   accessibility bias leading to misuse "∥" U2225 as "‖" U2016.
 #   See #.# STROKE&GROUP_1
 #   See #.# STROKE&GROUP_2
 #   See #.# STROKE&GROUP_11
@@ -42361,7 +42405,7 @@
 #   https://commons.wikimedia.org/wiki/File:Latin_Lambda.svg
 #
 #   The deprecated "l" with middle dot "Ŀ" U013F, "ŀ" U0140 is supported in the
-#   dead_abovedot dead key, not in any group, the less as it is nearly unused,
+#   ‹dead_abovedot› dead key, not in any group, the less as it is nearly unused,
 #   as opposed to "l" followed by the middle dot "·" U00B7 that is supported in
 #   groups 1 and 5.
 #   https://forum.glyphsapp.com/t/ldotaccent-takes-periodcentered-not-dot-accent/1058/3

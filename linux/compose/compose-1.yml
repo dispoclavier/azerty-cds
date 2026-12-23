@@ -1,7 +1,7 @@
 #                      Scope: Part 1 of Compose.yml
 #                       Date: See Compose.yml
 #                    Version: See # # Output of version number
-<UEFA0>                     : "version 7.1.0+29" # See #_# End of line comments
+<UEFA0>                     : "version 7.1.0+30" # See #_# End of line comments
 #                   Encoding: UTF-8
 #                Description: Multicharacter, multikey and dead key definitions
 #                   Platform: Linux using XKB with XCompose**
@@ -261,9 +261,28 @@
 #   keysymdef.h.
 #   https://fossies.org/linux/tk/xlib/X11/keysymdef.h
 #
+#   These keysyms are often bracketed with single angle quotation marks for
+#   clarity, rather than by backticks or the ASCII angle brackets used in the
+#   working code and in commented-out code:
+#   ‹A›, ‹ampersand›, ‹dead_abovedot›
+#
+#   However, for clarity, only those keysyms that are actively used in this
+#   file are marked up that way; keysyms virtualized by multiple dead key press
+#   and cited for reference only are left unbracketed.
+#
+#   Proposed dead keysyms are prefixed with an asterisk, following the
+#   convention for undefined identifiers. Also, in most instances, they are
+#   followed by their current generic keysym:
+#   *dead_bar ‹UEFD8›
+#
+#   Keycaps, by contrast, are cited using letters in double quotes and ISO key
+#   codes:
+#   group 12 of "^" on key "A"
+#
 #   For external documentation, generic X11 keysyms for Unicode characters need
-#   to be converted to Unicode code points by adding the plus sign next to the
-#   leading "U".
+#   to be converted to the official Unicode code point notation by adding the
+#   plus sign next to the leading "U":
+#   U0020 ➔ U+0020
 #   See #=# Notes about documentation
 #
 #   For development, maintenance and reference, UnicodeData.txt is formatted by
@@ -271,7 +290,7 @@
 #   https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt
 #   https://github.com/dispoclavier/azerty-cds/blob/main/linux/outils/format-UnicodeData-txt.pl
 #
-#   The URL scheme used for the Unicode Code Charts is consistent with the
+#   For the Unicode Code Charts, Unicode uses a URL scheme consistent with the
 #   omission of the plus sign in X11 keysyms.
 #   https://www.unicode.org/charts/PDF/
 #   https://www.unicode.org/charts/PDF/U0000.pdf
@@ -662,7 +681,7 @@
 #
 #_# Input method for NBTSP in association
 #
-#   As of punctuation spacing automation while writing, there is a feedback
+#   As for punctuation spacing automation while writing, there is a feedback
 #   item submitted while commenting an LDML extension designed for SIL/Keyman:
 #   “PRI #367: Automated punctuation spacing”
 #   https://unicode-org.atlassian.net/browse/CLDR-10904
@@ -2961,7 +2980,7 @@
 #   See #=# D09 braceleft
 #   See #=# Fallback input methods for HORIZONTAL BAR
 #
-#   In any event, as a matter of leaving nobody stranded, HYPHEN has an easy,
+#   In any event, so as to leave nobody stranded, HYPHEN has an easy,
 #   two-handed shortcut in ‹dead_acute› followed by ‹minus›. This works on
 #   standard layouts: D12_1 and E06_1; as well as on remapped variants: E04_1
 #   and C12_1 (since v6.2.3, 2026-02-23).
@@ -2997,7 +3016,7 @@
 #   opportunities when they are not intended as such.
 #
 #   By contrast, the "9" mnemonic for U2012 FIGURE DASH is the exact opposite,
-#   the thumbs-down shape symbolic when considering that consistently with its
+#   the thumbs-down shape symbolic, considering that consistently with its
 #   white-space counterparts U2007 FIGURE SPACE and U2008 PUNCTUATION SPACE,
 #   FIGURE DASH serves literally no purpose unless negative digits are to be
 #   indented. The advice to use FIGURE DASH for interval notation disregards
@@ -3059,8 +3078,8 @@
 #   Its en_US.UTF-8/Compose sequence « ¦.. » conflicts with the sequence below.
 #   See dispocla.cpp key <AC11>
 #
-#   This underscore-terminated multikey scheme also supports the one dot leader
-#   "․" U2024 and the two dot leader "‥" U2025.
+#   This underscore-terminated multikey scheme also supports the one-dot leader
+#   "․" U2024 and the two-dot leader "‥" U2025.
 #
 <Multi_key><period>                                                                   <underscore> : "․" U2024 # ONE DOT LEADER
 <Multi_key><period><period>                                                           <underscore> : "‥" U2025 # TWO DOT LEADER
@@ -11315,7 +11334,7 @@
 #   https://www.opoudjis.net/unicode/unicode_gkbkgd.html#oxia
 #
 #   However, for any eventuality, tonos as such is also supported, using
-#   dead_doubleacute, on the "E" key D03, with additional alphabetic mnemonic
+#   ‹dead_doubleacute›, on the "E" key D03, with additional alphabetic mnemonic
 #   based on the initial of Elliniká:
 #
 #       dead_doubleacute        tonos
