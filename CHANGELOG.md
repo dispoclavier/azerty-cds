@@ -37,11 +37,11 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 
 * Composition :
 	* Simplifier les séquences de "ↂ" U+2182, "ↅ" U+2185, "ↆ" U+2186, "ↈ" U+2188. compose-1.yml [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
-	* Corriger les séquences de "꜠" U+A720, "꜡" U+A721. ibidem
+	* Corriger les séquences de "꜠" U+A720, "꜡" U+A721. *ibidem*
 * Transformations :
 	* Accent circonflexe :
 		* Redonder "Ɖ" U+0189 par ‹B›, "ɖ" U+0256 par ‹b›, "Ð" U+00D0 par ‹D›, "ð" U+00F0 par ‹d› à la place de "᪰" U+1AB0, qui va par ":" à la place de "…" U+2026, qui est dans tréma par "." ; "Ƒ" U+0191 par ‹F›, "ƒ" U+0192 par ‹f› à la place de "ſ" U+017F, qui est dans tréma par "z" ; "Ɑ" U+2C6D par ‹K›, "ɑ" U+0251 par ‹k›, "Ɛ" U+0190 par ‹X›, "ɛ" U+025B par ‹x›, pour faciliter la saisie de lettres du groupe 1. compose-3.yml [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
-		* Redonder "Ř" U+0158, "ř" U+0159. ibidem
+		* Redonder "Ř" U+0158, "ř" U+0159. *ibidem*
 * Build : 7.1.0+27 [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
 
 ## 7.1.0-beta.15 (2026-12-11)
@@ -49,7 +49,7 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 * Documentation :
 	* Vues de disposition :
 		* Corriger. azerty-cds-verrmaj.json, azerty-cds-verrmaj.png [cf8ca19](https://github.com/dispoclavier/azerty-cds/commit/cf8ca19192042109343aba51784c02e97b6365aa)
-		* Ajouter les textes de légende. azerty-cds.txt, azerty-cds-verrmaj.txt ibidem
+		* Ajouter les textes de légende. azerty-cds.txt, azerty-cds-verrmaj.txt *ibidem*
 	* Tableau synoptique :
 		* Mettre en images. azerty-cds_synopse.png, azerty-cds-verrmaj_synopse.png [6aa3b4a](https://github.com/dispoclavier/azerty-cds/commit/6aa3b4a07fe347d80460dfd8cc0773afcfa19125), [f84a2fa](https://github.com/dispoclavier/azerty-cds/commit/f84a2fac98d837e5528da141aa7d7fc747b0e43a)
 * Build : 7.1.0+26 [bf2adcf](https://github.com/dispoclavier/azerty-cds/commit/bf2adcf9396e3e51f6d7a1147c4807b5ba364608)
@@ -72,22 +72,22 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 		* Double frappe :
 			* Groupes des symboles :
 				* Redonder "☆" U+2606 par "%". compose-3 [5da376c](https://github.com/dispoclavier/azerty-cds/commit/5da376c1ff61c17bf051388871c19f4972c9f720)
-				* Redonder "⧸" U+29F8 par "_". ibidem
-				* Redonder "•" U+2022 par "&". ibidem
-				* Redonder "␣" U+2423 par "$". ibidem
-				* Redonder "✘" U+2718 par "/". ibidem
-				* Redonder "✗" U+2717 par "*". ibidem
-				* Redonder "✓" U+2713 par "<". ibidem
-				* Redonder "✔" U+2714 par ">". ibidem
-				* Redonder "¿" U+00BF par "?". ibidem
-				* Redonder "ː" U+02D0 par ";". ibidem
-				* Redonder "⋅" U+22C5 par ":". ibidem
-				* Redonder "¡" U+00A1 par "!" et par "§" U+00A7. ibidem
-			* Redonder "➜" U+279C par "é" U+00E9. ibidem
-			* Redonder "➔" U+2794 par "è" U+00E8. ibidem
+				* Redonder "⧸" U+29F8 par "_". *ibidem*
+				* Redonder "•" U+2022 par "&". *ibidem*
+				* Redonder "␣" U+2423 par "$". *ibidem*
+				* Redonder "✘" U+2718 par "/". *ibidem*
+				* Redonder "✗" U+2717 par "*". *ibidem*
+				* Redonder "✓" U+2713 par "<". *ibidem*
+				* Redonder "✔" U+2714 par ">". *ibidem*
+				* Redonder "¿" U+00BF par "?". *ibidem*
+				* Redonder "ː" U+02D0 par ";". *ibidem*
+				* Redonder "⋅" U+22C5 par ":". *ibidem*
+				* Redonder "¡" U+00A1 par "!" et par "§" U+00A7. *ibidem*
+			* Redonder "➜" U+279C par "é" U+00E9. *ibidem*
+			* Redonder "➔" U+2794 par "è" U+00E8. *ibidem*
 	* Hatchek :
 		* Pour la double frappe d’accent circonflexe :
-			* Redonder "″" U+2033 par "²" U+00B2. ibidem
+			* Redonder "″" U+2033 par "²" U+00B2. *ibidem*
 * Documentation :
 	* Renommer ‹ generate-math-table.pl › en ‹ generate-html-tables.pl › [5516128](https://github.com/dispoclavier/azerty-cds/commit/551612836d5b6a2059822f45849b35536b77796f), [cd6a96e](https://github.com/dispoclavier/azerty-cds/commit/cd6a96e09d1b9488036f167e489647a0097692fd)
 	* Corriger les annotations (en cours). compose-1.yml [5da376c](https://github.com/dispoclavier/azerty-cds/commit/5da376c1ff61c17bf051388871c19f4972c9f720)
@@ -98,23 +98,23 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 * Composition :
 	* Déboguer "Þ" U+00DE par « ¦Th », désormais « ¦Th␣ » comme déjà « ¦TH␣ ». compose-1.yml [cc5e062](https://github.com/dispoclavier/azerty-cds/commit/cc5e0627db9c11b306e22c8f6bbe908bbc56a0e1)
 	* Simplifier les séquences de "∖" U+2216, "∩" U+2229, "∪" U+222A, "⊍" U+228D, "⊎" U+228E, "⌀" U+2300, "⦕" U+2995, "⦖" U+2996, "⩀" U+2A40. compose-1.yml [1a5de26](https://github.com/dispoclavier/azerty-cds/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
-	* Corriger les séquences de "Ƅ" U+0184, "ƅ" U+0185, "Ƨ" U+01A7, "ƨ" U+01A8, "Ʒ" U+01B7, "Ƽ" U+01BC, "ƽ" U+01BD, "ʒ" U+0292, "ʤ" U+02A4, "˥" U+02E5, "˦" U+02E6, "˧" U+02E7, "˨" U+02E8, "˩" U+02E9, "З" U+0417, "Ч" U+0427, "з" U+0437, "ч" U+0447, "⫢" U+2AE2, "⫤" U+2AE4, "⫥" U+2AE5, "꜈" U+A708, "꜉" U+A709, "꜊" U+A70A, "꜋" U+A70B, "꜌" U+A70C, "꜍" U+A70D, "꜎" U+A70E, "꜏" U+A70F, "꜐" U+A710, "꜑" U+A711, "꜒" U+A712, "꜓" U+A713, "꜔" U+A714, "꜕" U+A715, "꜖" U+A716. ibidem
-	* Compléter les séquences de "Ð" U+00D0, "ð" U+00F0, "ʨ" U+02A8, "⭶" U+2B76, "↸" U+21B8, "Ꜩ" U+A728, "ꜩ" U+A729, "𐞮" U+107AE, "𝼅" U+1DF05, "𝼗" U+1DF17, "𝼜" U+1DF1C. ibidem
-	* Supprimer "ɮ" U+026E par « ¦lezh ». ibidem
-	* Ajouter "𝼟" U+1DF1F, "𝼠" U+1DF20, "𝼡" U+1DF21, "𝼢" U+1DF22, "𝼣" U+1DF23, "𝼤" U+1DF24, "𝼬" U+1DF2C, "𝼮" U+1DF2E, "𝼸" U+1DF38, "𝽧" U+1DF67, "𝿞" U+1DFDE, "𝿟" U+1DFDF, "𝿠" U+1DFE0, "𝿡" U+1DFE1, "𝿤" U+1DFE4, "𝿥" U+1DFE5. ibidem
-	* Adapter les séquences de "ⅆ" U+2146. ibidem
+	* Corriger les séquences de "Ƅ" U+0184, "ƅ" U+0185, "Ƨ" U+01A7, "ƨ" U+01A8, "Ʒ" U+01B7, "Ƽ" U+01BC, "ƽ" U+01BD, "ʒ" U+0292, "ʤ" U+02A4, "˥" U+02E5, "˦" U+02E6, "˧" U+02E7, "˨" U+02E8, "˩" U+02E9, "З" U+0417, "Ч" U+0427, "з" U+0437, "ч" U+0447, "⫢" U+2AE2, "⫤" U+2AE4, "⫥" U+2AE5, "꜈" U+A708, "꜉" U+A709, "꜊" U+A70A, "꜋" U+A70B, "꜌" U+A70C, "꜍" U+A70D, "꜎" U+A70E, "꜏" U+A70F, "꜐" U+A710, "꜑" U+A711, "꜒" U+A712, "꜓" U+A713, "꜔" U+A714, "꜕" U+A715, "꜖" U+A716. *ibidem*
+	* Compléter les séquences de "Ð" U+00D0, "ð" U+00F0, "ʨ" U+02A8, "⭶" U+2B76, "↸" U+21B8, "Ꜩ" U+A728, "ꜩ" U+A729, "𐞮" U+107AE, "𝼅" U+1DF05, "𝼗" U+1DF17, "𝼜" U+1DF1C. *ibidem*
+	* Supprimer "ɮ" U+026E par « ¦lezh ». *ibidem*
+	* Ajouter "𝼟" U+1DF1F, "𝼠" U+1DF20, "𝼡" U+1DF21, "𝼢" U+1DF22, "𝼣" U+1DF23, "𝼤" U+1DF24, "𝼬" U+1DF2C, "𝼮" U+1DF2E, "𝼸" U+1DF38, "𝽧" U+1DF67, "𝿞" U+1DFDE, "𝿟" U+1DFDF, "𝿠" U+1DFE0, "𝿡" U+1DFE1, "𝿤" U+1DFE4, "𝿥" U+1DFE5. *ibidem*
+	* Adapter les séquences de "ⅆ" U+2146. *ibidem*
 	* Ajouter "₏" U+208F, "𝚦" U+1D6A6, "𝽛" U+1DF5B, "𝽜" U+1DF5C, "𝽝" U+1DF5D, "𝽞" U+1DF5E, "𝽟" U+1DF5F, "𝽢" U+1DF62, "𝽣" U+1DF63, "𝽤" U+1DF64, "𝽥" U+1DF65, "𝽮" U+1DF6E, "𝽯" U+1DF6F, "𝽸" U+1DF78, "𝽹" U+1DF79, "𝾕" U+1DF95. compose-1.yml [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
-	* Adapter les séquences de "ᴖ" U+1D16, "ᴗ" U+1D17, "ⅇ" U+2147, "⧜" U+29DC, "⫯" U+2AEF, "ꭡ" U+AB61. ibidem
+	* Adapter les séquences de "ᴖ" U+1D16, "ᴗ" U+1D17, "ⅇ" U+2147, "⧜" U+29DC, "⫯" U+2AEF, "ꭡ" U+AB61. *ibidem*
 * Transformations :
 	* Symbole monétaire :
 		* Ajouter "⹠" U+2E60 par "!". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 		* Symbole monétaire étendu :
-			* Changer la sortie par espace de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort. ibidem
-			* Ajouter "⹡" U+2E61 par "!". ibidem
+			* Changer la sortie par espace de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort. *ibidem*
+			* Ajouter "⹡" U+2E61 par "!". *ibidem*
 	* Rond en chef :
 		* Ajouter "꭭" U+AB6D. compose-2.yml [dd95946](https://github.com/dispoclavier/azerty-cds/commit/dd95946c3292615e56863b0bf482df1a959d0b5e)
 		* Ajouter "⹢" U+2E62 par "(" à la place de "͑" U+0351, qui va par "'". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
-		* Ajouter "⹣" U+2E63 par ")" à la place de "͗" U+0357, qui va par "`". ibidem
+		* Ajouter "⹣" U+2E63 par ")" à la place de "͗" U+0357, qui va par "`". *ibidem*
 * Développement :
 	* Déboguer le tri du contenu des touches mortes. outils/settings.json, windows/outils/dead-key-convert.pl [1a5de26](https://github.com/dispoclavier/azerty-cds/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
 * Documentation :
@@ -128,21 +128,21 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 	* Tilde :
 		* Supprimer "—" U+2014 comme caractère de base de "͠" U+0360, qui est par "$". compose-2.yml [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
 	* Brève inversée :
-		* Supprimer "—" U+2014 comme caractère de base de "͡" U+0361, qui est par "$". ibidem
+		* Supprimer "—" U+2014 comme caractère de base de "͡" U+0361, qui est par "$". *ibidem*
 		* Brève inversée souscrite :
-			* Supprimer "—" U+2014 comme caractère de base de "᷼" U+1DFC, qui est par "$". ibidem
+			* Supprimer "—" U+2014 comme caractère de base de "᷼" U+1DFC, qui est par "$". *ibidem*
 	* Brève :
-		* Supprimer "—" U+2014 comme caractère de base de "͝" U+035D, qui est par "$". ibidem
+		* Supprimer "—" U+2014 comme caractère de base de "͝" U+035D, qui est par "$". *ibidem*
 		* Brève souscrite :
-			* Supprimer "—" U+2014 comme caractère de base de "͜" U+035C, qui est par "$". ibidem
+			* Supprimer "—" U+2014 comme caractère de base de "͜" U+035C, qui est par "$". *ibidem*
 	* Macron :
-		* Supprimer "—" U+2014 comme caractère de base de "͞" U+035E, qui est par "$". ibidem
+		* Supprimer "—" U+2014 comme caractère de base de "͞" U+035E, qui est par "$". *ibidem*
 		* Macron souscrit :
-			* Supprimer "—" U+2014 comme caractère de base de "͟" U+035F, qui est par "$". ibidem
+			* Supprimer "—" U+2014 comme caractère de base de "͟" U+035F, qui est par "$". *ibidem*
 	* Accent circonflexe :
 		* Supprimer "—" U+2014 comme caractère de base de "᷍" U+1DCD, qui est par "$". compose-3.yml [e81d7dc](https://github.com/dispoclavier/azerty-cds/commit/e81d7dcfd7bdd1c4d2a5213a68d969b43d83de5b)
 		* Visibilisation :
-			* Ajouter "‑" U+2011, "–" U+2013, "—" U+2014, "―" U+2015, "−" U+2212. compose-3.yml [d7b0730](https://github.com/dispoclavier/azerty-cds/commit/d7b0730c8d6005686b649c806d155ebe03b82b7c), ibidem
+			* Ajouter "‑" U+2011, "–" U+2013, "—" U+2014, "―" U+2015, "−" U+2212. compose-3.yml [d7b0730](https://github.com/dispoclavier/azerty-cds/commit/d7b0730c8d6005686b649c806d155ebe03b82b7c), *ibidem*
 * Build : 7.1.0+22 [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
 
 ## 7.1.0-beta.10 (2026-11-27)
@@ -161,8 +161,8 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 	* Accent circonflexe :
 		* Double frappe :
 			* Redonder "Ɔ" U+0186, "ɔ" U+0254 par "V", "v". compose-3 [42d1f5f](https://github.com/dispoclavier/azerty-cds/commit/42d1f5f0695739058b0a4f67b8e46acc48198ec2)
-			* Redonder "℟" U+211F, "℣" U+2123 par "à" U+00E0, "ç" U+00E7. ibidem
-	* Hatchek : Redonder "℟" U+211F, "℣" U+2123 par "à" U+00E0, "ç" U+00E7. ibidem
+			* Redonder "℟" U+211F, "℣" U+2123 par "à" U+00E0, "ç" U+00E7. *ibidem*
+	* Hatchek : Redonder "℟" U+211F, "℣" U+2123 par "à" U+00E0, "ç" U+00E7. *ibidem*
 * Build : 7.1.0+17 [42d1f5f](https://github.com/dispoclavier/azerty-cds/commit/42d1f5f0695739058b0a4f67b8e46acc48198ec2)
 
 ## 7.1.0-beta.8 (2026-11-25)
@@ -171,14 +171,14 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 	* AZERTY DCS :
 		* Mouvoir "∶" U+2236 de C08_4 sur B09_4 à la place de "⁄" U+2044, qui va sur D06_4 à la place de "⁤" U+2064, qui va sur D05_4 à la place de "​" U+200B, qui va sur C08_4 à la place laissée par "∶" U+2236. kbfrdcs-common.c, azerty-dcs.ods [4bf7fef](https://github.com/dispoclavier/azerty-cds/commit/4bf7fefce5f2fbb49cf22ffbaddbc370bb88e303)
 		* Mouvoir la touche morte symbole monétaire de C02_4 sur D03_4 à la place du sélecteur de variante émoji "️" U+FE0F, qui va sur D08_4 et qui est dans la touche morte tilde par "€" ou "\"". kbfrdcs-common.c [dc86be8](https://github.com/dispoclavier/azerty-cds/commit/dc86be84491928fc8a65deab8fbd73ad6d0a317e)
-		* Redonder "―" U+2015 sur C02_4 à la place laissée par la touche morte symbole monétaire. ibidem
-		* Mouvoir "…" U+2026 de C07_3 sur D06_3 (pour la synergie avec "[" sur E05_3) à la place de la touche morte grec-ou-cerclé, qui va sur D09_3 "O" à la place de "⇒" U+21D2, qui va sur C07_3 à la place laissée par "…" U+2026. ibidem
-		* Mouvoir "′" U+2032 de D08_3 sur C09_3 à la place de "[" U+005B, qui est sur E05_3. ibidem
-		* Descendre la touche morte point en chef de D08_4 sur D08_3 à la place laissée par "′" U+2032. ibidem
-		* Mouvoir "″" U+2033 de D07_3 sur C10_3 à la place de "]" U+005D, qui est sur E11_3. ibidem
-		* Descendre la touche morte indice de D07_4 sur D07_3 à la place laissée par "″" U+2033. ibidem
-		* Mouvoir "‾" U+203E de D01_4 sur D07_4 à la place laissée par la touche morte indice. ibidem
-		* Redonder sur D01_4 le sélecteur de variante texte "︎" U+EF0E, qui est dans la touche morte tilde par "~". ibidem
+		* Redonder "―" U+2015 sur C02_4 à la place laissée par la touche morte symbole monétaire. *ibidem*
+		* Mouvoir "…" U+2026 de C07_3 sur D06_3 (pour la synergie avec "[" sur E05_3) à la place de la touche morte grec-ou-cerclé, qui va sur D09_3 "O" à la place de "⇒" U+21D2, qui va sur C07_3 à la place laissée par "…" U+2026. *ibidem*
+		* Mouvoir "′" U+2032 de D08_3 sur C09_3 à la place de "[" U+005B, qui est sur E05_3. *ibidem*
+		* Descendre la touche morte point en chef de D08_4 sur D08_3 à la place laissée par "′" U+2032. *ibidem*
+		* Mouvoir "″" U+2033 de D07_3 sur C10_3 à la place de "]" U+005D, qui est sur E11_3. *ibidem*
+		* Descendre la touche morte indice de D07_4 sur D07_3 à la place laissée par "″" U+2033. *ibidem*
+		* Mouvoir "‾" U+203E de D01_4 sur D07_4 à la place laissée par la touche morte indice. *ibidem*
+		* Redonder sur D01_4 le sélecteur de variante texte "︎" U+EF0E, qui est dans la touche morte tilde par "~". *ibidem*
 * Transformations :
 	* Exposant :
 		* Changer le caractère mort de "^" en "↑" U+2191. compose-2 [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4)
@@ -193,7 +193,7 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 		* Visibilisation :
 			* Déboguer "·" U+00B7, "‧" U+2027, "⋅" U+22C5. compose-3.yml [11f95e7](https://github.com/dispoclavier/azerty-cds/commit/11f95e755b211d43661cda58cd7176df1c46dd86)
 			* Corriger les chaînes de sortie pour "·" U+00B7, "‧" U+2027, "⋅" U+22C5, "️" U+FE0F. compose-3.yml [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4)
-			* Ajouter le sélecteur de variante texte "︎" U+EF0E. ibidem
+			* Ajouter le sélecteur de variante texte "︎" U+EF0E. *ibidem*
 		* Double frappe :
 			* Redonder "”" U+201D par "\"", "’" U+2019 par "'". compose-3.yml [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4)
 	* Sous Windows :
@@ -238,7 +238,7 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 		* Double frappe :
 			* Redonder "ʿ" U+02BF par "M" à la place de "ʔ" U+0294, redondé par "?". compose-3.yml [e09fad0](https://github.com/dispoclavier/azerty-cds/commit/e09fad05957133582a5bafa80d18d86ea01fba72)
 	* Hatchek :
-		* Redonder "ʔ" U+0294 par "?". ibidem
+		* Redonder "ʔ" U+0294 par "?". *ibidem*
 * Build : 7.1.0+10 [e09fad0](https://github.com/dispoclavier/azerty-cds/commit/e09fad05957133582a5bafa80d18d86ea01fba72)
 
 ## 7.1.0-beta.2 (2026-11-08)
@@ -257,9 +257,9 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 * Transformations :
 	* Groupes des lettres :
 		* Redonder "℟" U+211F dans le groupe 1 de "v" à la place de "℣" U+2123, qui est dans le groupe 1 de "V". compose-3.yml [8e82cf0](https://github.com/dispoclavier/azerty-cds/commit/8e82cf0599e4d9ea370f275899ede237a6eed33c)
-		* Redonder "˞" U+02DE dans le groupe 1 de "R" à la place de "℟" U+211F, qui est dans le groupe 1 de "v". ibidem
-		* Redonder "ɚ" U+025A dans le groupe 1 de "r" à la place de "℟" U+211F, qui est dans le groupe 1 de "v". ibidem
-		* Redonder "ɝ" U+025D dans le groupe 2 de "r" à la place de "˞" U+02DE, qui est dans le groupe 1 de "R". ibidem
+		* Redonder "˞" U+02DE dans le groupe 1 de "R" à la place de "℟" U+211F, qui est dans le groupe 1 de "v". *ibidem*
+		* Redonder "ɚ" U+025A dans le groupe 1 de "r" à la place de "℟" U+211F, qui est dans le groupe 1 de "v". *ibidem*
+		* Redonder "ɝ" U+025D dans le groupe 2 de "r" à la place de "˞" U+02DE, qui est dans le groupe 1 de "R". *ibidem*
 	* Accent circonflexe :
 		* Double frappe :
 			* Redonder "Ɖ" U+0189 par "B", "ɖ" U+0256 par "b", "Ƒ" U+0191 par "F", "ƒ" U+0192 par "f", "Ə" U+018F par "H", "ə" U+0259 par "h", "Ɩ" U+0196 par "I", "ɩ" U+0269 par "i", "Ĳ" U+0132 par "J", "ĳ" U+0133 par "j", "ʔ" U+0294 par "M", "ʾ" U+02BE par "m", "·" U+00B7 par "P", "·" U+00B7 par "p", "Ɂ" U+0241 par "Q", "ɂ" U+0242 par "q", "Ʋ" U+01B2 par "U", "ʋ" U+028B par "u", "℣" U+2123 par "V", "℟" U+211F par "v", "Ʃ" U+01A9 par "W", "ʃ" U+0283 par "w", "Ɛ" U+0190 par "X", "ɛ" U+025B par "x", "Ʊ" U+01B1 par "Y", "ʊ" U+028A par "y". compose-3.yml [8e82cf0](https://github.com/dispoclavier/azerty-cds/commit/8e82cf0599e4d9ea370f275899ede237a6eed33c)
@@ -307,14 +307,14 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* AZERTY CDS :
 		* Mouvoir "∶" U+2236 de C08_4 sur B09_4 à la place de "⁄" U+2044, qui va sur D06_4 à la place de "⁤" U+2064, qui va sur D05_4 à la place de "​" U+200B, qui va sur C08_4 à la place laissée par "∶" U+2236. kbfrdcs-common.c, azerty-dcs.ods [4bf7fef](https://github.com/dispoclavier/azerty-cds/commit/4bf7fefce5f2fbb49cf22ffbaddbc370bb88e303)
 		* Mouvoir la touche morte symbole monétaire de C02_4 sur D03_4 à la place du sélecteur de variante émoji "️" U+FE0F, qui va sur D08_4 et qui est dans la touche morte tilde par "€" ou "\"". kbfrdcs-common.c [dc86be8](https://github.com/dispoclavier/azerty-cds/commit/dc86be84491928fc8a65deab8fbd73ad6d0a317e)
-		* Redonder "―" U+2015 sur C02_4 à la place laissée par la touche morte symbole monétaire. ibidem
-		* Mouvoir "…" U+2026 de C07_3 sur D06_3 (pour la synergie avec "[" sur E05_3) à la place de la touche morte grec-ou-cerclé, qui va sur D09_3 "O" à la place de "⇒" U+21D2, qui va sur C07_3 à la place laissée par "…" U+2026. ibidem
-		* Mouvoir "′" U+2032 de D08_3 sur C09_3 à la place de "[" U+005B, qui est sur E05_3. ibidem
-		* Descendre la touche morte point en chef de D08_4 sur D08_3 à la place laissée par "′" U+2032. ibidem
-		* Mouvoir "″" U+2033 de D07_3 sur C10_3 à la place de "]" U+005D, qui est sur E11_3. ibidem
-		* Descendre la touche morte indice de D07_4 sur D07_3 à la place laissée par "″" U+2033. ibidem
-		* Mouvoir "‾" U+203E de D01_4 sur D07_4 à la place laissée par la touche morte indice. ibidem
-		* Redonder sur D01_4 le sélecteur de variante texte "︎" U+EF0E, qui est dans la touche morte tilde par "~". ibidem
+		* Redonder "―" U+2015 sur C02_4 à la place laissée par la touche morte symbole monétaire. *ibidem*
+		* Mouvoir "…" U+2026 de C07_3 sur D06_3 (pour la synergie avec "[" sur E05_3) à la place de la touche morte grec-ou-cerclé, qui va sur D09_3 "O" à la place de "⇒" U+21D2, qui va sur C07_3 à la place laissée par "…" U+2026. *ibidem*
+		* Mouvoir "′" U+2032 de D08_3 sur C09_3 à la place de "[" U+005B, qui est sur E05_3. *ibidem*
+		* Descendre la touche morte point en chef de D08_4 sur D08_3 à la place laissée par "′" U+2032. *ibidem*
+		* Mouvoir "″" U+2033 de D07_3 sur C10_3 à la place de "]" U+005D, qui est sur E11_3. *ibidem*
+		* Descendre la touche morte indice de D07_4 sur D07_3 à la place laissée par "″" U+2033. *ibidem*
+		* Mouvoir "‾" U+203E de D01_4 sur D07_4 à la place laissée par la touche morte indice. *ibidem*
+		* Redonder sur D01_4 le sélecteur de variante texte "︎" U+EF0E, qui est dans la touche morte tilde par "~". *ibidem*
 	* Mode ASCII :
 		* Permuter "\" U+005C, qui va sur B10_2, et "|" U+007C, qui va sur B08_2. dispocla.cpp, kbcomazerty.c, kbcomredispo.c [acf7926](https://github.com/dispoclavier/azerty-cds/commit/acf79265649f40ffe1586ce8261b7ef51582c0d6)
 		* Redonder "@" U+0040 sur E11_3 à la place de "°" U+00B0. dispocla.cpp, kbfrPFs-allo.c, kbbrFRs-allo.c, kbfrAFs-allo.c, kbfrFRr-allo.c, kbfrFRs-allo.c [3848955](https://github.com/dispoclavier/azerty-cds/commit/384895532843bd8be5bec1bf1b8d206b54ff2ea7)
@@ -327,31 +327,31 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 		* Compléter pour Linux. compose-1.yml [11bbecc](https://github.com/dispoclavier/azerty-cds/commit/11bbecc501371c2d13a087658bf67fbb1ca0e2a1)
 	* Ajouter "ꬱ" U+AB31, qui était dans réfléchi. compose-1.yml [0f05e25](https://github.com/dispoclavier/azerty-cds/commit/0f05e25a64c4ce720762eb9517a92cea69e4474f)
 	* Ajouter "ﬀ" U+FB00, "ﬁ" U+FB01, "ﬂ" U+FB02, "ﬃ" U+FB03, "ﬄ" U+FB04, "ﬅ" U+FB05, "ﬆ" U+FB06. compose-1.yml [54bc0b9](https://github.com/dispoclavier/azerty-cds/commit/54bc0b967dcdb71bc65b59ee060795c1a0758884)
-	* Corriger les séquences de "Ǳ" U+01F1, "ǲ" U+01F2, "ǳ" U+01F3. ibidem
-	* Simplifier les séquences de "ʩ" U+02A9. ibidem
-	* Compléter les séquences de "ʤ" U+02A4, "ʧ" U+02A7. ibidem
-	* Redonder "ʥ" U+02A5. ibidem
+	* Corriger les séquences de "Ǳ" U+01F1, "ǲ" U+01F2, "ǳ" U+01F3. *ibidem*
+	* Simplifier les séquences de "ʩ" U+02A9. *ibidem*
+	* Compléter les séquences de "ʤ" U+02A4, "ʧ" U+02A7. *ibidem*
+	* Redonder "ʥ" U+02A5. *ibidem*
 	* Redonder "ꭦ" U+AB66, "ꭧ" U+AB67, "𝼀" U+1DF00, "𝼅" U+1DF05, "𝼒" U+1DF12, "𝼗" U+1DF17, "𝼙" U+1DF19, "𝼜" U+1DF1C. compose-1.yml [204af1b](https://github.com/dispoclavier/azerty-cds/commit/204af1be45c5e0fb3afe300549a9c0e95a08fd00)
 	* Simplifier les séquences de "∖" U+2216, "∩" U+2229, "∪" U+222A, "⊍" U+228D, "⊎" U+228E, "⌀" U+2300, "⦕" U+2995, "⦖" U+2996, "⩀" U+2A40. compose-1.yml [1a5de26](https://github.com/dispoclavier/azerty-cds/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
-	* Corriger les séquences de "Ƅ" U+0184, "ƅ" U+0185, "Ƨ" U+01A7, "ƨ" U+01A8, "Ʒ" U+01B7, "Ƽ" U+01BC, "ƽ" U+01BD, "ʒ" U+0292, "ʤ" U+02A4, "˥" U+02E5, "˦" U+02E6, "˧" U+02E7, "˨" U+02E8, "˩" U+02E9, "З" U+0417, "Ч" U+0427, "з" U+0437, "ч" U+0447, "⫢" U+2AE2, "⫤" U+2AE4, "⫥" U+2AE5, "꜈" U+A708, "꜉" U+A709, "꜊" U+A70A, "꜋" U+A70B, "꜌" U+A70C, "꜍" U+A70D, "꜎" U+A70E, "꜏" U+A70F, "꜐" U+A710, "꜑" U+A711, "꜒" U+A712, "꜓" U+A713, "꜔" U+A714, "꜕" U+A715, "꜖" U+A716. ibidem
-	* Compléter les séquences de "Ð" U+00D0, "ð" U+00F0, "ʨ" U+02A8, "⭶" U+2B76, "↸" U+21B8, "Ꜩ" U+A728, "ꜩ" U+A729, "𐞮" U+107AE, "𝼅" U+1DF05, "𝼗" U+1DF17, "𝼜" U+1DF1C. ibidem
-	* Supprimer "ɮ" U+026E par « ¦lezh ». ibidem
-	* Ajouter "𝼟" U+1DF1F, "𝼠" U+1DF20, "𝼡" U+1DF21, "𝼢" U+1DF22, "𝼣" U+1DF23, "𝼤" U+1DF24, "𝼬" U+1DF2C, "𝼮" U+1DF2E, "𝼸" U+1DF38, "𝽧" U+1DF67, "𝿞" U+1DFDE, "𝿟" U+1DFDF, "𝿠" U+1DFE0, "𝿡" U+1DFE1, "𝿤" U+1DFE4, "𝿥" U+1DFE5. ibidem
-	* Adapter les séquences de "ⅆ" U+2146. ibidem
+	* Corriger les séquences de "Ƅ" U+0184, "ƅ" U+0185, "Ƨ" U+01A7, "ƨ" U+01A8, "Ʒ" U+01B7, "Ƽ" U+01BC, "ƽ" U+01BD, "ʒ" U+0292, "ʤ" U+02A4, "˥" U+02E5, "˦" U+02E6, "˧" U+02E7, "˨" U+02E8, "˩" U+02E9, "З" U+0417, "Ч" U+0427, "з" U+0437, "ч" U+0447, "⫢" U+2AE2, "⫤" U+2AE4, "⫥" U+2AE5, "꜈" U+A708, "꜉" U+A709, "꜊" U+A70A, "꜋" U+A70B, "꜌" U+A70C, "꜍" U+A70D, "꜎" U+A70E, "꜏" U+A70F, "꜐" U+A710, "꜑" U+A711, "꜒" U+A712, "꜓" U+A713, "꜔" U+A714, "꜕" U+A715, "꜖" U+A716. *ibidem*
+	* Compléter les séquences de "Ð" U+00D0, "ð" U+00F0, "ʨ" U+02A8, "⭶" U+2B76, "↸" U+21B8, "Ꜩ" U+A728, "ꜩ" U+A729, "𐞮" U+107AE, "𝼅" U+1DF05, "𝼗" U+1DF17, "𝼜" U+1DF1C. *ibidem*
+	* Supprimer "ɮ" U+026E par « ¦lezh ». *ibidem*
+	* Ajouter "𝼟" U+1DF1F, "𝼠" U+1DF20, "𝼡" U+1DF21, "𝼢" U+1DF22, "𝼣" U+1DF23, "𝼤" U+1DF24, "𝼬" U+1DF2C, "𝼮" U+1DF2E, "𝼸" U+1DF38, "𝽧" U+1DF67, "𝿞" U+1DFDE, "𝿟" U+1DFDF, "𝿠" U+1DFE0, "𝿡" U+1DFE1, "𝿤" U+1DFE4, "𝿥" U+1DFE5. *ibidem*
+	* Adapter les séquences de "ⅆ" U+2146. *ibidem*
 	* Ajouter "₏" U+208F, "𝚦" U+1D6A6, "𝽛" U+1DF5B, "𝽜" U+1DF5C, "𝽝" U+1DF5D, "𝽞" U+1DF5E, "𝽟" U+1DF5F, "𝽢" U+1DF62, "𝽣" U+1DF63, "𝽤" U+1DF64, "𝽥" U+1DF65, "𝽮" U+1DF6E, "𝽯" U+1DF6F, "𝽸" U+1DF78, "𝽹" U+1DF79, "𝾕" U+1DF95. compose-1.yml [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
-	* Adapter les séquences de "ᴖ" U+1D16, "ᴗ" U+1D17, "ⅇ" U+2147, "⧜" U+29DC, "⫯" U+2AEF, "ꭡ" U+AB61. ibidem
+	* Adapter les séquences de "ᴖ" U+1D16, "ᴗ" U+1D17, "ⅇ" U+2147, "⧜" U+29DC, "⫯" U+2AEF, "ꭡ" U+AB61. *ibidem*
 	* Ajouter "𜻝" U+1CEDD, "𜻞" U+1CEDE, "𜻟" U+1CEDF, "𜻱" U+1CEF1, "𜻲" U+1CEF2, "𜻳" U+1CEF3, "𜻴" U+1CEF4, "𜻵" U+1CEF5, "𜻶" U+1CEF6, "𜻷" U+1CEF7, "𜻸" U+1CEF8, "𜻹" U+1CEF9, "𜻺" U+1CEFA, "𜻻" U+1CEFB, "𜻼" U+1CEFC, "𜻽" U+1CEFD. compose-1.yml [cd6a96e](https://github.com/dispoclavier/azerty-cds/commit/cd6a96e09d1b9488036f167e489647a0097692fd)
 	* Simplifier les séquences de "ↂ" U+2182, "ↅ" U+2185, "ↆ" U+2186, "ↈ" U+2188. compose-1.yml [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
-	* Corriger les séquences de "꜠" U+A720, "꜡" U+A721. ibidem
+	* Corriger les séquences de "꜠" U+A720, "꜡" U+A721. *ibidem*
 	* Corriger les séquences de "­" U+00AD, "⤌" U+290C, "⤍" U+290D, "⤎" U+290E, "⤏" U+290F, "⤐" U+2910. compose-1.yml [96a1bab](https://github.com/dispoclavier/azerty-cds/commit/96a1babe803bde794e8e978d7c942567ab589224)
 * Transformations :
 	* Groupes des lettres :
 		* Redonder "℟" U+211F dans le groupe 1 de "v" à la place de "℣" U+2123, qui est dans le groupe 1 de "V". compose-3.yml [8e82cf0](https://github.com/dispoclavier/azerty-cds/commit/8e82cf0599e4d9ea370f275899ede237a6eed33c)
-		* Redonder "˞" U+02DE dans le groupe 1 de "R" à la place de "℟" U+211F, qui va dans le groupe 1 de "v". ibidem
-		* Redonder "ɚ" U+025A dans le groupe 1 de "r" à la place de "℟" U+211F, qui va dans le groupe 1 de "v". ibidem
-		* Redonder "ɝ" U+025D dans le groupe 2 de "r" à la place de "˞" U+02DE, qui est dans le groupe 1 de "R". ibidem
+		* Redonder "˞" U+02DE dans le groupe 1 de "R" à la place de "℟" U+211F, qui va dans le groupe 1 de "v". *ibidem*
+		* Redonder "ɚ" U+025A dans le groupe 1 de "r" à la place de "℟" U+211F, qui va dans le groupe 1 de "v". *ibidem*
+		* Redonder "ɝ" U+025D dans le groupe 2 de "r" à la place de "˞" U+02DE, qui est dans le groupe 1 de "R". *ibidem*
 		* Ajouter "꟝" U+A7DD dans le groupe 4 de "V" à la place de "℣" U+2123, qui va dans le groupe 4 de "U" à la place de "Ɯ" U+019C, qui est dans le groupe 2 de "M". compose-3.yml [dd95946](https://github.com/dispoclavier/azerty-cds/commit/dd95946c3292615e56863b0bf482df1a959d0b5e)
-		* Ajouter "꭬" U+AB6C dans le groupe 5 de "R" à la place de "ꭅ" U+AB45, qui va dans le groupe 4 de "R" à la place de "℟" U+211F, qui va dans le groupe 4 de "I" à la place de "ℹ" U+2139, qui est dans le groupe 4 de "i". ibidem
+		* Ajouter "꭬" U+AB6C dans le groupe 5 de "R" à la place de "ꭅ" U+AB45, qui va dans le groupe 4 de "R" à la place de "℟" U+211F, qui va dans le groupe 4 de "I" à la place de "ℹ" U+2139, qui est dans le groupe 4 de "i". *ibidem*
 	* Groupes des symboles :
 		* Groupes de "_" :
 			* Groupe 1 : Redonder "⧸" U+29F8 à la place de "∕" U+2215. compose-3.yml [8b28bc6](https://github.com/dispoclavier/azerty-cds/commit/8b28bc6f90eab5954f5068bb47f60fd57fc7daff)
@@ -370,10 +370,10 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 		* Exposant et crosse :
 			* Ajouter "𝿺" U+1DFFA, "𝿻" U+1DFFB, "𝿼" U+1DFFC, "𝿽" U+1DFFD, "𝿾" U+1DFFE. compose-2.yml [bad275d](https://github.com/dispoclavier/azerty-cds/commit/bad275df45f67c5f0297155875b0b375267140f2)
 			* Exposant et grec-ou-cerclé : Ajouter "𝿳" U+1DFF3, "𝿴" U+1DFF4. compose-2.yml [d9d5919](https://github.com/dispoclavier/azerty-cds/commit/d9d5919b276287de387ac8555ff6ee8c704c25ef)
-			* Exposant et crosse et tourné : Ajouter "𝿭" U+1DFED. ibidem
-			* Exposant et crosse et réfléchi : Ajouter "𝿿" U+1DFFF. ibidem
-			* Exposant et crosse et crochet rétroflexe : Ajouter "𝿫" U+1DFEB. ibidem
-			* Exposant et boucle : Ajouter "𝿢" U+1DFE2, "𝿦" U+1DFE6, "𝿯" U+1DFEF, "𝿰" U+1DFF0, "𝿱" U+1DFF1, "𝿲" U+1DFF2. ibidem
+			* Exposant et crosse et tourné : Ajouter "𝿭" U+1DFED. *ibidem*
+			* Exposant et crosse et réfléchi : Ajouter "𝿿" U+1DFFF. *ibidem*
+			* Exposant et crosse et crochet rétroflexe : Ajouter "𝿫" U+1DFEB. *ibidem*
+			* Exposant et boucle : Ajouter "𝿢" U+1DFE2, "𝿦" U+1DFE6, "𝿯" U+1DFEF, "𝿰" U+1DFF0, "𝿱" U+1DFF1, "𝿲" U+1DFF2. *ibidem*
 			* Exposant et fioriture et tourné : Ajouter "𝿍" U+1DFCD. compose-2.yml [b96a178](https://github.com/dispoclavier/azerty-cds/commit/b96a178ca9f4e57ce3a8199815f3a2a8930e3206)
 		* Exposant et crochet rétroflexe : Ajouter "𝿣" U+1DFE3, "𝿧" U+1DFE7. compose-2.yml [bad275d](https://github.com/dispoclavier/azerty-cds/commit/bad275df45f67c5f0297155875b0b375267140f2)
 			* Exposant et crochet palatal : Ajouter "𝿵" U+1DFF5, "𝿶" U+1DFF6, "𝿷" U+1DFF7, "𝿸" U+1DFF8, "𝿹" U+1DFF9. compose-2.yml [d9d5919](https://github.com/dispoclavier/azerty-cds/commit/d9d5919b276287de387ac8555ff6ee8c704c25ef)
@@ -395,7 +395,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Réfléchi :
 		* Ajouter "＼" U+FF3C par "5". compose-2.yml [8b28bc6](https://github.com/dispoclavier/azerty-cds/commit/8b28bc6f90eab5954f5068bb47f60fd57fc7daff)
 		* Ajouter "𝽪" U+1DF6A à la place de "⦥" U+29A5, qui va par "7". compose-2.yml [0f05e25](https://github.com/dispoclavier/azerty-cds/commit/0f05e25a64c4ce720762eb9517a92cea69e4474f)
-		* Ajouter "𝽫" U+1DF6B à la place de "ꬱ" U+AB31, qui va en composition. ibidem
+		* Ajouter "𝽫" U+1DF6B à la place de "ꬱ" U+AB31, qui va en composition. *ibidem*
 		* Ajouter "𝽦" U+1DF66, "𝽬" U+1DF6C, "𝽭" U+1DF6D. compose-2.yml [70d7839](https://github.com/dispoclavier/azerty-cds/commit/70d7839a6b5c5eadacf6f950b754de2a6e24a14d), kbdeadtrans-deadkeys.c [49de9f2](https://github.com/dispoclavier/azerty-cds/commit/49de9f2a699de0ec7fe1890acecfec507c98865e)
 		* Ajouter "𝽾" U+1DF7E, "𝽿" U+1DF7F. compose-2.yml [9dc2c0e](https://github.com/dispoclavier/azerty-cds/commit/9dc2c0ee382dda6c9e61d65bc5fd58fc71265bf5)
 		* Réfléchi et crochet palatal : Ajouter "𝼺" U+1DF3A. compose-2.yml [38d1e63](https://github.com/dispoclavier/azerty-cds/commit/38d1e630ac6eeaa7d888a02d30b1aa48dda22dc6)
@@ -404,7 +404,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Indice-ou-petite-capitale :
 		* Changer le caractère mort de "_" en "↓" U+2193. compose-2 [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4)
 		* Redonder "⁄" U+2044. compose-2.yml [b96a178](https://github.com/dispoclavier/azerty-cds/commit/b96a178ca9f4e57ce3a8199815f3a2a8930e3206)
-		* Ajouter "𝿐" U+1DFD0 (dans le groupe 1). ibidem
+		* Ajouter "𝿐" U+1DFD0 (dans le groupe 1). *ibidem*
 		* Ajouter "₝" U+209D, "₞" U+209E, "₟" U+209F. compose-2.yml [bad275d](https://github.com/dispoclavier/azerty-cds/commit/bad275df45f67c5f0297155875b0b375267140f2)
 		* Indice-ou-petite-capitale et inversé et crochet palatal : Ajouter "𝼶" U+1DF36. compose-2.yml [0dc2d32](https://github.com/dispoclavier/azerty-cds/commit/0dc2d3214afd7c30a0a059926351260a6522646b), [9f8f564](https://github.com/dispoclavier/azerty-cds/commit/9f8f5640f6e25228381b546657e62f3a1ab00bd9), [fb0a349](https://github.com/dispoclavier/azerty-cds/commit/fb0a34937cd9c038c089b0b786c547b87d6234e3), [8d448ff](https://github.com/dispoclavier/azerty-cds/commit/8d448ffb6932a37bef190de38c17eaa013370019)
 		* Indice-ou-petite-capitale et crosse : Supprimer "ꭆ" U+AB46, qui va dans indice-ou-petite-capitale et macron. compose-2.yml [dd95946](https://github.com/dispoclavier/azerty-cds/commit/dd95946c3292615e56863b0bf482df1a959d0b5e)
@@ -417,17 +417,17 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Point en chef :
 		* Groupe 8 : Ajouter "𝚤" U+1D6A4, "𝚥" U+1D6A5. compose-2.yml [4bafcb8](https://github.com/dispoclavier/azerty-cds/commit/4bafcb85dda96a66aee32d34d4fe873f2214425e)
 		* Point en chef et accent aigu : Ajouter "᫟" U+1ADF à la place de "᷁" U+1DC1, qui va par "%". compose-2.yml [5a35ff6](https://github.com/dispoclavier/azerty-cds/commit/5a35ff6105e9c00847d2f36547fe84c8aed09e82)
-		* Point en chef et accent grave : Ajouter "᫞" U+1ADE à la place de "᷀" U+1DC0, qui va par "%". ibidem
-		* Ligne verticale en chef et double accent aigu : Ajouter "᫭" U+1AED. ibidem
+		* Point en chef et accent grave : Ajouter "᫞" U+1ADE à la place de "᷀" U+1DC0, qui va par "%". *ibidem*
+		* Ligne verticale en chef et double accent aigu : Ajouter "᫭" U+1AED. *ibidem*
 	* Crosse :
 		* Changer le caractère mort de "ƒ" U+0192 en "ƈ" U+0188. kbfrdcs-common.c, kbcomazerty.c, kbcomredispo.c, dead-key-convert.pl [282bf93](https://github.com/dispoclavier/azerty-cds/commit/282bf93a1a4cc6403c31e8868cd099ba146014dc)
 		* Ajouter "𝽨" U+1DF68, "𝽩" U+1DF69. compose-2.yml [8660a75](https://github.com/dispoclavier/nouvel-azerty/commit/8660a7560a67c84df765a25748ce4e11fd51b20d), [8026430](https://github.com/dispoclavier/azerty-cds/commit/8026430e22cee6ed650616e75a7316803ca2ce05), [e75719e](https://github.com/dispoclavier/azerty-cds/commit/e75719e314bfe0d115a6839986df89d5ba348abe), [0f05e25](https://github.com/dispoclavier/azerty-cds/commit/0f05e25a64c4ce720762eb9517a92cea69e4474f)
 		* Redonder "ɚ" U+025A à la place de "ɝ" U+025D, qui est dans les groupes 1 à 3. compose-2.yml [3beeabb](https://github.com/dispoclavier/azerty-cds/commit/3beeabbe4c40ffcca213d447f0cf477673c4302f)
-		* Mouvoir ici "ꭒ" U+AB52, qui était dans crochet palatal. ibidem
+		* Mouvoir ici "ꭒ" U+AB52, qui était dans crochet palatal. *ibidem*
 		* Crosse et crochet palatal :
 			* Ajouter "𝼭" U+1DF2D. compose-2.yml [3beeabb](https://github.com/dispoclavier/azerty-cds/commit/3beeabbe4c40ffcca213d447f0cf477673c4302f)
 			* Ajouter "𝼹" U+1DF39. compose-2.yml [38d1e63](https://github.com/dispoclavier/azerty-cds/commit/38d1e630ac6eeaa7d888a02d30b1aa48dda22dc6)
-		* Crosse et rayé : Ajouter "𝽇" U+1DF47, "𝽌" U+1DF4C. ibidem
+		* Crosse et rayé : Ajouter "𝽇" U+1DF47, "𝽌" U+1DF4C. *ibidem*
 		* Boucle :
 			* Ajouter "𝽠" U+1DF60, "𝾒" U+1DF92, "𝾓" U+1DF93, "𝾔" U+1DF94, "𝾖" U+1DF96. compose-2.yml [0f05e25](https://github.com/dispoclavier/azerty-cds/commit/0f05e25a64c4ce720762eb9517a92cea69e4474f)
 		* Fioriture :
@@ -437,13 +437,13 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Crochet rétroflexe :
 		* Changer le caractère mort de "ɳ" U+0273 en "ɽ" U+027D. kbfrdcs-common.c, kbcomazerty.c, kbcomredispo.c, dead-key-convert.pl [282bf93](https://github.com/dispoclavier/azerty-cds/commit/282bf93a1a4cc6403c31e8868cd099ba146014dc)
 		* Compléter la prise en charge de "𝼅" U+1DF05. compose-2.yml [204af1b](https://github.com/dispoclavier/azerty-cds/commit/204af1be45c5e0fb3afe300549a9c0e95a08fd00)
-		* Corriger la prise en charge de "𝼅" U+1DF05, "𝼙" U+1DF19. ibidem
+		* Corriger la prise en charge de "𝼅" U+1DF05, "𝼙" U+1DF19. *ibidem*
 		* Crochet palatal :
-			* Supprimer "ɚ" U+025A, qui est dans crosse. ibidem
-			* Corriger la prise en charge de "𝼒" U+1DF12, "𝼗" U+1DF17. ibidem
+			* Supprimer "ɚ" U+025A, qui est dans crosse. *ibidem*
+			* Corriger la prise en charge de "𝼒" U+1DF12, "𝼗" U+1DF17. *ibidem*
 			* Ajouter "𝼯" U+1DF2F, "𝼱" U+1DF31, "𝼳" U+1DF33, "𝼴" U+1DF34, "𝼵" U+1DF35, "𝼻" U+1DF3B, "𝼼" U+1DF3C, "𝼽" U+1DF3D. compose-2.yml [3beeabb](https://github.com/dispoclavier/azerty-cds/commit/3beeabbe4c40ffcca213d447f0cf477673c4302f), [faf42af](https://github.com/dispoclavier/azerty-cds/commit/faf42afc24d1e89772b026fe55b94ccb27d7330f)
-			* Supprimer "ꭒ" U+AB52, qui va dans crosse. ibidem
-			* Supprimer "ʄ" U+0284, qui est dans crosse. ibidem
+			* Supprimer "ꭒ" U+AB52, qui va dans crosse. *ibidem*
+			* Supprimer "ʄ" U+0284, qui est dans crosse. *ibidem*
 		* Paraphe : Ajouter "𝼷" U+1DF37. compose-2.yml [38d1e63](https://github.com/dispoclavier/azerty-cds/commit/38d1e630ac6eeaa7d888a02d30b1aa48dda22dc6)
 	* Tilde-et-accolade :
 		* Mettre à jour le caractère de base de "︤" U+FE24 de ‹M› vers ‹J›.
@@ -451,28 +451,28 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Symbole monétaire :
 		* Ajouter "⹠" U+2E60 par "!". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 		* Symbole monétaire étendu :
-			* Changer la sortie par espace de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort. ibidem
-			* Ajouter "⹡" U+2E61 par "!". ibidem
+			* Changer la sortie par espace de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort. *ibidem*
+			* Ajouter "⹡" U+2E61 par "!". *ibidem*
 			* Mouvoir "⃁" U+20C1 par "s" à la place de "₷" U+20B7, qui va par "S" à la place laissée par "⃁" U+20C1. compose-2.yml [4bafcb8](https://github.com/dispoclavier/azerty-cds/commit/4bafcb85dda96a66aee32d34d4fe873f2214425e)
-			* Ajouter "⃂" U+20C2 par "R" à la place de "₹" U+20B9, qui va par "i" à la place de "₶" U+20B6, qui est par "I". ibidem
-			* Ajouter "⃃" U+20C3 par "D" à la place de "֏" U+058F, qui est par "d". ibidem
-			* Ajouter "⃄" U+20C4 par "o" et par "O". ibidem
+			* Ajouter "⃂" U+20C2 par "R" à la place de "₹" U+20B9, qui va par "i" à la place de "₶" U+20B6, qui est par "I". *ibidem*
+			* Ajouter "⃃" U+20C3 par "D" à la place de "֏" U+058F, qui est par "d". *ibidem*
+			* Ajouter "⃄" U+20C4 par "o" et par "O". *ibidem*
 	* Brève inversée :
 		* Supprimer "—" U+2014 comme caractère de base de "͡" U+0361, qui est par "$". compose-2.yml [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
 		* Brève inversée souscrite :
-			* Supprimer "—" U+2014 comme caractère de base de "᷼" U+1DFC, qui est par "$". ibidem
+			* Supprimer "—" U+2014 comme caractère de base de "᷼" U+1DFC, qui est par "$". *ibidem*
 	* Brève :
 		* Ajouter groupe 1 pour ajouter "𝽚" U+1DF5A par "a". compose-2.yml [0f05e25](https://github.com/dispoclavier/azerty-cds/commit/0f05e25a64c4ce720762eb9517a92cea69e4474f)
 		* Supprimer "—" U+2014 comme caractère de base de "͝" U+035D, qui est par "$". compose-2.yml [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
 		* Brève souscrite :
-			* Supprimer "—" U+2014 comme caractère de base de "͜" U+035C, qui est par "$". ibidem
+			* Supprimer "—" U+2014 comme caractère de base de "͜" U+035C, qui est par "$". *ibidem*
 	* Rayé :
 		* Ajouter "⸠" U+2E20 à la place de "†" U+2020, qui va dans raie haute. compose-2.yml [5aede36](https://github.com/dispoclavier/azerty-cds/commit/5aede36579ef870a404988c80359e12ffec87ebb), [e1a60a1](https://github.com/dispoclavier/azerty-cds/commit/e1a60a1a8890e680af097e3ca7f4a988f04a4a85)
-		* Ajouter "⸡" U+2E21 par "!". ibidem
+		* Ajouter "⸡" U+2E21 par "!". *ibidem*
 		* Ajouter "⹕" U+2E55 à la place de "⁅" U+2045, qui va par "(". compose-2.yml [4bafcb8](https://github.com/dispoclavier/azerty-cds/commit/4bafcb85dda96a66aee32d34d4fe873f2214425e)
-		* Ajouter "⹖" U+2E56 à la place de "⁆" U+2046, qui va par ")" à la place de "➜" U+279C, qui est dans le groupe 2 de ")". ibidem
+		* Ajouter "⹖" U+2E56 à la place de "⁆" U+2046, qui va par ")" à la place de "➜" U+279C, qui est dans le groupe 2 de ")". *ibidem*
 		* Ajouter "𝽀" U+1DF40, "𝽁" U+1DF41 à la place de "Ꜻ", "ꜻ", qui sont en composition. compose-2.yml [9f245c6](https://github.com/dispoclavier/azerty-cds/commit/9f245c6cf933865afc50f450e99201daa7b46218)
-		* Ajouter "𝼿" U+1DF3F, "𝽂" U+1DF42, "𝽄" U+1DF44, "𝽊" U+1DF4A, "𝽋" U+1DF4B, "𝽍" U+1DF4D, "𝽎" U+1DF4E, "𝽏" U+1DF4F, "𝽑" U+1DF51, "𝽒" U+1DF52, "𝽓" U+1DF53, "𝽔" U+1DF54. ibidem
+		* Ajouter "𝼿" U+1DF3F, "𝽂" U+1DF42, "𝽄" U+1DF44, "𝽊" U+1DF4A, "𝽋" U+1DF4B, "𝽍" U+1DF4D, "𝽎" U+1DF4E, "𝽏" U+1DF4F, "𝽑" U+1DF51, "𝽒" U+1DF52, "𝽓" U+1DF53, "𝽔" U+1DF54. *ibidem*
 		* Rayé et crochet palatal : Ajouter "𝼲" U+1DF32, "𝽅" U+1DF45. compose-2.yml [0dc2d32](https://github.com/dispoclavier/azerty-cds/commit/0dc2d3214afd7c30a0a059926351260a6522646b), [9f8f564](https://github.com/dispoclavier/azerty-cds/commit/9f8f5640f6e25228381b546657e62f3a1ab00bd9), [fb0a349](https://github.com/dispoclavier/azerty-cds/commit/fb0a34937cd9c038c089b0b786c547b87d6234e3)
 		* Double raie :
 			* Ajouter "⹗" U+2E57, "⹘" U+2E58. compose-2.yml [4bafcb8](https://github.com/dispoclavier/azerty-cds/commit/4bafcb85dda96a66aee32d34d4fe873f2214425e)
@@ -486,7 +486,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 		* Ajouter "𝽱" U+1DF71, "𝾀" U+1DF80, "𝾁" U+1DF81 (dans les groupes 2 et 3). compose-2.yml [9dc2c0e](https://github.com/dispoclavier/azerty-cds/commit/9dc2c0ee382dda6c9e61d65bc5fd58fc71265bf5)
 		* Supprimer "—" U+2014 comme caractère de base de "͞" U+035E, qui est par "$". compose-2.yml [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
 		* Macron souscrit :
-			* Supprimer "—" U+2014 comme caractère de base de "͟" U+035F, qui est par "$". ibidem
+			* Supprimer "—" U+2014 comme caractère de base de "͟" U+035F, qui est par "$". *ibidem*
 	* Barré :
 		* Ajouter "／" U+FF0F par "5". compose-2.yml [8b28bc6](https://github.com/dispoclavier/azerty-cds/commit/8b28bc6f90eab5954f5068bb47f60fd57fc7daff)
 		* Ajouter "𝽡" U+1DF61 (dans le groupe 1). compose-2.yml [49de9f2](https://github.com/dispoclavier/azerty-cds/commit/49de9f2a699de0ec7fe1890acecfec507c98865e)
@@ -494,7 +494,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Rond en chef :
 		* Ajouter "꭭" U+AB6D. compose-2.yml [dd95946](https://github.com/dispoclavier/azerty-cds/commit/dd95946c3292615e56863b0bf482df1a959d0b5e)
 		* Ajouter "⹢" U+2E62 par "(" à la place de "͑" U+0351, qui va par "'". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
-		* Ajouter "⹣" U+2E63 par ")" à la place de "͗" U+0357, qui va par "`". ibidem
+		* Ajouter "⹣" U+2E63 par ")" à la place de "͗" U+0357, qui va par "`". *ibidem*
 	* Accent circonflexe :
 		* Redonder "Ɖ" U+0189 par ‹B›, "ɖ" U+0256 par ‹b›, "Ð" U+00D0 par ‹D›, "ð" U+00F0 par ‹d› à la place de "᪰" U+1AB0, qui va par ":" à la place de "…" U+2026, qui est dans tréma par "." ; "Ƒ" U+0191 par ‹F›, "ƒ" U+0192 par ‹f› à la place de "ſ" U+017F, qui est dans tréma par "z" ; "Ɑ" U+2C6D par ‹K›, "ɑ" U+0251 par ‹k›, "Ɛ" U+0190 par ‹X›, "ɛ" U+025B par ‹x›, pour faciliter la saisie de lettres du groupe 1. compose-3.yml [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
 		* Assurer la prise en charge du digramme breton "êr". compose-3.yml [bcc0afa](https://github.com/dispoclavier/azerty-cds/commit/bcc0afa4ddb955c88da77c021afe3b34fdca133c)
@@ -502,7 +502,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 		* Visibilisation :
 			* Déboguer "·" U+00B7, "‧" U+2027, "⋅" U+22C5. compose-3.yml [11f95e7](https://github.com/dispoclavier/azerty-cds/commit/11f95e755b211d43661cda58cd7176df1c46dd86)
 			* Corriger les chaînes de sortie pour "·" U+00B7, "‧" U+2027, "⋅" U+22C5, "️" U+FE0F. compose-3.yml [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4)
-			* Ajouter le sélecteur de variante texte "︎" U+EF0E. ibidem
+			* Ajouter le sélecteur de variante texte "︎" U+EF0E. *ibidem*
 			* Ajouter l’espace invisible "​" U+200B. kbdeadtrans.c, compose-3.yml [5dbe0b3](https://github.com/dispoclavier/azerty-cds/commit/5dbe0b3f564267c2ec9154a706f31711c0e8c062), [e7dbc0e](https://github.com/dispoclavier/azerty-cds/commit/e7dbc0e935783881f3e26723653648e652be85dd)
 			* Ajouter "‑" U+2011, "–" U+2013, "—" U+2014, "―" U+2015, "−" U+2212. compose-3.yml [d7b0730](https://github.com/dispoclavier/azerty-cds/commit/d7b0730c8d6005686b649c806d155ebe03b82b7c), [e81d7dc](https://github.com/dispoclavier/azerty-cds/commit/e81d7dcfd7bdd1c4d2a5213a68d969b43d83de5b)
 		* Double frappe :
@@ -514,33 +514,33 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 				* Redonder "Ɔ" U+0186, "ɔ" U+0254 par "V", "v". compose-3 [42d1f5f](https://github.com/dispoclavier/azerty-cds/commit/42d1f5f0695739058b0a4f67b8e46acc48198ec2)
 			* Groupes des symboles :
 				* Redonder "☆" U+2606 par "%". compose-3 [5da376c](https://github.com/dispoclavier/azerty-cds/commit/5da376c1ff61c17bf051388871c19f4972c9f720)
-				* Redonder "⧸" U+29F8 par "_". ibidem
-				* Redonder "•" U+2022 par "&". ibidem
-				* Redonder "␣" U+2423 par "$". ibidem
-				* Redonder "✘" U+2718 par "/". ibidem
-				* Redonder "✗" U+2717 par "*". ibidem
-				* Redonder "✓" U+2713 par "<". ibidem
-				* Redonder "✔" U+2714 par ">". ibidem
-				* Redonder "¿" U+00BF par "?". ibidem
-				* Redonder "ː" U+02D0 par ";". ibidem
-				* Redonder "⋅" U+22C5 par ":". ibidem
-				* Redonder "¡" U+00A1 par "!" et par "§" U+00A7. ibidem
-			* Redonder "➜" U+279C par "é" U+00E9. ibidem
-			* Redonder "➔" U+2794 par "è" U+00E8. ibidem
+				* Redonder "⧸" U+29F8 par "_". *ibidem*
+				* Redonder "•" U+2022 par "&". *ibidem*
+				* Redonder "␣" U+2423 par "$". *ibidem*
+				* Redonder "✘" U+2718 par "/". *ibidem*
+				* Redonder "✗" U+2717 par "*". *ibidem*
+				* Redonder "✓" U+2713 par "<". *ibidem*
+				* Redonder "✔" U+2714 par ">". *ibidem*
+				* Redonder "¿" U+00BF par "?". *ibidem*
+				* Redonder "ː" U+02D0 par ";". *ibidem*
+				* Redonder "⋅" U+22C5 par ":". *ibidem*
+				* Redonder "¡" U+00A1 par "!" et par "§" U+00A7. *ibidem*
+			* Redonder "➜" U+279C par "é" U+00E9. *ibidem*
+			* Redonder "➔" U+2794 par "è" U+00E8. *ibidem*
 	* Hatchek :
 		* Pour la double frappe d’accent circonflexe :
 			* Redonder "℟" U+211F, "℣" U+2123 par "à" U+00E0, "ç" U+00E7. compose-3 [42d1f5f](https://github.com/dispoclavier/azerty-cds/commit/42d1f5f0695739058b0a4f67b8e46acc48198ec2)
-			* Redonder "ʔ" U+0294 par "?". ibidem
+			* Redonder "ʔ" U+0294 par "?". *ibidem*
 			* Redonder "″" U+2033 par "²" U+00B2. compose-3 [5da376c](https://github.com/dispoclavier/azerty-cds/commit/5da376c1ff61c17bf051388871c19f4972c9f720)
 		* Hatchek et accent aigu : Ajouter "᫬" U+1AEC. compose-3.yml [5a35ff6](https://github.com/dispoclavier/azerty-cds/commit/5a35ff6105e9c00847d2f36547fe84c8aed09e82)
 	* Accent grave :
-		* Double accent grave : Ajouter "᫮" U+1AEE par "_". ibidem
+		* Double accent grave : Ajouter "᫮" U+1AEE par "_". *ibidem*
 	* Cédille :
 		* Redonder "ꭙ" U+AB59. compose-3.yml [3beeabb](https://github.com/dispoclavier/azerty-cds/commit/3beeabbe4c40ffcca213d447f0cf477673c4302f)
 		* Cédille et boucle : Ajouter "𝾑" U+1DF91. compose-3.yml [0f05e25](https://github.com/dispoclavier/azerty-cds/commit/0f05e25a64c4ce720762eb9517a92cea69e4474f)
 	* Virgule souscrite :
 		* Virgule en chef : Ajouter "᫰" U+1AF0 par "\"". compose-3.yml [5a35ff6](https://github.com/dispoclavier/azerty-cds/commit/5a35ff6105e9c00847d2f36547fe84c8aed09e82)
-	* Tréma : Corriger le caractère de base de "᫜" U+1ADC de "^" en "`". ibidem
+	* Tréma : Corriger le caractère de base de "᫜" U+1ADC de "^" en "`". *ibidem*
 * Installation :
 	* Sous Windows :
 		* Corriger les métadonnées dans les pilotes de disposition. kbbrFRs1.RC, kbbrFRs2.RC, kbfrAFs1.RC, kbfrAFs2.RC, kbfrdcs1.RC, kbfrdcs2.RC, kbfrFRr1.RC, kbfrFRr2.RC, kbfrFRs1.RC, kbfrFRs2.RC, kbfrPFs1.RC, kbfrPFs2.RC [c722026](https://github.com/dispoclavier/azerty-cds/commit/c7220265c0a9197d7b372bc5dfd04c496ca6c454)
@@ -560,7 +560,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 		* Ajouter et corriger. azerty-dcs.json, azerty-dcs-verrcap.json, azerty-dcs.png, azerty-dcs-verrcap.png [b610b03](https://github.com/dispoclavier/azerty-cds/commit/b610b03b7d09860b84d0cdbd988670ce79404b24), [6a43130](https://github.com/dispoclavier/azerty-cds/commit/6a43130f2167e34efb2e663578f643b4ffbac108), [7d81980](https://github.com/dispoclavier/azerty-cds/commit/7d819808b8f26b3f254e14fbb57d180169737519), [4a7953a](https://github.com/dispoclavier/azerty-cds/commit/4a7953a56c19fd59eb7575dfd297efc5b0bb3c69), [d2025ef](https://github.com/dispoclavier/azerty-cds/commit/d2025ef1e76a85b8e8150792a10e28a311ae7d3d), [8ba2058](https://github.com/dispoclavier/azerty-cds/commit/8ba205820f45b773e5b7a68d12ae447e32e11f88), [503f5df](https://github.com/dispoclavier/azerty-cds/commit/503f5dffe57cf26764997a05aa03110fee8bb5d5), [6cf5016](https://github.com/dispoclavier/azerty-cds/commit/6cf5016a68ffac84f3d874f468f50b9246c2faba), [15cdaee](https://github.com/dispoclavier/azerty-cds/commit/15cdaee60da8a7e734b802781a955ca53ad871c8), [88fc3ba](https://github.com/dispoclavier/azerty-cds/commit/88fc3ba569ae06875f905e768cc8e8acb69afba2), [467e4fd](https://github.com/dispoclavier/azerty-cds/commit/467e4fd3202a000b50828363538d1b34704a9744)
 		* Renommer ‹ azerty-dcs-verrcap.* › en ‹ azerty-cds-verrmaj.* ›. azerty-cds-verrmaj.json, azerty-cds-verrmaj.png [da4e153](https://github.com/dispoclavier/azerty-cds/commit/da4e15394dee3d25c7d813a29d03509b52dc3dcb), [bf2adcf](https://github.com/dispoclavier/azerty-cds/commit/bf2adcf9396e3e51f6d7a1147c4807b5ba364608)
 		* Corriger. azerty-cds-verrmaj.json, azerty-cds-verrmaj.png [cf8ca19](https://github.com/dispoclavier/azerty-cds/commit/cf8ca19192042109343aba51784c02e97b6365aa)
-		* Ajouter les légendes. azerty-cds.txt, azerty-cds-verrmaj.txt ibidem, [291caaf](https://github.com/dispoclavier/azerty-cds/commit/291caaf741890c57345be180f3d7690b61cff738)
+		* Ajouter les légendes. azerty-cds.txt, azerty-cds-verrmaj.txt *ibidem*, [291caaf](https://github.com/dispoclavier/azerty-cds/commit/291caaf741890c57345be180f3d7690b61cff738)
 		* Compresser les images. [291caaf](https://github.com/dispoclavier/azerty-cds/commit/291caaf741890c57345be180f3d7690b61cff738)
 	* Tableau synoptique :
 		* Mouvoir dans un sous-dossier ‹ vues/dispositions/ › [1e43a79](https://github.com/dispoclavier/azerty-cds/commit/1e43a79853e376ae2a1e9235aac67940f690473f)
@@ -654,17 +654,17 @@ Linux : Mise à jour de l’installation pour Wayland
 				* Sortir les fichiers du sous-dossier ‹ redispo/ › où ils étaient comme ghettoïsés, afin d’enlever un obstacle à l’adoption d’une ergonomie plus poussée. kbcomredispo.c [bf0c082](https://github.com/dispoclavier/azerty-cds/commit/bf0c082065c5577a4324cf8d46cfb6bb74358318), kbfrFRr-allo.c [c85c343](https://github.com/dispoclavier/azerty-cds/commit/c85c3432898331c83e66333c3bb1b770a49d80ff), kbfrFRr1.C [2efb999](https://github.com/dispoclavier/azerty-cds/commit/2efb999b309dd5c68ecb6e30ca0c620f4077dc92), kbfrFRr1.RC [2822559](https://github.com/dispoclavier/azerty-cds/commit/28225591005c2cbde285d9b5d05a2213333507a6), kbfrFRr1.klc [2515243](https://github.com/dispoclavier/azerty-cds/commit/2515243a235a87b03e1d379e98f9ae1ec917c7f8), kbfrFRr2.C [205cab7](https://github.com/dispoclavier/azerty-cds/commit/205cab7de3fe8ef6af8deceb547c2670ff5d4845), kbfrFRr2.RC [1b8f750](https://github.com/dispoclavier/azerty-cds/commit/1b8f75063e41d50089a81a8e31815bad180ae5b8), kbfrFRr2.klc [878e108](https://github.com/dispoclavier/azerty-cds/commit/878e1080f29dfaeedb8fcee65175e0e3ee81c14e), kbligredispo.c [861cd10](https://github.com/dispoclavier/azerty-cds/commit/861cd10257132146417617638c9ed2450bc811d2), kbredispo.h [e9598c9](https://github.com/dispoclavier/azerty-cds/commit/e9598c9c9915c23d26510d94dae77deee3ed4be7)
 		* Mode ASCII :
 			* B07 : Redonder "`" à la place de "?", qui y est au niveau AltFr. dispocla.cpp [6a1a2b0](https://github.com/dispoclavier/azerty-cds/commit/6a1a2b0f4f36fd627503b3459d05d5bca32bee12), kbcomazerty.c [1d28821](https://github.com/dispoclavier/azerty-cds/commit/1d28821f93095e874f739ffb2d1445be128e6ed3), kbcomredispo.c [6df9fb9](https://github.com/dispoclavier/azerty-cds/commit/6df9fb9d4811739e1dc9bebc9d8bd552f20c9bbb)
-			* B10 : Redonder "|" à la place de "!", qui y est au niveau AltFr. ibidem
-			* C11 : Redonder "[" à la place de "%", qui est sur D02_3. dispocla.cpp [e48e4f9](https://github.com/dispoclavier/azerty-cds/commit/e48e4f977111385f610e3fc376fa0fd4067be226), [9c53526](https://github.com/dispoclavier/azerty-cds/commit/9c53526c39b3b46767a252276a178db133bc65f4), ibidem
-			* C12 : Redonder "]" à la place de "*", qui est sur B02_3. ibidem
+			* B10 : Redonder "|" à la place de "!", qui y est au niveau AltFr. *ibidem*
+			* C11 : Redonder "[" à la place de "%", qui est sur D02_3. dispocla.cpp [e48e4f9](https://github.com/dispoclavier/azerty-cds/commit/e48e4f977111385f610e3fc376fa0fd4067be226), [9c53526](https://github.com/dispoclavier/azerty-cds/commit/9c53526c39b3b46767a252276a178db133bc65f4), *ibidem*
+			* C12 : Redonder "]" à la place de "*", qui est sur B02_3. *ibidem*
 	* Niveaux 3 et 4 :
 		* Mouvoir "|" et la touche morte macron de C10 sur C07 à la place de "_" et de la touche morte indice-ou-petite-capitale, qui vont sur D07 à la place de "'" et de la touche morte accent aigu, qui vont sur C08 à la place de "[" et de la touche morte ogonek, qui vont sur C09 à la place de "]" et de la touche morte crochet en chef, qui prennent la place de "|" et de la touche morte macron sur C10. dispocla.cpp [659fa37](https://github.com/dispoclavier/azerty-cds/commit/659fa378fb7cc1fc6e0fb14cd6d3752f24779620), [abd9f16](https://github.com/dispoclavier/azerty-cds/commit/abd9f163bcb3d20430a3f5a9db29abf3e43d1c26), kbcomazerty.c [dc6e511](https://github.com/dispoclavier/azerty-cds/commit/dc6e5112d6023397d83e17c4e39eb1ed862fdd7d), [708d865](https://github.com/dispoclavier/azerty-cds/commit/708d865bc3c88d25ca17ecd4ca9a62cf976acd83), kbcomredispo.c [f9e9028](https://github.com/dispoclavier/azerty-cds/commit/f9e902828ee0b4670f78af7ad213643e227a895d), [c09cf2d](https://github.com/dispoclavier/azerty-cds/commit/c09cf2dd7bec20ca17fe80862579052d6177cab1), compose-1.yml, compose-2.yml, compose-3.yml [f1788aa](https://github.com/dispoclavier/azerty-cds/commit/f1788aa655fedcee336a7c25a4c8022a0aa31421), [f762093](https://github.com/dispoclavier/azerty-cds/commit/f7620936cd7123bf5e6a668fc80b5c51838b7a12), [8026430](https://github.com/dispoclavier/azerty-cds/commit/8026430e22cee6ed650616e75a7316803ca2ce05)
-		* Mouvoir "&" et la touche morte point en chef de D10 sur D08 à la place de "{" et de la touche morte crosse, qui vont sur D09 à la place de "}" et de la touche morte crochet rétroflexe, qui prennent la place de "&" et de la touche morte point en chef sur D10. dispocla.cpp [40a50fc](https://github.com/dispoclavier/azerty-cds/commit/40a50fcce1c48c39a2e494a3cec9e8be382638e2), ibidem, kbcomazerty.c, kbcomredispo.c [501cd06](https://github.com/dispoclavier/azerty-cds/commit/501cd0622106987df00b56478ba140f36d771763), [f762093](https://github.com/dispoclavier/azerty-cds/commit/f7620936cd7123bf5e6a668fc80b5c51838b7a12), compose-1.yml, compose-2.yml, compose-3.yml [8026430](https://github.com/dispoclavier/azerty-cds/commit/8026430e22cee6ed650616e75a7316803ca2ce05)
+		* Mouvoir "&" et la touche morte point en chef de D10 sur D08 à la place de "{" et de la touche morte crosse, qui vont sur D09 à la place de "}" et de la touche morte crochet rétroflexe, qui prennent la place de "&" et de la touche morte point en chef sur D10. dispocla.cpp [40a50fc](https://github.com/dispoclavier/azerty-cds/commit/40a50fcce1c48c39a2e494a3cec9e8be382638e2), *ibidem*, kbcomazerty.c, kbcomredispo.c [501cd06](https://github.com/dispoclavier/azerty-cds/commit/501cd0622106987df00b56478ba140f36d771763), [f762093](https://github.com/dispoclavier/azerty-cds/commit/f7620936cd7123bf5e6a668fc80b5c51838b7a12), compose-1.yml, compose-2.yml, compose-3.yml [8026430](https://github.com/dispoclavier/azerty-cds/commit/8026430e22cee6ed650616e75a7316803ca2ce05)
 	* Niveau 5 : Redonder "~" sur D05 à la place de "−" U+2212, qui va sur D06 à la place de "µ" U+00B5, qui est sur C10_7 "M". dispocla.cpp [e41c128](https://github.com/dispoclavier/azerty-cds/commit/e41c12807c97f48b0c43bd64f1f3e72a1c9d128b), kbcomazerty.c, kbcomredispo.c [3aaaefe](https://github.com/dispoclavier/azerty-cds/commit/3aaaefe576eed158f28deee124015d829fa979c2), [3679c6b](https://github.com/dispoclavier/azerty-cds/commit/3679c6b4fee112c3e6d8e27bfd451c96f4803782)
 	* Niveaux 7 et 8 :
 		* Mouvoir "–" U+2013 de C04 sur C02 à la place de "🙂" U+1F642, qui y monte au niveau 8 à la place de "😔" U+1F614, qui va sur C05 à la place de "⇒" U+21D2, qui y descend au niveau 7 à la place de "→" U+2193, qui va sur C04 à la place laissée par "–" U+2013. dispocla.cpp, kbcomazerty.c, kbcomredispo.c, kbligatures.c, kbligazerty.c, kbligredispo.c [a9d9109](https://github.com/dispoclavier/azerty-cds/commit/a9d910980b58405d47c93e7be2ae0f5b03b44888), [b51be9a](https://github.com/dispoclavier/azerty-cds/commit/b51be9a228505402519787d309efda280d3b92fb)
 		* Mouvoir "🙏" U+1F64F de D08_8 "I" sur D10_8 "P" à la place de "&amp;amp;", qui descend sur D08_7 "&" à la place de "\u{", qui monte sur D07_8 "U" à la place de "&amp;apos;", qui va sur C08 "'" et "K" à la place de "😅" U+1F605, qui va sur D08_8 à la place laissée par "🙏" U+1F64F. dispocla.cpp, kbcomazerty.c, kbcomredispo.c, kbligatures.c, kbligazerty.c, kbligredispo.c [501cd06](https://github.com/dispoclavier/azerty-cds/commit/501cd0622106987df00b56478ba140f36d771763), [e0f0057](https://github.com/dispoclavier/azerty-cds/commit/e0f0057c479c51fe6209faadf4a0f31573376fc1)
-		* Redonder le sélecteur de variante émoji "️️" U+FE0F au niveau 8 de D03 "E" à la place de "&amp;quot;", qui descend au niveau 7 à la place de "″" U+2033, qui va sur C08 "K" à la place de "&#x", qui va sur D02 "Z" à la place de "′" U+2032, qui va sur C07 "J" à la place de "‾" U+203E, qui va sur D09 "O" à la place de "Ω" U+03A9, qui est dans le groupe 1 de "{" et dans la touche morte grec ou cerclé. ibidem
+		* Redonder le sélecteur de variante émoji "️️" U+FE0F au niveau 8 de D03 "E" à la place de "&amp;quot;", qui descend au niveau 7 à la place de "″" U+2033, qui va sur C08 "K" à la place de "&#x", qui va sur D02 "Z" à la place de "′" U+2032, qui va sur C07 "J" à la place de "‾" U+203E, qui va sur D09 "O" à la place de "Ω" U+03A9, qui est dans le groupe 1 de "{" et dans la touche morte grec ou cerclé. *ibidem*
 * Composition :
 	* Symboles météo par séquences commençant par « ¦m- ». compose-1.yml [6b74ee1](https://github.com/dispoclavier/azerty-cds/commit/6b74ee1c346428e4781a8c1ed44df6c7457eb0fc)
 	* Émulation de codes Alt : Séquences commençant par « ¦+ ». compose-1.yml, compose-2.yml [e0f0057](https://github.com/dispoclavier/azerty-cds/commit/e0f0057c479c51fe6209faadf4a0f31573376fc1), [e75719e](https://github.com/dispoclavier/azerty-cds/commit/e75719e314bfe0d115a6839986df89d5ba348abe), [b0e9be5](https://github.com/dispoclavier/azerty-cds/commit/b0e9be51d2294a0bbb125569a82dc2844b406dbe)
@@ -679,28 +679,28 @@ Linux : Mise à jour de l’installation pour Wayland
 		* Suite à la redisposition des touches C08 à C10 et D07 à D10 :
 			* Remplacer "☼" U+263C par "☀" U+2600 pour annuler la substitution (4.24.0). compose-3.yml [d52c0f2](https://github.com/dispoclavier/azerty-cds/commit/d52c0f231dfa385578b9791c173e9056b98e712e)
 			* Mouvoir "∕" U+2215 du groupe 12 de "/" au groupe 1 de "&" pour son utilité dans les noms de fichier, à la place de "π" U+03C0, qui va dans le groupe 1 de "}" à la place de "Ω" U+03A9, qui va dans le groupe 1 de "{" à la place de "∫" U+222B, qui va dans le groupe 5 de "'" à la place de "⤵" U+2935, qui va dans le groupe 5 de "&" à la place de "☔" U+2614, qui va dans le groupe 5 de "}" à la place de "⛈" U+26C8, qui va dans le groupe 5 de "{" à la place de "⯀" U+2BC0, qui va dans le groupe 10 de "`" à la place de "⛎" U+26CE, qui va dans le groupe 9 de "/" à la place de "〰" U+3030, qui va dans le groupe 10 de "/" à la place de "➿" U+27BF, qui prend la place laissée par "∕" U+2215 dans le groupe 12 de "/". compose-3.yml [f5dd576](https://github.com/dispoclavier/azerty-cds/commit/f5dd57694088ebe3529ec973daeb4cec8c6c3ab8)
-			* Ajouter "⛾" U+26FE dans le groupe 10 de "~" à la place de "☧" U+2627, qui prend une place plus mnémonique dans le groupe 11 de "*" à la place de "※" U+203B, qui va dans le groupe 10 de "&" à la place de "⸿" U+2E3F, qui va dans le groupe 10 de "}" à la place de "⏬" U+23EC, qui va dans le groupe 12 de "&" à la place de "⛏" U+26CF, qui va dans le groupe 12 de "}" à la place de "º" U+00BA, qui va dans le groupe 12 de "{" à la place de "♾" U+267E, qui va dans le groupe 12 de "'" à la place de "ˌ" U+02CC, qui va dans le groupe 3 de "'" à la place de "⊃" U+2283, qui va dans le groupe 3 de "&" à la place de "∏" U+220F, qui va dans le groupe 3 de "}" à la place de "∐" U+2210, qui va dans le groupe 3 de "{" à la place de "∭" U+222D, qui va dans le groupe 7 de "'" à la place de "⚭" U+26AD, qui va dans le groupe 7 de "&" à la place de "⛸" U+26F8, qui va dans le groupe 7 de "}" à la place de "❂" U+2742, qui va dans le groupe 10 de "{" à la place de "∝" U+221D, qui est en composition. ibidem
-			* Permuter "✙" U+2719 et "⁜" U+205C dans les groupes 10 et 11 de "+", pour que "⁜" U+205C soit dans le même groupe 10 que "※" U+203B. ibidem
-			* Mouvoir "ˈ" U+02C8 du groupe 11 de "'" dans le groupe 2 de "'" à la place de "⊂" U+2282, qui va dans le groupe 2 de "&" à la place de "☮" U+262E, qui va dans le groupe 2 de "}" pour maintenir la mnémonique basée sur "P", à la place de "∅" U+2205, qui va dans le groupe 2 de "{" à la place de "∬" U+222C, qui va dans le groupe 6 de "'" à la place de "⤴" U+2934, qui va dans le groupe 6 de "&" à la place de "☂" U+2602, qui va dans le groupe 6 de "}" à la place de "⛔" U+26D4, qui va dans le groupe 10 de "'" à la place de "⏫" U+23EB, qui va dans le groupe 11 de "&" à la place de "¶" U+00B6, qui va dans le groupe 11 de "}" à la place de "⚒" U+2692, qui va dans le groupe 11 de "{" à la place de "∞" U+221E, qui va dans le groupe 11 de "'" à la place laissée par "ˈ" U+02C8. ibidem
+			* Ajouter "⛾" U+26FE dans le groupe 10 de "~" à la place de "☧" U+2627, qui prend une place plus mnémonique dans le groupe 11 de "*" à la place de "※" U+203B, qui va dans le groupe 10 de "&" à la place de "⸿" U+2E3F, qui va dans le groupe 10 de "}" à la place de "⏬" U+23EC, qui va dans le groupe 12 de "&" à la place de "⛏" U+26CF, qui va dans le groupe 12 de "}" à la place de "º" U+00BA, qui va dans le groupe 12 de "{" à la place de "♾" U+267E, qui va dans le groupe 12 de "'" à la place de "ˌ" U+02CC, qui va dans le groupe 3 de "'" à la place de "⊃" U+2283, qui va dans le groupe 3 de "&" à la place de "∏" U+220F, qui va dans le groupe 3 de "}" à la place de "∐" U+2210, qui va dans le groupe 3 de "{" à la place de "∭" U+222D, qui va dans le groupe 7 de "'" à la place de "⚭" U+26AD, qui va dans le groupe 7 de "&" à la place de "⛸" U+26F8, qui va dans le groupe 7 de "}" à la place de "❂" U+2742, qui va dans le groupe 10 de "{" à la place de "∝" U+221D, qui est en composition. *ibidem*
+			* Permuter "✙" U+2719 et "⁜" U+205C dans les groupes 10 et 11 de "+", pour que "⁜" U+205C soit dans le même groupe 10 que "※" U+203B. *ibidem*
+			* Mouvoir "ˈ" U+02C8 du groupe 11 de "'" dans le groupe 2 de "'" à la place de "⊂" U+2282, qui va dans le groupe 2 de "&" à la place de "☮" U+262E, qui va dans le groupe 2 de "}" pour maintenir la mnémonique basée sur "P", à la place de "∅" U+2205, qui va dans le groupe 2 de "{" à la place de "∬" U+222C, qui va dans le groupe 6 de "'" à la place de "⤴" U+2934, qui va dans le groupe 6 de "&" à la place de "☂" U+2602, qui va dans le groupe 6 de "}" à la place de "⛔" U+26D4, qui va dans le groupe 10 de "'" à la place de "⏫" U+23EB, qui va dans le groupe 11 de "&" à la place de "¶" U+00B6, qui va dans le groupe 11 de "}" à la place de "⚒" U+2692, qui va dans le groupe 11 de "{" à la place de "∞" U+221E, qui va dans le groupe 11 de "'" à la place laissée par "ˈ" U+02C8. *ibidem*
 			* Mouvoir "∪" U+222A du groupe 4 de "'" au groupe 4 de "&" pour maintenir la mnémonique basée sur "U", à la place de "⛱" U+26F1, qui va dans le groupe 4 de "}" à la place de "⭕" U+2B55, qui va dans le groupe 4 de "{" à la place de "∩" U+2229, qui va dans le groupe 4 de "'" à la place laissée par "∪" U+222A. compose-3.yml [0b5c8fa](https://github.com/dispoclavier/azerty-cds/commit/0b5c8fac83214766e44d5c34b003f28439070366), [a96de2d](https://github.com/dispoclavier/azerty-cds/commit/a96de2db5023a85da61bf261005c38a008a4e219)
-			* Mouvoir "ℹ" U+2139 du groupe 8 de "{" au groupe 8 de "'" pour maintenir la mnémonique basée sur "i", à la place de "⚱" U+26B1, qui va dans le groupe 8 de "&" à la place de "⛽" U+26FD, qui va dans le groupe 8 de "}" à la place de "☦" U+2626, qui va dans le groupe 8 de "{" à la place laissée par "ℹ" U+2139. ibidem
-			* Mouvoir "♎" U+264E du groupe 9 de "'" au groupe 9 de "&" pour maintenir la mnémonique basée sur le zodiaque, à la place de "♑" U+2651, qui va dans le groupe 9 de "}" à la place de "♐" U+2650, qui va dans le groupe 9 de "{" à la place de "♏" U+264F, qui va dans le groupe 9 de "'" à la place laissée par "♎" U+264E. ibidem
-			* Ajouter "⁑" U+2051 dans le groupe 4 de "|" à la place de "♂" U+2642, qui va dans le groupe 4 de "]" à la place de "⟧" U+27E7, qui est dans accent aigu et en composition. (Autrement, "⁑" U+2051 est dans tréma, tilde et rond en chef.) ibidem
-			* Redonder "⦝" U+299D, qui est en composition, dans le groupe 6 de "[" à la place de "♕" U+2655, qui va dans le groupe 6 de "|" à la place de "Ⓜ" U+24C2, qui va dans le groupe 6 de "]" à la place de "⦜" U+299C, qui va dans le groupe 4 de "[" à la place de "⟦" U+27E6, qui est dans accent aigu et en composition. ibidem
-			* Mouvoir "♔" U+2654 dans le groupe 5 de "|" à la place de "☣" U+2623, qui va dans le groupe 5 de "]" à la place de "∟" U+221F, qui va dans le groupe 5 de "[" à la place laissée par "♔" U+2654. ibidem
-			* Mouvoir "♖" U+2656 dans le groupe 7 de "|" à la place de "⏯" U+23EF, qui va dans le groupe 7 de "]" à la place de "☨" U+2628, qui va dans le groupe 7 de "[" à la place laissée par "♖" U+2656. ibidem
-			* Mouvoir "♗" U+2657 dans le groupe 8 de "|" à la place de "✋" U+270B, qui va dans le groupe 8 de "]" à la place de "✝" U+271D, qui va dans le groupe 8 de "[" à la place laissée par "♗" U+2657. ibidem
-			* Mouvoir "♘" U+2658 dans le groupe 9 de "|" à la place de "⛰" U+26F0, qui va dans le groupe 9 de "]" à la place de "⚜" U+269C, qui va dans le groupe 9 de "[" à la place laissée par "♘" U+2658. ibidem
-			* Mouvoir "♙" U+2659 dans le groupe 10 de "|" à la place de "⏸" U+23F8, qui va dans le groupe 10 de "]" à la place de "◊" U+25CA, qui va dans le groupe 10 de "[" à la place laissée par "♙" U+2659. ibidem
-			* Mouvoir "⏪" U+23EA dans le groupe 6 de "<" à la place de "▲" U+25B2, qui va dans le groupe 11 de "_" à la place de "➲" U+27B2, qui va dans le groupe 10 de ">" à la place de "⏩" U+23E9, qui va dans le groupe 6 de ">" à la place de "▼" U+25BC, qui va dans le groupe 12 de "\_" à la place de "⮊" U+2B8A, qui va dans le groupe 11 de ">" à la place de "⛛" U+26DB, qui va dans le groupe 12 de ">" à la place de "⋈" U+22C8, qui va dans le groupe 10 de "<" à la place laissée par "⏪" U+23EA. ibidem
-			* Mouvoir "−" U+2212 dans le groupe 11 de "-" à la place de "⁒" U+2052, qui va dans le groupe 12 de "-" à la place de "‐" U+2010, qui va dans le groupe 10 de "-" à la place laissée par "−" U+2212. ibidem
-			* Permuter "❒" U+2752, qui va dans le groupe 11 de "[", et "❐" U+2750, qui va dans le groupe 11 de "]", conformément à "❑" U+2751 et "❏" U+274F dans le groupe 12 de "[" et "]". ibidem
+			* Mouvoir "ℹ" U+2139 du groupe 8 de "{" au groupe 8 de "'" pour maintenir la mnémonique basée sur "i", à la place de "⚱" U+26B1, qui va dans le groupe 8 de "&" à la place de "⛽" U+26FD, qui va dans le groupe 8 de "}" à la place de "☦" U+2626, qui va dans le groupe 8 de "{" à la place laissée par "ℹ" U+2139. *ibidem*
+			* Mouvoir "♎" U+264E du groupe 9 de "'" au groupe 9 de "&" pour maintenir la mnémonique basée sur le zodiaque, à la place de "♑" U+2651, qui va dans le groupe 9 de "}" à la place de "♐" U+2650, qui va dans le groupe 9 de "{" à la place de "♏" U+264F, qui va dans le groupe 9 de "'" à la place laissée par "♎" U+264E. *ibidem*
+			* Ajouter "⁑" U+2051 dans le groupe 4 de "|" à la place de "♂" U+2642, qui va dans le groupe 4 de "]" à la place de "⟧" U+27E7, qui est dans accent aigu et en composition. (Autrement, "⁑" U+2051 est dans tréma, tilde et rond en chef.) *ibidem*
+			* Redonder "⦝" U+299D, qui est en composition, dans le groupe 6 de "[" à la place de "♕" U+2655, qui va dans le groupe 6 de "|" à la place de "Ⓜ" U+24C2, qui va dans le groupe 6 de "]" à la place de "⦜" U+299C, qui va dans le groupe 4 de "[" à la place de "⟦" U+27E6, qui est dans accent aigu et en composition. *ibidem*
+			* Mouvoir "♔" U+2654 dans le groupe 5 de "|" à la place de "☣" U+2623, qui va dans le groupe 5 de "]" à la place de "∟" U+221F, qui va dans le groupe 5 de "[" à la place laissée par "♔" U+2654. *ibidem*
+			* Mouvoir "♖" U+2656 dans le groupe 7 de "|" à la place de "⏯" U+23EF, qui va dans le groupe 7 de "]" à la place de "☨" U+2628, qui va dans le groupe 7 de "[" à la place laissée par "♖" U+2656. *ibidem*
+			* Mouvoir "♗" U+2657 dans le groupe 8 de "|" à la place de "✋" U+270B, qui va dans le groupe 8 de "]" à la place de "✝" U+271D, qui va dans le groupe 8 de "[" à la place laissée par "♗" U+2657. *ibidem*
+			* Mouvoir "♘" U+2658 dans le groupe 9 de "|" à la place de "⛰" U+26F0, qui va dans le groupe 9 de "]" à la place de "⚜" U+269C, qui va dans le groupe 9 de "[" à la place laissée par "♘" U+2658. *ibidem*
+			* Mouvoir "♙" U+2659 dans le groupe 10 de "|" à la place de "⏸" U+23F8, qui va dans le groupe 10 de "]" à la place de "◊" U+25CA, qui va dans le groupe 10 de "[" à la place laissée par "♙" U+2659. *ibidem*
+			* Mouvoir "⏪" U+23EA dans le groupe 6 de "<" à la place de "▲" U+25B2, qui va dans le groupe 11 de "_" à la place de "➲" U+27B2, qui va dans le groupe 10 de ">" à la place de "⏩" U+23E9, qui va dans le groupe 6 de ">" à la place de "▼" U+25BC, qui va dans le groupe 12 de "\_" à la place de "⮊" U+2B8A, qui va dans le groupe 11 de ">" à la place de "⛛" U+26DB, qui va dans le groupe 12 de ">" à la place de "⋈" U+22C8, qui va dans le groupe 10 de "<" à la place laissée par "⏪" U+23EA. *ibidem*
+			* Mouvoir "−" U+2212 dans le groupe 11 de "-" à la place de "⁒" U+2052, qui va dans le groupe 12 de "-" à la place de "‐" U+2010, qui va dans le groupe 10 de "-" à la place laissée par "−" U+2212. *ibidem*
+			* Permuter "❒" U+2752, qui va dans le groupe 11 de "[", et "❐" U+2750, qui va dans le groupe 11 de "]", conformément à "❑" U+2751 et "❏" U+274F dans le groupe 12 de "[" et "]". *ibidem*
 		* Suite à la redisposition des touches C07, C08, D07 et D08 :
 			* Mouvoir "∕" U+2215, "⊂" U+2282, "⊃" U+2283, "∪" U+222A, "⤵" U+2935, "⤴" U+2934, "⚭" U+26AD, "⚱" U+26B1, "♎" U+264E, "※" U+203B, "⏫" U+23EB, "⏬" U+23EC des groupes 1 à 12 de "&" aux mêmes de "_". compose-3.yml [90ead6e](https://github.com/dispoclavier/azerty-cds/commit/90ead6e5168b73f859607eacbbe00f3ce0ee4fd9), [7fb70e6](https://github.com/dispoclavier/azerty-cds/commit/7fb70e6646306409120d72d50396d49f98393b78), [8026430](https://github.com/dispoclavier/azerty-cds/commit/8026430e22cee6ed650616e75a7316803ca2ce05), [e75719e](https://github.com/dispoclavier/azerty-cds/commit/e75719e314bfe0d115a6839986df89d5ba348abe), [e75719e](https://github.com/dispoclavier/azerty-cds/commit/e75719e314bfe0d115a6839986df89d5ba348abe)
-			* Mouvoir "⬝" U+2B1D, "♚" U+265A, "♛" U+265B, "♜" U+265C, "♝" U+265D, "♞" U+265E, "♟" U+265F, "▲" U+25B2, "▼" U+25BC des groupes 4 à 12 de "_" aux mêmes de "'". ibidem
-			* Mouvoir "•" U+2022, "◦" U+25E6, "‣" U+2023 des groupes 1 à 3 de "_" aux mêmes de "&". ibidem
-			* Mouvoir "∩" U+2229, "∫" U+222B, "∬" U+222C, "∭" U+222D, "ℹ" U+2139, "♏" U+264F, "⛔" U+26D4, "∞" U+221E, "♾" U+267E des groupes 4 à 12 de "'" aux mêmes de "&". ibidem
-			* Ajouter "⁎" U+204E dans le groupe 4 de "'" à la place de "⬝" U+2B1D, qui va dans le groupe 4 de "&" à la place de "∩" U+2229, qui va dans le groupe 5 de "_" à la place de "⤵" U+2935, qui va dans le groupe 6 de "(" à la place de "✡" U+2721, qui va dans le groupe 7 de "(" à la place de "〽" U+303D, qui va dans le groupe 10 de "%" à la place de "�" U+FFFD, qui va en composition. ibidem
+			* Mouvoir "⬝" U+2B1D, "♚" U+265A, "♛" U+265B, "♜" U+265C, "♝" U+265D, "♞" U+265E, "♟" U+265F, "▲" U+25B2, "▼" U+25BC des groupes 4 à 12 de "_" aux mêmes de "'". *ibidem*
+			* Mouvoir "•" U+2022, "◦" U+25E6, "‣" U+2023 des groupes 1 à 3 de "_" aux mêmes de "&". *ibidem*
+			* Mouvoir "∩" U+2229, "∫" U+222B, "∬" U+222C, "∭" U+222D, "ℹ" U+2139, "♏" U+264F, "⛔" U+26D4, "∞" U+221E, "♾" U+267E des groupes 4 à 12 de "'" aux mêmes de "&". *ibidem*
+			* Ajouter "⁎" U+204E dans le groupe 4 de "'" à la place de "⬝" U+2B1D, qui va dans le groupe 4 de "&" à la place de "∩" U+2229, qui va dans le groupe 5 de "_" à la place de "⤵" U+2935, qui va dans le groupe 6 de "(" à la place de "✡" U+2721, qui va dans le groupe 7 de "(" à la place de "〽" U+303D, qui va dans le groupe 10 de "%" à la place de "�" U+FFFD, qui va en composition. *ibidem*
 		* Mouvoir "⁃" U+2043 du groupe 1 dans le groupe 9 de "-" à la place de "➟" U+279F, qui va dans le groupe 9 de "+" à la place de "✚" U+271A, qui va dans le groupe 3 de "+" à la place de "∓" U+2213, qui va dans le groupe 1 de "-" à la place laissée par "⁃" U+2043. compose-3.yml [837d9b1](https://github.com/dispoclavier/azerty-cds/commit/837d9b16cae18a1e5ec36c75834df6e48c423f14)
 	* Tilde et perluète : Changer en "Tilde et accolade fermante" (Tilde&braceright). compose-2.yml [9b16834](https://github.com/dispoclavier/azerty-cds/commit/9b16834d8a7a828a1be3d1dacfe06a6e258cefb5)
 	* Grec-ou-cerclé : Changer le caractère mort de "ε" U+03B5 en "⚪" U+26AA. compose-2.yml [9b16834](https://github.com/dispoclavier/azerty-cds/commit/9b16834d8a7a828a1be3d1dacfe06a6e258cefb5)
@@ -736,7 +736,7 @@ Linux : Mise à jour de l’installation pour Wayland
 Débogage de la barre d’espace sous Windows
 
 * Disposition : Windows : Déboguer les niveaux 7 et 8 de la barre d’espace en mode français. kbligatures.c [5ea04bf](https://github.com/dispoclavier/nouvel-azerty/commit/5ea04bfa4a04f7ad902a221089a0b06f209828d4)
-* Documentation : Corriger, compléter et mettre à jour des annotations. ibidem, compose-1.yml [bfea557](https://github.com/dispoclavier/nouvel-azerty/commit/bfea55793cf18444d0e84dd4b49931fdc245e20e)
+* Documentation : Corriger, compléter et mettre à jour des annotations. *ibidem*, compose-1.yml [bfea557](https://github.com/dispoclavier/nouvel-azerty/commit/bfea55793cf18444d0e84dd4b49931fdc245e20e)
 * Build : 6.2.8.0 [5ea04bf](https://github.com/dispoclavier/nouvel-azerty/commit/5ea04bfa4a04f7ad902a221089a0b06f209828d4)
 
 ## 6.2.7 (2026-03-22)
@@ -745,7 +745,7 @@ Complétion des séquences droite-à-gauche pour symboles mathématiques
 
 * Composition :
 	* Compléter les séquences de "⭀" U+2B40, "⭁" U+2B41, "⭂" U+2B42, "⭄" U+2B44. compose-1.yml [fb45879](https://github.com/dispoclavier/nouvel-azerty/commit/fb458796b6c42484f0b55a69031c685d437a6a57)
-	* Adapter les séquences de "⥲" U+2972, "⬰" U+2B30, "⭇" U+2B47. ibidem
+	* Adapter les séquences de "⥲" U+2972, "⬰" U+2B30, "⭇" U+2B47. *ibidem*
 * Build : 6.2.7.0 [ad97918](https://github.com/dispoclavier/nouvel-azerty/commit/ad97918691bc7515fb2ea4185024e2031870725b)
 
 ## 6.2.6 (2026-03-16)
@@ -756,41 +756,41 @@ Correction et mise à jour du contenu des touches mortes
 
 * Composition :
 	* Déboguer et corriger les séquences de "⁦" U+2066, U+2067. compose-1.yml [ea26e6a](https://github.com/dispoclavier/nouvel-azerty/commit/ea26e6a11a048595abd47c4edec466d07ed2bad6)
-	* Mettre à jour les séquences de "⨟" U+2A1F, "⨾" U+2A3E. ibidem
-	* Mettre à jour les séquences de "↑" U+2191, "↓" U+2193, "↕" U+2195, "↟" U+219F, "↡" U+21A1, "↥" U+21A5, "↧" U+21A7, "↨" U+21A8, "↰" U+21B0, "↱" U+21B1, "↾" U+21BE, "↿" U+21BF, "⇂" U+21C2, "⇃" U+21C3, "⇅" U+21C5, "⇈" U+21C8, "⇊" U+21CA, "⇑" U+21D1, "⇓" U+21D3, "⇕" U+21D5, "⇵" U+21F5, "⋮" U+22EE, "⟰" U+27F0, "⟱" U+27F1, "⤈" U+2908, "⤉" U+2909, "⤊" U+290A, "⤋" U+290B, "⤒" U+2912, "⤓" U+2913, "⤴" U+2934, "⤵" U+2935, "⤶" U+2936, "⤷" U+2937, "⥉" U+2949, "⥌" U+294C, "⥍" U+294D, "⥏" U+294F, "⥑" U+2951, "⥔" U+2954, "⥕" U+2955, "⥘" U+2958, "⥙" U+2959, "⥜" U+295C, "⥝" U+295D, "⥠" U+2960, "⥡" U+2961, "⥣" U+2963, "⥥" U+2965, "⥮" U+296E, "⥯" U+296F, "⥾" U+297E, "⥿" U+297F, "⦽" U+29BD, "⧪" U+29EA, "⧬" U+29EC, "⧭" U+29ED, "⨡" U+2A21, "⫱" U+2AF1. ibidem
-	* Corriger les séquences de "‐" U+2010, "‑" U+2011, "‒" U+2012, "–" U+2013, "—" U+2014, "―" U+2015, "⸺" U+2E3A, "⸻" U+2E3B, "⹀" U+2E40. ibidem
-	* Simplifier la saisie de "⅀" U+2140, "↶" U+21B6, "⇉" U+21C9, "⇶" U+21F6. ibidem
+	* Mettre à jour les séquences de "⨟" U+2A1F, "⨾" U+2A3E. *ibidem*
+	* Mettre à jour les séquences de "↑" U+2191, "↓" U+2193, "↕" U+2195, "↟" U+219F, "↡" U+21A1, "↥" U+21A5, "↧" U+21A7, "↨" U+21A8, "↰" U+21B0, "↱" U+21B1, "↾" U+21BE, "↿" U+21BF, "⇂" U+21C2, "⇃" U+21C3, "⇅" U+21C5, "⇈" U+21C8, "⇊" U+21CA, "⇑" U+21D1, "⇓" U+21D3, "⇕" U+21D5, "⇵" U+21F5, "⋮" U+22EE, "⟰" U+27F0, "⟱" U+27F1, "⤈" U+2908, "⤉" U+2909, "⤊" U+290A, "⤋" U+290B, "⤒" U+2912, "⤓" U+2913, "⤴" U+2934, "⤵" U+2935, "⤶" U+2936, "⤷" U+2937, "⥉" U+2949, "⥌" U+294C, "⥍" U+294D, "⥏" U+294F, "⥑" U+2951, "⥔" U+2954, "⥕" U+2955, "⥘" U+2958, "⥙" U+2959, "⥜" U+295C, "⥝" U+295D, "⥠" U+2960, "⥡" U+2961, "⥣" U+2963, "⥥" U+2965, "⥮" U+296E, "⥯" U+296F, "⥾" U+297E, "⥿" U+297F, "⦽" U+29BD, "⧪" U+29EA, "⧬" U+29EC, "⧭" U+29ED, "⨡" U+2A21, "⫱" U+2AF1. *ibidem*
+	* Corriger les séquences de "‐" U+2010, "‑" U+2011, "‒" U+2012, "–" U+2013, "—" U+2014, "―" U+2015, "⸺" U+2E3A, "⸻" U+2E3B, "⹀" U+2E40. *ibidem*
+	* Simplifier la saisie de "⅀" U+2140, "↶" U+21B6, "⇉" U+21C9, "⇶" U+21F6. *ibidem*
 	* Simplifier la saisie de "⁄" U+2044, "−" U+2212, "∕" U+2215, "∖" U+2216, "∗" U+2217, "∙" U+2219, "∣" U+2223, "∥" U+2225, "∧" U+2227, "∶" U+2236, "∷" U+2237, "∻" U+223B, "∼" U+223C, "≀" U+2240, "≁" U+2241, "≅" U+2245, "≆" U+2246, "≈" U+2248, "≋" U+224B, "≎" U+224E, "≖" U+2256, "⋅" U+22C5, "⋆" U+22C6, "⟋" U+27CB, "⟍" U+27CD, "⧵" U+29F5, "⧸" U+29F8, "⧹" U+29F9. compose-1.yml [09e7d3e](https://github.com/dispoclavier/nouvel-azerty/commit/09e7d3e8be5969e3808a34acdbd20cf675dbed43)
 	* Adapter les séquences de "≘" U+2258. compose-1.yml [eeb6a3d](https://github.com/dispoclavier/nouvel-azerty/commit/eeb6a3d66bb7d832f3f63839c87e96c6267852be)
-	* Simplifier la saisie de "≣" U+2263. ibidem
+	* Simplifier la saisie de "≣" U+2263. *ibidem*
 	* Simplifier la saisie de "⇴" U+21F4. compose-1.yml [9cf17f3](https://github.com/dispoclavier/nouvel-azerty/commit/9cf17f35b4926411ade13ae643216e14517e75e6)
-	* Adapter les séquences de "↬" U+21AC. ibidem
+	* Adapter les séquences de "↬" U+21AC. *ibidem*
 	* Simplifier la saisie de "≪" U+226A, "≫" U+226B, "⋘" U+22D8, "⋙" U+22D9. compose-1.yml [29475d5](https://github.com/dispoclavier/nouvel-azerty/commit/29475d5933ca92aeaad314dbc86926225e7e1c27)
 	* Simplifier la saisie de "⊘" U+2298 [df62a94](https://github.com/dispoclavier/nouvel-azerty/commit/df62a9462d4f34881e21198ae63afd0e1ea18234)
-	* Adapter les séquences de "⌀" U+2300. ibidem
+	* Adapter les séquences de "⌀" U+2300. *ibidem*
 	* Corriger les séquences de "☐" U+2610, "☑" U+2611, "☒" U+2612, "⮽" U+2BBD. compose-1.yml [6fcba08](https://github.com/dispoclavier/nouvel-azerty/commit/6fcba08a7a7aeafa3559f475568e4342100773f6)
-	* Simplifier la saisie de "⊠" U+22A0. ibidem
+	* Simplifier la saisie de "⊠" U+22A0. *ibidem*
 	* Corriger les séquences de "⊪" U+22AA. compose-1.yml [f7ba731](https://github.com/dispoclavier/nouvel-azerty/commit/f7ba731161cd78723dc5d753b7fb14b01331659e)
-	* Simplifier la saisie de "⊩" U+22A9, "⊪" U+22AA, "⟏" U+27CF. ibidem
-	* Adapter les séquences de "⫲" U+2AF2, "⫵" U+2AF5. ibidem
-	* Compléter les séquences de "⦀" U+2980. ibidem
+	* Simplifier la saisie de "⊩" U+22A9, "⊪" U+22AA, "⟏" U+27CF. *ibidem*
+	* Adapter les séquences de "⫲" U+2AF2, "⫵" U+2AF5. *ibidem*
+	* Compléter les séquences de "⦀" U+2980. *ibidem*
 	* Simplifier la saisie de "⊸" U+22B8, "⊹" U+22B9, "⊼" U+22BC, "⊽" U+22BD. compose-1.yml [5584578](https://github.com/dispoclavier/nouvel-azerty/commit/55845785b054fe0cc3d23c1397c57353959063fd)
-	* Compléter les séquences de "϶" U+03F6, "⃚" U+20DA, "⃥" U+20E5, "℩" U+2129, "ℵ" U+2135, "ℶ" U+2136, "ℷ" U+2137, "ℸ" U+2138, "⅃" U+2143, "⅄" U+2144, "↖" U+2196, "↘" U+2198, "⇖" U+21D6, "⇘" U+21D8, "∋" U+220B, "∌" U+220C, "∍" U+220D, "∐" U+2210, "∖" U+2216, "∝" U+221D, "∢" U+2222, "∧" U+2227, "∽" U+223D, "∾" U+223E, "≌" U+224C, "≒" U+2252, "⊃" U+2283, "⊅" U+2285, "⊇" U+2287, "⊉" U+2289, "⊋" U+228B, "⊐" U+2290, "⊒" U+2292, "⋀" U+22C0, "⋈" U+22C8, "⋉" U+22C9, "⋊" U+22CA, "⋋" U+22CB, "⋌" U+22CC, "⋍" U+22CD, "⋏" U+22CF, "⋑" U+22D1, "⋣" U+22E3, "⋥" U+22E5, "⋱" U+22F1, "⋺" U+22FA, "⋻" U+22FB, "⋼" U+22FC, "⋽" U+22FD, "⋾" U+22FE, "⏢" U+23E2, "▲" U+25B2, "△" U+25B3, "▴" U+25B4, "▵" U+25B5, "▷" U+25B7, "▼" U+25BC, "▽" U+25BD, "▾" U+25BE, "▿" U+25BF, "◀" U+25C0, "◁" U+25C1, "◣" U+25E3, "◥" U+25E5, "◹" U+25F9, "◺" U+25FA, "❏" U+274F, "❑" U+2751, "⟁" U+27C1, "⟄" U+27C4, "⟈" U+27C8, "⟉" U+27C9, "⟍" U+27CD, "⟓" U+27D3, "⟔" U+27D4, "⟕" U+27D5, "⟖" U+27D6, "⟗" U+27D7, "⟘" U+27D8, "⟟" U+27DF, "⤡" U+2921, "⤣" U+2923, "⤥" U+2925, "⤧" U+2927, "⤨" U+2928, "⤩" U+2929, "⤪" U+292A, "⤫" U+292B, "⤬" U+292C, "⤭" U+292D, "⤮" U+292E, "⤯" U+292F, "⤰" U+2930, "⤲" U+2932, "⥻" U+297B, "⦛" U+299B, "⦠" U+29A0, "⦣" U+29A3, "⦥" U+29A5, "⦦" U+29A6, "⦩" U+29A9, "⦪" U+29AA, "⦮" U+29AE, "⦰" U+29B0, "⦸" U+29B8, "⧅" U+29C5, "⧊" U+29CA, "⧋" U+29CB, "⧌" U+29CC, "⧍" U+29CD, "⧑" U+29D1, "⧒" U+29D2, "⧓" U+29D3, "⧔" U+29D4, "⧕" U+29D5, "⧠" U+29E0, "⧢" U+29E2, "⧨" U+29E8, "⧩" U+29E9, "⧵" U+29F5, "⧷" U+29F7, "⧹" U+29F9, "⨝" U+2A1D, "⨞" U+2A1E, "⨫" U+2A2B, "⨲" U+2A32, "⨳" U+2A33, "⨹" U+2A39, "⨺" U+2A3A, "⨻" U+2A3B, "⨿" U+2A3F, "⩕" U+2A55, "⩙" U+2A59, "⩚" U+2A5A, "⩜" U+2A5C, "⩞" U+2A5E, "⩟" U+2A5F, "⩠" U+2A60, "⪝" U+2A9D, "⪞" U+2A9E, "⪟" U+2A9F, "⪠" U+2AA0, "⪾" U+2ABE, "⫀" U+2AC0, "⫂" U+2AC2, "⫄" U+2AC4, "⫆" U+2AC6, "⫈" U+2AC8, "⫊" U+2ACA, "⫌" U+2ACC, "⫙" U+2AD9, "⫠" U+2AE0, "⫨" U+2AE8, "⫩" U+2AE9, "⫫" U+2AEB, "⫮" U+2AEE, "⭁" U+2B41, "⭂" U+2B42, "⭄" U+2B44, "⭇" U+2B47, "⭈" U+2B48, "⭋" U+2B4B, "⭌" U+2B4C, "﬩" U+FB29, "🅮" U+1F16E. ibidem et compose-1.yml [81a3a8e](https://github.com/dispoclavier/nouvel-azerty/commit/81a3a8e3a0d22386269821456b5870457fba8893)
+	* Compléter les séquences de "϶" U+03F6, "⃚" U+20DA, "⃥" U+20E5, "℩" U+2129, "ℵ" U+2135, "ℶ" U+2136, "ℷ" U+2137, "ℸ" U+2138, "⅃" U+2143, "⅄" U+2144, "↖" U+2196, "↘" U+2198, "⇖" U+21D6, "⇘" U+21D8, "∋" U+220B, "∌" U+220C, "∍" U+220D, "∐" U+2210, "∖" U+2216, "∝" U+221D, "∢" U+2222, "∧" U+2227, "∽" U+223D, "∾" U+223E, "≌" U+224C, "≒" U+2252, "⊃" U+2283, "⊅" U+2285, "⊇" U+2287, "⊉" U+2289, "⊋" U+228B, "⊐" U+2290, "⊒" U+2292, "⋀" U+22C0, "⋈" U+22C8, "⋉" U+22C9, "⋊" U+22CA, "⋋" U+22CB, "⋌" U+22CC, "⋍" U+22CD, "⋏" U+22CF, "⋑" U+22D1, "⋣" U+22E3, "⋥" U+22E5, "⋱" U+22F1, "⋺" U+22FA, "⋻" U+22FB, "⋼" U+22FC, "⋽" U+22FD, "⋾" U+22FE, "⏢" U+23E2, "▲" U+25B2, "△" U+25B3, "▴" U+25B4, "▵" U+25B5, "▷" U+25B7, "▼" U+25BC, "▽" U+25BD, "▾" U+25BE, "▿" U+25BF, "◀" U+25C0, "◁" U+25C1, "◣" U+25E3, "◥" U+25E5, "◹" U+25F9, "◺" U+25FA, "❏" U+274F, "❑" U+2751, "⟁" U+27C1, "⟄" U+27C4, "⟈" U+27C8, "⟉" U+27C9, "⟍" U+27CD, "⟓" U+27D3, "⟔" U+27D4, "⟕" U+27D5, "⟖" U+27D6, "⟗" U+27D7, "⟘" U+27D8, "⟟" U+27DF, "⤡" U+2921, "⤣" U+2923, "⤥" U+2925, "⤧" U+2927, "⤨" U+2928, "⤩" U+2929, "⤪" U+292A, "⤫" U+292B, "⤬" U+292C, "⤭" U+292D, "⤮" U+292E, "⤯" U+292F, "⤰" U+2930, "⤲" U+2932, "⥻" U+297B, "⦛" U+299B, "⦠" U+29A0, "⦣" U+29A3, "⦥" U+29A5, "⦦" U+29A6, "⦩" U+29A9, "⦪" U+29AA, "⦮" U+29AE, "⦰" U+29B0, "⦸" U+29B8, "⧅" U+29C5, "⧊" U+29CA, "⧋" U+29CB, "⧌" U+29CC, "⧍" U+29CD, "⧑" U+29D1, "⧒" U+29D2, "⧓" U+29D3, "⧔" U+29D4, "⧕" U+29D5, "⧠" U+29E0, "⧢" U+29E2, "⧨" U+29E8, "⧩" U+29E9, "⧵" U+29F5, "⧷" U+29F7, "⧹" U+29F9, "⨝" U+2A1D, "⨞" U+2A1E, "⨫" U+2A2B, "⨲" U+2A32, "⨳" U+2A33, "⨹" U+2A39, "⨺" U+2A3A, "⨻" U+2A3B, "⨿" U+2A3F, "⩕" U+2A55, "⩙" U+2A59, "⩚" U+2A5A, "⩜" U+2A5C, "⩞" U+2A5E, "⩟" U+2A5F, "⩠" U+2A60, "⪝" U+2A9D, "⪞" U+2A9E, "⪟" U+2A9F, "⪠" U+2AA0, "⪾" U+2ABE, "⫀" U+2AC0, "⫂" U+2AC2, "⫄" U+2AC4, "⫆" U+2AC6, "⫈" U+2AC8, "⫊" U+2ACA, "⫌" U+2ACC, "⫙" U+2AD9, "⫠" U+2AE0, "⫨" U+2AE8, "⫩" U+2AE9, "⫫" U+2AEB, "⫮" U+2AEE, "⭁" U+2B41, "⭂" U+2B42, "⭄" U+2B44, "⭇" U+2B47, "⭈" U+2B48, "⭋" U+2B4B, "⭌" U+2B4C, "﬩" U+FB29, "🅮" U+1F16E. *ibidem* et compose-1.yml [81a3a8e](https://github.com/dispoclavier/nouvel-azerty/commit/81a3a8e3a0d22386269821456b5870457fba8893)
 	* Simplifier la saisie de "⋄" U+22C4, "⋕" U+22D5, "⋲" U+22F2, "⋵" U+22F5, "⋶" U+22F6, "⋷" U+22F7, "⋻" U+22FB, "⋻" U+22FB, "⋼" U+22FC, "⋽" U+22FD, "⋾" U+22FE. compose-1.yml [4c8abff](https://github.com/dispoclavier/nouvel-azerty/commit/4c8abff6048a27a983b8f4d087165aa35f26cf24)
-	* Adapter les séquences de "⁋" U+204B, "⫥" U+2AE5. ibidem
+	* Adapter les séquences de "⁋" U+204B, "⫥" U+2AE5. *ibidem*
 	* Simplifier la saisie de "▵" U+25B5, "▶" U+25B6, "▷" U+25B7, "★" U+2605, "☆" U+2606, "♯" U+266F. compose-1.yml [4f61efe](https://github.com/dispoclavier/nouvel-azerty/commit/4f61efe9f6db4c584ccfb1c2cb1bae9209b9375a)
 	* Simplifier la saisie de "⟄" U+27C4, "⟈" U+27C8. compose-1.yml [569fa31](https://github.com/dispoclavier/nouvel-azerty/commit/569fa31642b7fc9b405205330394ae56994f4fc9)
 	* Simplifier la saisie de "⟎" U+27CE, "⟏" U+27CF, "⟦" U+27E6, "⟧" U+27E7. compose-1.yml [df87858](https://github.com/dispoclavier/nouvel-azerty/commit/df8785820a88825df2355558f3a5bb269679cca4), [c34e51f](https://github.com/dispoclavier/nouvel-azerty/commit/c34e51ff2911d64f68938e5994e020131806671c), [58c0364](https://github.com/dispoclavier/nouvel-azerty/commit/58c0364385bbccedb43777c9dc724cdf6b657f3c)
 	* Corriger les séquences de "⨛" U+2A1B. compose-1.yml [4854bde](https://github.com/dispoclavier/nouvel-azerty/commit/4854bdeb6e3562eb0c29b7340564ce65b50a6359)
-	* Adapter les séquences de "¥" U+00A5, "§" U+00A7, "⋋" U+22CB, "⋌" U+22CC, "⤺" U+293A, "⤻" U+293B. ibidem
-	* Compléter les séquences de "⫰" U+2AF0. ibidem
-	* Simplifier la saisie de "⋈" U+22C8, "⤾" U+293E, "⥀" U+2940, "⥁" U+2941, "⥭" U+296D, "⥱" U+2971, "⥼" U+297C, "⥽" U+297D, "⥿" U+297F, "⦂" U+2982, "⦃" U+2983, "⦄" U+2984, "⦅" U+2985, "⦆" U+2986, "⦓" U+2993, "⦔" U+2994, "⦞" U+299E, "⦤" U+29A4, "⦧" U+29A7, "⦸" U+29B8, "⧵" U+29F5, "⧇" U+29C7, "⧖" U+29D6, "⧗" U+29D7, "⧝" U+29DD, "⧺" U+29FA, "⨋" U+2A0B, "⨝" U+2A1D, "⨢" U+2A22, "⨧" U+2A27, "⨨" U+2A28, "⨰" U+2A30, "⨳" U+2A33, "⨶" U+2A36. ibidem, compose-2.yml [26cb429](https://github.com/dispoclavier/nouvel-azerty/commit/26cb42989e9b76ce9167682f394cd4e58e8d7661)
+	* Adapter les séquences de "¥" U+00A5, "§" U+00A7, "⋋" U+22CB, "⋌" U+22CC, "⤺" U+293A, "⤻" U+293B. *ibidem*
+	* Compléter les séquences de "⫰" U+2AF0. *ibidem*
+	* Simplifier la saisie de "⋈" U+22C8, "⤾" U+293E, "⥀" U+2940, "⥁" U+2941, "⥭" U+296D, "⥱" U+2971, "⥼" U+297C, "⥽" U+297D, "⥿" U+297F, "⦂" U+2982, "⦃" U+2983, "⦄" U+2984, "⦅" U+2985, "⦆" U+2986, "⦓" U+2993, "⦔" U+2994, "⦞" U+299E, "⦤" U+29A4, "⦧" U+29A7, "⦸" U+29B8, "⧵" U+29F5, "⧇" U+29C7, "⧖" U+29D6, "⧗" U+29D7, "⧝" U+29DD, "⧺" U+29FA, "⨋" U+2A0B, "⨝" U+2A1D, "⨢" U+2A22, "⨧" U+2A27, "⨨" U+2A28, "⨰" U+2A30, "⨳" U+2A33, "⨶" U+2A36. *ibidem*, compose-2.yml [26cb429](https://github.com/dispoclavier/nouvel-azerty/commit/26cb42989e9b76ce9167682f394cd4e58e8d7661)
 	* Simplifier la saisie de "⨟" U+2A1F, "⨼" U+2A3C, "⨽" U+2A3D, "⨾" U+2A3E, "⩂" U+2A42, "⩃" U+2A43, "⩌" U+2A4C, "⩑" U+2A51, "⩒" U+2A52. compose-1.yml [f2a55b5](https://github.com/dispoclavier/nouvel-azerty/commit/f2a55b54db0e31fc23610766e5e2283a498f5abc)
 	* Simplifier la saisie de "⩞" U+2A5E, "⩟" U+2A5F, "⩠" U+2A60, "⩢" U+2A62, "⩣" U+2A63. compose-1.yml [e2171d1](https://github.com/dispoclavier/nouvel-azerty/commit/e2171d1e3b82f6a2afda0d9e72bf25bcf4ae0cd4)
-	* Adapter les séquences de "ª" U+00AA, "º" U+00BA. ibidem
+	* Adapter les séquences de "ª" U+00AA, "º" U+00BA. *ibidem*
 	* Simplifier la saisie de "⎄" U+2384, "⩰" U+2A70, "⩹" U+2A79, "⩺" U+2A7A, "⪣" U+2AA3, "⫃" U+2AC3, "⫄" U+2AC4, "⫰" U+2AF0, "⫻" U+2AFB, "⫽" U+2AFD, "⫾" U+2AFE, "⫿" U+2AFF, "⬶" U+2B36. compose-2.yml [26cb429](https://github.com/dispoclavier/nouvel-azerty/commit/26cb42989e9b76ce9167682f394cd4e58e8d7661)
 	* Compléter les séquences de "⬰" U+2B30, "⬱" U+2B31, "⬲" U+2B32, "⬳" U+2B33, "⬴" U+2B34, "⬵" U+2B35, "⬶" U+2B36, "⬸" U+2B38, "⬾" U+2B3E, "⬿" U+2B3F. compose-1.yml [e7348e0](https://github.com/dispoclavier/nouvel-azerty/commit/e7348e080f713993ad408cbbfb665819e032f183)
-	* Adapter les séquences de "⟴" U+27F4, "⥇" U+2947. ibidem
+	* Adapter les séquences de "⟴" U+27F4, "⥇" U+2947. *ibidem*
 * Transformations :
 	* Tourné : Redonder "≀" U+2240. compose-2.yml [09e7d3e](https://github.com/dispoclavier/nouvel-azerty/commit/09e7d3e8be5969e3808a34acdbd20cf675dbed43)
 	* Double accent aigu : Corriger la touche morte triple accent aigu "᫋" U+1ACB. compose-2.yml [f2a55b5](https://github.com/dispoclavier/nouvel-azerty/commit/f2a55b54db0e31fc23610766e5e2283a498f5abc)
@@ -808,24 +808,24 @@ Correction et mise à jour du contenu des touches mortes
 	* Accent circonflexe :
 		* Redonder "⨶" U+2A36 par "×" U+00D7, et par "@" à la place de "⍽" U+237D, qui est dans le groupe 2 de "$". compose-2.yml [4854bde](https://github.com/dispoclavier/nouvel-azerty/commit/4854bdeb6e3562eb0c29b7340564ce65b50a6359)
 		* Redonder "⁻" U+207B par "-" à la place de "—" U+2014, qui est sur touche vive. compose-2.yml [eeb6a3d](https://github.com/dispoclavier/nouvel-azerty/commit/eeb6a3d66bb7d832f3f63839c87e96c6267852be)
-		* Redonder "⁽" U+207D et "⁾" U+207E par "(" et ")". ibidem
-		* Redonder "⁼" U+207C par "=" à la place de "≦" U+2266, qui est en composition. ibidem
+		* Redonder "⁽" U+207D et "⁾" U+207E par "(" et ")". *ibidem*
+		* Redonder "⁼" U+207C par "=" à la place de "≦" U+2266, qui est en composition. *ibidem*
 	* Hatchek :
-		* Redonder "₊" U+208A et "₋" U+208B par "+" et "-". ibidem
-		* Redonder "₍" U+208D et "₎" U+208E par "(" et ")". ibidem
-		* Redonder "₌" U+208C par "=" à la place de "≧" U+2267, qui est en composition. ibidem
+		* Redonder "₊" U+208A et "₋" U+208B par "+" et "-". *ibidem*
+		* Redonder "₍" U+208D et "₎" U+208E par "(" et ")". *ibidem*
+		* Redonder "₌" U+208C par "=" à la place de "≧" U+2267, qui est en composition. *ibidem*
 	* Drapeau :
 		* Redonder "🏳" U+1F3F3 par "/". compose-2.yml [26cb429](https://github.com/dispoclavier/nouvel-azerty/commit/26cb42989e9b76ce9167682f394cd4e58e8d7661)
-		* Redonder "🏴" U+1F3F4 par "·­" U+00B7 et par "\". ibidem
+		* Redonder "🏴" U+1F3F4 par "·­" U+00B7 et par "\". *ibidem*
 	* Cédille :
 		* Cédille en chef :
 			* Supprimer "ʻ" U+02BB, qui est dans le groupe 1 de "`". compose-2.yml [f2a55b5](https://github.com/dispoclavier/nouvel-azerty/commit/f2a55b54db0e31fc23610766e5e2283a498f5abc)
-			* Corriger la saisie de "̒" U+0312. ibidem
+			* Corriger la saisie de "̒" U+0312. *ibidem*
 	* Tréma :
 		* Redonder "⁺" U+207A par "+". compose-2.yml [eeb6a3d](https://github.com/dispoclavier/nouvel-azerty/commit/eeb6a3d66bb7d832f3f63839c87e96c6267852be)
-		* Redonder "⁻" U+207B par "-" à la place de "⹀" U+2E40, qui est dans drapeau. ibidem
-		* Redonder "⁽" U+207D et "⁾" U+207E par "(" et ")". ibidem
-		* Redonder "⁼" U+207C par "=". ibidem
+		* Redonder "⁻" U+207B par "-" à la place de "⹀" U+2E40, qui est dans drapeau. *ibidem*
+		* Redonder "⁽" U+207D et "⁾" U+207E par "(" et ")". *ibidem*
+		* Redonder "⁼" U+207C par "=". *ibidem*
 	* Groupes 11 et 12 : Réserver à Windows le demi-codet haut saisi par "0" ou par "5". compose-3.yml [26cb429](https://github.com/dispoclavier/nouvel-azerty/commit/26cb42989e9b76ce9167682f394cd4e58e8d7661)
 	* Désactiver les équivalents en composition en conflit avec des séquences de composition. compose-2.yml, compose-3.yml [ea26e6a](https://github.com/dispoclavier/nouvel-azerty/commit/ea26e6a11a048595abd47c4edec466d07ed2bad6), [09e7d3e](https://github.com/dispoclavier/nouvel-azerty/commit/09e7d3e8be5969e3808a34acdbd20cf675dbed43), [29475d5](https://github.com/dispoclavier/nouvel-azerty/commit/29475d5933ca92aeaad314dbc86926225e7e1c27), [6fcba08](https://github.com/dispoclavier/nouvel-azerty/commit/6fcba08a7a7aeafa3559f475568e4342100773f6), [f7ba731](https://github.com/dispoclavier/nouvel-azerty/commit/f7ba731161cd78723dc5d753b7fb14b01331659e), [5584578](https://github.com/dispoclavier/nouvel-azerty/commit/55845785b054fe0cc3d23c1397c57353959063fd), [4c8abff](https://github.com/dispoclavier/nouvel-azerty/commit/4c8abff6048a27a983b8f4d087165aa35f26cf24), [4f61efe](https://github.com/dispoclavier/nouvel-azerty/commit/4f61efe9f6db4c584ccfb1c2cb1bae9209b9375a), [9408d8b](https://github.com/dispoclavier/nouvel-azerty/commit/9408d8bfa8393e1abf92e2a21e86fbfd7ba4a1e9), [569fa31](https://github.com/dispoclavier/nouvel-azerty/commit/569fa31642b7fc9b405205330394ae56994f4fc9), [df87858](https://github.com/dispoclavier/nouvel-azerty/commit/df8785820a88825df2355558f3a5bb269679cca4), [4854bde](https://github.com/dispoclavier/nouvel-azerty/commit/4854bdeb6e3562eb0c29b7340564ce65b50a6359), [f2a55b5](https://github.com/dispoclavier/nouvel-azerty/commit/f2a55b54db0e31fc23610766e5e2283a498f5abc), [e2171d1](https://github.com/dispoclavier/nouvel-azerty/commit/e2171d1e3b82f6a2afda0d9e72bf25bcf4ae0cd4), [26cb429](https://github.com/dispoclavier/nouvel-azerty/commit/26cb42989e9b76ce9167682f394cd4e58e8d7661)
 * Documentation :
@@ -843,7 +843,7 @@ Mise à jour du contenu des touches mortes
 
 * Composition :
 	* Supprimer "ẞ" U+1E9E par « ¦SS ». compose-1.yml [4cca3ed](https://github.com/dispoclavier/nouvel-azerty/commit/4cca3ed1fcf2cd80a67685554172e64de5950d15)
-	* Simplifier la saisie de "⅀" U+2140. ibidem
+	* Simplifier la saisie de "⅀" U+2140. *ibidem*
 	* Simplifier la saisie de "⁀" U+2040. compose-1.yml [5cf1669](https://github.com/dispoclavier/nouvel-azerty/commit/5cf16696380edc7460a304c93e2bb63e2e051bdc)
 	* Compléter les séquences de "¡" U+00A1, "‎" U+200E, "‏" U+200F, "‪" U+202A, U+202B, "‬" U+202C, "‭" U+202D, U+202E, "⁦" U+2066, U+2067, "⁨" U+2068, "⁩" U+2069, "K" U+212A. compose-2.yml [37be705](https://github.com/dispoclavier/nouvel-azerty/commit/37be705dc3fc45b4644d91a4c9615e66ce89e221)
 * Transformations : Désactiver des équivalents en composition en conflit avec des symboles mathématiques. compose-2.yml [5cf1669](https://github.com/dispoclavier/nouvel-azerty/commit/5cf16696380edc7460a304c93e2bb63e2e051bdc)
@@ -865,7 +865,7 @@ Correction de contenu de touche morte
 		* Déboguer les équivalents en composition par leur fusion avec les séquences de composition dédiées. dead-key-convert.pl [6d61802](https://github.com/dispoclavier/nouvel-azerty/commit/6d61802a303535d4ff63a505a7554ec0a9ea99db), kbdeadtrans.c, kbdeadtrans-multikey.c, kbdeadtrans-multikey-equivalents.c [6a251b1](https://github.com/dispoclavier/nouvel-azerty/commit/6a251b10484ff3ab73907f094b01a97bf51deb84)
 		* Déboguer le système par l’arrêt de la prise en charge des équivalents en composition, afin de réduire la taille des pilotes de disposition. dead-key-convert.pl [6d61802](https://github.com/dispoclavier/nouvel-azerty/commit/6d61802a303535d4ff63a505a7554ec0a9ea99db), kbdeadtrans.c, kbdeadtrans-multikey.c, kbdeadtrans-multikey-equivalents.c [f2eb494](https://github.com/dispoclavier/nouvel-azerty/commit/f2eb494fa26307690ac37468b0090953869df5e7)
 	* Simplifier la saisie de "≙" U+2259. compose-1.yml [ef34a55](https://github.com/dispoclavier/nouvel-azerty/commit/ef34a556042e7785e16356ef89aecf2e4f8388ea)
-	* Compléter les séquences de "⁀" U+2040. ibidem
+	* Compléter les séquences de "⁀" U+2040. *ibidem*
 	* Corriger ou compléter les séquences de "¬" U+00AC, "⇁" U+21C1, "⫬" U+2AEC, "⫭" U+2AED. compose-1.yml [5a7edc1](https://github.com/dispoclavier/nouvel-azerty/commit/5a7edc1ced405ea228cc3271f87d791def378726)
 * Transformations : Macron : Macron souscrit : Corriger "±" U+00B1 par "+". compose-2.yml [ef34a55](https://github.com/dispoclavier/nouvel-azerty/commit/ef34a556042e7785e16356ef89aecf2e4f8388ea), [5e0ec1d](https://github.com/dispoclavier/nouvel-azerty/commit/5e0ec1d83577ea9891d8fd04cb208f07d792529e)
 * Documentation : Mettre à jour les modes d’emploi. readme.md alias Mode-d-emploi-commun.pdf [6da6c32](https://github.com/dispoclavier/nouvel-azerty/commit/6da6c325ba05e102a76a50bcd304bf23d42a914b), linux/readme.md alias Mode-d-emploi-sous-Linux.pdf [fd4e9fa](https://github.com/dispoclavier/nouvel-azerty/commit/fd4e9facc1c86d3cef3c6b8fbdf1a835408d418d), windows/readme.md alias Mode-d-emploi-sous-Windows.pdf [f7e85cf](https://github.com/dispoclavier/nouvel-azerty/commit/f7e85cf464d9a5e996fc28176ad9cf7414e368a0)
@@ -889,30 +889,30 @@ Généralisation de raccourcis à touche morte développés sous Windows
 
 * Disposition :
 	* Renommer AltLe en AltEm. kbcommon-1.c [4f7a9dc](https://github.com/dispoclavier/nouvel-azerty/commit/4f7a9dc242e44a6d6a089b779aa21f7b56439f4b), windows/readme.md alias Mode-d-emploi-sous-Windows.pdf [83c5798](https://github.com/dispoclavier/nouvel-azerty/commit/83c579898a4b6324b1b8c6fbe59145e514772eb4)
-	* Renommer AltQr en AltMa. ibidem, dispocla.cpp [dd24fd5](https://github.com/dispoclavier/nouvel-azerty/commit/dd24fd51d8abd697d0c02c7ea6ab6bfc9b1bcd44)
+	* Renommer AltQr en AltMa. *ibidem*, dispocla.cpp [dd24fd5](https://github.com/dispoclavier/nouvel-azerty/commit/dd24fd51d8abd697d0c02c7ea6ab6bfc9b1bcd44)
 * Composition : Déboguer "∓" U+2213 par « ¦-+ », "⫩" U+2AE9 par « ¦'=' », "⥍" U+294D par « ¦'!' », "⥠" U+2960 par « ¦'!| », "⥮" U+296E par « ¦'!! », […]. dead-key-convert.pl [3a8c224](https://github.com/dispoclavier/nouvel-azerty/commit/3a8c224608e03fd30a8edd2e41900d0e63d9e887) (entre les builds 0 et 1)
 * Transformations :
 	* Accent aigu : Redonder "‐" U+2010 à la place de "–" U+2013, qui est sur Maj + 3. compose-2.yml [3ce34f3](https://github.com/dispoclavier/nouvel-azerty/commit/3ce34f375659552d8aa288f814f71e423c832a2f)
 	* Crosse :
 		* Boucle :
-			* Redonder "Ꜣ" U+A722, "ꜣ" U+A723 par "A", "a". ibidem
-			* Redonder "Ꜥ" U+A724, "ꜥ" U+A725 par "H", "h". ibidem
-	* Brève inversée : Redonder "ʿ" U+02BF par "d", "D". ibidem
+			* Redonder "Ꜣ" U+A722, "ꜣ" U+A723 par "A", "a". *ibidem*
+			* Redonder "Ꜥ" U+A724, "ꜥ" U+A725 par "H", "h". *ibidem*
+	* Brève inversée : Redonder "ʿ" U+02BF par "d", "D". *ibidem*
 	* Brève :
-		* Redonder "ʾ" U+02BE par "d", "D". ibidem
-		* Redonder "⁕" U+2055 par "*". ibidem
+		* Redonder "ʾ" U+02BE par "d", "D". *ibidem*
+		* Redonder "⁕" U+2055 par "*". *ibidem*
 	* Macron :
-		* Redonder "∓" U+2213 par "+" à la place de "†" U+2020, qui est dans tilde et dans le groupe 1 de "|". ibidem
-		* Macron souscrit : Redonder "±" U+00B1 par "-". ibidem, compose-2.yml [7fd4841](https://github.com/dispoclavier/nouvel-azerty/commit/7fd48419ee0a490c7ddedd0e0f6d4fceddbd10bf)
+		* Redonder "∓" U+2213 par "+" à la place de "†" U+2020, qui est dans tilde et dans le groupe 1 de "|". *ibidem*
+		* Macron souscrit : Redonder "±" U+00B1 par "-". *ibidem*, compose-2.yml [7fd4841](https://github.com/dispoclavier/nouvel-azerty/commit/7fd48419ee0a490c7ddedd0e0f6d4fceddbd10bf)
 	* Rond en chef groupe 1 : Redonder "Å" U+212B par "A", "a". compose-2.yml [3ce34f3](https://github.com/dispoclavier/nouvel-azerty/commit/3ce34f375659552d8aa288f814f71e423c832a2f)
-	* Accent grave : Redonder "ſ" U+017F par "s" (et "S"). ibidem
+	* Accent grave : Redonder "ſ" U+017F par "s" (et "S"). *ibidem*
 	* Tréma :
-		* Redonder "ẞ" U+1E9E, "ß" U+00DF par "S", "s" à la place de "ſ" U+017F, qui va par "z" et "$" et est dans accent grave. ibidem
-		* Redonder "‡" U+2021 par "T" sous Windows. ibidem
+		* Redonder "ẞ" U+1E9E, "ß" U+00DF par "S", "s" à la place de "ſ" U+017F, qui va par "z" et "$" et est dans accent grave. *ibidem*
+		* Redonder "‡" U+2021 par "T" sous Windows. *ibidem*
 		* Redonder "Å" U+00C5, "å" U+00E5 par "À" U+00C0, "à" U+00E0. compose-2.yml [3455aca](https://github.com/dispoclavier/nouvel-azerty/commit/3455aca6ce6dcdda88b12928a2b74044566400d9)
-		* Redonder "ſ" U+017F  par "z". ibidem
-		* Redonder "≠" U+2260 par "Z". ibidem
-		* Redonder "…" U+2026 par ".". ibidem
+		* Redonder "ſ" U+017F  par "z". *ibidem*
+		* Redonder "≠" U+2260 par "Z". *ibidem*
+		* Redonder "…" U+2026 par ".". *ibidem*
 * Documentation :
 	* Corriger le mode d’emploi sous Windows. windows/readme.md alias Mode-d-emploi-sous-Windows.pdf [83c5798](https://github.com/dispoclavier/nouvel-azerty/commit/83c579898a4b6324b1b8c6fbe59145e514772eb4)
 	* Corriger le journal des modifications. CHANGELOG.md [88dac7b](https://github.com/dispoclavier/nouvel-azerty/commit/88dac7b78c2cdccf6a629c6ca957210731f813a4)
@@ -937,37 +937,37 @@ Généralisation de raccourcis à touche morte développés sous Windows
 	* Réfléchi : Redonder "ʕ" U+0295 par "q", "Q" à la place de "꟎" U+A7CE, "꟏" U+A7CF, qui vont dans le groupe 1, et le supprimer par "G". compose-2.yml [044c99d](https://github.com/dispoclavier/nouvel-azerty/commit/044c99d30858177f380a0ffd55e584a69ed4b796)
 	* Tilde et perluète : Redonder  "⃠" U+20E0 par "·" U+00B7. compose-2.yml [7af2bd2](https://github.com/dispoclavier/nouvel-azerty/commit/7af2bd29e29e1de1632f99ee40accc923b783cf5)
 	* Grec-ou-cerclé :
-		* Cerclé : Redonder "⦸" U+29B8 par "·" U+00B7. ibidem
+		* Cerclé : Redonder "⦸" U+29B8 par "·" U+00B7. *ibidem*
 	* Accent aigu :
 		* Redonder "▿" U+25BF par la touche morte grec-ou-cerclé. compose-2.yml [21391b7](https://github.com/dispoclavier/nouvel-azerty/commit/21391b76bf27d010fb1f61fb03aa14681e19f101)
 		* Groupe 1 : Redonder "Ŋ́", "ŋ́", "Ɔ́", "ɔ́". compose-2.yml [7af2bd2](https://github.com/dispoclavier/nouvel-azerty/commit/7af2bd29e29e1de1632f99ee40accc923b783cf5)
 	* Rayé : Redonder "ʢ" U+02A2 par "·" U+00B7. compose-2.yml [7af2bd2](https://github.com/dispoclavier/nouvel-azerty/commit/7af2bd29e29e1de1632f99ee40accc923b783cf5)
 	* Cornu :
-		* Redonder "⃥" U+20E5 par "·" U+00B7. ibidem
+		* Redonder "⃥" U+20E5 par "·" U+00B7. *ibidem*
 		* Redonder "ꭕ" U+AB55 et "ꭙ" U+AB59. compose-2.yml [044c99d](https://github.com/dispoclavier/nouvel-azerty/commit/044c99d30858177f380a0ffd55e584a69ed4b796)
 	* Macron :
 		* Redonder "ꟾ" U+A7FE par "J", "j". compose-2.yml [bc92f7f](https://github.com/dispoclavier/nouvel-azerty/commit/bc92f7f55cc0fdb6a33d9a2ff803fc0615553a32)
-		* Redonder "ⱷ" U+2C77 par "f". ibidem
-		* Redonder "ɸ" U+0278 par "F". ibidem
+		* Redonder "ⱷ" U+2C77 par "f". *ibidem*
+		* Redonder "ɸ" U+0278 par "F". *ibidem*
 		* Redonder "ꭆ" U+AB46 par "R" à la place de "ɺ" U+027A, qui va dans le groupe 1 et qui y est aussi dans tourné. compose-2.yml [63954a2](https://github.com/dispoclavier/nouvel-azerty/commit/63954a2841acccfd304c6314f33805ecb1f6ea30)
 		* Groupe 1 :
-			* Redonder "ɺ" U+027A par "r" et "R". ibidem
+			* Redonder "ɺ" U+027A par "r" et "R". *ibidem*
 			* Redonder "Ƞ" U+0220, "ƞ" U+019E, sous Windows aussi dans le groupe 0. compose-2.yml [044c99d](https://github.com/dispoclavier/nouvel-azerty/commit/044c99d30858177f380a0ffd55e584a69ed4b796)
 			* Compléter les séquences de "Ǣ" U+01E2, "ǣ" U+01E3, "Ƞ" U+0220, "ƞ" U+019E. compose-2.yml [7af2bd2](https://github.com/dispoclavier/nouvel-azerty/commit/7af2bd29e29e1de1632f99ee40accc923b783cf5)
-			* Compléter les séquences de "ꭕ" U+AB55, "ꭙ" U+AB59 sous Windows. ibidem
+			* Compléter les séquences de "ꭕ" U+AB55, "ꭙ" U+AB59 sous Windows. *ibidem*
 		* Groupe 2 :
-			* Redonder "ꭕ" U+AB55 et "ꭙ" U+AB59, sous Windows aussi dans le groupe 1. ibidem
-			* Compléter les séquences de "ʗ" U+0297, "ʗ" U+0297, "ꭕ" U+AB55, "ꭙ" U+AB59. ibidem
-		* Groupe 3 : Compléter les séquences de "ꭕ" U+AB55, "ꭙ" U+AB59. ibidem
-		* Macron et tilde : Compléter les séquences de "Ū̃", "ū̃". ibidem
-		* Macron et accent aigu : Compléter les séquences de "᷄" U+1DC4, "Ḗ" U+1E16, "ḗ" U+1E17, "Ṓ" U+1E52, "ṓ" U+1E53, "Ū́", "ū́". ibidem
-		* Macron souscrit : Redonder "⦥" U+29A5 par "·" U+00B7. ibidem
+			* Redonder "ꭕ" U+AB55 et "ꭙ" U+AB59, sous Windows aussi dans le groupe 1. *ibidem*
+			* Compléter les séquences de "ʗ" U+0297, "ʗ" U+0297, "ꭕ" U+AB55, "ꭙ" U+AB59. *ibidem*
+		* Groupe 3 : Compléter les séquences de "ꭕ" U+AB55, "ꭙ" U+AB59. *ibidem*
+		* Macron et tilde : Compléter les séquences de "Ū̃", "ū̃". *ibidem*
+		* Macron et accent aigu : Compléter les séquences de "᷄" U+1DC4, "Ḗ" U+1E16, "ḗ" U+1E17, "Ṓ" U+1E52, "ṓ" U+1E53, "Ū́", "ū́". *ibidem*
+		* Macron souscrit : Redonder "⦥" U+29A5 par "·" U+00B7. *ibidem*
 	* Accent circonflexe : Redonder "⍽" U+237D par la touche morte grec-ou-cerclé. compose-2.yml [21391b7](https://github.com/dispoclavier/nouvel-azerty/commit/21391b76bf27d010fb1f61fb03aa14681e19f101)
 	* Hatchek :
 		* Compléter les séquences de "Ʊ̌". compose-2.yml [7af2bd2](https://github.com/dispoclavier/nouvel-azerty/commit/7af2bd29e29e1de1632f99ee40accc923b783cf5)
-		* Groupe 1 : Compléter les séquences de "⸷" U+2E37, "Ǯ" U+01EE, "ǯ" U+01EF. ibidem
+		* Groupe 1 : Compléter les séquences de "⸷" U+2E37, "Ǯ" U+01EE, "ǯ" U+01EF. *ibidem*
 	* Drapeau :
-		* Compléter les séquences de "⊇" U+2287, "⊆" U+2286. ibidem
+		* Compléter les séquences de "⊇" U+2287, "⊆" U+2286. *ibidem*
 		* Redonder "🏴󠁧󠁢󠁳󠁣󠁴󠁿" par la touche morte grec-ou-cerclé. compose-2.yml [7af2bd2](https://github.com/dispoclavier/nouvel-azerty/commit/7af2bd29e29e1de1632f99ee40accc923b783cf5)
 	* Cédille : Supprimer "ꭕ" U+AB55 et "ꭙ" U+AB59, qui vont dans cornu. compose-2.yml [044c99d](https://github.com/dispoclavier/nouvel-azerty/commit/044c99d30858177f380a0ffd55e584a69ed4b796)
 	* Tréma : Redonder "▾" U+25BE par la touche morte grec-ou-cerclé. compose-2.yml [21391b7](https://github.com/dispoclavier/nouvel-azerty/commit/21391b76bf27d010fb1f61fb03aa14681e19f101)
@@ -989,15 +989,15 @@ Correction et simplification du contenu des touches mortes
 	* Indice-ou-petite-capitale :
 		* Indice-ou-petite-capitale et groupe 1 :
 			* Corriger "ᴐ" U+1D10 en redondant par "C". compose-2.yml [2ebf9a0](https://github.com/dispoclavier/nouvel-azerty/commit/2ebf9a0b972ccd1e22d944a6cbf1f402ec8defb3)
-			* Redonder "ᴣ" U+1D23 par "z". ibidem
-		* Indice-ou-petite-capitale et groupe 2 : Mettre "ᴐ" U+1D10 par "o", et par "O" à la place de "ᴕ" U+1D15, qui prend la place laissée par "ᴐ" U+1D10 dans le groupe 3. ibidem
-		* Indice-ou-petite-capitale et tourné : Redonder "ꜟ" U+A71F. ibidem
-		* Indice-ou-petite-capitale et réfléchi : Redonder "ⱻ" U+2C7B, "𝼐" U+1DF10. ibidem
+			* Redonder "ᴣ" U+1D23 par "z". *ibidem*
+		* Indice-ou-petite-capitale et groupe 2 : Mettre "ᴐ" U+1D10 par "o", et par "O" à la place de "ᴕ" U+1D15, qui prend la place laissée par "ᴐ" U+1D10 dans le groupe 3. *ibidem*
+		* Indice-ou-petite-capitale et tourné : Redonder "ꜟ" U+A71F. *ibidem*
+		* Indice-ou-petite-capitale et réfléchi : Redonder "ⱻ" U+2C7B, "𝼐" U+1DF10. *ibidem*
 	* Macron :
-		* Macron et accent aigu et accent grave : Simplifier la saisie de "᫘" U+1AD8. ibidem
-		* Macron souscrit : Redonder "⨱" U+2A31 par ".". ibidem
+		* Macron et accent aigu et accent grave : Simplifier la saisie de "᫘" U+1AD8. *ibidem*
+		* Macron souscrit : Redonder "⨱" U+2A31 par ".". *ibidem*
 	* Virgule souscrite :
-		* Redonder "Ķ" U+0136, "ķ" U+0137 (qui sont aussi dans cédille) à la place de "Ꜯ" U+A72E, "ꜯ" U+A72F, qui vont par "C", "c", par "F", "f" et par "Q", "q". ibidem
+		* Redonder "Ķ" U+0136, "ķ" U+0137 (qui sont aussi dans cédille) à la place de "Ꜯ" U+A72E, "ꜯ" U+A72F, qui vont par "C", "c", par "F", "f" et par "Q", "q". *ibidem*
 		* Redonder "Ģ" U+0122, "ģ", "Ļ" U+013B, "ļ" U+013C, "Ņ" U+0145, "ņ" U+0146, "Ŗ" U+0156, "ŗ" U+0157 (qui sont aussi dans cédille). compose-2.yml [5cc9c3b](https://github.com/dispoclavier/nouvel-azerty/commit/5cc9c3b6f50a0747375ad3555b1073d1a93103dd)
 	* Sous Windows : Touche morte groupe : Supprimer la limitation des appuis multiples. kbdeadtrans.c [4df04ef](https://github.com/dispoclavier/nouvel-azerty/commit/4df04ef8f38fc7c5254836d6636c3af90b10e836)
 * Documentation :
@@ -1019,18 +1019,18 @@ Harmonisation du contenu des touches mortes
 * Disposition :
 	* Maj + AltGr : Inverser la touche morte point souscrit, qui va sur B10, et la touche morte virgule souscrite, qui va sur B08. dispocla.cpp [2574be2](https://github.com/dispoclavier/nouvel-azerty/commit/2574be2da636dab55a75ce3b8a19fefa1cda9ca0), kbcomazerty.c, kbcomredispo.c [4520be4](https://github.com/dispoclavier/nouvel-azerty/commit/4520be45b7ac8e86dfd6d41c68041ef3ef7f5cb6), compose-1.yml, compose-2.yml, compose-3.yml [2e82db8](https://github.com/dispoclavier/nouvel-azerty/commit/2e82db805376d66554c2678089d9d7e1ff7d5a31), [cfa8d12](https://github.com/dispoclavier/nouvel-azerty/commit/cfa8d12739a9f456f30e9ffbd26fe8bceb54bf6a), [b11199b](https://github.com/dispoclavier/nouvel-azerty/commit/b11199b64f45e6c510ae658f14bac41efe8cfaf0), nouvel-azerty.json, nouvel-azerty-verrcap.json, nouvel-azerty-verrmod.json, nouvel-azerty-verrmod-verrcap.json, qzjfgy.json [2858190](https://github.com/dispoclavier/nouvel-azerty/commit/2858190fa067f84e3ab74c68be1dffcd08831f4a), dead-key-convert.pl, generate-multikey.pl, generate-deadkey-tables.pl, generate-multikey-tables.pl [84f2f06](https://github.com/dispoclavier/nouvel-azerty/commit/84f2f062285f75b5b1ade0eb438cf6b807b38135)
 	* AltGr :
-		* Mode français : Redonder le point-virgule sur B08 à la place du point d’exclamation. ibidem
-		* Mode ASCII : Inverser le point d’exclamation, qui va sur B10, et le point-virgule, qui va sur B08. ibidem
+		* Mode français : Redonder le point-virgule sur B08 à la place du point d’exclamation. *ibidem*
+		* Mode ASCII : Inverser le point d’exclamation, qui va sur B10, et le point-virgule, qui va sur B08. *ibidem*
 * Composition : Prendre en charge la séquence « ¦Mul » pour "¦" U+00A6. compose-1.yml [b11199b](https://github.com/dispoclavier/nouvel-azerty/commit/b11199b64f45e6c510ae658f14bac41efe8cfaf0)
 *	Transformations :
 	* Groupes des symboles :
 		* Mettre "¡" U+00A1 à la place de "ː" U+02D0, qui prend la place laissée par "¡" U+00A1. compose-3.yml [b11199b](https://github.com/dispoclavier/nouvel-azerty/commit/b11199b64f45e6c510ae658f14bac41efe8cfaf0), [a413760](https://github.com/dispoclavier/nouvel-azerty/commit/a4137604e292d1c18c88af6d970be4ca4006165c)
-		* Mettre "‼" U+203C à la place de "ˑ" U+02D1, qui prend la place laissée par "‼" U+203C. ibidem
-		* Mettre "❕" U+2755 à la place de "⸫" U+2E2B, qui prend la place de "∴" U+2234, qui prend la place de "⏰" U+23F0, qui prend la place de "⌚" U+231A, qui prend la place de "⋯" U+22EF, qui prend la place laissée par "❕" U+2755. ibidem
-		* Mettre "❗" U+2757 à la place de "⁛" U+205B, qui prend la place laissée par "❗" U+2757. ibidem
-		* Mettre "⁉" U+2049 à la place de "⸪" U+2E2A, qui prend la place de "∵" U+2235, qui prend la place de "⧗" U+29D7, qui prend la place de "❣" U+2763, qui prend la place de "⏳" U+23F3, qui prend la place laissée par "⁉" U+2049. ibidem
-		* Mettre "⚠" U+26A0 à la place de "⋱" U+22F1, qui prend la place de "⧖" U+29D6, qui prend la place de "❢" U+2762, qui prend la place de "⌛" U+231B, qui prend la place laissée par "⚠" U+26A0. ibidem
-		* Mettre "⏱" U+23F1 à la place de "⋰" U+22F0, qui prend la place de "⏲" U+23F2, qui prend la place laissée par "⏱" U+23F1. ibidem
+		* Mettre "‼" U+203C à la place de "ˑ" U+02D1, qui prend la place laissée par "‼" U+203C. *ibidem*
+		* Mettre "❕" U+2755 à la place de "⸫" U+2E2B, qui prend la place de "∴" U+2234, qui prend la place de "⏰" U+23F0, qui prend la place de "⌚" U+231A, qui prend la place de "⋯" U+22EF, qui prend la place laissée par "❕" U+2755. *ibidem*
+		* Mettre "❗" U+2757 à la place de "⁛" U+205B, qui prend la place laissée par "❗" U+2757. *ibidem*
+		* Mettre "⁉" U+2049 à la place de "⸪" U+2E2A, qui prend la place de "∵" U+2235, qui prend la place de "⧗" U+29D7, qui prend la place de "❣" U+2763, qui prend la place de "⏳" U+23F3, qui prend la place laissée par "⁉" U+2049. *ibidem*
+		* Mettre "⚠" U+26A0 à la place de "⋱" U+22F1, qui prend la place de "⧖" U+29D6, qui prend la place de "❢" U+2762, qui prend la place de "⌛" U+231B, qui prend la place laissée par "⚠" U+26A0. *ibidem*
+		* Mettre "⏱" U+23F1 à la place de "⋰" U+22F0, qui prend la place de "⏲" U+23F2, qui prend la place laissée par "⏱" U+23F1. *ibidem*
 	* Séquences spécifiques sous Windows : Prendre en charge les équivalents en composition. compose-2.yml [b11199b](https://github.com/dispoclavier/nouvel-azerty/commit/b11199b64f45e6c510ae658f14bac41efe8cfaf0)
 * Documentation :
 	* Mettre à jour les infobulles des tableaux. generate-multikey-tables.pl, generate-deadkey-tables.pl [84f2f06](https://github.com/dispoclavier/nouvel-azerty/commit/84f2f062285f75b5b1ade0eb438cf6b807b38135)
@@ -1049,14 +1049,14 @@ Correction du contenu des touches mortes
 	* Accent circonflexe et rond en chef : Ajouter comme raccourci pour l’accent circonflexe souscrit. compose-2.yml [4110edd](https://github.com/dispoclavier/nouvel-azerty/commit/4110edd799564331df667712671f3286020b8317), dead-key-convert.pl [a0a44b1](https://github.com/dispoclavier/nouvel-azerty/commit/a0a44b13d19be38623a008dbbe043b7e1bf397d5)
 	* Cornu :
 		* Redonder "¶" U+00B6 par "Q". compose-2.yml [5d7233c](https://github.com/dispoclavier/nouvel-azerty/commit/5d7233c292796e68866f74e57588135deee32785)
-		* Redonder "⁋" U+204B par "P". ibidem
-		* Redonder "⁌" U+204C par "q". ibidem
-		* Redonder "⁍" U+204D par "p". ibidem
+		* Redonder "⁋" U+204B par "P". *ibidem*
+		* Redonder "⁌" U+204C par "q". *ibidem*
+		* Redonder "⁍" U+204D par "p". *ibidem*
 		* Traversant :
 			* Ajouter en double frappe pour les diacritiques traversants ou entourants "⃞" U+20DE, "⃟" U+20DF, "⃠" U+20E0, "⃢" U+20E2, "⃣" U+20E3, "⃤" U+20E4, "⃧" U+20E7, "⃪" U+20EA, à la place du raccourci pour l’accent circonflexe souscrit, qui va dans accent circonflexe et rond en chef. compose-2.yml [4110edd](https://github.com/dispoclavier/nouvel-azerty/commit/4110edd799564331df667712671f3286020b8317)
 			* Ajouter ou redonder "̴" U+0334, "̵" U+0335, "̶" U+0336, "̷" U+0337, "̸" U+0338, "᪾" U+1ABE, "⃒" U+20D2, "⃓" U+20D3, "⃘" U+20D8, "⃙" U+20D9, "⃚" U+20DA, "⃥" U+20E5, "⃦" U+20E6, "⃪" U+20EA, "⃫" U+20EB. compose-2.yml [1a70009](https://github.com/dispoclavier/nouvel-azerty/commit/1a7000904372e86f1e75f65d0e9ca02ff9577b7a)
 			* Redonder "⃦" U+20E6 par "\"" et "€" U+20AC. compose-2.yml [c128b97](https://github.com/dispoclavier/nouvel-azerty/commit/c128b97fdf1cd94f9b106704414df42851ed1936)
-			* Redonder "⃣" U+20E3 par "k", "K", "t" et "T". ibidem
+			* Redonder "⃣" U+20E3 par "k", "K", "t" et "T". *ibidem*
 * Documentation : Corriger ou ajouter des annotations. compose-1.yml, compose-2.yml [5d7233c](https://github.com/dispoclavier/nouvel-azerty/commit/5d7233c292796e68866f74e57588135deee32785)
 * Build : 6.1.8.0 [9af2eac](https://github.com/dispoclavier/nouvel-azerty/commit/9af2eacb6a0bf364bcb159424c3fc1b1689da3c3)
 
@@ -1070,72 +1070,72 @@ Portage sous Linux de raccourcis à touche morte développés sous Windows
 
 * Composition :
 	* Corriger des séquences de "🣘" U+1F8D8. compose-1.yml [ec2586a](https://github.com/dispoclavier/nouvel-azerty/commit/ec2586ad2757336f4ceb1367da68da88366d0e5d), [a804301](https://github.com/dispoclavier/nouvel-azerty/commit/a80430158606b9407183edd38f89805112b63460)
-	* Simplifier la saisie de "®" U+00AE, "⟒" U+27D2, "⩕" U+2A55, "⩙" U+2A59, "⩚" U+2A5A, "⩜" U+2A5C, "⩞" U+2A5E, "⩟" U+2A5F, "⩠" U+2A60, "⩹" U+2A79, "⩺" U+2A7A, "⫙" U+2AD9, "⫞" U+2ADE, "⫟" U+2ADF, "⫠" U+2AE0, "⫨" U+2AE8, "⫩" U+2AE9, "⫫" U+2AEB, "⫰" U+2AF0, "⫱" U+2AF1, "⬾" U+2B3E, "𜻰" U+1CEF0, "🣖" U+1F8D6. ibidem
+	* Simplifier la saisie de "®" U+00AE, "⟒" U+27D2, "⩕" U+2A55, "⩙" U+2A59, "⩚" U+2A5A, "⩜" U+2A5C, "⩞" U+2A5E, "⩟" U+2A5F, "⩠" U+2A60, "⩹" U+2A79, "⩺" U+2A7A, "⫙" U+2AD9, "⫞" U+2ADE, "⫟" U+2ADF, "⫠" U+2AE0, "⫨" U+2AE8, "⫩" U+2AE9, "⫫" U+2AEB, "⫰" U+2AF0, "⫱" U+2AF1, "⬾" U+2B3E, "𜻰" U+1CEF0, "🣖" U+1F8D6. *ibidem*
 * Transformations :
 	* Sous Windows :
 		* Compléter les demi-codets hauts par U+D833 dans Brève sur "F" pour la nouvelle flèche mathématique "𜻰" U+1CEF0. kbdeadtrans.c [e532b8f](https://github.com/dispoclavier/nouvel-azerty/commit/e532b8fd422729b3bd13526f769dd8b4d7471e6c)
 		* Simplifier le transpilateur. dead-key-convert.pl [79f87b9](https://github.com/dispoclavier/nouvel-azerty/commit/79f87b9d9f11c30e43045b5c658aeb639f6279dd), [ffe5563](https://github.com/dispoclavier/nouvel-azerty/commit/ffe5563b5c5bfb74817069b4cb2339097bf24906), [26276ae](https://github.com/dispoclavier/nouvel-azerty/commit/26276ae4c59fa55732d5cc90ff556c5d1c9f9575), kbdeadtrans.c, kbdeadtrans-deadkeys.c, kbdeadtrans-multikey.c, kbdeadtrans-multikey-equivalents.c [a424b2f](https://github.com/dispoclavier/nouvel-azerty/commit/a424b2fb91424fcaa751dbf2457d4eaa1b38d9b8)
 	* Exposant :
 		* Redonder "̽" U+033D par "×" U+00D7. compose-2.yml [a804301](https://github.com/dispoclavier/nouvel-azerty/commit/a80430158606b9407183edd38f89805112b63460)
-		* Redonder "ˈ" U+02C8 par "'" à la place de "’" U+2019, qui est par accent aigu. ibidem
-		* Redonder "ˮ" U+02EE par "\"" à la place de "”" U+201D, qui est par accent aigu. ibidem
+		* Redonder "ˈ" U+02C8 par "'" à la place de "’" U+2019, qui est par accent aigu. *ibidem*
+		* Redonder "ˮ" U+02EE par "\"" à la place de "”" U+201D, qui est par accent aigu. *ibidem*
 		* Redonder "‾" U+203E par "_". compose-2.yml [0713be1](https://github.com/dispoclavier/nouvel-azerty/commit/0713be1119b9a6ad9fa60ecb132bbce271cb4b0a)
-		* Redonder "﹋" U+FE4B par "~". ibidem
+		* Redonder "﹋" U+FE4B par "~". *ibidem*
 		* Suscrit :
 			* Redonder "̇" U+0307 par ".". compose-2.yml [a804301](https://github.com/dispoclavier/nouvel-azerty/commit/a80430158606b9407183edd38f89805112b63460)
-			* Redonder "̍" U+030D par "'" et "’" U+2019. ibidem
-			* Redonder "̎" U+030E par "\"" et "€" U+20AC. ibidem
-			* Redonder "̓" U+0313 par ",", et "̕" U+0315 par ";". ibidem
-			* Redonder "̚" U+031A par "]" à la place des "᫅" U+1AC5, qui sont par "[". ibidem
-			* Redonder "̽" U+033D par "×" U+00D7. ibidem
-			* Redonder "̿" U+033F par "=". ibidem
-			* Redonder "͆" U+0346 par "P". ibidem
-			* Redonder "͘" U+0358 par ":". ibidem
-			* Redonder "᫢" U+1AE2 par "-". ibidem
-			* Redonder "᫨" U+1AE8 par "=" à la place de "̿" U+033F, qui est par espace. ibidem
-			* Redonder "ᷭ" U+1DED par "/". ibidem
-			* Redonder "᷸" U+1DF8 par "!". ibidem
-			* Rendre la saisie de "ᷗ" U+1DD7, "ᷲ" U+1DF2, "ᷳ" U+1DF3, "ᷴ" U+1DF4 insensible à la casse et à la langue. ibidem
+			* Redonder "̍" U+030D par "'" et "’" U+2019. *ibidem*
+			* Redonder "̎" U+030E par "\"" et "€" U+20AC. *ibidem*
+			* Redonder "̓" U+0313 par ",", et "̕" U+0315 par ";". *ibidem*
+			* Redonder "̚" U+031A par "]" à la place des "᫅" U+1AC5, qui sont par "[". *ibidem*
+			* Redonder "̽" U+033D par "×" U+00D7. *ibidem*
+			* Redonder "̿" U+033F par "=". *ibidem*
+			* Redonder "͆" U+0346 par "P". *ibidem*
+			* Redonder "͘" U+0358 par ":". *ibidem*
+			* Redonder "᫢" U+1AE2 par "-". *ibidem*
+			* Redonder "᫨" U+1AE8 par "=" à la place de "̿" U+033F, qui est par espace. *ibidem*
+			* Redonder "ᷭ" U+1DED par "/". *ibidem*
+			* Redonder "᷸" U+1DF8 par "!". *ibidem*
+			* Rendre la saisie de "ᷗ" U+1DD7, "ᷲ" U+1DF2, "ᷳ" U+1DF3, "ᷴ" U+1DF4 insensible à la casse et à la langue. *ibidem*
 			* Redonder "᫁" U+1AC1 par "(" à la place de "᪻" U+1ABB, qui va par "|" et par "1". compose-2.yml [0713be1](https://github.com/dispoclavier/nouvel-azerty/commit/0713be1119b9a6ad9fa60ecb132bbce271cb4b0a)
-			* Redonder "᫂" U+1AC2 par ")" à la place de "᪼" U+1ABC, qui va par "$", et par "2" à la place de "᪳" U+1AB3, qui va par "^", et par "W" à la place de "ᷱ" U+1DF1, qui est par "w". ibidem
-			* Redonder "̅" U+0305 par "_" à la place de "﹋" U+FE4B, qui va dans Exposant par "~". ibidem
+			* Redonder "᫂" U+1AC2 par ")" à la place de "᪼" U+1ABC, qui va par "$", et par "2" à la place de "᪳" U+1AB3, qui va par "^", et par "W" à la place de "ᷱ" U+1DF1, qui est par "w". *ibidem*
+			* Redonder "̅" U+0305 par "_" à la place de "﹋" U+FE4B, qui va dans Exposant par "~". *ibidem*
 			* Redonder "͑" U+0351 par "D" à la place de "᫙" U+1AD9, qui est par "#". compose-2.yml [b2f2b6a](https://github.com/dispoclavier/nouvel-azerty/commit/b2f2b6a09af6deea6f4105358ef3b660ffece713)
-			* Redonder "͗" U+0357 par "F" à la place de "᫫" U+1AEB, qui va par "%". ibidem
+			* Redonder "͗" U+0357 par "F" à la place de "᫫" U+1AEB, qui va par "%". *ibidem*
 			* Groupe 1 : Redonder "᫩" U+1AE9 par "[" et "]". compose-2.yml [a804301](https://github.com/dispoclavier/nouvel-azerty/commit/a80430158606b9407183edd38f89805112b63460)
-	* Tilde : Redonder "❬" U+276C, "❭" U+276D par "[", "]" à la place de "❰" U+2770, "❱" U+2771, qui sont par "<", ">" et par "{", "}". ibidem
+	* Tilde : Redonder "❬" U+276C, "❭" U+276D par "[", "]" à la place de "❰" U+2770, "❱" U+2771, qui sont par "<", ">" et par "{", "}". *ibidem*
 	* Accent aigu :
-		* Redonder "᷁" U+1DC1 par ".". ibidem
+		* Redonder "᷁" U+1DC1 par ".". *ibidem*
 		* Double accent aigu :
-			* Redonder "ʹ" U+02B9 par "1". ibidem
-			* Redonder "ʺ" U+02BA par "2". ibidem
-			* Redonder "ʼ" U+02BC par "'" et "’" U+2019. ibidem
-			* Redonder "ˮ" U+02EE par "\"" et "€" U+20AC. ibidem
+			* Redonder "ʹ" U+02B9 par "1". *ibidem*
+			* Redonder "ʺ" U+02BA par "2". *ibidem*
+			* Redonder "ʼ" U+02BC par "'" et "’" U+2019. *ibidem*
+			* Redonder "ˮ" U+02EE par "\"" et "€" U+20AC. *ibidem*
 	* Indice-ou-petite-capitale :
 		* Souscrit :
-			* Redonder "͉" U+0349 par "[" et "]" et par "l", "a" et "A". ibidem, compose-2.yml [0713be1](https://github.com/dispoclavier/nouvel-azerty/commit/0713be1119b9a6ad9fa60ecb132bbce271cb4b0a)
+			* Redonder "͉" U+0349 par "[" et "]" et par "l", "a" et "A". *ibidem*, compose-2.yml [0713be1](https://github.com/dispoclavier/nouvel-azerty/commit/0713be1119b9a6ad9fa60ecb132bbce271cb4b0a)
 			* Redonder "͍" U+034D par "5". compose-2.yml [0713be1](https://github.com/dispoclavier/nouvel-azerty/commit/0713be1119b9a6ad9fa60ecb132bbce271cb4b0a)
-			* Redonder "᪷" U+1AB7 par "o". ibidem
-			* Redonder "᪸" U+1AB8 par "O". ibidem
-			* Redonder "᫃" U+1AC3 par "(" à la place de "᪽" U+1ABD, qui va par "|" et par "$", et par "1" à la place de "͎" U+034E, qui va par "9". ibidem
-			* Redonder "᫄" U+1AC4 par ")" à la place de "᪽" U+1ABD. ibidem
-			* Redonder "᷂" U+1DC2 par "S". ibidem
-			* Redonder "᷐" U+1DD0 par "I". ibidem
+			* Redonder "᪷" U+1AB7 par "o". *ibidem*
+			* Redonder "᪸" U+1AB8 par "O". *ibidem*
+			* Redonder "᫃" U+1AC3 par "(" à la place de "᪽" U+1ABD, qui va par "|" et par "$", et par "1" à la place de "͎" U+034E, qui va par "9". *ibidem*
+			* Redonder "᫄" U+1AC4 par ")" à la place de "᪽" U+1ABD. *ibidem*
+			* Redonder "᷂" U+1DC2 par "S". *ibidem*
+			* Redonder "᷐" U+1DD0 par "I". *ibidem*
 			* Redonder "̞" U+031E par "2" et par "t". compose-2.yml [b2f2b6a](https://github.com/dispoclavier/nouvel-azerty/commit/b2f2b6a09af6deea6f4105358ef3b660ffece713)
-			* Redonder "̘" U+0318 par "4". ibidem
-			* Redonder "̙" U+0319 par "6". ibidem
-			* Redonder "̝" U+031D par "7" et par "T". ibidem
-			* Redonder "̜" U+031C par "d" et "D". ibidem
-			* Redonder "̹" U+0339 par "f" et "F". ibidem
-			* Redonder "̲" U+0332 par "_" à la place de "͢" U+0362, qui va par "%". ibidem, [d467621](https://github.com/dispoclavier/nouvel-azerty/commit/d4676215228e9c6fd03d03e1cfcfbea50f79018c)
+			* Redonder "̘" U+0318 par "4". *ibidem*
+			* Redonder "̙" U+0319 par "6". *ibidem*
+			* Redonder "̝" U+031D par "7" et par "T". *ibidem*
+			* Redonder "̜" U+031C par "d" et "D". *ibidem*
+			* Redonder "̹" U+0339 par "f" et "F". *ibidem*
+			* Redonder "̲" U+0332 par "_" à la place de "͢" U+0362, qui va par "%". *ibidem*, [d467621](https://github.com/dispoclavier/nouvel-azerty/commit/d4676215228e9c6fd03d03e1cfcfbea50f79018c)
 	* Ogonek : Redonder "᷎" U+1DCE par "'". compose-2.yml [a804301](https://github.com/dispoclavier/nouvel-azerty/commit/a80430158606b9407183edd38f89805112b63460)
 	* Accent circonflexe :
-		* Redonder "‧" U+2027 par ";". ibidem
-		* Redonder "…" U+2026 par ":". ibidem
-		* Redonder "‽" U+203D par "?". ibidem
-		* Redonder "⩽" U+2A7D, "⩾" U+2A7E par "<", ">". ibidem
-		* Redonder "≦" U+2266 par "=". ibidem
-	* Hatchek : Redonder "≧" U+2267 par "=". ibidem
-	* Accent grave : Redonder "᷀" U+1DC0 par ".". ibidem
+		* Redonder "‧" U+2027 par ";". *ibidem*
+		* Redonder "…" U+2026 par ":". *ibidem*
+		* Redonder "‽" U+203D par "?". *ibidem*
+		* Redonder "⩽" U+2A7D, "⩾" U+2A7E par "<", ">". *ibidem*
+		* Redonder "≦" U+2266 par "=". *ibidem*
+	* Hatchek : Redonder "≧" U+2267 par "=". *ibidem*
+	* Accent grave : Redonder "᷀" U+1DC0 par ".". *ibidem*
 * Documentation :
 	* Corriger ou ajouter des annotations. compose-1.yml [ec2586a](https://github.com/dispoclavier/nouvel-azerty/commit/ec2586ad2757336f4ceb1367da68da88366d0e5d)
 	* Corriger, ajouter ou supprimer des annotations. compose-1.yml, compose-2.yml, compose-3.yml [a804301](https://github.com/dispoclavier/nouvel-azerty/commit/a80430158606b9407183edd38f89805112b63460), dispocla.cpp [de47c9b](https://github.com/dispoclavier/nouvel-azerty/commit/de47c9b6f734a89aa9da14b3c85c4f9410425314)
@@ -1174,18 +1174,18 @@ Prise en charge de "х" U+0445 utilisé comme symbole de multiplication
 
 * Composition :
 	* Corriger les séquences de "✀" U+2700, "✁" U+2701, "✂" U+2702, "✃" U+2703, "✄" U+2704. compose-1.yml [f14575e](https://github.com/dispoclavier/nouvel-azerty/commit/f14575e151b54d497ac8c2b52022aa83b1477391)
-	* Corriger les séquences de "ƾ" U+01BE, "Ɂ" U+0241, "ɂ" U+0242, "ʔ" U+0294, "ʕ" U+0295, "ʖ" U+0296, "ʡ" U+02A1, "ʢ" U+02A2, "ˀ" U+02C0, "ˁ" U+02C1, "ˤ" U+02E4, "𐞳" U+107B3, "𐞴" U+107B4, "𝼎" U+1DF0E. ibidem
+	* Corriger les séquences de "ƾ" U+01BE, "Ɂ" U+0241, "ɂ" U+0242, "ʔ" U+0294, "ʕ" U+0295, "ʖ" U+0296, "ʡ" U+02A1, "ʢ" U+02A2, "ˀ" U+02C0, "ˁ" U+02C1, "ˤ" U+02E4, "𐞳" U+107B3, "𐞴" U+107B4, "𝼎" U+1DF0E. *ibidem*
 	* Prendre en charge "х" U+0445 pour son usage comme symbole de multiplication alternatif. compose-1.yml [d92a98b](https://github.com/dispoclavier/nouvel-azerty/commit/d92a98b8415d3ed23f74aa4b00d12d5ba6f4bc09), [60d9ada](https://github.com/dispoclavier/nouvel-azerty/commit/60d9ada2773f5178f740ce0f877893e51d94a0bb), [f531a41](https://github.com/dispoclavier/nouvel-azerty/commit/f531a4107feae9af8eea9affb5a5bc13c68c8f36)
 	* Simplifier la saisie de "⤾" U+293E. compose-1.yml [6c75ee9](https://github.com/dispoclavier/nouvel-azerty/commit/6c75ee9e5adf473e9d65477c9c81daf8afda135e)
 	* Simplifier la saisie de "϶" U+03F6, "᷏" U+1DCF, "⁡" U+2061, "⁢" U+2062, "⃘" U+20D8, "⃙" U+20D9, "⃚" U+20DA, "℩" U+2129, "⅄" U+2144, "↫" U+21AB, "↬" U+21AC, "⇴" U+21F4, "∀" U+2200, "∇" U+2207, "∐" U+2210, "√" U+221A, "∛" U+221B, "∜" U+221C, "∝" U+221D, "∧" U+2227, "∾" U+223E, "≙" U+2259, "≚" U+225A, "≝" U+225D, "≞" U+225E, "⊌" U+228C, "⊜" U+229C, "⊝" U+229D, "⊠" U+22A0, "⋀" U+22C0, "⋏" U+22CF. compose-1.yml [d92a98b](https://github.com/dispoclavier/nouvel-azerty/commit/d92a98b8415d3ed23f74aa4b00d12d5ba6f4bc09), [60d9ada](https://github.com/dispoclavier/nouvel-azerty/commit/60d9ada2773f5178f740ce0f877893e51d94a0bb), generate-math-table.pl [44860ab](https://github.com/dispoclavier/nouvel-azerty/commit/44860ab7ccc2f7406fa1f35f0435d95b50074001)
 	* Adapter les séquences de "⩔" U+2A54, "⩚" U+2A5A, "⩜" U+2A5C, "⩟" U+2A5F, "⩠" U+2A60. compose-1.yml [60d9ada](https://github.com/dispoclavier/nouvel-azerty/commit/60d9ada2773f5178f740ce0f877893e51d94a0bb)
 	* Simplifier la saisie de "∟" U+221F, "⊠" U+22A0, "⊰" U+22B0, "⊱" U+22B1, "⊾" U+22BE, "⋇" U+22C7, "⋎" U+22CE,"⋏" U+22CF, "⋐" U+22D0, "⋑" U+22D1, "⋒" U+22D2, "⋓" U+22D3, "⍼" U+237C, "●" U+25CF, "◐" U+25D0, "◑" U+25D1, "◒" U+25D2, "◓" U+25D3, "☑" U+2611, "☒" U+2612, "♣" U+2663, "♭" U+266D, "♮" U+266E, "♯" U+266F, "⟀" U+27C0, "⟁" U+27C1, "⟇" U+27C7, "⟎" U+27CE, "⟏" U+27CF, "⟑" U+27D1, "⟓" U+27D3, "⟔" U+27D4, "⟘" U+27D8, "⟟" U+27DF, "⟲" U+27F2, "⟳" U+27F3, "⤿" U+293F, "⥁" U+2941, "⥇" U+2947, "⥉" U+2949, "⥼" U+297C, "⥽" U+297D, "⥾" U+297E, "⥿" U+297F, "⦚" U+299A, "⦜" U+299C, "⦝" U+299D, "⦞" U+299E, "⦰" U+29B0, "⦷" U+29B7, "⦿" U+29BF, "⧖" U+29D6, "⧗" U+29D7, "⧘" U+29D8, "⧙" U+29D9, "⧚" U+29DA, "⧛" U+29DB, "⧜" U+29DC, "⧢" U+29E2, "⧫" U+29EB, "⨊" U+2A0A, "⨔" U+2A14, "⨯" U+2A2F, "⨰" U+2A30, "⨳" U+2A33, "⨴" U+2A34, "⨵" U+2A35, "⨹" U+2A39, "⨺" U+2A3A, "⨻" U+2A3B, "⨿" U+2A3F, "⩀" U+2A40, "⩁" U+2A41, "⩂" U+2A42, "⩃" U+2A43, "⩄" U+2A44, "⩅" U+2A45, "⩆" U+2A46, "⩇" U+2A47, "⩈" U+2A48, "⩉" U+2A49, "⩊" U+2A4A, "⩍" U+2A4D, "⩎" U+2A4E, "⩏" U+2A4F, "⩐" U+2A50, "⮽" U+2BBD. compose-1.yml [f14575e](https://github.com/dispoclavier/nouvel-azerty/commit/f14575e151b54d497ac8c2b52022aa83b1477391)
-	* Adapter les séquences de "˹" U+02F9, "˺" U+02FA, "˻" U+02FB, "˼" U+02FC, "⊼" U+22BC, "꜠" U+A720, "꜡" U+A721. ibidem
-	* Intervertir les séquences de "⨟" U+2A1F et "⨾" U+2A3E. ibidem
+	* Adapter les séquences de "˹" U+02F9, "˺" U+02FA, "˻" U+02FB, "˼" U+02FC, "⊼" U+22BC, "꜠" U+A720, "꜡" U+A721. *ibidem*
+	* Intervertir les séquences de "⨟" U+2A1F et "⨾" U+2A3E. *ibidem*
 	* Sous Windows :
 		* Transpiler les séquences de composition dédiées :
 			* Corriger la mise en page du code source. dead-key-convert.pl [7e3fd84](https://github.com/dispoclavier/nouvel-azerty/commit/7e3fd842bdacc49295ee1b76e54be7b3738a7f7c), [cd17e0e](https://github.com/dispoclavier/nouvel-azerty/commit/cd17e0e9241e2761512cc58f0cb24c2f5600b481), kbdeadtrans.c, kbdeadtrans-multikey.c [d407518](https://github.com/dispoclavier/nouvel-azerty/commit/d407518344a51924c34d294dba721d6552b69c06)
-			* Améliorer la performance du transpilateur. ibidem, dead-key-convert.pl [0892662](https://github.com/dispoclavier/nouvel-azerty/commit/089266259f81c2d7df4ad7c2950c73e6badc5a44), [faded61](https://github.com/dispoclavier/nouvel-azerty/commit/faded6127b3d99005b8f50115795b3ddf4ca9f47), [00c2384](https://github.com/dispoclavier/nouvel-azerty/commit/00c23845a9e1017f861a41ef7de3df515c3402fa)
+			* Améliorer la performance du transpilateur. *ibidem*, dead-key-convert.pl [0892662](https://github.com/dispoclavier/nouvel-azerty/commit/089266259f81c2d7df4ad7c2950c73e6badc5a44), [faded61](https://github.com/dispoclavier/nouvel-azerty/commit/faded6127b3d99005b8f50115795b3ddf4ca9f47), [00c2384](https://github.com/dispoclavier/nouvel-azerty/commit/00c23845a9e1017f861a41ef7de3df515c3402fa)
 		* Transpiler les équivalents en composition des touches mortes. dead-key-convert.pl [3867ff7](https://github.com/dispoclavier/nouvel-azerty/commit/3867ff77445c933289d663485d042628d3f1d15a), kbdeadtrans.c, kbdeadtrans-multikey-equivalents.c [2202ac5](https://github.com/dispoclavier/nouvel-azerty/commit/2202ac50544ec5234a2099ee0fa96c144218042b)
 		* Mettre en attente les équivalents en composition des touches mortes. dead-key-convert.pl [fb67cbc](https://github.com/dispoclavier/nouvel-azerty/commit/fb67cbceb7006b6e441cfbdced1dabdeebc31906), [1e0642b](https://github.com/dispoclavier/nouvel-azerty/commit/1e0642b4e81dda7383f1900b3a3d7a817e119d34), [7b5cf45](https://github.com/dispoclavier/nouvel-azerty/commit/7b5cf45e60f486abc1b26f7ef226534997b30c38), kbdeadtrans.c, kbdeadtrans-multikey-equivalents.c [3516ae7](https://github.com/dispoclavier/nouvel-azerty/commit/3516ae728b2d803dcc37d47d61b2a225ba511f5d)
 * Transformations :
@@ -1230,8 +1230,8 @@ Complétion du contenu des touches mortes et des séquences de composition
 
 * Composition :
 	* Ajouter "⭶" U+2B76, "↸" U+21B8, autres symboles de la touche début. compose-1.yml [ec94770](https://github.com/dispoclavier/nouvel-azerty/commit/ec947701e8dbe712d1f1f13de78e589f09ef645c)
-	* Simplifier la saisie de "⇱" U+21F1, "⇲" U+21F2. ibidem
-	* Réaffecter la séquence « ¦0* » de "♑" U+2651 à "°" U+00B0. ibidem, [ddcd1b1](https://github.com/dispoclavier/nouvel-azerty/commit/ddcd1b124c58b9e91b2d86870d2860057e8eba1e)
+	* Simplifier la saisie de "⇱" U+21F1, "⇲" U+21F2. *ibidem*
+	* Réaffecter la séquence « ¦0* » de "♑" U+2651 à "°" U+00B0. *ibidem*, [ddcd1b1](https://github.com/dispoclavier/nouvel-azerty/commit/ddcd1b124c58b9e91b2d86870d2860057e8eba1e)
 	* Redonder "ꭅ" U+AB45 par « ¦r( » et « ¦'(␣ » et similaires. compose-1.yml [dd10547](https://github.com/dispoclavier/nouvel-azerty/commit/dd10547ed386de5c1a540be7e0d115a3e077a217)
 	* Redonder "Ꜻ" U+A73A, "ꜻ" U+A73B par « ¦A-V- », « ¦a-v- ». compose-1.yml [aa2c629](https://github.com/dispoclavier/nouvel-azerty/commit/aa2c62910a37d68f2b70b29fc07531c17d2fe1e2), [fa9a58b](https://github.com/dispoclavier/nouvel-azerty/commit/fa9a58bfb5f29e7be92d1b9ce67833d757bd7c80)
 	* Redonder "ſ" U+017F par « ¦sl ». compose-1.yml [63e7db5](https://github.com/dispoclavier/nouvel-azerty/commit/63e7db54efd00f34e2ab123ed9d5d8b77c0cf0ff)
@@ -1243,16 +1243,16 @@ Complétion du contenu des touches mortes et des séquences de composition
 		* Accent aigu (touche morte en Minuscule) :
 			* Redonder "Ñ" U+00D1 par "B", "ñ" U+00F1 par "b" pour le breton. compose-2.yml [935cab1](https://github.com/dispoclavier/nouvel-azerty/commit/935cab1bf41f45793da30f46044a47378912e012)
 			* Redonder "Ɖ" U+0189 par "D", "ɖ" U+0256 par "d" pour les langues africaines. compose-2.yml [8d77433](https://github.com/dispoclavier/nouvel-azerty/commit/8d7743351b6bfb2d3443fe64e7358d7f85f58489)
-			* Redonder "Ǝ" U+018E par "F", "ǝ" U+01DD par "f" pour les langues africaines. ibidem
-			* Redonder "Ḥ" U+1E24 par "H", "ḥ" U+1E25 par "h" pour la transcription de l’arabe, du syriaque et de l’hébreu. ibidem
-			* Redonder "Ɲ" U+019D par "J", "ɲ" U+0272 par "j" pour les langues africaines. ibidem
-			* Redonder "¦" U+00A6 par "q", "Q" comme symbole de la touche de composition. ibidem
-			* Redonder "Ṭ" U+1E6C par "T", "ṭ" U+1E6D par "t" pour des transcriptions et romanisations. ibidem
-			* Redonder "Ʌ" U+0245 par "V", "ʌ" U+028C par "v" pour la phonétique. ibidem
-			* Redonder "Ŋ" U+014A par "X", "ŋ" U+014B par "x". ibidem
+			* Redonder "Ǝ" U+018E par "F", "ǝ" U+01DD par "f" pour les langues africaines. *ibidem*
+			* Redonder "Ḥ" U+1E24 par "H", "ḥ" U+1E25 par "h" pour la transcription de l’arabe, du syriaque et de l’hébreu. *ibidem*
+			* Redonder "Ɲ" U+019D par "J", "ɲ" U+0272 par "j" pour les langues africaines. *ibidem*
+			* Redonder "¦" U+00A6 par "q", "Q" comme symbole de la touche de composition. *ibidem*
+			* Redonder "Ṭ" U+1E6C par "T", "ṭ" U+1E6D par "t" pour des transcriptions et romanisations. *ibidem*
+			* Redonder "Ʌ" U+0245 par "V", "ʌ" U+028C par "v" pour la phonétique. *ibidem*
+			* Redonder "Ŋ" U+014A par "X", "ŋ" U+014B par "x". *ibidem*
 	* Tilde : Redonder "❰" U+2770, "❱" U+2771 par "<", ">". compose-2.yml [5f4de75](https://github.com/dispoclavier/nouvel-azerty/commit/5f4de7591985e160b4737b70efc74b3671748d93), [8efaac3](https://github.com/dispoclavier/nouvel-azerty/commit/8efaac3ca70170af4bc824993ec271c0c57d318c)
 	* Grec-ou-cerclé : Ajouter "◎" U+25CE par ")" ou "°" à la place de "⊚" U+229A, qui est dans grec-ou-cerclé. compose-2.yml [28a3e82](https://github.com/dispoclavier/nouvel-azerty/commit/28a3e8274e740d7bdc20cabba47950545543b100)
-		* Cerclé : Ajouter "◯" U+25EF comme clone espaçant du diacritique  "⃝" U+20DD à la place de "⚪" U+26AA, qui est dans le groupe 3 de "@". ibidem
+		* Cerclé : Ajouter "◯" U+25EF comme clone espaçant du diacritique  "⃝" U+20DD à la place de "⚪" U+26AA, qui est dans le groupe 3 de "@". *ibidem*
 	* Accent aigu :
 		* Redonder "†" U+2020 par "!", "‡" U+2021 par "?", "‱" U+2031 par "%". compose-2.yml [83dfcd1](https://github.com/dispoclavier/nouvel-azerty/commit/83dfcd1a3f8fd916a18eb8a64c85852fa02ea7ff), [bcd5b17](https://github.com/dispoclavier/nouvel-azerty/commit/bcd5b179ed907ebf6c22ddef574d066ec142144e), kbdeadtrans.c [3fa6ce1](https://github.com/dispoclavier/nouvel-azerty/commit/3fa6ce188f231153816a5b5ce90b89ef46c4663d)
 		* Redonder "ʔ" U+0294 par "7", "ʕ" U+0295 par "`", "ꭅ" U+AB45 par "(", "•" U+2022 par "*", "±" U+00B1 par "+", "–" U+2013 par "-", "≠" U+2260 par "=", "‣" U+2023 par "^", "❒" U+2752 par "[", "❐" U+2750 par "]". compose-2.yml [d291088](https://github.com/dispoclavier/nouvel-azerty/commit/d29108854335a2ebf63dcc5dbdf447f4c0dde784), [71f226f](https://github.com/dispoclavier/nouvel-azerty/commit/71f226f82a56d62912f4ed6789398693f493031f)
@@ -1262,35 +1262,35 @@ Complétion du contenu des touches mortes et des séquences de composition
 		* Redonder "ꭇ" U+AB47 par "r", "ꭎ" U+AB4E par "v", "ꭏ" U+AB4F par "V". compose-2.yml [aa2c629](https://github.com/dispoclavier/nouvel-azerty/commit/aa2c62910a37d68f2b70b29fc07531c17d2fe1e2)
 		* Redonder "̐" U+0310 par ".". compose-2.yml [28a3e82](https://github.com/dispoclavier/nouvel-azerty/commit/28a3e8274e740d7bdc20cabba47950545543b100)
 		* Brève et point en chef : Simplifier la saisie de "̐" U+0310. compose-2.yml [6ca08d8](https://github.com/dispoclavier/nouvel-azerty/commit/6ca08d87f027b801b49af1e45ac1a2a8d666c48e)
-		* Brève et brève inversée : Ajouter pour redonder "꭛" U+AB5B. compose-2.yml [fa9a58b](https://github.com/dispoclavier/nouvel-azerty/commit/fa9a58bfb5f29e7be92d1b9ce67833d757bd7c80), ibidem
+		* Brève et brève inversée : Ajouter pour redonder "꭛" U+AB5B. compose-2.yml [fa9a58b](https://github.com/dispoclavier/nouvel-azerty/commit/fa9a58bfb5f29e7be92d1b9ce67833d757bd7c80), *ibidem*
 		* Brève et macron : Simplifier la saisie de "᷋" U+1DCB. compose-2.yml [28a3e82](https://github.com/dispoclavier/nouvel-azerty/commit/28a3e8274e740d7bdc20cabba47950545543b100)
 	* Rayé :
 		* Corriger le groupe 1 de "ʉ" U+0289 en y mettant "ꭏ" U+AB4F à la place de "ᵿ" U+1D7F, qui va par "y" comme sans raie. compose-2.yml [aa2c629](https://github.com/dispoclavier/nouvel-azerty/commit/aa2c62910a37d68f2b70b29fc07531c17d2fe1e2)
-		* Redonder "†" U+2020 par "|". compose-2.yml [83dfcd1](https://github.com/dispoclavier/nouvel-azerty/commit/83dfcd1a3f8fd916a18eb8a64c85852fa02ea7ff), kbdeadtrans.c ibidem
+		* Redonder "†" U+2020 par "|". compose-2.yml [83dfcd1](https://github.com/dispoclavier/nouvel-azerty/commit/83dfcd1a3f8fd916a18eb8a64c85852fa02ea7ff), kbdeadtrans.c *ibidem*
 		* Redonder "ʡ" U+02A1 par "?" et par "'", "ʢ" U+02A2 par "\\", "‡" U+2021 par "+". compose-2.yml [d291088](https://github.com/dispoclavier/nouvel-azerty/commit/d29108854335a2ebf63dcc5dbdf447f4c0dde784), [a72dce6](https://github.com/dispoclavier/nouvel-azerty/commit/a72dce67eea9f7f879896c77a33801f09c9b41fe), [71f226f](https://github.com/dispoclavier/nouvel-azerty/commit/71f226f82a56d62912f4ed6789398693f493031f), kbdeadtrans.c [33db604](https://github.com/dispoclavier/nouvel-azerty/commit/33db604a6ba6e1cb0ec126805ba3b0dce6fae7f0)
-		* Redonder "ƾ" U+01BE par "%" et par "Q" à la place de "ʡ" U+02A1, qui est par "q". ibidem (1)
-		* Redonder "¬" U+00AC par ",", "÷" U+00F7 par ":", "←" U+2190 par "<", "→" U+2192 par ">", "−" U+2212 par "-", "➔" U+2794 par "=", "➜" U+279C par ")". ibidem (2)
-		* Double raie : Redonder "‡" U+2021 par "|". compose-2.yml [83dfcd1](https://github.com/dispoclavier/nouvel-azerty/commit/83dfcd1a3f8fd916a18eb8a64c85852fa02ea7ff), kbdeadtrans.c ibidem
+		* Redonder "ƾ" U+01BE par "%" et par "Q" à la place de "ʡ" U+02A1, qui est par "q". *ibidem* (1)
+		* Redonder "¬" U+00AC par ",", "÷" U+00F7 par ":", "←" U+2190 par "<", "→" U+2192 par ">", "−" U+2212 par "-", "➔" U+2794 par "=", "➜" U+279C par ")". *ibidem* (2)
+		* Double raie : Redonder "‡" U+2021 par "|". compose-2.yml [83dfcd1](https://github.com/dispoclavier/nouvel-azerty/commit/83dfcd1a3f8fd916a18eb8a64c85852fa02ea7ff), kbdeadtrans.c *ibidem*
 	* Macron :
-		* Redonder "†" U+2020 par "+", "‡" U+2021 par "=". ibidem
+		* Redonder "†" U+2020 par "+", "‡" U+2021 par "=". *ibidem*
 		* Redonder "ꭗ" U+AB57 par "x", "ꭘ" U+AB58 par "X". compose-2.yml [28a3e82](https://github.com/dispoclavier/nouvel-azerty/commit/28a3e8274e740d7bdc20cabba47950545543b100), [8efaac3](https://github.com/dispoclavier/nouvel-azerty/commit/8efaac3ca70170af4bc824993ec271c0c57d318c)
 		* Macron groupe 2 : Redonder "ʗ" U+0297 par "c" et "C". compose-2.yml [d291088](https://github.com/dispoclavier/nouvel-azerty/commit/d29108854335a2ebf63dcc5dbdf447f4c0dde784), [71f226f](https://github.com/dispoclavier/nouvel-azerty/commit/71f226f82a56d62912f4ed6789398693f493031f)
 		* Macron souscrit : Redonder "ʗ" U+0297 par "c" et "C". compose-2.yml [83dfcd1](https://github.com/dispoclavier/nouvel-azerty/commit/83dfcd1a3f8fd916a18eb8a64c85852fa02ea7ff)
 		* Macron et brève : Simplifier la saisie de "᷌" U+1DCC. compose-2.yml [28a3e82](https://github.com/dispoclavier/nouvel-azerty/commit/28a3e8274e740d7bdc20cabba47950545543b100)
 	* Rond en chef :
-		* Redonder "ꭔ" U+AB54 par "X" à la place de "ꭘ" U+AB58, qui va dans macron par "X". ibidem
-		* Supprimer "ꭔ" U+AB54 par "q". ibidem
+		* Redonder "ꭔ" U+AB54 par "X" à la place de "ꭘ" U+AB58, qui va dans macron par "X". *ibidem*
+		* Supprimer "ꭔ" U+AB54 par "q". *ibidem*
 	* Accent circonflexe :
 		* Ajouter "❬" U+276C par "[" ou "<", et "❭" U+276D par "]" ou ">". compose-2.yml [5f4de75](https://github.com/dispoclavier/nouvel-azerty/commit/5f4de7591985e160b4737b70efc74b3671748d93), [8efaac3](https://github.com/dispoclavier/nouvel-azerty/commit/8efaac3ca70170af4bc824993ec271c0c57d318c)
 		* Redonder "‰" U+2030 par "%". compose-2.yml [8efaac3](https://github.com/dispoclavier/nouvel-azerty/commit/8efaac3ca70170af4bc824993ec271c0c57d318c)
 		* Redonder "—" U+2014 par "-". compose-2.yml [d291088](https://github.com/dispoclavier/nouvel-azerty/commit/d29108854335a2ebf63dcc5dbdf447f4c0dde784), [71f226f](https://github.com/dispoclavier/nouvel-azerty/commit/71f226f82a56d62912f4ed6789398693f493031f)
 		* Redonder "·" U+00B7 par ".", "⁄" U+2044 par "/". compose-2.yml [bcd5b17](https://github.com/dispoclavier/nouvel-azerty/commit/bcd5b179ed907ebf6c22ddef574d066ec142144e)
-		* Redonder "ʼ" U+02BC par "," à la place de "ʻ" U+02BB, qui va en double frappe dans hatchek. ibidem
-	* Hatchek : Redonder "ʻ" U+02BB par ",". ibidem
+		* Redonder "ʼ" U+02BC par "," à la place de "ʻ" U+02BB, qui va en double frappe dans hatchek. *ibidem*
+	* Hatchek : Redonder "ʻ" U+02BB par ",". *ibidem*
 	* Accent grave :
-		* Redonder "❑" U+2751 par "[", "❏" U+274F par "]". ibidem
+		* Redonder "❑" U+2751 par "[", "❏" U+274F par "]". *ibidem*
 		* Accent grave et accent aigu et accent grave : Ajouter pour "᷈" U+1DC8. compose-2.yml [28a3e82](https://github.com/dispoclavier/nouvel-azerty/commit/28a3e8274e740d7bdc20cabba47950545543b100)
-	* Cédille : Redonder "ꭕ" U+AB55 par "x", "ꭙ" U+AB59 par "X". ibidem
+	* Cédille : Redonder "ꭕ" U+AB55 par "x", "ꭙ" U+AB59 par "X". *ibidem*
 	* Tréma :
 		* Redonder "‰" U+2030 par "%". compose-2.yml [83dfcd1](https://github.com/dispoclavier/nouvel-azerty/commit/83dfcd1a3f8fd916a18eb8a64c85852fa02ea7ff), [bcd5b17](https://github.com/dispoclavier/nouvel-azerty/commit/bcd5b179ed907ebf6c22ddef574d066ec142144e)
 		* Redonder "ſ" U+017F par "s". compose-2.yml [bcd5b17](https://github.com/dispoclavier/nouvel-azerty/commit/bcd5b179ed907ebf6c22ddef574d066ec142144e)
@@ -1327,80 +1327,80 @@ Amélioration des touches mortes tréma, tilde et rond en chef
 	* Simplifier et compléter les séquences de "♠" U+2660, "♡" U+2661, "♣" U+2663. compose-1.yml [1db4318](https://github.com/dispoclavier/nouvel-azerty/commit/1db43185458749dc211eb51d20cd1abbbfe60053)
 	* Simplifier la saisie de "◊" U+25CA. compose-1.yml [0c1ae95](https://github.com/dispoclavier/nouvel-azerty/commit/0c1ae95efa0dadde6dc2d3e30eec269d2eca352b)
 	* Simplifier la saisie de "♮" U+266E, "⟀" U+27C0, "⟁" U+27C1. compose-1.yml [3066e9b](https://github.com/dispoclavier/nouvel-azerty/commit/3066e9befa7127065b63fed0d82750abdbcf2db5)
-	* Simplifier la saisie de "¼" U+00BC, "½" U+00BD, "¾" U+00BE, "⅐" U+2150, "⅑" U+2151, "⅒" U+2152, "⅓" U+2153, "⅔" U+2154, "⅕" U+2155, "⅖" U+2156, "⅗" U+2157, "⅘" U+2158, "⅙" U+2159, "⅚" U+215A, "⅛" U+215B, "⅜" U+215C, "⅝" U+215D, "⅞" U+215E, "⅟" U+215F, "↉" U+2189 pour Linux. ibidem
+	* Simplifier la saisie de "¼" U+00BC, "½" U+00BD, "¾" U+00BE, "⅐" U+2150, "⅑" U+2151, "⅒" U+2152, "⅓" U+2153, "⅔" U+2154, "⅕" U+2155, "⅖" U+2156, "⅗" U+2157, "⅘" U+2158, "⅙" U+2159, "⅚" U+215A, "⅛" U+215B, "⅜" U+215C, "⅝" U+215D, "⅞" U+215E, "⅟" U+215F, "↉" U+2189 pour Linux. *ibidem*
 	* Simplifier la saisie de "⟂" U+27C2, "⟃" U+27C3, "⟄" U+27C4, "⟅" U+27C5, "⟆" U+27C6, "⟇" U+27C7, "⟈" U+27C8, "⟊" U+27CA, "⟋" U+27CB, "⟍" U+27CD, "⟎" U+27CE, "⟎" U+27CE, "⟏" U+27CF, "⟐" U+27D0, "⫡" U+2AE1. compose-1.yml [ee3f1f6](https://github.com/dispoclavier/nouvel-azerty/commit/ee3f1f6587017dbd0ec853a9d5f1cfcd9a15006b)
 	* Rectifier les séquences de "◊" U+25CA, "⟠" U+27E0, "⟨" U+27E8, "⟩" U+27E9, "⟪" U+27EA, "⟫" U+27EB, "⟬" U+27EC, "⟭" U+27ED, "⟮" U+27EE, "⟯" U+27EF, "⧫" U+29EB. compose-1.yml [1e96ebd](https://github.com/dispoclavier/nouvel-azerty/commit/1e96ebd7992e6c2b75db00ca0827efc9d4468d9a)
-	* Simplifier la saisie de "⟑" U+27D1, "⟒" U+27D2, "⟓" U+27D3, "⟔" U+27D4, "⟕" U+27D5, "⟗" U+27D7, "⟜" U+27DC, "⟠" U+27E0, "⟢" U+27E2, "⟣" U+27E3, "⟤" U+27E4, "⟥" U+27E5, "⟦" U+27E6, "⟧" U+27E7. ibidem
+	* Simplifier la saisie de "⟑" U+27D1, "⟒" U+27D2, "⟓" U+27D3, "⟔" U+27D4, "⟕" U+27D5, "⟗" U+27D7, "⟜" U+27DC, "⟠" U+27E0, "⟢" U+27E2, "⟣" U+27E3, "⟤" U+27E4, "⟥" U+27E5, "⟦" U+27E6, "⟧" U+27E7. *ibidem*
 	* Simplifier la saisie de "⟰" U+27F0, "⟲" U+27F2, "⟵" U+27F5. compose-1.yml [0f4e444](https://github.com/dispoclavier/nouvel-azerty/commit/0f4e444505509561f0d0201d92a19546911a3e8d)
 	* Simplifier la saisie de "ƾ" U+01BE, "Ɂ" U+0241, "ɂ" U+0242, "ʔ" U+0294, "ʕ" U+0295, "ʖ" U+0296, "ʡ" U+02A1, "ʢ" U+02A2, "ˀ" U+02C0, "ˁ" U+02C1, "ˤ" U+02E4, "᷒" U+1DD2, "‘" U+2018, "’" U+2019, "‚" U+201A, "“" U+201C, "”" U+201D, "„" U+201E, "♩" U+2669, "♪" U+266A, "♲" U+2672, "♳" U+2673, "♴" U+2674, "♵" U+2675, "♶" U+2676, "♷" U+2677, "♸" U+2678, "♹" U+2679, "♺" U+267A, "♻" U+267B, "ꝰ" U+A770, "𐞳" U+107B3, "𐞴" U+107B4, "𝼎" U+1DF0E pour Linux. compose-1.yml [05856c6](https://github.com/dispoclavier/nouvel-azerty/commit/05856c6f49d3da10d5a3bf6341cefbc1a61b2d28)
 	* Simplifier la saisie de "⟵" U+27F5, "⟶" U+27F6, "⟷" U+27F7, "⟸" U+27F8, "⟹" U+27F9, "⟺" U+27FA, "⟻" U+27FB, "⟼" U+27FC, "⟽" U+27FD, "⟾" U+27FE. compose-1.yml [e43bdb1](https://github.com/dispoclavier/nouvel-azerty/commit/e43bdb18b15dd129e3c8687e9d9b92a9c9cf2730)
 	* Simplifier la saisie de "⤃" U+2903. compose-1.yml [3d5af00](https://github.com/dispoclavier/nouvel-azerty/commit/3d5af0004b9e5820ef53a40d2f332c405f67b703)
-	* Simplifier la saisie de "⇑" U+21D1, "⇓" U+21D3, "⇕" U+21D5, "⇖" U+21D6, "⇗" U+21D7, "⇘" U+21D8, "⇙" U+21D9. ibidem
+	* Simplifier la saisie de "⇑" U+21D1, "⇓" U+21D3, "⇕" U+21D5, "⇖" U+21D6, "⇗" U+21D7, "⇘" U+21D8, "⇙" U+21D9. *ibidem*
 	* Corriger les séquences de "⤴" U+2934, "⤵" U+2935, "⤶" U+2936, "⤷" U+2937. compose-1.yml [991cbdb](https://github.com/dispoclavier/nouvel-azerty/commit/991cbdbc8916073626b89518da4dbeb6a4ac1797)
-	* Simplifier la saisie de "⤑" U+2911, "⬸" U+2B38. ibidem
-	* Simplifier la saisie de "⤎" U+290E, "⤻" U+293B, "⤼" U+293C, "⤽" U+293D, "⤿" U+293F, "⥀" U+2940, "⥁" U+2941, "⥈" U+2948, "⥊" U+294A, "⥋" U+294B, "⥐" U+2950, "⥚" U+295A, "⥢" U+2962, "⥯" U+296F, "⥰" U+2970, "⥱" U+2971. ibidem
+	* Simplifier la saisie de "⤑" U+2911, "⬸" U+2B38. *ibidem*
+	* Simplifier la saisie de "⤎" U+290E, "⤻" U+293B, "⤼" U+293C, "⤽" U+293D, "⤿" U+293F, "⥀" U+2940, "⥁" U+2941, "⥈" U+2948, "⥊" U+294A, "⥋" U+294B, "⥐" U+2950, "⥚" U+295A, "⥢" U+2962, "⥯" U+296F, "⥰" U+2970, "⥱" U+2971. *ibidem*
 	* Corriger les séquences de "⦎" U+298E, "⦏" U+298F, "⦐" U+2990, "⦑" U+2991, "⦒" U+2992. compose-1.yml [e25c089](https://github.com/dispoclavier/nouvel-azerty/commit/e25c0896a7cfaa5c00ddeabe4093dfa1a6c276e3)
-	* Simplifier la saisie de "⥷" U+2977, "⥸" U+2978, "⥹" U+2979, "⥻" U+297B, "⥽" U+297D, "⥿" U+297F, "⦁" U+2981, "⦂" U+2982, "⦃" U+2983, "⦄" U+2984, "⦅" U+2985, "⦆" U+2986, "⦇" U+2987, "⦈" U+2988, "⦋" U+298B, "⦌" U+298C, "⦍" U+298D, "⦎" U+298E, "⦐" U+2990, "⦑" U+2991, "⦓" U+2993, "⦔" U+2994, "⦕" U+2995, "⦖" U+2996. ibidem
+	* Simplifier la saisie de "⥷" U+2977, "⥸" U+2978, "⥹" U+2979, "⥻" U+297B, "⥽" U+297D, "⥿" U+297F, "⦁" U+2981, "⦂" U+2982, "⦃" U+2983, "⦄" U+2984, "⦅" U+2985, "⦆" U+2986, "⦇" U+2987, "⦈" U+2988, "⦋" U+298B, "⦌" U+298C, "⦍" U+298D, "⦎" U+298E, "⦐" U+2990, "⦑" U+2991, "⦓" U+2993, "⦔" U+2994, "⦕" U+2995, "⦖" U+2996. *ibidem*
 	* Corriger les séquences de "⦗" U+2997, "⦘" U+2998. compose-1.yml [c0921cf](https://github.com/dispoclavier/nouvel-azerty/commit/c0921cfebc8b0815f7fecd90540e0c1362cab75e)
-	* Simplifier la saisie de "⦚" U+299A, "⦜" U+299C, "⦝" U+299D, "⦡" U+29A1, "⦧" U+29A7, "⦱" U+29B1, "⦲" U+29B2, "⦳" U+29B3, "⦴" U+29B4. ibidem
+	* Simplifier la saisie de "⦚" U+299A, "⦜" U+299C, "⦝" U+299D, "⦡" U+29A1, "⦧" U+29A7, "⦱" U+29B1, "⦲" U+29B2, "⦳" U+29B3, "⦴" U+29B4. *ibidem*
 	* Corriger les séquences de "⦰" U+29B0. compose-1.yml [6389206](https://github.com/dispoclavier/nouvel-azerty/commit/63892065a354e6c0e079bcc8a7af5f8c521b001e)
-	* Simplifier la saisie de "⦽" U+29BD. ibidem
-	* Simplifier la saisie de "⦸" U+29B8, "⦼" U+29BC, "⦾" U+29BE, "⦿" U+29BF, "⧂" U+29C2, "⧃" U+29C3. ibidem
+	* Simplifier la saisie de "⦽" U+29BD. *ibidem*
+	* Simplifier la saisie de "⦸" U+29B8, "⦼" U+29BC, "⦾" U+29BE, "⦿" U+29BF, "⧂" U+29C2, "⧃" U+29C3. *ibidem*
 	* Corriger les séquences de "❑" U+2751, "❒" U+2752, "⧠" U+29E0. compose-1.yml [6aaafa4](https://github.com/dispoclavier/nouvel-azerty/commit/6aaafa485b42156a6efc66d422105e5ba29a9206)
-	* Adapter la séquence de "⊟" U+229F. ibidem
-	* Simplifier la saisie de "⧄" U+29C4, "⧅" U+29C5, "⧆" U+29C6, "⧇" U+29C7, "⧊" U+29CA, "⧋" U+29CB, "⧍" U+29CD, "⧎" U+29CE, "⧑" U+29D1, "⧓" U+29D3. ibidem
+	* Adapter la séquence de "⊟" U+229F. *ibidem*
+	* Simplifier la saisie de "⧄" U+29C4, "⧅" U+29C5, "⧆" U+29C6, "⧇" U+29C7, "⧊" U+29CA, "⧋" U+29CB, "⧍" U+29CD, "⧎" U+29CE, "⧑" U+29D1, "⧓" U+29D3. *ibidem*
 	* Simplifier la saisie de "⧕" U+29D5, "⧖" U+29D6, "⧗" U+29D7, "⧘" U+29D8, "⧙" U+29D9, "⧚" U+29DA, "⧛" U+29DB, "⧜" U+29DC, "⧟" U+29DF, "⧠" U+29E0. compose-1.yml [99cd1a6](https://github.com/dispoclavier/nouvel-azerty/commit/99cd1a62fcdea37b7e29c9f1028c06964c9bff03)
-	* Adapter la séquence de "⧈" U+29C8. ibidem
+	* Adapter la séquence de "⧈" U+29C8. *ibidem*
 	* Simplifier la saisie de "⧡" U+29E1, "⧢" U+29E2, "⧣" U+29E3, "⧤" U+29E4, "⧥" U+29E5, "⧮" U+29EE, "⧯" U+29EF, "⧰" U+29F0, "⧱" U+29F1, "⧳" U+29F3, "⧴" U+29F4, "⧵" U+29F5, "⧻" U+29FB. compose-1.yml [d9b614b](https://github.com/dispoclavier/nouvel-azerty/commit/d9b614b5d9f360e814a1dcb1b17e4fa70145021c)
-	* Adapter les séquences de "⋕" U+22D5, "⏢" U+23E2. ibidem
+	* Adapter les séquences de "⋕" U+22D5, "⏢" U+23E2. *ibidem*
 	* Corriger les séquences de "⧼" U+29FC, "⧽" U+29FD. compose-1.yml [9539dcf](https://github.com/dispoclavier/nouvel-azerty/commit/9539dcf0127d1780d86f53549ff9b386ddee7c0a)
-	* Simplifier la saisie de "◊" U+25CA, "⟠" U+27E0, "⟨" U+27E8, "⟩" U+27E9, "⟪" U+27EA, "⟫" U+27EB, "⟬" U+27EC, "⟭" U+27ED, "⟮" U+27EE, "⟯" U+27EF, "⦑" U+2991, "⦒" U+2992, "⧫" U+29EB. ibidem
+	* Simplifier la saisie de "◊" U+25CA, "⟠" U+27E0, "⟨" U+27E8, "⟩" U+27E9, "⟪" U+27EA, "⟫" U+27EB, "⟬" U+27EC, "⟭" U+27ED, "⟮" U+27EE, "⟯" U+27EF, "⦑" U+2991, "⦒" U+2992, "⧫" U+29EB. *ibidem*
 	* Simplifier la saisie de "⧾" U+29FE, "⧿" U+29FF. compose-1.yml [03b357e](https://github.com/dispoclavier/nouvel-azerty/commit/03b357e5c5ca3ff97d4ed1d9d07a0c68ca98514e)
 	* Simplifier la saisie de "⨂" U+2A02, "⨃" U+2A03, "⨄" U+2A04, "⨅" U+2A05, "⨆" U+2A06, "⨇" U+2A07, "⨈" U+2A08, "⨊" U+2A0A, "⨋" U+2A0B, "⨌" U+2A0C. compose-1.yml [f3e54fc](https://github.com/dispoclavier/nouvel-azerty/commit/f3e54fc1631e1f97c80af4b0595b0df3463658d3)
 	* Corriger les séquences de "∱" U+2231, "⨑" U+2A11. compose-1.yml [5714735](https://github.com/dispoclavier/nouvel-azerty/commit/5714735230b3bf985395cfb059e37d2b74d510d9)
-	* Simplifier la saisie de "∬" U+222C, "∭" U+222D, "∯" U+222F, "∰" U+2230, "∲" U+2232, "∳" U+2233, "⨌" U+2A0C, "⨍" U+2A0D, "⨎" U+2A0E, "⨏" U+2A0F, "⨒" U+2A12, "⨓" U+2A13, "⨔" U+2A14, "⨕" U+2A15, "⨖" U+2A16, "⨗" U+2A17, "⨘" U+2A18, "⨙" U+2A19, "⨚" U+2A1A. ibidem
-	* Adapter les séquences de "☀" U+2600, "❄" U+2744, "⟅" U+27C5, "⟆" U+27C6, "⨊" U+2A0A. ibidem
+	* Simplifier la saisie de "∬" U+222C, "∭" U+222D, "∯" U+222F, "∰" U+2230, "∲" U+2232, "∳" U+2233, "⨌" U+2A0C, "⨍" U+2A0D, "⨎" U+2A0E, "⨏" U+2A0F, "⨒" U+2A12, "⨓" U+2A13, "⨔" U+2A14, "⨕" U+2A15, "⨖" U+2A16, "⨗" U+2A17, "⨘" U+2A18, "⨙" U+2A19, "⨚" U+2A1A. *ibidem*
+	* Adapter les séquences de "☀" U+2600, "❄" U+2744, "⟅" U+27C5, "⟆" U+27C6, "⨊" U+2A0A. *ibidem*
 	* Simplifier la saisie de "⨞" U+2A1E, "⨟" U+2A1F, "⨠" U+2A20, "⨡" U+2A21, "⨯" U+2A2F, "⨰" U+2A30, "⨱" U+2A31, "⨲" U+2A32. compose-1.yml [60d3fc6](https://github.com/dispoclavier/nouvel-azerty/commit/60d3fc6a0210741da50945f2679de047c1fee16c)
-	* Simplifier la saisie de "⦂" U+2982. ibidem
+	* Simplifier la saisie de "⦂" U+2982. *ibidem*
 	* Corriger les séquences de "⦼" U+29BC. compose-1.yml [fa3c061](https://github.com/dispoclavier/nouvel-azerty/commit/fa3c0616f98fd3c92c520930e818ac56d93ae0d4)
-	* Simplifier la saisie de "⨴" U+2A34, "⨵" U+2A35, "⨶" U+2A36, "⨷" U+2A37, "⨸" U+2A38, "⨽" U+2A3D, "⨾" U+2A3E. ibidem
+	* Simplifier la saisie de "⨴" U+2A34, "⨵" U+2A35, "⨶" U+2A36, "⨷" U+2A37, "⨸" U+2A38, "⨽" U+2A3D, "⨾" U+2A3E. *ibidem*
 	* Corriger les séquences de "⨿" U+2A3F, "⩂" U+2A42, "⩈" U+2A48, "⩉" U+2A49, "⩌" U+2A4C, "⩍" U+2A4D. compose-1.yml [4bc9d6a](https://github.com/dispoclavier/nouvel-azerty/commit/4bc9d6a7c6bd7130006f670192dd4bca9f354fd0)
-	* Simplifier la saisie de "⩀" U+2A40, "⩄" U+2A44, "⩅" U+2A45, "⩊" U+2A4A, "⩋" U+2A4B. ibidem
+	* Simplifier la saisie de "⩀" U+2A40, "⩄" U+2A44, "⩅" U+2A45, "⩊" U+2A4A, "⩋" U+2A4B. *ibidem*
 	* Corriger les séquences de "⩐" U+2A50, "⩗" U+2A57, "⩘" U+2A58, "⩞" U+2A5E, "⩢" U+2A62. compose-1.yml [cb7b648](https://github.com/dispoclavier/nouvel-azerty/commit/cb7b648e8059b43f5ba0363573300569d0afacce)
-	* Adapter les séquences de "⟠" U+27E0, "⧡" U+29E1, "⩂" U+2A42. ibidem
-	* Simplifier la saisie de "№" U+2116, "℡" U+2121, "℧" U+2127, "℻" U+213B, "⅍" U+214D, "⩑" U+2A51, "⩕" U+2A55, "⩖" U+2A56, "⩙" U+2A59, "⩚" U+2A5A, "⩛" U+2A5B, "⩜" U+2A5C, "⩝" U+2A5D, "⩠" U+2A60, "⩣" U+2A63. ibidem
+	* Adapter les séquences de "⟠" U+27E0, "⧡" U+29E1, "⩂" U+2A42. *ibidem*
+	* Simplifier la saisie de "№" U+2116, "℡" U+2121, "℧" U+2127, "℻" U+213B, "⅍" U+214D, "⩑" U+2A51, "⩕" U+2A55, "⩖" U+2A56, "⩙" U+2A59, "⩚" U+2A5A, "⩛" U+2A5B, "⩜" U+2A5C, "⩝" U+2A5D, "⩠" U+2A60, "⩣" U+2A63. *ibidem*
 	* Simplifier la saisie de "⋿" U+22FF, "⦁" U+2981, "⦂" U+2982, "⦇" U+2987, "⦈" U+2988, "⦉" U+2989, "⦊" U+298A, "⨟" U+2A1F, "⨠" U+2A20, "⨡" U+2A21, "⨢" U+2A22, "⨾" U+2A3E, "⩤" U+2A64, "⩥" U+2A65. compose-1.yml [9abce6b](https://github.com/dispoclavier/nouvel-azerty/commit/9abce6b1836f18774d3db9264857d3ae155bd9e8)
 	* Simplifier la saisie de "⩧" U+2A67, "⩨" U+2A68, "⩩" U+2A69. compose-1.yml [98f8f89](https://github.com/dispoclavier/nouvel-azerty/commit/98f8f8962aad5397f8e7f215a9b70283bcc25b26)
-	* Simplifier la saisie de "⩦" U+2A66, "⩪" U+2A6A, "⩫" U+2A6B, "⩭" U+2A6D, "⩰" U+2A70, "⩱" U+2A71, "⩲" U+2A72. ibidem
+	* Simplifier la saisie de "⩦" U+2A66, "⩪" U+2A6A, "⩫" U+2A6B, "⩭" U+2A6D, "⩰" U+2A70, "⩱" U+2A71, "⩲" U+2A72. *ibidem*
 	* Corriger les séquences de "⇜" U+21DC, "⪂" U+2A82, "⪄" U+2A84, "⪍" U+2A8D, "⪎" U+2A8E. compose-1.yml [3bf4439](https://github.com/dispoclavier/nouvel-azerty/commit/3bf443980f82ec27a9c29588dbb6667165623073)
-	* Simplifier la saisie de "⩳" U+2A73, "⩵" U+2A75, "⩷" U+2A77, "⩸" U+2A78, "⩹" U+2A79, "⩺" U+2A7A, "⩻" U+2A7B, "⩼" U+2A7C, "⩽" U+2A7D, "⩾" U+2A7E, "⩿" U+2A7F, "⪀" U+2A80, "⪁" U+2A81, "⪃" U+2A83, "⪇" U+2A87, "⪈" U+2A88, "⪉" U+2A89, "⪊" U+2A8A, "⪋" U+2A8B, "⪌" U+2A8C, "⪏" U+2A8F, "⪐" U+2A90, "⪑" U+2A91, "⪒" U+2A92, "⪓" U+2A93, "⪔" U+2A94, "⪕" U+2A95, "⪖" U+2A96, "⪗" U+2A97, "⪘" U+2A98, "⪚" U+2A9A, "⪛" U+2A9B, "⪜" U+2A9C. ibidem
+	* Simplifier la saisie de "⩳" U+2A73, "⩵" U+2A75, "⩷" U+2A77, "⩸" U+2A78, "⩹" U+2A79, "⩺" U+2A7A, "⩻" U+2A7B, "⩼" U+2A7C, "⩽" U+2A7D, "⩾" U+2A7E, "⩿" U+2A7F, "⪀" U+2A80, "⪁" U+2A81, "⪃" U+2A83, "⪇" U+2A87, "⪈" U+2A88, "⪉" U+2A89, "⪊" U+2A8A, "⪋" U+2A8B, "⪌" U+2A8C, "⪏" U+2A8F, "⪐" U+2A90, "⪑" U+2A91, "⪒" U+2A92, "⪓" U+2A93, "⪔" U+2A94, "⪕" U+2A95, "⪖" U+2A96, "⪗" U+2A97, "⪘" U+2A98, "⪚" U+2A9A, "⪛" U+2A9B, "⪜" U+2A9C. *ibidem*
 	* Corriger les séquences de "⪣" U+2AA3. compose-1.yml [a03463d](https://github.com/dispoclavier/nouvel-azerty/commit/a03463df4de2e7d28c2f018479cdbcdd53d8f76d)
-	* Simplifier la saisie de "⪢" U+2AA2, "⪤" U+2AA4, "⪥" U+2AA5, "⪦" U+2AA6, "⪧" U+2AA7, "⪨" U+2AA8, "⪩" U+2AA9, "⪬" U+2AAC, "⪭" U+2AAD, "⪮" U+2AAE, "⪱" U+2AB1, "⪲" U+2AB2, "⪵" U+2AB5, "⪶" U+2AB6, "⪹" U+2AB9, "⪺" U+2ABA, "⪻" U+2ABB, "⪼" U+2ABC, "⪾" U+2ABE, "⪿" U+2ABF, "⫀" U+2AC0, "⫁" U+2AC1, "⫃" U+2AC3, "⫄" U+2AC4, "⫆" U+2AC6, "⫈" U+2AC8, "⫊" U+2ACA, "⫋" U+2ACB, "⫌" U+2ACC. ibidem
+	* Simplifier la saisie de "⪢" U+2AA2, "⪤" U+2AA4, "⪥" U+2AA5, "⪦" U+2AA6, "⪧" U+2AA7, "⪨" U+2AA8, "⪩" U+2AA9, "⪬" U+2AAC, "⪭" U+2AAD, "⪮" U+2AAE, "⪱" U+2AB1, "⪲" U+2AB2, "⪵" U+2AB5, "⪶" U+2AB6, "⪹" U+2AB9, "⪺" U+2ABA, "⪻" U+2ABB, "⪼" U+2ABC, "⪾" U+2ABE, "⪿" U+2ABF, "⫀" U+2AC0, "⫁" U+2AC1, "⫃" U+2AC3, "⫄" U+2AC4, "⫆" U+2AC6, "⫈" U+2AC8, "⫊" U+2ACA, "⫋" U+2ACB, "⫌" U+2ACC. *ibidem*
 	* Corriger les séquences de "⫑" U+2AD1, "⫒" U+2AD2. compose-1.yml [e50cde3](https://github.com/dispoclavier/nouvel-azerty/commit/e50cde3166fda30c87b7b3766963c57b36a74312)
-	* Adapter les séquences de "♯" U+266F, "⟒" U+27D2. ibidem
-	* Simplifier la saisie de "⫍" U+2ACD, "⫐" U+2AD0, "⫓" U+2AD3, "⫔" U+2AD4, "⫕" U+2AD5, "⫖" U+2AD6, "⫗" U+2AD7, "⫘" U+2AD8, "⫙" U+2AD9, "⫛" U+2ADB, "⫝̸" U+2ADC, "⫝" U+2ADD, "⫦" U+2AE6, "⫭" U+2AED, "⫯" U+2AEF, "⫰" U+2AF0, "⫱" U+2AF1, "⫶" U+2AF6, "⫹" U+2AF9, "⫺" U+2AFA, "⫻" U+2AFB, "⫼" U+2AFC. ibidem
+	* Adapter les séquences de "♯" U+266F, "⟒" U+27D2. *ibidem*
+	* Simplifier la saisie de "⫍" U+2ACD, "⫐" U+2AD0, "⫓" U+2AD3, "⫔" U+2AD4, "⫕" U+2AD5, "⫖" U+2AD6, "⫗" U+2AD7, "⫘" U+2AD8, "⫙" U+2AD9, "⫛" U+2ADB, "⫝̸" U+2ADC, "⫝" U+2ADD, "⫦" U+2AE6, "⫭" U+2AED, "⫯" U+2AEF, "⫰" U+2AF0, "⫱" U+2AF1, "⫶" U+2AF6, "⫹" U+2AF9, "⫺" U+2AFA, "⫻" U+2AFB, "⫼" U+2AFC. *ibidem*
 	* Simplifier la saisie de "⫴" U+2AF4, "⫼" U+2AFC, "⫽" U+2AFD, "⫾" U+2AFE, "⫿" U+2AFF. compose-1.yml [8e56c32](https://github.com/dispoclavier/nouvel-azerty/commit/8e56c3214463bc8a1a8f74e893055e5c3239aaad)
-	* Adapter les séquences de "⇶" U+21F6, "⫼" U+2AFC. ibidem
+	* Adapter les séquences de "⇶" U+21F6, "⫼" U+2AFC. *ibidem*
 	* Simplifier la saisie de "🣘" U+1F8D8. compose-1.yml [68791e8](https://github.com/dispoclavier/nouvel-azerty/commit/68791e8fe03e36ea50b1d5a96cc093e3df8d540e)
-	* Simplifier la saisie de "⤐" U+2910, "⤑" U+2911, "⬱" U+2B31, "⬲" U+2B32, "⬶" U+2B36, "⬷" U+2B37, "⬻" U+2B3B, "⭀" U+2B40, "⭂" U+2B42, "⭄" U+2B44, "⭅" U+2B45, "⭆" U+2B46, "⭈" U+2B48, "⭋" U+2B4B, "⭌" U+2B4C, "🣑" U+1F8D1, "🣔" U+1F8D4, "🣕" U+1F8D5. ibidem
+	* Simplifier la saisie de "⤐" U+2910, "⤑" U+2911, "⬱" U+2B31, "⬲" U+2B32, "⬶" U+2B36, "⬷" U+2B37, "⬻" U+2B3B, "⭀" U+2B40, "⭂" U+2B42, "⭄" U+2B44, "⭅" U+2B45, "⭆" U+2B46, "⭈" U+2B48, "⭋" U+2B4B, "⭌" U+2B4C, "🣑" U+1F8D1, "🣔" U+1F8D4, "🣕" U+1F8D5. *ibidem*
 * Transformations :
 	* Lettres composées pour langues du Togo : Simplifier la saisie de "Ʋ̀" U+01B2 U+0300, "Ʋ́" U+01B2 U+0301, "Ʋ̂" U+01B2 U+0302, "Ʋ̄" U+01B2 U+0304, "Ʋ̌" U+01B2 U+030C, "ʋ̀" U+028B U+0300, "ʋ́" U+028B U+0301, "ʋ̂" U+028B U+0302, "ʋ̄" U+028B U+0304, "ʋ̌" U+028B U+030C pour Linux. compose-2.yml [05856c6](https://github.com/dispoclavier/nouvel-azerty/commit/05856c6f49d3da10d5a3bf6341cefbc1a61b2d28)
 	* Tilde :
 		* Redonder "❰" U+2770 par "[" à la place de "⟦" U+27E6, qui est dans accent aigu. compose-2.yml [1e96ebd](https://github.com/dispoclavier/nouvel-azerty/commit/1e96ebd7992e6c2b75db00ca0827efc9d4468d9a)
-		* Redonder "❱" U+2771 par "]" à la place de "⟧" U+27E7, qui est dans accent aigu. ibidem
+		* Redonder "❱" U+2771 par "]" à la place de "⟧" U+27E7, qui est dans accent aigu. *ibidem*
 	* Groupes des symboles : Rajouter "⚯" U+26AF dans le groupe 7 de "{" à la place de "⚬" U+26AC, qui va dans le groupe 7 de "@" à la place de "❂" U+2742, qui va dans le groupe 7 de "}" à la place de "⚘" U+2698, qui va dans le groupe 10 de "=" sur "B" à la place de "♮" U+266E, qui est dans le groupe 11 de "`" sur "N". compose-3.yml  [1e96ebd](https://github.com/dispoclavier/nouvel-azerty/commit/1e96ebd7992e6c2b75db00ca0827efc9d4468d9a)
 	* Rond en chef : Redonder "⩮" U+2A6E. compose-2.yml [98f8f89](https://github.com/dispoclavier/nouvel-azerty/commit/98f8f8962aad5397f8e7f215a9b70283bcc25b26)
 	* Accent circonflexe et grec-ou-cerclé : Ajouter pour "⨶" U+2A36. compose-2.yml [9008f6a](https://github.com/dispoclavier/nouvel-azerty/commit/9008f6ae7ecc8cef04bd7d3d340d1a36a0fba01e)
 	* Hatchek : Raccourci par double frappe d’accent circonflexe : Redonder "⸷" U+2E37 (oubli dans la version 5.1.0). compose-2.yml [fffbede](https://github.com/dispoclavier/nouvel-azerty/commit/fffbede73a6df9456bd56b40781540cae2c74875)
 	* Tréma :
-		* Utiliser la double frappe comme raccourci du contenu de base de la touche morte macron (selon ce qui est fait pour l’hatchek en double frappe d’accent circonflexe (depuis la version 4.20.0), parce que la touche morte tréma est en Minuscule). ibidem, compose-2.yml [dcb8899](https://github.com/dispoclavier/nouvel-azerty/commit/dcb88992e64631332db9bb373d78b6648abbb62a)
+		* Utiliser la double frappe comme raccourci du contenu de base de la touche morte macron (selon ce qui est fait pour l’hatchek en double frappe d’accent circonflexe (depuis la version 4.20.0), parce que la touche morte tréma est en Minuscule). *ibidem*, compose-2.yml [dcb8899](https://github.com/dispoclavier/nouvel-azerty/commit/dcb88992e64631332db9bb373d78b6648abbb62a)
 		* Tréma souscrit :
-			* Ajouter un raccourci par tréma et accent circonflexe. ibidem
-			* Mettre en triple frappe de tréma. ibidem, dead-key-convert.pl [e8d2050](https://github.com/dispoclavier/nouvel-azerty/commit/e8d2050eb071f55a3e981800a919a0366b125873), [9687a1b](https://github.com/dispoclavier/nouvel-azerty/commit/9687a1b8088e6618165428cbcc4438e0dee5f279)
+			* Ajouter un raccourci par tréma et accent circonflexe. *ibidem*
+			* Mettre en triple frappe de tréma. *ibidem*, dead-key-convert.pl [e8d2050](https://github.com/dispoclavier/nouvel-azerty/commit/e8d2050eb071f55a3e981800a919a0366b125873), [9687a1b](https://github.com/dispoclavier/nouvel-azerty/commit/9687a1b8088e6618165428cbcc4438e0dee5f279)
 	* Maintenir l’accessibilité du contenu des touches mortes. kbdeadtrans.c [b1cba2e](https://github.com/dispoclavier/nouvel-azerty/commit/b1cba2e714ca8758c33dc76cb5404729baa492f1), kbdeadtrans-deadkeys.c [56cc563](https://github.com/dispoclavier/nouvel-azerty/commit/56cc563267a4e479437ffaa8d0d726225693c3f5), [691dde1](https://github.com/dispoclavier/nouvel-azerty/commit/691dde19ea66bae2771914f4df047f599aa794c7)
 * Personnalisation : Sous Linux :
 	* Corriger le mode d’emploi du fichier de redisposition. dispocla_perso.cpp [934d638](https://github.com/dispoclavier/nouvel-azerty/commit/934d638b69afdeefc1c1eb2dc7bb6945b991f7b8)
-	* Ajouter un autre exemple. ibidem
+	* Ajouter un autre exemple. *ibidem*
 * Documentation :
 	* Compléter le mode d’emploi. readme.md alias Mode-d-emploi-commun.pdf [c0e5989](https://github.com/dispoclavier/nouvel-azerty/commit/c0e59899f29fc41c00f319a9382d6a83a451df18)
 	* Corriger les tableaux de touches mortes. compose-2.yml [fffbede](https://github.com/dispoclavier/nouvel-azerty/commit/fffbede73a6df9456bd56b40781540cae2c74875)
@@ -1421,10 +1421,10 @@ Correction, complétion et simplification de séquences de composition
 
 * Composition :
 	* Simplifier la saisie de "⋻" U+22FB (et supprimer "¶" U+00B6 par « ¦P| » et « ¦p| » qui ne sont pas dans en_US.UTF-8/Compose). compose-1.yml [0a8980e](https://github.com/dispoclavier/nouvel-azerty/commit/0a8980ef1bb08bbcb867e1ec00cdcc978d938889)
-	* Simplifier la saisie de "⋬" U+22EC, "⋲" U+22F2, "⋵" U+22F5, "⋸" U+22F8, "⋹" U+22F9, "⋺" U+22FA, "⋼" U+22FC, "⋿" U+22FF, "⌈" U+2308, "⌋" U+230B. ibidem
-	* Compléter et simplifier les séquences de "⍼" U+237C, "⏢" U+23E2. ibidem
+	* Simplifier la saisie de "⋬" U+22EC, "⋲" U+22F2, "⋵" U+22F5, "⋸" U+22F8, "⋹" U+22F9, "⋺" U+22FA, "⋼" U+22FC, "⋿" U+22FF, "⌈" U+2308, "⌋" U+230B. *ibidem*
+	* Compléter et simplifier les séquences de "⍼" U+237C, "⏢" U+23E2. *ibidem*
 	* Corriger les séquences de "▮" U+25AE. compose-1.yml [f76816b](https://github.com/dispoclavier/nouvel-azerty/commit/f76816bb88bb66fea8acb5a1da3ac35334309cb6)
-	* Simplifier la saisie de "▯" U+25AF, "▰" U+25B0, "▱" U+25B1, "▲" U+25B2, "▶" U+25B6, "▾" U+25BE, "▿" U+25BF. ibidem
+	* Simplifier la saisie de "▯" U+25AF, "▰" U+25B0, "▱" U+25B1, "▲" U+25B2, "▶" U+25B6, "▾" U+25BE, "▿" U+25BF. *ibidem*
 	* Simplifier la saisie de "◀" U+25C0, "◁" U+25C1. compose-1.yml [e18f928](https://github.com/dispoclavier/nouvel-azerty/commit/e18f9288c5314d38f3e7d67cae1fd59a87eb04c6)
 	* Simplifier la saisie de "◊" U+25CA, "◐" U+25D0, "◢" U+25E2, "◣" U+25E3, "◤" U+25E4, "◧" U+25E7, "◨" U+25E8, "◩" U+25E9, "◪" U+25EA, "◫" U+25EB, "◬" U+25EC, "◸" U+25F8, "◻" U+25FB, "◼" U+25FC, "◾" U+25FE, "◿" U+25FF. compose-1.yml [1e9877d](https://github.com/dispoclavier/nouvel-azerty/commit/1e9877de5f466580266c5ae832daa224ffdbf68c)
 * Transformations : Enchaînements de touches mortes grecs polytoniques et monotoniques : Porter sous Windows. dead-key-convert.pl [8c31ce0](https://github.com/dispoclavier/nouvel-azerty/commit/8c31ce0f94b27ffa54793e9972cd19aa77906a80), kbdeadtrans.c [aff9a9c](https://github.com/dispoclavier/nouvel-azerty/commit/aff9a9c06dc835525af7e0fef085c912dcee193b)
@@ -1448,37 +1448,37 @@ Transpilation pour Windows des enchaînements de touches mortes
 	* Enchaînements de touches mortes : Porter sous Windows. dead-key-convert.pl [767b448](https://github.com/dispoclavier/nouvel-azerty/commit/767b448206fc157b9481c873526865fcc7a363b4), [f8086f7](https://github.com/dispoclavier/nouvel-azerty/commit/f8086f736fe1a37ae772b9123e06daa215ee5f41), [4a32f70](https://github.com/dispoclavier/nouvel-azerty/commit/4a32f7017c7d38ba9913fca7c3e8df5f5c264cbd), kbdeadtrans.c [3879914](https://github.com/dispoclavier/nouvel-azerty/commit/3879914249c6c09deea33655c043a85494fee431), [286020b](https://github.com/dispoclavier/nouvel-azerty/commit/286020b83706fe10348a6f07f7d76bd9f0a29276), [98ed3b1](https://github.com/dispoclavier/nouvel-azerty/commit/98ed3b14ca26120eb24a34c8e907d59497580bf9)
 	* Groupes des symboles :
 		* Groupe 10 de "^" : Redonder "⎋" U+238B à la place de l’antiliant "‌" U+200C, qui est sur touche vive B01. compose-2.yml, compose-3.yml [8475d51](https://github.com/dispoclavier/nouvel-azerty/commit/8475d51a63622a40ac32b611a802d2317fb8406d)
-		* Groupe 10 de "%" : Ajouter le point d’interrogation dans un losange "�" U+FFFD à la place du liant "‍" U+200D, qui est sur touche vive C01. ibidem
-		* Groupe 10 de "€" : Redonder "⌦" U+2326 à la place du sélecteur de variante style émoji "️" U+FE0F, qui va dans tilde. ibidem
-		* Groupe 10 de "\\" : Redonder "⌫" U+232B à la place du sélecteur de variante nᵒ 1 "︀" U+FE00, qui va dans tilde. ibidem
-		* Groupe 10 de "~" : Redonder "☧" U+2627 à la place du sélecteur de variante style texte "︎" U+FE0E, qui va dans tilde. ibidem
-		* Groupe 10 de "(" : Ajouter "⚚" U+269A à la place du diacritique invisible bloquant "͏" U+034F, qui va dans tilde. ibidem
-		* Groupe 10 de ")" : Redonder "⎍" U+238D à la place de l’espace nulle insécable "﻿" U+FEFF, qui va dans tilde. ibidem
-		* Groupe 3 de "-" : Ajouter "☻" U+263B à la place du signe moins "−" U+2212, qui est sur touche vive D05 et qui va dans le groupe 10 à la place du gluon "⁠" U+2060, qui va dans tilde. ibidem
+		* Groupe 10 de "%" : Ajouter le point d’interrogation dans un losange "�" U+FFFD à la place du liant "‍" U+200D, qui est sur touche vive C01. *ibidem*
+		* Groupe 10 de "€" : Redonder "⌦" U+2326 à la place du sélecteur de variante style émoji "️" U+FE0F, qui va dans tilde. *ibidem*
+		* Groupe 10 de "\\" : Redonder "⌫" U+232B à la place du sélecteur de variante nᵒ 1 "︀" U+FE00, qui va dans tilde. *ibidem*
+		* Groupe 10 de "~" : Redonder "☧" U+2627 à la place du sélecteur de variante style texte "︎" U+FE0E, qui va dans tilde. *ibidem*
+		* Groupe 10 de "(" : Ajouter "⚚" U+269A à la place du diacritique invisible bloquant "͏" U+034F, qui va dans tilde. *ibidem*
+		* Groupe 10 de ")" : Redonder "⎍" U+238D à la place de l’espace nulle insécable "﻿" U+FEFF, qui va dans tilde. *ibidem*
+		* Groupe 3 de "-" : Ajouter "☻" U+263B à la place du signe moins "−" U+2212, qui est sur touche vive D05 et qui va dans le groupe 10 à la place du gluon "⁠" U+2060, qui va dans tilde. *ibidem*
 		* Groupe 10 de "`" :
-			* Redonder "⛎" U+26CE à la place du saut de page "" U+000C, qui va dans tilde. ibidem
-			* Corriger le décompte des émojis suite à la prise en charge de "⛎" U+26CE dans les groupes des symboles. ibidem
-		* Groupe 7 de "@" : Ajouter "❂" U+2742 à la place de "⚬" U+26AC, qui va dans le groupe 7 de "{" à la place de "⚮" U+26AE, qui prend la place de "⚯" U+26AF dans le groupe 7 de "%". ibidem
+			* Redonder "⛎" U+26CE à la place du saut de page "" U+000C, qui va dans tilde. *ibidem*
+			* Corriger le décompte des émojis suite à la prise en charge de "⛎" U+26CE dans les groupes des symboles. *ibidem*
+		* Groupe 7 de "@" : Ajouter "❂" U+2742 à la place de "⚬" U+26AC, qui va dans le groupe 7 de "{" à la place de "⚮" U+26AE, qui prend la place de "⚯" U+26AF dans le groupe 7 de "%". *ibidem*
 	* Tourné :
-		* Inversé : Simplifier la saisie de "ᴓ" U+1D13, "ᴞ" U+1D1E. ibidem
+		* Inversé : Simplifier la saisie de "ᴓ" U+1D13, "ᴞ" U+1D1E. *ibidem*
 	* Tilde :
-		* Ajouter le sélecteur de variante style émoji "️" U+FE0F par "€" à la place du guillemet "”" U+201D, qui est dans accent aigu. ibidem
-		* Ajouter le sélecteur de variante nᵒ 1 "︀" U+FE00 par "\\" sur "R". ibidem
-		* Ajouter le sélecteur de variante style texte "︎" U+FE0E par "~" sur "T". ibidem
-		* Ajouter le diacritique invisible bloquant "͏" U+034F par "(" sur "D". ibidem
-		* Ajouter l’espace nulle insécable "﻿" U+FEFF par ")" sur "F". ibidem
-		* Ajouter le gluon "⁠" U+2060 par "-" sur "G". ibidem
-		* Ajouter le saut de page "" U+000C par "`" sur "N". ibidem
+		* Ajouter le sélecteur de variante style émoji "️" U+FE0F par "€" à la place du guillemet "”" U+201D, qui est dans accent aigu. *ibidem*
+		* Ajouter le sélecteur de variante nᵒ 1 "︀" U+FE00 par "\\" sur "R". *ibidem*
+		* Ajouter le sélecteur de variante style texte "︎" U+FE0E par "~" sur "T". *ibidem*
+		* Ajouter le diacritique invisible bloquant "͏" U+034F par "(" sur "D". *ibidem*
+		* Ajouter l’espace nulle insécable "﻿" U+FEFF par ")" sur "F". *ibidem*
+		* Ajouter le gluon "⁠" U+2060 par "-" sur "G". *ibidem*
+		* Ajouter le saut de page "" U+000C par "`" sur "N". *ibidem*
 	* Exposant :
 		* Suscrit et tréma : Simplifier la saisie de "ᷲ" U+1DF2, "ᷳ" U+1DF3, "ᷴ" U+1DF4. compose-2.yml [468f279](https://github.com/dispoclavier/nouvel-azerty/commit/468f2796c02050550e8559457d7c1335238df271), dead-key-convert.pl [b87cdcb](https://github.com/dispoclavier/nouvel-azerty/commit/b87cdcb4411a841a03c06d4de46faa6741d0dbf5)
-	* Brève inversée : Simplifier la saisie de "𝼀" U+1DF00. compose-2.yml [5fb7ac4](https://github.com/dispoclavier/nouvel-azerty/commit/5fb7ac46c6293796359390927c36b008851891af), ibidem
+	* Brève inversée : Simplifier la saisie de "𝼀" U+1DF00. compose-2.yml [5fb7ac4](https://github.com/dispoclavier/nouvel-azerty/commit/5fb7ac46c6293796359390927c36b008851891af), *ibidem*
 	* Indice-ou-petite-capitale :
-		* Souscrit et tourné : Simplifier la saisie de "ᫀ" U+1AC0. compose-2.yml [9cf94ec](https://github.com/dispoclavier/nouvel-azerty/commit/9cf94ec01bb853b17748bde717c2029d8cf81f68), ibidem
-		* Souscrit et inversé : Simplifier la saisie de "ʁ" U+0281, "ꜟ" U+A71F. ibidem
+		* Souscrit et tourné : Simplifier la saisie de "ᫀ" U+1AC0. compose-2.yml [9cf94ec](https://github.com/dispoclavier/nouvel-azerty/commit/9cf94ec01bb853b17748bde717c2029d8cf81f68), *ibidem*
+		* Souscrit et inversé : Simplifier la saisie de "ʁ" U+0281, "ꜟ" U+A71F. *ibidem*
 	* Barré :
-		* Groupe 2 : Redonder "≇" U+2247. ibidem
-		* Barré oblique groupes : Supprimer. ibidem
-		* Barré et drapeau : Supprimer. ibidem
+		* Groupe 2 : Redonder "≇" U+2247. *ibidem*
+		* Barré oblique groupes : Supprimer. *ibidem*
+		* Barré et drapeau : Supprimer. *ibidem*
 	* Drapeau :
 		* Étiquettes : Limiter la prise en charge aux séquences des drapeaux de l’Angleterre, de l’Écosse et du Pays de Galles, prises en charge depuis la version 6.0.0. compose-2.yml [abb51a8](https://github.com/dispoclavier/nouvel-azerty/commit/abb51a8d14e3e4ef0c4540e099050c2ef1bcd7fb)
 * Documentation :
@@ -1501,21 +1501,21 @@ Complétion de la touche morte accent aigu
 
 * Composition :
 	* Redonder les coups de glotte "ƾ" U+01BE, "Ɂ" U+0241, "ɂ" U+0242, "ʔ" U+0294, "ʕ" U+0295, "ʖ" U+0296, "ʡ" U+02A1, "ʢ" U+02A2, "ˀ" U+02C0, "ˁ" U+02C1, "ˤ" U+02E4, "𐞳" U+107B3, "𐞴" U+107B4, "𝼎" U+1DF0E. compose-1.yml [71360f5](https://github.com/dispoclavier/nouvel-azerty/commit/71360f5560e4b129e9e7fbd71e89c07423fdb723)
-	* Redonder "ŉ" U+0149 par « ¦&n ». ibidem
+	* Redonder "ŉ" U+0149 par « ¦&n ». *ibidem*
 	* Simplifier la saisie de "ɮ" U+026E, "𐞊" U+1078A, "𐞞" U+1079E. compose-1.yml [55d9730](https://github.com/dispoclavier/nouvel-azerty/commit/55d9730f97708f0748792ff365a403b8345bb482)
 	* Ajouter "⇱" U+21F1 à la place de "↸" U+21B8. compose-1.yml [b2ace6c](https://github.com/dispoclavier/nouvel-azerty/commit/b2ace6cff8d2ee232f2fcf900b2cd76caab26129)
-	* Ajouter "⇲" U+21F2. ibidem
-	* Simplifier la saisie de "⋎" U+22CE, "⋏" U+22CF, "⋔" U+22D4, "⋕" U+22D5, "⋘" U+22D8, "⋙" U+22D9, "⋞" U+22DE, "⋟" U+22DF, "⋠" U+22E0, "⋡" U+22E1. ibidem
-	* Simplifier la saisie de "⋐" U+22D0. ibidem
+	* Ajouter "⇲" U+21F2. *ibidem*
+	* Simplifier la saisie de "⋎" U+22CE, "⋏" U+22CF, "⋔" U+22D4, "⋕" U+22D5, "⋘" U+22D8, "⋙" U+22D9, "⋞" U+22DE, "⋟" U+22DF, "⋠" U+22E0, "⋡" U+22E1. *ibidem*
+	* Simplifier la saisie de "⋐" U+22D0. *ibidem*
 	* Simplifier et compléter les séquences de "⋢" U+22E2, "⋣" U+22E3, "⋤" U+22E4, "⋥" U+22E5. compose-1.yml [0236e61](https://github.com/dispoclavier/nouvel-azerty/commit/0236e61769521aa4aa1eadf7b2e6cc170cb3c6a4)
 	* Simplifier la saisie de "⋦" U+22E6, "⋧" U+22E7, "⋨" U+22E8, "⋩" U+22E9. compose-1.yml [f5a5061](https://github.com/dispoclavier/nouvel-azerty/commit/f5a5061797ce1d51f665d337c2415295bd54b3ee)
 * Transformations : Accent aigu :
 	* Redonder "Ñ" U+00D1, "ñ" U+00F1 par "È" U+00C8, "è" U+00E8. compose-2.yml [332d457](https://github.com/dispoclavier/nouvel-azerty/commit/332d457c2e4a9dd277f650e2e98c5e6c39dca85d), kbdeadtrans.c [8101eb6](https://github.com/dispoclavier/nouvel-azerty/commit/8101eb63e73531313ccbf1fd94a85bfbbea71f71)
-	* Redonder "ʔ" U+0294 par "ù" U+00F9, "Ù" U+00D9. ibidem
+	* Redonder "ʔ" U+0294 par "ù" U+00F9, "Ù" U+00D9. *ibidem*
 * Sous-variantes : Mettre à jour, corriger et compléter les fichiers d’inscription au Registre et leur mode d’emploi. windows/redispositions/readme.md alias _Scancode_Map.pdf [680a5b5](https://github.com/dispoclavier/nouvel-azerty/commit/680a5b5feff04b7baa0c21c25244ec43bb85ce6f), [25de410](https://github.com/dispoclavier/nouvel-azerty/commit/25de410b41e51c6732e63214dbc41992cab6b1a1), [135574f](https://github.com/dispoclavier/nouvel-azerty/commit/135574fd8e0ebbd460cd86a42359bd03dc844dec)
 * Documentation :
 	* Corriger les modes d’emploi. readme.md alias Mode-d-emploi-commun.pdf [0ce9a9a](https://github.com/dispoclavier/nouvel-azerty/commit/0ce9a9ab5813c366fb7fffd3592bdbe6dc9095d7), linux/Lisez-moi-svp.md, windows/Lisez-moi-svp.md [a25897e](https://github.com/dispoclavier/nouvel-azerty/commit/a25897e82e8e097f55ab01d9f54b77baf7135b5c)
-	* Corriger ou mettre à jour des annotations. compose-1.yml [71360f5](https://github.com/dispoclavier/nouvel-azerty/commit/71360f5560e4b129e9e7fbd71e89c07423fdb723), [55d9730](https://github.com/dispoclavier/nouvel-azerty/commit/55d9730f97708f0748792ff365a403b8345bb482), [874f34c](https://github.com/dispoclavier/nouvel-azerty/commit/874f34ca27fb1fa5bc712d65a5e8176a7db21e52) ; [b2ace6c](https://github.com/dispoclavier/nouvel-azerty/commit/b2ace6cff8d2ee232f2fcf900b2cd76caab26129), compose-2.yml ibidem ; kbdeadtrans.c [31c3ca4](https://github.com/dispoclavier/nouvel-azerty/commit/31c3ca4327013ff9f846ea05ec7e52348070ddef), [e3c2cda](https://github.com/dispoclavier/nouvel-azerty/commit/e3c2cda9c0b6dc70aed5b4450f4db744b9bcca23), [eddf873](https://github.com/dispoclavier/nouvel-azerty/commit/eddf873970063a0346791ed86c31810d0c65603e), dead-key-convert.pl [a2cecf8](https://github.com/dispoclavier/nouvel-azerty/commit/a2cecf8a2ba2c070bd30b6dc5a696723b7cf572f), [80b0bce](https://github.com/dispoclavier/nouvel-azerty/commit/80b0bce7e6a828a6557fde1c867fcd1429aee0a6)
+	* Corriger ou mettre à jour des annotations. compose-1.yml [71360f5](https://github.com/dispoclavier/nouvel-azerty/commit/71360f5560e4b129e9e7fbd71e89c07423fdb723), [55d9730](https://github.com/dispoclavier/nouvel-azerty/commit/55d9730f97708f0748792ff365a403b8345bb482), [874f34c](https://github.com/dispoclavier/nouvel-azerty/commit/874f34ca27fb1fa5bc712d65a5e8176a7db21e52) ; [b2ace6c](https://github.com/dispoclavier/nouvel-azerty/commit/b2ace6cff8d2ee232f2fcf900b2cd76caab26129), compose-2.yml *ibidem* ; kbdeadtrans.c [31c3ca4](https://github.com/dispoclavier/nouvel-azerty/commit/31c3ca4327013ff9f846ea05ec7e52348070ddef), [e3c2cda](https://github.com/dispoclavier/nouvel-azerty/commit/e3c2cda9c0b6dc70aed5b4450f4db744b9bcca23), [eddf873](https://github.com/dispoclavier/nouvel-azerty/commit/eddf873970063a0346791ed86c31810d0c65603e), dead-key-convert.pl [a2cecf8](https://github.com/dispoclavier/nouvel-azerty/commit/a2cecf8a2ba2c070bd30b6dc5a696723b7cf572f), [80b0bce](https://github.com/dispoclavier/nouvel-azerty/commit/80b0bce7e6a828a6557fde1c867fcd1429aee0a6)
 * Build : 6.0.10.0 [7667a1b](https://github.com/dispoclavier/nouvel-azerty/commit/7667a1b35afe593a226d9a8e4311d5df4409b32e)
 
 ## 6.0.9 (2025-10-02)
@@ -1549,7 +1549,7 @@ Complétion et simplification de séquences de composition
 	* Corriger le versionnage. kbversion-int.rc [47e62a5](https://github.com/dispoclavier/nouvel-azerty/commit/47e62a5d7d3a1c654742870a63c93f9a27dd67d3), kbversion-str.rc [a6e7acc](https://github.com/dispoclavier/nouvel-azerty/commit/a6e7acc3bfae74aeba61ad3f458153fab1408d38), kbligatures.c [ddd6cb2](https://github.com/dispoclavier/nouvel-azerty/commit/ddd6cb2f894aedd4d9334059abceec3906d37793)
 * Composition :
 	* Simplifier et compléter les séquences de "⋇" U+22C7. compose-1.yml [cbb719d](https://github.com/dispoclavier/nouvel-azerty/commit/cbb719dcb4e26e1427c91c560f03d1b1060f305b), [105f4d7](https://github.com/dispoclavier/nouvel-azerty/commit/105f4d7b68211409cdf6b24d9918f15b2f8216d6)
-	* Adapter la séquence de "🣖" U+1F8D6. ibidem
+	* Adapter la séquence de "🣖" U+1F8D6. *ibidem*
 	* Simplifier la saisie de "⋋" U+22CB, "⋌" U+22CC. compose-1.yml [a6e4f3e](https://github.com/dispoclavier/nouvel-azerty/commit/a6e4f3e56621cd22ae04ac6fd2b18ca11cdd0ca9), [248c997](https://github.com/dispoclavier/nouvel-azerty/commit/248c997805184ff64a8979987c40e0aefa547191)
 * Documentation :
 	* Mettre à jour le mode d’emploi condensé sous Windows. Lisez-moi-svp.md [059b202](https://github.com/dispoclavier/nouvel-azerty/commit/059b2023d70a48616e63f64d9133f2ad549c8992)
@@ -1573,7 +1573,7 @@ Dépannage des pilotes de disposition pour Windows, phase 1
 * Disposition : Déboguer les pilotes de disposition. kbcommon-1.c [5b92ff9](https://github.com/dispoclavier/nouvel-azerty/commit/5b92ff973eb61eb4f057e47067788ac9af16e4c5), kbcommon-2.c, kbcommon-3.c, kbfrFRs-allo.c, kbbrFRs-allo.c, kbfrAFs-allo.c, kbfrPFs-allo.c, kbfrFRsr-allo.c [d66813e](https://github.com/dispoclavier/nouvel-azerty/commit/d66813e13e185a062389f6cc41d7a837b999ba4b), kbcommon-2.c, kbcommon-3.c [f077167](https://github.com/dispoclavier/nouvel-azerty/commit/f0771674b25954f226f6daaa225dc6c88d5e6800)
 * Transformations :
 	* Accent aigu : Remplacer "▾" U+25BE par "▿" U+25BF. compose-2.yml [356c03d](https://github.com/dispoclavier/nouvel-azerty/commit/356c03d251ee21812dadbb54f289635c63c5c2cb)
-	* Tréma : Remplacer "▿" U+25BF par "▾" U+25BE. ibidem
+	* Tréma : Remplacer "▿" U+25BF par "▾" U+25BE. *ibidem*
 * Documentation :
 	* Corriger et mettre à jour le tableau des symboles mathématiques. compose-1.yml [4918828](https://github.com/dispoclavier/nouvel-azerty/commit/4918828f7c5561395eff70574214f178a59c1a7d), generate-math-table.pl [3e7a66b](https://github.com/dispoclavier/nouvel-azerty/commit/3e7a66b0bd107a875c2e9bbdb434fa00df888401), [b666539](https://github.com/dispoclavier/nouvel-azerty/commit/b666539125003ae72efe050c0247e1b5157fa8a1)
 	* Mettre à jour les bogues connus, section Bogue des touches mortes. kbcommon.c [9fd4717](https://github.com/dispoclavier/nouvel-azerty/commit/9fd47172e75fbbb140d6201bde2c47660a53a22e), kbcommon-1.c [5b92ff9](https://github.com/dispoclavier/nouvel-azerty/commit/5b92ff973eb61eb4f057e47067788ac9af16e4c5)
@@ -1594,13 +1594,13 @@ Meilleure personnalisabilité sous Linux
 * Disposition :
 	* Sous Windows :
 		* Mettre le numéro de version sur AltGr + Échap au lieu de Maj + AltFr + Échap. kbligatures.c [c3f0eaa](https://github.com/dispoclavier/nouvel-azerty/commit/c3f0eaad69f3e9682c8d78267e589bdca4b822b4), [45745ef](https://github.com/dispoclavier/nouvel-azerty/commit/45745ef6070308f8621a0705428f4d7d87bc4d2a), kbcommon.c [07258e5](https://github.com/dispoclavier/nouvel-azerty/commit/07258e573fa5652614c4f32870ccc254d10acfcf), [45745ef](https://github.com/dispoclavier/nouvel-azerty/commit/45745ef6070308f8621a0705428f4d7d87bc4d2a)
-		* Mettre l’identifiant de variante sur Maj + AltGr + Échap au lieu de AltFr + Échap. ibidem
+		* Mettre l’identifiant de variante sur Maj + AltGr + Échap au lieu de AltFr + Échap. *ibidem*
 	* Sous Linux :
 		* Égaliser avec Windows. dispocla.cpp, dispocla_perso.cpp [e6e59c6](https://github.com/dispoclavier/nouvel-azerty/commit/e6e59c6c4a7acff254bafa4aff2f00104936bd6e), [b7f2877](https://github.com/dispoclavier/nouvel-azerty/commit/b7f287736e5314121bac59a1a0a9c86ad155d560)
-		* Redonder la bascule VerrMod sur VerrCap en AltGr (et en Maj, et en AltFr). ibidem
+		* Redonder la bascule VerrMod sur VerrCap en AltGr (et en Maj, et en AltFr). *ibidem*
 * Composition :
 	* Prendre en charge "𜻰" U+1CEF0, "🣐" U+1F8D0, "🣑" U+1F8D1, "🣒" U+1F8D2, "🣓" U+1F8D3, "🣔" U+1F8D4, "🣕" U+1F8D5, "🣖" U+1F8D6, "🣗" U+1F8D7, "🣘" U+1F8D8. compose-1.yml [cfb3322](https://github.com/dispoclavier/nouvel-azerty/commit/cfb33228ba6a6eab4535eea80e31f1eaaa641f68)
-	* Adapter les séquences de "⇌" U+21CC. ibidem
+	* Adapter les séquences de "⇌" U+21CC. *ibidem*
 	* Rendre les séquences de "˧" U+02E7, "˨" U+02E8, "꜔" U+A714, "꜕" U+A715 sensibles à la casse. compose-1.yml [b692f9f](https://github.com/dispoclavier/nouvel-azerty/commit/b692f9f4d8c14c80b585d5b3228c3ba0989a6f43)
 	* Compléter et simplifier les séquences des taquets et tourniquets :
 		* Compléter et simplifier les séquences de "⊢" U+22A2, "⊣" U+22A3, "⟘" U+27D8, "⟙" U+27D9, "⫟" U+2ADF, "⫠" U+2AE0. compose-1.yml [eadda4a](https://github.com/dispoclavier/nouvel-azerty/commit/eadda4a3deedae6725f28b3c6cd110e1cb1952f2), [f4b2648](https://github.com/dispoclavier/nouvel-azerty/commit/f4b26481b1db8da576dfe92a35e42180103fa0d5)
@@ -1612,7 +1612,7 @@ Meilleure personnalisabilité sous Linux
 	* Tilde : Redonder "⟦" U+27E6, "⟧" U+27E7 par "[", "]". compose-2.yml [8b9bafe](https://github.com/dispoclavier/nouvel-azerty/commit/8b9bafe6cec762e5fa7879f0da9d176e3879b7e1), kbdeadtrans.c [c3f0eaa](https://github.com/dispoclavier/nouvel-azerty/commit/c3f0eaad69f3e9682c8d78267e589bdca4b822b4)
 	* Accent aigu :
 		* Redonder "⟦" U+27E6 par "/". compose-2.yml [9c63e6a](https://github.com/dispoclavier/nouvel-azerty/commit/9c63e6ab3187d1f0eb6d8a776ee5b3a0a0adf765), kbdeadtrans.c [c3f0eaa](https://github.com/dispoclavier/nouvel-azerty/commit/c3f0eaad69f3e9682c8d78267e589bdca4b822b4)
-		* Redonder "⟧" U+27E7 par "\\", "·" U+00B7. ibidem, compose-2.yml [a0c8e36](https://github.com/dispoclavier/nouvel-azerty/commit/a0c8e36296ef2edf98a478d5d92da46c8fedfc1a), dead-key-convert.pl [c61f541](https://github.com/dispoclavier/nouvel-azerty/commit/c61f541e3ac94b6958a25853622b571a3434d014), kbdeadtrans.c [45745ef](https://github.com/dispoclavier/nouvel-azerty/commit/45745ef6070308f8621a0705428f4d7d87bc4d2a)
+		* Redonder "⟧" U+27E7 par "\\", "·" U+00B7. *ibidem*, compose-2.yml [a0c8e36](https://github.com/dispoclavier/nouvel-azerty/commit/a0c8e36296ef2edf98a478d5d92da46c8fedfc1a), dead-key-convert.pl [c61f541](https://github.com/dispoclavier/nouvel-azerty/commit/c61f541e3ac94b6958a25853622b571a3434d014), kbdeadtrans.c [45745ef](https://github.com/dispoclavier/nouvel-azerty/commit/45745ef6070308f8621a0705428f4d7d87bc4d2a)
 		* Redonder "▾" U+25BE par "@". compose-2.yml [830be4e](https://github.com/dispoclavier/nouvel-azerty/commit/830be4e353edf07472cce9139ec7605e193c7414)
 	* Rond en chef : Redonder "⋆" U+22C6 par "8" à la place de "°" U+00B0, qui est par "0". compose-2.yml [f805702](https://github.com/dispoclavier/nouvel-azerty/commit/f8057023b693a6d36f01bae00d970902c0f9482e), kbdeadtrans.c [a0ce66e](https://github.com/dispoclavier/nouvel-azerty/commit/a0ce66e9b9f60f5b40ec6017a24fa62ce9962572)
 	* Accent circonflexe : Redonder "⍽" U+237D par "@". compose-2.yml [830be4e](https://github.com/dispoclavier/nouvel-azerty/commit/830be4e353edf07472cce9139ec7605e193c7414)
@@ -1640,12 +1640,12 @@ Rectification et simplification de séquences de composition
 
 * Disposition : Variantes pour la Polynésie :
 	* Mettre "ʻ" U+02BB en Minuscule sur E01 à la place de "²" U+00B2, qui est sur Maj + AltFr + 2 et dans accent circonflexe par "2". dispocla.cpp [ebd6683](https://github.com/dispoclavier/nouvel-azerty/commit/ebd6683497f3f8ddf3e11c94ee3710cfe3385333), compose-2.yml [844c0bf](https://github.com/dispoclavier/nouvel-azerty/commit/844c0bfc11f01c55c2e16c92c43a55cf03848319), compose-3.yml [3d8f321](https://github.com/dispoclavier/nouvel-azerty/commit/3d8f321bad3f40336de986504ae0534da8c5584f), kbfrPFs.C, kbfrPFs.klc, kbdeadtrans.c [0ff59d7](https://github.com/dispoclavier/nouvel-azerty/commit/0ff59d70f0d619a9e95b05284025ee8128e132c5)
-	* Rajouter "―" U+2015 en Majuscule sur E08 à la place de "ʻ" U+02BB, qui va sur E01. ibidem
-	* Ajouter "ʼ" U+02BC en Majuscule sur E01 à la place de "³" U+00B3, qui est sur Maj + AltFr + 3 et dans accent circonflexe par "3". ibidem
+	* Rajouter "―" U+2015 en Majuscule sur E08 à la place de "ʻ" U+02BB, qui va sur E01. *ibidem*
+	* Ajouter "ʼ" U+02BC en Majuscule sur E01 à la place de "³" U+00B3, qui est sur Maj + AltFr + 3 et dans accent circonflexe par "3". *ibidem*
 * Composition :
 	* Changer la séquence de "⎋" U+238B de « ¦es » en « ¦esc ». compose-1.yml [94916d7](https://github.com/dispoclavier/nouvel-azerty/commit/94916d75a177870fbfebf901c9c179a0df22bd05)
-	* Changer la séquence de "℮" U+212E de « ¦␣e » en « ¦est ». ibidem
-	* Simplifier, corriger ou compléter les séquences de "∋" U+220B, "∌" U+220C, "∍" U+220D, "≞" U+225E, "≟" U+225F, "≡" U+2261, "≢" U+2262, "≣" U+2263, "≨" U+2268, "≩" U+2269, "≭" U+226D, "≰" U+2270, "≱" U+2271, "≴" U+2274, "≵" U+2275, "≸" U+2278, "≹" U+2279, "⊀" U+2280, "⊁" U+2281, "⊃" U+2283, "⊅" U+2285, "⊇" U+2287, "⊉" U+2289, "⊐" U+2290, "⊒" U+2292, "⟄" U+27C4, "⥻" U+297B, "⋥" U+22E5, "⟄" U+27C4, "⟉" U+27C9. ibidem
+	* Changer la séquence de "℮" U+212E de « ¦␣e » en « ¦est ». *ibidem*
+	* Simplifier, corriger ou compléter les séquences de "∋" U+220B, "∌" U+220C, "∍" U+220D, "≞" U+225E, "≟" U+225F, "≡" U+2261, "≢" U+2262, "≣" U+2263, "≨" U+2268, "≩" U+2269, "≭" U+226D, "≰" U+2270, "≱" U+2271, "≴" U+2274, "≵" U+2275, "≸" U+2278, "≹" U+2279, "⊀" U+2280, "⊁" U+2281, "⊃" U+2283, "⊅" U+2285, "⊇" U+2287, "⊉" U+2289, "⊐" U+2290, "⊒" U+2292, "⟄" U+27C4, "⥻" U+297B, "⋥" U+22E5, "⟄" U+27C4, "⟉" U+27C9. *ibidem*
 * Transformations : Touche morte groupe : Groupe 1 : Supprimer "―" U+2015 par "ʻ" U+02BB, qui ne prend plus la place de "―" U+2015 sur les variantes pour la Polynésie. compose-2.yml [844c0bf](https://github.com/dispoclavier/nouvel-azerty/commit/844c0bfc11f01c55c2e16c92c43a55cf03848319), kbdeadtrans.c [0ff59d7](https://github.com/dispoclavier/nouvel-azerty/commit/0ff59d70f0d619a9e95b05284025ee8128e132c5)
 * Documentation : Mettre à jour et déboguer les modes d’emploi :
 	* Commun : readme.md [d66b174](https://github.com/dispoclavier/nouvel-azerty/commit/d66b1747204665b2f7a6ed60d075da06bce85356)
@@ -1661,7 +1661,7 @@ Rectification et simplification de séquences de composition
 * Disposition :
 	* Variantes :
 		* Ajouter la variante Polynésie française AZERTY sous Windows. kbfrPFs.C, kbfrPFs.klc, kbcomazerty.c [f3c0922](https://github.com/dispoclavier/nouvel-azerty/commit/f3c09220211458f3bf009d5e8a308749c79bec79), kbcomredispo.c [4e0f39e](https://github.com/dispoclavier/nouvel-azerty/commit/4e0f39ea52ccda80d6052c4e2928a12b859daace)
-		* Ajouter la variante Afrique francophone AZERTY sous Windows. kbfrAFs.C, kbfrAFs.klc ibidem
+		* Ajouter la variante Afrique francophone AZERTY sous Windows. kbfrAFs.C, kbfrAFs.klc *ibidem*
 * Composition :
 	* Simplifier, corriger ou compléter les séquences de "∱" U+2231, "∲" U+2232, "∳" U+2233, "∴" U+2234, "∵" U+2235. compose-1.yml [6bf5037](https://github.com/dispoclavier/nouvel-azerty/commit/6bf5037c7b71fe8c493e5143aab88cf68880a814)
 	* Simplifier, corriger ou compléter les séquences de "∷" U+2237, "∹" U+2239, "∺" U+223A, "∻" U+223B, "∾" U+223E, "∿" U+223F, "≀" U+2240, "≂" U+2242, "≋" U+224B, "≎" U+224E, "≎" U+224E, "≒" U+2252, "≓" U+2253, "≔" U+2254, "≕" U+2255, "≖" U+2256, "≗" U+2257, "≘" U+2258, "≙" U+2259, "≙" U+2259, "≚" U+225A, "≛" U+225B, "≝" U+225D. compose-1.yml [3f9ab87](https://github.com/dispoclavier/nouvel-azerty/commit/3f9ab8791478048f0e4f3b90bd02f53d1a2d023d)
@@ -1681,50 +1681,50 @@ Dans réfléchi, "ʕ" U+0295 est désormais par "G" au lieu de "q"
 	* Groupes des lettres :
 		* Groupe 4 :
 			* Ajouter "꟒" U+A7D2 par "T". compose-3.yml [58a2c65](https://github.com/dispoclavier/nouvel-azerty/commit/58a2c650268a292feec3253470ba967625960d47)
-			* Par "t", faire suivre "ꟓ" U+A7D3 du groupe 11 par "T" à la place de "ʨ" U+02A8, qui va par "C". ibidem
-			* Ajouter "꟔" U+A7D4 par "W". ibidem
-			* Permuter "ꟕ" U+A7D5 du groupe 11 et "ʍ" U+028D du groupe 4. ibidem
-		* Groupes 3 et 5 : Permuter "Ꟃ" U+A7C2 et "Ƿ" U+01F7, "ꟃ" U+A7C3 et "ƿ" U+01BF. ibidem
+			* Par "t", faire suivre "ꟓ" U+A7D3 du groupe 11 par "T" à la place de "ʨ" U+02A8, qui va par "C". *ibidem*
+			* Ajouter "꟔" U+A7D4 par "W". *ibidem*
+			* Permuter "ꟕ" U+A7D5 du groupe 11 et "ʍ" U+028D du groupe 4. *ibidem*
+		* Groupes 3 et 5 : Permuter "Ꟃ" U+A7C2 et "Ƿ" U+01F7, "ꟃ" U+A7C3 et "ƿ" U+01BF. *ibidem*
 	* Exposant :
 		* Ajouter "꟱" U+A7F1 par "S". compose-2.yml [9440bdb](https://github.com/dispoclavier/nouvel-azerty/commit/9440bdbb9be8eb9ced2e995155341b5c724e7d61)
 		* Suscrit :
-			* Ajouter "᫙" U+1AD9 par "D", "᫚" U+1ADA par "B". ibidem
-			* Ajouter "᫛" U+1ADB par "0", "᫠" U+1AE0 par "4", "᫡" U+1AE1 par "6". ibidem
-			* Ajouter "᫤" U+1AE4 par "C", "᫫" U+1AEB par "F". ibidem
-			* Groupe 1 : Ajouter "᫥" U+1AE5 par "m", "᫧" U+1AE7 par "M", "᫩" U+1AE9 par "c", "᫪" U+1AEA par "f", "᫫" U+1AEB par "F". ibidem
-	* Tourné : Ajouter "᫣" U+1AE3 par "p". ibidem
+			* Ajouter "᫙" U+1AD9 par "D", "᫚" U+1ADA par "B". *ibidem*
+			* Ajouter "᫛" U+1ADB par "0", "᫠" U+1AE0 par "4", "᫡" U+1AE1 par "6". *ibidem*
+			* Ajouter "᫤" U+1AE4 par "C", "᫫" U+1AEB par "F". *ibidem*
+			* Groupe 1 : Ajouter "᫥" U+1AE5 par "m", "᫧" U+1AE7 par "M", "᫩" U+1AE9 par "c", "᫪" U+1AEA par "f", "᫫" U+1AEB par "F". *ibidem*
+	* Tourné : Ajouter "᫣" U+1AE3 par "p". *ibidem*
 	* Réfléchi :
-		* Changer le caractère de base de "ʕ" U+0295 de "q" en "G". ibidem
+		* Changer le caractère de base de "ʕ" U+0295 de "q" en "G". *ibidem*
 		* Ajouter "꟎" U+A7CE par "Q" à la place de "ʢ" U+02A2, qui va dans réfléchi rayé par "q"
-		* Ajouter "꟏" U+A7CF par "q" à la place de "ʕ" U+0295, qui va par "G". ibidem
-		* Réfléchi rayé : Ajouter pour "ʢ" U+02A2, qui était dans réfléchi par "Q". ibidem
+		* Ajouter "꟏" U+A7CF par "q" à la place de "ʕ" U+0295, qui va par "G". *ibidem*
+		* Réfléchi rayé : Ajouter pour "ʢ" U+02A2, qui était dans réfléchi par "Q". *ibidem*
 	* Tilde :
-		* Ajouter "͌" U+034C par "=" à la place de "͠" U+0360, qui est par "—" U+2014 et par "$". ibidem
-		* Changer le caractère de base ASCII de "͠" U+0360 de "=" en "$". ibidem
-	* Point en chef > Ligne verticale en chef : Ajouter "᫐" U+1AD0, "᫑" U+1AD1, "᫒" U+1AD2, "᫓" U+1AD3, "᫔" U+1AD4, "᫕" U+1AD5, "᫖" U+1AD6, "᫗" U+1AD7 par les touches mortes impliquées suivies d’espace. ibidem
-	* Symbole monétaire > Symbole monétaire étendu : Ajouter "⃁" U+20C1 par "S" à la place de "₷" U+20B7, qui est par "s". ibidem
+		* Ajouter "͌" U+034C par "=" à la place de "͠" U+0360, qui est par "—" U+2014 et par "$". *ibidem*
+		* Changer le caractère de base ASCII de "͠" U+0360 de "=" en "$". *ibidem*
+	* Point en chef > Ligne verticale en chef : Ajouter "᫐" U+1AD0, "᫑" U+1AD1, "᫒" U+1AD2, "᫓" U+1AD3, "᫔" U+1AD4, "᫕" U+1AD5, "᫖" U+1AD6, "᫗" U+1AD7 par les touches mortes impliquées suivies d’espace. *ibidem*
+	* Symbole monétaire > Symbole monétaire étendu : Ajouter "⃁" U+20C1 par "S" à la place de "₷" U+20B7, qui est par "s". *ibidem*
 	* Brève inversée :
-		* Changer le caractère de base ASCII de "͡" U+0361 de "=" en "$". ibidem
-		* Brève inversée souscrite : Changer le caractère de base ASCII de "᷼" U+1DFC de "=" en "$". ibidem
+		* Changer le caractère de base ASCII de "͡" U+0361 de "=" en "$". *ibidem*
+		* Brève inversée souscrite : Changer le caractère de base ASCII de "᷼" U+1DFC de "=" en "$". *ibidem*
 	* Brève :
-		* Changer le caractère de base ASCII de "͝" U+035D de "=" en "$". ibidem
-		* Brève souscrite : Changer le caractère de base ASCII de "͜" U+035C de "=" en "$". ibidem
-	* Rayé > Raie haute : Ajouter "᫢" U+1AE2 par espace à la place de "͆" U+0346, qui est dans le groupe 5 de "P". ibidem
+		* Changer le caractère de base ASCII de "͝" U+035D de "=" en "$". *ibidem*
+		* Brève souscrite : Changer le caractère de base ASCII de "͜" U+035C de "=" en "$". *ibidem*
+	* Rayé > Raie haute : Ajouter "᫢" U+1AE2 par espace à la place de "͆" U+0346, qui est dans le groupe 5 de "P". *ibidem*
 	* Indice-ou-petite-capitale > Souscrit :
-		* Redonder "̼" U+033C par "m". ibidem
-		* Ajouter "᫦" U+1AE6 par "M". ibidem
+		* Redonder "̼" U+033C par "m". *ibidem*
+		* Ajouter "᫦" U+1AE6 par "M". *ibidem*
 	* Macron :
-		* Ajouter "᫘" U+1AD8 par les touches mortes impliquées suivies d’espace. ibidem
-		* Changer le caractère de base ASCII de "͞" U+035E de "=" en "$". ibidem
-		* Macron souscrit : Changer le caractère de base ASCII de "͟" U+035F de "=" en "$". ibidem
+		* Ajouter "᫘" U+1AD8 par les touches mortes impliquées suivies d’espace. *ibidem*
+		* Changer le caractère de base ASCII de "͞" U+035E de "=" en "$". *ibidem*
+		* Macron souscrit : Changer le caractère de base ASCII de "͟" U+035F de "=" en "$". *ibidem*
 	* Accent circonflexe :
-		* Supprimer "ſ" U+017F par "$". ibidem
-		* Changer le caractère de base ASCII de "᷍" U+1DCD de "=" en "$". ibidem
-	* Hatchek : Ajouter "᫏" U+1ACF par "w". ibidem
-	* Drapeau : Ajouter "᫨" U+1AE8 par espace à la place de "͇" U+0347, qui va en double frappe à la place de "͌" U+034C, qui va dans tilde par "=". ibidem
+		* Supprimer "ſ" U+017F par "$". *ibidem*
+		* Changer le caractère de base ASCII de "᷍" U+1DCD de "=" en "$". *ibidem*
+	* Hatchek : Ajouter "᫏" U+1ACF par "w". *ibidem*
+	* Drapeau : Ajouter "᫨" U+1AE8 par espace à la place de "͇" U+0347, qui va en double frappe à la place de "͌" U+034C, qui va dans tilde par "=". *ibidem*
 	* Tréma :
-		* Ajouter "᫜" U+1ADC par "^". ibidem
-		* Tréma souscrit : Ajouter "᫝" U+1ADD par "*". ibidem
+		* Ajouter "᫜" U+1ADC par "^". *ibidem*
+		* Tréma souscrit : Ajouter "᫝" U+1ADD par "*". *ibidem*
 * Documentation : Convertir le Démarrage-rapide.txt de texte brut en Markdown et le fournir en PDF. Démarrage-rapide.md [8d3d6e1](https://github.com/dispoclavier/nouvel-azerty/commit/8d3d6e17721137c34753a90b8b0e1c89f211159a)
 
 ## 6.0.3 (2025-08-24)
@@ -1736,7 +1736,7 @@ Débogage de 2 touches AZERTY sous Windows
 * Disposition :
 	* Déboguer les touches E07 et E08 par rapport au verrouillage des capitales. kbfrFRs.klc [ac61bdd](https://github.com/dispoclavier/nouvel-azerty/commit/ac61bdd8d23a011b85ef3f30416531af1a8f8ff7), kbfrFRs.C [9a345fe](https://github.com/dispoclavier/nouvel-azerty/commit/9a345fe47ba09516e0fad02197433e4e9a43e7fc)
 	* (AltGr +) AltFr + AltEm (+ AltMa) : Redonder le gluon U+2060 sur la barre d’espace. kbfrFRs.C [454cec1](https://github.com/dispoclavier/nouvel-azerty/commit/454cec12f53328113cde8017d9b1ccafcb19506c), kbfrFRsr.C [26edd8e](https://github.com/dispoclavier/nouvel-azerty/commit/26edd8ea8ea5e92832e32cf74dd5204d9aceb57e)
-	* Simplifier le code source des séquences. ibidem, kbfrFRs.C, kbligatures.c, kbligazerty.c [2446f85](https://github.com/dispoclavier/nouvel-azerty/commit/2446f85262e50a1051eb4acca84cfd2970109af1), kbfrFRsr.C, kbligqzjfgy.c [89205d9](https://github.com/dispoclavier/nouvel-azerty/commit/89205d9f64cec8da6cbc074812c10a350a33b523)
+	* Simplifier le code source des séquences. *ibidem*, kbfrFRs.C, kbligatures.c, kbligazerty.c [2446f85](https://github.com/dispoclavier/nouvel-azerty/commit/2446f85262e50a1051eb4acca84cfd2970109af1), kbfrFRsr.C, kbligqzjfgy.c [89205d9](https://github.com/dispoclavier/nouvel-azerty/commit/89205d9f64cec8da6cbc074812c10a350a33b523)
 	* Variantes régionales :
 		* Compléter la simplification du code source. kbfrFRs.C, kbcommon.c [7c4f414](https://github.com/dispoclavier/nouvel-azerty/commit/7c4f414fd50b1a72ffe4ec94570349f1d0318309), kbfrFRsr.C [bb33ef4](https://github.com/dispoclavier/nouvel-azerty/commit/bb33ef48fbd1c709197647c96ea90e268cc1a1cb) ; kbfrFRs.C, kbcommon.c, kbcomazerty.c, kbligatures.c [b092d35](https://github.com/dispoclavier/nouvel-azerty/commit/b092d3571b0bd49b9af985cb6a509d2e1ab24062), kbfrFRsr.C, kbcomqzjfgy.c [c79e328](https://github.com/dispoclavier/nouvel-azerty/commit/c79e328c434145357b2f71733761aa8474381e63)
 			* Renommer kbfrFRs.H en kbazerty.h. kbazerty.h [48cd71b](https://github.com/dispoclavier/nouvel-azerty/commit/48cd71b279c87423b24f71a78f89ad4f109bf486), kbfrFRs.C [9a345fe](https://github.com/dispoclavier/nouvel-azerty/commit/9a345fe47ba09516e0fad02197433e4e9a43e7fc)
@@ -1768,27 +1768,27 @@ Des touches mortes simplifiées
 * Transformations :
 	* Tourné et boucle : Simplifier la saisie de "𝼍" U+1DF0D. compose-2.yml [152a0c5](https://github.com/dispoclavier/nouvel-azerty/commit/152a0c5ad60b1800779926ce7d548ac729e187c6)
 	* Inversé et groupe 1 :
-		* Simplifier la saisie de "ᴒ" U+1D12. ibidem
-		* Simplifier la saisie de "℧" U+2127. ibidem
-	* Inversé et boucle : Simplifier la saisie de "𝼎" U+1DF0E. ibidem
+		* Simplifier la saisie de "ᴒ" U+1D12. *ibidem*
+		* Simplifier la saisie de "℧" U+2127. *ibidem*
+	* Inversé et boucle : Simplifier la saisie de "𝼎" U+1DF0E. *ibidem*
 	* Rayé et boucle : Simplifier "𝼌" U+1DF0C. compose-2.yml [036d33d](https://github.com/dispoclavier/nouvel-azerty/commit/036d33d02386ee5ca662bdacd7df0829dd018014)
 	* Exposant inversé : Simplifier la saisie de "ʶ" U+02B6, "ᵙ" U+1D59, "ꜞ" U+A71E. compose-2.yml [269d887](https://github.com/dispoclavier/nouvel-azerty/commit/269d8879c35021d3538e23bce138e7c81de71483)
-	* Suscrit et cédille : Simplifier la saisie de "ᷗ" U+1DD7. ibidem
-	* Suscrit et tréma : Simplifier la saisie de "ᷲ" U+1DF2, "ᷳ" U+1DF3, "ᷴ" U+1DF4. ibidem
-	* Exposant tourné crochet rétroflexe : Simplifier la saisie de "𐞧" U+107A7. ibidem
-	* Exposant tourné sanglé : Corriger puis simplifier la saisie de "𐞡" U+107A1. ibidem
-	* Exposant réfléchi rayé : Simplifier la saisie de "𐞴" U+107B4. ibidem
-	* Exposant crosse crochet rétroflexe : Simplifier la saisie de "𐞍" U+1078D. ibidem
-	* Exposant crochet rétroflexe sanglé : Simplifier la saisie de "𐞝" U+1079D. ibidem
-	* Exposant petite capitale crosse : Simplifier la saisie de "𐞔" U+10794. ibidem
-	* Exposant petite capitale sanglée : Corriger puis simplifier la saisie de "𐞜" U+1079C. ibidem
-	* Exposant petite capitale rayée : Simplifier la saisie de "ᶧ" U+1DA7. ibidem
-	* Exposant barré : Simplifier la saisie de "𐞢" U+107A2. ibidem
+	* Suscrit et cédille : Simplifier la saisie de "ᷗ" U+1DD7. *ibidem*
+	* Suscrit et tréma : Simplifier la saisie de "ᷲ" U+1DF2, "ᷳ" U+1DF3, "ᷴ" U+1DF4. *ibidem*
+	* Exposant tourné crochet rétroflexe : Simplifier la saisie de "𐞧" U+107A7. *ibidem*
+	* Exposant tourné sanglé : Corriger puis simplifier la saisie de "𐞡" U+107A1. *ibidem*
+	* Exposant réfléchi rayé : Simplifier la saisie de "𐞴" U+107B4. *ibidem*
+	* Exposant crosse crochet rétroflexe : Simplifier la saisie de "𐞍" U+1078D. *ibidem*
+	* Exposant crochet rétroflexe sanglé : Simplifier la saisie de "𐞝" U+1079D. *ibidem*
+	* Exposant petite capitale crosse : Simplifier la saisie de "𐞔" U+10794. *ibidem*
+	* Exposant petite capitale sanglée : Corriger puis simplifier la saisie de "𐞜" U+1079C. *ibidem*
+	* Exposant petite capitale rayée : Simplifier la saisie de "ᶧ" U+1DA7. *ibidem*
+	* Exposant barré : Simplifier la saisie de "𐞢" U+107A2. *ibidem*
 	* Grec polytonique : Ajourner la prise en charge sous Windows. dead-key-convert.pl [f422ee2](https://github.com/dispoclavier/nouvel-azerty/commit/f422ee268e130436b0d9b2da349ddc04296998dd)
 * Documentation :
 	* Déboguer la symétrisation des touches mortes. compose-2.yml [269d887](https://github.com/dispoclavier/nouvel-azerty/commit/269d8879c35021d3538e23bce138e7c81de71483)
 	* Corriger une annotation. compose-2.yml [68652c1](https://github.com/dispoclavier/nouvel-azerty/commit/68652c1fe505832e5710194dbb029d0a3a55e923)
-	* Déplacer 2 sous-sections. ibidem
+	* Déplacer 2 sous-sections. *ibidem*
 	* Déplacer 2 sous-sections. compose-2.yml [241ced3](https://github.com/dispoclavier/nouvel-azerty/commit/241ced375485ba550814c929fea021a2c989320e)
 	* Corriger des annotations. compose-2.yml [152a0c5](https://github.com/dispoclavier/nouvel-azerty/commit/152a0c5ad60b1800779926ce7d548ac729e187c6), [036d33d](https://github.com/dispoclavier/nouvel-azerty/commit/036d33d02386ee5ca662bdacd7df0829dd018014), [052452c](https://github.com/dispoclavier/nouvel-azerty/commit/052452c7ad675cf414514b0f693b5090d8a0b6f8)
 	* Corriger et compléter des annotations. compose-1.yml [a9f732a](https://github.com/dispoclavier/nouvel-azerty/commit/a9f732a6441200a1b824df997a93b9b87b48e290), compose-2.yml [e2c728b](https://github.com/dispoclavier/nouvel-azerty/commit/e2c728bb273d93813bd687269778dbdc2e65282c), compose-3.yml [5795e3b](https://github.com/dispoclavier/nouvel-azerty/commit/5795e3b373162fefc7d9a7d4395299b1d9ecf5a8)
@@ -1800,8 +1800,8 @@ Débogage du niveau Maj + AltEm + AltMa
 * Disposition :
 	* Niveau Maj + AltEm + AltMa :
 		* Déboguer par rapport à la bascule VerrMod. kbfrFRs.C [d4d7bc1](https://github.com/dispoclavier/nouvel-azerty/commit/d4d7bc1305c97a80bdcd9cac1924bbb292ebd6b6), kbfrFRsr.C [5b3c05d](https://github.com/dispoclavier/nouvel-azerty/commit/5b3c05dfa4e52bb1264c80157e19631a1d99a7a8)
-		* Doubler les touches de la colonne 02 (en panne) dans les colonnes 11 (rangées C, D, E) ou 07 (rangée B). ibidem
-	* Niveau AltGr + AltEm + AltMa : Maintenir les majuscules du niveau Maj + AltEm + AltMa. ibidem
+		* Doubler les touches de la colonne 02 (en panne) dans les colonnes 11 (rangées C, D, E) ou 07 (rangée B). *ibidem*
+	* Niveau AltGr + AltEm + AltMa : Maintenir les majuscules du niveau Maj + AltEm + AltMa. *ibidem*
 * Documentation :
 	* Mettre à jour le mode d’emploi. windows/readme.md alias Mode-d-emploi-sous-Windows.md [d223b29](https://github.com/dispoclavier/nouvel-azerty/commit/d223b292108c9c17affc87ac9c9aa8354c4750e1)
 	* Mettre à jour les tableaux de touches mortes. generate-deadkey-tables.pl [85f388a](https://github.com/dispoclavier/nouvel-azerty/commit/85f388a4dff37f7091056bbf9e663cd3de9ca0fd)
@@ -1833,50 +1833,50 @@ Aide à la production autonome de pilotes personnalisés et d’installateurs so
 	* Touches B08 et B10 :
 		* Mode français :
 			* Permuter le point d’exclamation et le point-virgule espacés en Maj, et non espacés en AltFr et en Maj + AltFr, pour les remettre sur leurs touches historiques. dispocla.cpp [82e9d24](https://github.com/dispoclavier/nouvel-azerty/commit/82e9d2491813bdd5b6fa34996bd8423d4e437765), kbfrFRs.klc [296e005](https://github.com/dispoclavier/nouvel-azerty/commit/296e005d99eb73fa0369cb21ff3ee77ffd0bfa21), kbfrFRsr.klc [cce59f2](https://github.com/dispoclavier/nouvel-azerty/commit/cce59f2df32436404dcb1d17d71e4e3ac8789605), kbfrFRs.C [f49c397](https://github.com/dispoclavier/nouvel-azerty/commit/f49c3976e715eb76d64b06b9e4b979606cc2d3d8), kbfrFRsr.C [2421757](https://github.com/dispoclavier/nouvel-azerty/commit/2421757a63fcf19113c305fccb1c50ac60441306), nouvel-azerty.json [1dc6f5c](https://github.com/dispoclavier/nouvel-azerty/commit/1dc6f5c49de31a689fe36012294e698763f5dd1f), nouvel-azerty-verrcap.json [e27cd0d](https://github.com/dispoclavier/nouvel-azerty/commit/e27cd0d70b75ae3af1a21f5f4cb2e6a17099ce04), nouvel-azerty-verrmod.json [c2997e3](https://github.com/dispoclavier/nouvel-azerty/commit/c2997e3895081e3a6c46d303204b3b87b68943c6), nouvel-azerty-verrmod-verrcap.json [de7a668](https://github.com/dispoclavier/nouvel-azerty/commit/de7a668dc1ea5899567c5fee98bb71c95db27308), qzjfgy.json [7488861](https://github.com/dispoclavier/nouvel-azerty/commit/7488861e9a10760a0ab6a618ee1fa56cef32982d)
-			* Disposition de base et variantes AZERTY : Mettre le point médian "·" U+00B7 sur touche vive en Minuscule sur B10 à la place de la contre-oblique "\\" U+005C, qui est sur AltGr + R. ibidem, dispocla.cpp [a77cafe](https://github.com/dispoclavier/nouvel-azerty/commit/a77cafe29f357d26e69ebbe17495096a554237da)
-			* En AltGr, laisser "§" U+00A7 sur B10 pour la rétrocompatibilité, et "!" U+0021 sur B08 pour la synergie avec "<" U+003C, plutôt que d’y faire suivre ";" U+003B. ibidem
+			* Disposition de base et variantes AZERTY : Mettre le point médian "·" U+00B7 sur touche vive en Minuscule sur B10 à la place de la contre-oblique "\\" U+005C, qui est sur AltGr + R. *ibidem*, dispocla.cpp [a77cafe](https://github.com/dispoclavier/nouvel-azerty/commit/a77cafe29f357d26e69ebbe17495096a554237da)
+			* En AltGr, laisser "§" U+00A7 sur B10 pour la rétrocompatibilité, et "!" U+0021 sur B08 pour la synergie avec "<" U+003C, plutôt que d’y faire suivre ";" U+003B. *ibidem*
 		* Mode ASCII :
-			* Ne pas permuter "." U+002E et ";" U+003B, quitte à ne pas remettre le point-virgule sur sa place historique, afin d’assurer la stabilité du point, tout en ayant le point-virgule en Minuscule. ibidem
-			* En Maj, permuter "\\" U+005C et "!" U+0021 pour remettre le point d’exclamation sur sa touche historique. ibidem
-			* En AltFr, permuter "!" U+0021 et ";" U+003B pour la cohérence avec le mode français. ibidem
-			* En AltGr, ne pas permuter "!" U+0021 et ";" U+003B, pour la cohérence avec le mode français et la stabilité du point d’exclamation en AltGr. ibidem
-		* En Maj + AltGr, ne pas permuter les touches mortes point souscrit et virgule souscrite, pour la cohérence avec "!" U+0021 et ";" U+003B (ou "§" U+00A7) en AltGr, et parce que le point souscrit est plus fréquent que la virgule souscrite. ibidem
+			* Ne pas permuter "." U+002E et ";" U+003B, quitte à ne pas remettre le point-virgule sur sa place historique, afin d’assurer la stabilité du point, tout en ayant le point-virgule en Minuscule. *ibidem*
+			* En Maj, permuter "\\" U+005C et "!" U+0021 pour remettre le point d’exclamation sur sa touche historique. *ibidem*
+			* En AltFr, permuter "!" U+0021 et ";" U+003B pour la cohérence avec le mode français. *ibidem*
+			* En AltGr, ne pas permuter "!" U+0021 et ";" U+003B, pour la cohérence avec le mode français et la stabilité du point d’exclamation en AltGr. *ibidem*
+		* En Maj + AltGr, ne pas permuter les touches mortes point souscrit et virgule souscrite, pour la cohérence avec "!" U+0021 et ";" U+003B (ou "§" U+00A7) en AltGr, et parce que le point souscrit est plus fréquent que la virgule souscrite. *ibidem*
 	* Pavé numérique :
 		* Mettre à niveau sous Windows selon le pavé numérique sous Linux. kbcommon.H [eda6c76](https://github.com/dispoclavier/nouvel-azerty/commit/eda6c7662762cf75a58c5c6cd1db3762485b0305), kbfrFRs.C [1363945](https://github.com/dispoclavier/nouvel-azerty/commit/136394566f4e27d3f29b3673c125ea38856af442), [f14901b](https://github.com/dispoclavier/nouvel-azerty/commit/f14901b7302bcd8cc61c55ca832c53633fcbcb03), kbfredis.C [5bc3ad8](https://github.com/dispoclavier/nouvel-azerty/commit/5bc3ad89888cd0dd9c3be10230597447a7b902ec)
 		* Remplir les positions vides. dispocla.cpp [4517a6d](https://github.com/dispoclavier/nouvel-azerty/commit/4517a6db7a9f8be2511b0b0f5d9402bebeda7296), kbfrFRs.C [f14901b](https://github.com/dispoclavier/nouvel-azerty/commit/f14901b7302bcd8cc61c55ca832c53633fcbcb03), kbfredis.C [5ea4c28](https://github.com/dispoclavier/nouvel-azerty/commit/5ea4c28f2ef48eb2315c231564cad4403b9d50aa)
 		* Redonder l’espace fine insécable " " U+202F en mode français sur Maj + "+" à la place du deux-points, qui va sur Maj + 4. dispocla.cpp [8a381c7](https://github.com/dispoclavier/nouvel-azerty/commit/8a381c707a4043b4c97355ebd726cda773edf40a), [f7a1e59i](https://github.com/dispoclavier/nouvel-azerty/commit/f7a1e599507e7a7d948562caf5d366b8209b11a1), kbfrFRs.C [0008e74](https://github.com/dispoclavier/nouvel-azerty/commit/0008e74b1fa005633ec603a3e259c527ccbc6654), [dde79a6](https://github.com/dispoclavier/nouvel-azerty/commit/dde79a66ffffc60adfcd136258910bbb871be8e9), [d7cf63c](https://github.com/dispoclavier/nouvel-azerty/commit/d7cf63cad55f8449c60d146d62af92b43fcde6bd), kbfrFRsr.C [39a3cb3](https://github.com/dispoclavier/nouvel-azerty/commit/39a3cb3dd75c2a5c32930442059205d502fede0a), [d04ae53](https://github.com/dispoclavier/nouvel-azerty/commit/d04ae532045964667b78a214702bb9424cdd53eb), [16e4885](https://github.com/dispoclavier/nouvel-azerty/commit/16e4885ae88c568da860cbb1ecfb5d01085ee0e5)
-		* Redonder ":" U+003A sur Maj + 4 à la place de "U+", qui est sur AltGr + AltFr + U, en mode français, et en mode ASCII, à la place de "#" U+0023, qui va sur Maj + "+". ibidem
+		* Redonder ":" U+003A sur Maj + 4 à la place de "U+", qui est sur AltGr + AltFr + U, en mode français, et en mode ASCII, à la place de "#" U+0023, qui va sur Maj + "+". *ibidem*
 	* Touche C11 : Mode français : Ajouter la séquence tout-en-un "[…]", dont les constituants sont en synergie en AltGr sur C08, C11, C09, en Maj + AltGr à la place de "¤" U+00A4, qui va sur D12 et qui est dans symbole monétaire. dispocla.cpp [5147884](https://github.com/dispoclavier/nouvel-azerty/commit/514788441c81016653936d3f0a368670e84061d5), compose-1.yml [2e3bc27](https://github.com/dispoclavier/nouvel-azerty/commit/2e3bc27f228be3733a394e79ef94dc55a3372691), kbfrFRs.klc [3d0af02](https://github.com/dispoclavier/nouvel-azerty/commit/3d0af020c9b34e3bdad404a282e18d727e9e8f68), kbfrFRsr.klc [6bb9c84](https://github.com/dispoclavier/nouvel-azerty/commit/6bb9c84334a6a7e25a39943a9025b7a50159bf18), kbfrFRs.C [954f137](https://github.com/dispoclavier/nouvel-azerty/commit/954f13782df91672f2bfdda079f6ba3bc8fb2a53), kbfrFRsr.C [b23ab4b](https://github.com/dispoclavier/nouvel-azerty/commit/b23ab4b437f52e73d45bd1a0cba14c4d4ac05f94)
-	* Touche D12 : Mode ASCII : Redonder "¤" U+00A4 en Maj + AltGr à la place de "₌" U+208C, qui est en AltGr + AltFr et dans indice-ou-petite-capitale. ibidem
+	* Touche D12 : Mode ASCII : Redonder "¤" U+00A4 en Maj + AltGr à la place de "₌" U+208C, qui est en AltGr + AltFr et dans indice-ou-petite-capitale. *ibidem*
 	* Bloc alphanumérique sous Windows :
 		* Niveau 9 :
 			* Redonder les émojis lettres indicateurs régionaux "🇦" U+1F1E6 .. "🇿" U+1F1FF sur les touches alphabétiques. kbfrFRs.C [7822970](https://github.com/dispoclavier/nouvel-azerty/commit/78229701e973a3d94f6c06ca222cddfde37adda6), kbfredis.C [70c6263](https://github.com/dispoclavier/nouvel-azerty/commit/70c62635d0c0d79fd250903e181889c0b8596212)
-			* Redonder les émojis chiffres "0️⃣".."9️⃣" et l’émoji touche de téléphone "*️⃣" sur les premières touches de la rangée E. ibidem
-			* Ajouter "🟰" U+1F7F0 sur la touche "=" E12. ibidem
-			* Ajouter "💲" U+1F4B2 sur la touche "$" D12. ibidem
-			* Redonder "*️⃣" sur la touche "\*" C12. ibidem
-			* Redonder "#️⃣" sur la touche C11 pour compléter. ibidem
+			* Redonder les émojis chiffres "0️⃣".."9️⃣" et l’émoji touche de téléphone "*️⃣" sur les premières touches de la rangée E. *ibidem*
+			* Ajouter "🟰" U+1F7F0 sur la touche "=" E12. *ibidem*
+			* Ajouter "💲" U+1F4B2 sur la touche "$" D12. *ibidem*
+			* Redonder "*️⃣" sur la touche "\*" C12. *ibidem*
+			* Redonder "#️⃣" sur la touche C11 pour compléter. *ibidem*
 			* Redonder "⚠" U+26A0 sur la touche "^" D11. kbfrFRs.C [6bf10f9](https://github.com/dispoclavier/nouvel-azerty/commit/6bf10f9b903831985b42a24784c9020bc0446647), kbfredis.C [1d3cb07](https://github.com/dispoclavier/nouvel-azerty/commit/1d3cb075796c999ee24b56b6fa52df73cab3d924)
-			* Redonder "❓" U+2753 sur la touche "?" B07. ibidem
-			* Redonder "❗" U+2757 sur la touche "!" B08. ibidem
+			* Redonder "❓" U+2753 sur la touche "?" B07. *ibidem*
+			* Redonder "❗" U+2757 sur la touche "!" B08. *ibidem*
 			* Ajouter "🏳" U+1F3F3 sur la touche "/" B09. kbfrFRs.C [3299c32](https://github.com/dispoclavier/nouvel-azerty/commit/3299c322f1a2432bbb8d308e496ab89e325af2af), [0f620d6](https://github.com/dispoclavier/nouvel-azerty/commit/0f620d6ee3870983706080ffaddd01c4628ba322), kbfredis.C [7bd66c5](https://github.com/dispoclavier/nouvel-azerty/commit/7bd66c5ca3854bcadc7365ad2c9d359603da0400)
-			* Redonder "🏴" U+1F3F4 sur la touche "\" B10. ibidem
+			* Redonder "🏴" U+1F3F4 sur la touche "\" B10. *ibidem*
 			* Redonder le gluon "⁠" U+2060 sur la barre d’espace pour écrire en émojis lettres. kbfrFRs.C [f04d39c](https://github.com/dispoclavier/nouvel-azerty/commit/f04d39c0525359698b613ea2d00ac308bcdaab83), kbfredis.C [9d7c86e](https://github.com/dispoclavier/nouvel-azerty/commit/9d7c86ef5c0383ddb97f085b8d284c87b2e1c6ad)
 		* Niveau 10 :
-			* Redonder les émojis lettres avec gluon "⁠" U+2060 pour écrire en émojis lettres, plutôt que les étiquettes minuscules pour composer des drapeaux régionaux. ibidem
-			* Ajouter les 3 seuls drapeaux régionaux "🏴󠁧󠁢󠁷󠁬󠁳󠁿" sur C12, "🏴󠁧󠁢󠁥󠁮󠁧󠁿" sur D12, "🏴󠁧󠁢󠁳󠁣󠁴󠁿" sur E12. ibidem
-			* Redonder sur la barre d’espace l’espace normale pour écrire en émojis. ibidem
-			* Pallier le bogue de la colonne 02 en redondant dans la colonne 11, ou sur la touche après "N", les émojis lettres ou chiffre disposés sur les touches B02 (🇽⁠), C02 (🇸⁠), D02 (🇿⁠), E02 (2️⃣⁠). ibidem
+			* Redonder les émojis lettres avec gluon "⁠" U+2060 pour écrire en émojis lettres, plutôt que les étiquettes minuscules pour composer des drapeaux régionaux. *ibidem*
+			* Ajouter les 3 seuls drapeaux régionaux "🏴󠁧󠁢󠁷󠁬󠁳󠁿" sur C12, "🏴󠁧󠁢󠁥󠁮󠁧󠁿" sur D12, "🏴󠁧󠁢󠁳󠁣󠁴󠁿" sur E12. *ibidem*
+			* Redonder sur la barre d’espace l’espace normale pour écrire en émojis. *ibidem*
+			* Pallier le bogue de la colonne 02 en redondant dans la colonne 11, ou sur la touche après "N", les émojis lettres ou chiffre disposés sur les touches B02 (🇽⁠), C02 (🇸⁠), D02 (🇿⁠), E02 (2️⃣⁠). *ibidem*
 			* Redonder les drapeaux de la France, de l’Union Européenne et des Nations Unies sur les touches B08, B09 et B10. kbfrFRs.C [5ed3aee](https://github.com/dispoclavier/nouvel-azerty/commit/5ed3aeee1011ce38fd23615533bbcc7fdf4072fa), kbfrFRsr.C [6a43fc4](https://github.com/dispoclavier/nouvel-azerty/commit/6a43fc48eba83f4ab22d3ef65e750017fd9ae837)
 		* Niveaux (Maj +) AltMa : Redonder "𝐴" U+1D434.."𝑧" U+1D467, "𝟢" U+1D7E2.."𝟫" U+1D7EB. kbfrFRs.C [730f762](https://github.com/dispoclavier/nouvel-azerty/commit/730f76215002565795d3198c2ebf7e6bbb545581), kbfredis.C [0c097c4](https://github.com/dispoclavier/nouvel-azerty/commit/0c097c40e79a41834d804140b7030b331101d375)
-		* Niveaux (Maj +) AltGr + AltMa : Redonder "𝔸" U+1D538.."𝕫" U+1D56B, "𝟘" U+1D7D8.."𝟡" U+1D7E1. ibidem
-		* Niveaux (Maj +) AltFr + AltMa : Redonder "𝓐" U+1D4D0.."𝔃" U+1D503, "𝟎" U+1D7CE.."𝟗" U+1D7D7. ibidem, kbfrFRs.C [fb89104](https://github.com/dispoclavier/nouvel-azerty/commit/fb89104f957ca572be383a31abc816496bd2956a), kbfrFRsr.C [e624ce5](https://github.com/dispoclavier/nouvel-azerty/commit/e624ce5b4beefee291de0fb6ed25e6c7c5ef8647)
-		* Niveaux (Maj +) AltGr + AltFr + AltMa : Redonder "𝗔" U+1D5D4.."𝘇" U+1D607, "𝟬" U+1D7EC.."𝟵" U+1D7F5. ibidem
+		* Niveaux (Maj +) AltGr + AltMa : Redonder "𝔸" U+1D538.."𝕫" U+1D56B, "𝟘" U+1D7D8.."𝟡" U+1D7E1. *ibidem*
+		* Niveaux (Maj +) AltFr + AltMa : Redonder "𝓐" U+1D4D0.."𝔃" U+1D503, "𝟎" U+1D7CE.."𝟗" U+1D7D7. *ibidem*, kbfrFRs.C [fb89104](https://github.com/dispoclavier/nouvel-azerty/commit/fb89104f957ca572be383a31abc816496bd2956a), kbfrFRsr.C [e624ce5](https://github.com/dispoclavier/nouvel-azerty/commit/e624ce5b4beefee291de0fb6ed25e6c7c5ef8647)
+		* Niveaux (Maj +) AltGr + AltFr + AltMa : Redonder "𝗔" U+1D5D4.."𝘇" U+1D607, "𝟬" U+1D7EC.."𝟵" U+1D7F5. *ibidem*
 		* Niveaux (Maj/AltGr +) AltEm + AltMa : Redonder "𝒜" U+1D49C.."𝓏" U+1D4CF, "𝟶" U+1D7F6.."𝟿" U+1D7FF. kbfrFRs.C [1363945](https://github.com/dispoclavier/nouvel-azerty/commit/136394566f4e27d3f29b3673c125ea38856af442), [fb89104](https://github.com/dispoclavier/nouvel-azerty/commit/fb89104f957ca572be383a31abc816496bd2956a), kbfredis/kbfrFRsr.C [5bc3ad8](https://github.com/dispoclavier/nouvel-azerty/commit/5bc3ad89888cd0dd9c3be10230597447a7b902ec), [e624ce5](https://github.com/dispoclavier/nouvel-azerty/commit/e624ce5b4beefee291de0fb6ed25e6c7c5ef8647)
 		* Niveaux au-dessus de 10 : Préparer pour la prise en charge d’émojis additionnels sur touches vives. kbfrFRs.C [5f0349e](https://github.com/dispoclavier/nouvel-azerty/commit/5f0349e1a347984578a7591ec741521ab1760eb5), kbfredis.C [762a7a7](https://github.com/dispoclavier/nouvel-azerty/commit/762a7a7be03980880e28b1c0f241af70404f32c1)
 		* Touche échappement :
 			* Niveau 5 : Ajouter le nom de la variante. kbfrFRs.C [f17bf4f](https://github.com/dispoclavier/nouvel-azerty/commit/f17bf4f0055aa836832c214e4c1e122c7c669a22), kbfredis.C [9b675ce](https://github.com/dispoclavier/nouvel-azerty/commit/9b675ce2710b45fd31add8f8996e1a9abe047c8a)
-			* Niveau 6 : Ajouter le numéro de version. ibidem
+			* Niveau 6 : Ajouter le numéro de version. *ibidem*
 	* Variantes :
 		* Variante redisposée de base : Aligner les noms de fichier sur les noms établis :
 			* ‹ kbfredis.C › devient ‹ kbfrFRsr.C ›. [730f0f9](https://github.com/dispoclavier/nouvel-azerty/commit/730f0f9d4889c363f30c6375347c4308b7c6fda8)
@@ -1892,19 +1892,19 @@ Aide à la production autonome de pilotes personnalisés et d’installateurs so
 * Composition :
 	* Ajouter « ¦d| » pour "‬" U+202C. compose-1.yml [e1e7e69](https://github.com/dispoclavier/nouvel-azerty/commit/e1e7e6933d618630cb0a6bf010500e2e92fabd18)
 	* Changer la séquence de "―" U+2015 de « ¦8- » en « ¦7- ». compose-1.yml [e3de699](https://github.com/dispoclavier/nouvel-azerty/commit/e3de699bff76a6932a15bc55a54fea656933cc64)
-	* Changer la séquence de "⹀" U+2E40 de « ¦9- » en « ¦8- ». ibidem
-	* Changer la séquence de "‒" U+2012 de « ¦7- » en « ¦9- ». ibidem
+	* Changer la séquence de "⹀" U+2E40 de « ¦9- » en « ¦8- ». *ibidem*
+	* Changer la séquence de "‒" U+2012 de « ¦7- » en « ¦9- ». *ibidem*
 * Transformations :
 	* Réfléchi :
 		* Rétablir "ᴙ" U+1D19 comme caractère mort à la place de "ɘ" U+0258 ou "ƞ" U+019E. kbfrFRs.klc [bdccdbb](https://github.com/dispoclavier/nouvel-azerty/commit/bdccdbb466d66911d0a9a1be10f0cf410992521d), kbfrFRsr.klc [cdaee42](https://github.com/dispoclavier/nouvel-azerty/commit/cdaee42e85fc8ec3f497e96aa937c2ee6337d733), dead-key-convert.pl [709910a](https://github.com/dispoclavier/nouvel-azerty/commit/709910ada7d166505133a809f64746e0e41ede28), kbfrFRs.C [ba9b03a](https://github.com/dispoclavier/nouvel-azerty/commit/ba9b03aa700335b0a9966f82b4c7c8f13cf0b05a), kbfrFRsr.C [494aaa7](https://github.com/dispoclavier/nouvel-azerty/commit/494aaa77e9d2ceefd44bc4937470b4044d71c76a), compose-2.yml [560a8a5](https://github.com/dispoclavier/nouvel-azerty/commit/560a8a50c69597485c45297524478a048e73e911)
 		* Redonder "‟" U+201F par "\"" ou "€". compose-2.yml [560a8a5](https://github.com/dispoclavier/nouvel-azerty/commit/560a8a50c69597485c45297524478a048e73e911), kbfrFRs.C [ce30056](https://github.com/dispoclavier/nouvel-azerty/commit/ce300560a3ceb8e670b4fac063e1c2cf614aba92), kbfrFRsr.C [494aaa7](https://github.com/dispoclavier/nouvel-azerty/commit/494aaa77e9d2ceefd44bc4937470b4044d71c76a)
-		* Redonder "☙" U+2619 par "f". ibidem
-		* Redonder "⦣" U+29A3 par "^", "⦥" U+29A5 par "A". ibidem
-		* Redonder "⫭" U+2AED par "w" et "W". ibidem
-		* Redonder "⫮" U+2AEE par "|". ibidem
-		* Redonder "⯾" U+2BFE par "l" ("L" est pris). ibidem
-		* Redonder "Ꜿ" U+A73E, "ꜿ" U+A73F par "V", "v" ("C", "D" et "G" sont pris). ibidem
-		* Redonder "ꬱ" U+AB31 par "a". ibidem
+		* Redonder "☙" U+2619 par "f". *ibidem*
+		* Redonder "⦣" U+29A3 par "^", "⦥" U+29A5 par "A". *ibidem*
+		* Redonder "⫭" U+2AED par "w" et "W". *ibidem*
+		* Redonder "⫮" U+2AEE par "|". *ibidem*
+		* Redonder "⯾" U+2BFE par "l" ("L" est pris). *ibidem*
+		* Redonder "Ꜿ" U+A73E, "ꜿ" U+A73F par "V", "v" ("C", "D" et "G" sont pris). *ibidem*
+		* Redonder "ꬱ" U+AB31 par "a". *ibidem*
 	* Double accent aigu > Emojis rapides :
 		* Préparer pour la prise en charge d’émojis additionnels par touche morte. compose-2.yml [00222c4](https://github.com/dispoclavier/nouvel-azerty/commit/00222c4150cb16103a15344123e59479ff477c33), [b10174f](https://github.com/dispoclavier/nouvel-azerty/commit/b10174f270774e29970340cf3b42f8a14dbc2991), compose-3.yml [a907d8b](https://github.com/dispoclavier/nouvel-azerty/commit/a907d8b52e2b8028e56fb93763e9f80bd91afa2b), [dd1017c](https://github.com/dispoclavier/nouvel-azerty/commit/dd1017c76d2111c9baf4ff92dee0679c1821937a)
 		* Supprimer 2 doublons. compose-3.yml [4c8c9db](https://github.com/dispoclavier/nouvel-azerty/commit/4c8c9db8cfb899d5ac5227bbe27a77d880dc646f)
@@ -1913,25 +1913,25 @@ Aide à la production autonome de pilotes personnalisés et d’installateurs so
 		* Adapter à Windows la touche morte simple pour émettre les émojis lettres indicateurs régionaux sans gluon "⁠" U+2060. kbfrFRs.C [7822970](https://github.com/dispoclavier/nouvel-azerty/commit/78229701e973a3d94f6c06ca222cddfde37adda6), kbfredis.C [70c6263](https://github.com/dispoclavier/nouvel-azerty/commit/70c62635d0c0d79fd250903e181889c0b8596212)
 	* Drapeau > Étiquettes :
 		* Ajouter les étiquettes minuscules U+E0061..U+E007A à la place de caractères d’usage privé sur les touches alphabétiques pour les drapeaux de subdivisions. compose-2.yml [3f11897](https://github.com/dispoclavier/nouvel-azerty/commit/3f11897053f470d1d01eb44c2ee732e79925b076)
-		* Ajouter l’étiquette d’annulation U+E007F pour les drapeaux de subdivisions. ibidem
-		* Ajouter les étiquettes capitales U+E0041..U+E005A et les étiquettes chiffres U+E0030..U+E0039 à la place de caractères d’usage privé sur les touches alphabétiques. ibidem
-		* Compléter les étiquettes par l’étiquette espace U+E0020 et les étiquettes symboles et ponctuations. en synergie sur la barre d’espace. ibidem
-		* Limiter la virgule aux équivalents en composition, et utiliser plutôt la césure conditionnelle en synergie sur la barre d’espace. ibidem
+		* Ajouter l’étiquette d’annulation U+E007F pour les drapeaux de subdivisions. *ibidem*
+		* Ajouter les étiquettes capitales U+E0041..U+E005A et les étiquettes chiffres U+E0030..U+E0039 à la place de caractères d’usage privé sur les touches alphabétiques. *ibidem*
+		* Compléter les étiquettes par l’étiquette espace U+E0020 et les étiquettes symboles et ponctuations. en synergie sur la barre d’espace. *ibidem*
+		* Limiter la virgule aux équivalents en composition, et utiliser plutôt la césure conditionnelle en synergie sur la barre d’espace. *ibidem*
 	* Drapeau > Émojis nationaux :
-		* Ajouter "🏳" U+1F3F3 par "/". ibidem
+		* Ajouter "🏳" U+1F3F3 par "/". *ibidem*
 		* Ajouter les drapeaux de l’Angleterre, de l’Écosse et du Pays de Galles. compose-2.yml [7551293](https://github.com/dispoclavier/nouvel-azerty/commit/755129326d948956a6ef324e98450d53bb2f14e3), [2e50ed6](https://github.com/dispoclavier/nouvel-azerty/commit/2e50ed6737904d319443342dccebb58a7a10b7b4)
 	* Touche morte groupe :
 		* Groupes des symboles : Groupes de "$" : Redonder "§" U+00A7 dans le groupe 10 à la place du saut de page U+000C FORM FEED, qui va dans le groupe 10 de "`" à la place de "‬" U+202C, qui est en composition. compose-3.yml [f2bf3f6](https://github.com/dispoclavier/nouvel-azerty/commit/f2bf3f68eb3161235a9a81be61c226855b49ea52), [e1d2d55](https://github.com/dispoclavier/nouvel-azerty/commit/e1d2d556d17ad9ea95c7e466398134bdf0c344fd)
 		* Groupe 1 :
 			* Redonder "―" U+2015 par "­" U+00AD, "‑" U+2011. compose-1.yml [bc71d9b](https://github.com/dispoclavier/nouvel-azerty/commit/bc71d9bc5f42baa53bbf1c080f1e7daa6e59cf5f), compose-2.yml [ad990b7](https://github.com/dispoclavier/nouvel-azerty/commit/ad990b7650325e5abba5deb1fef1b1132568221d), compose-3.yml [7599886](https://github.com/dispoclavier/nouvel-azerty/commit/7599886365447c7cfa4dded57b60d040d2fdaafa), dead-key-convert.pl [5701398](https://github.com/dispoclavier/nouvel-azerty/commit/5701398dba1b7365e88707d9096074e9c5ce1bac), kbfrFRs.C [77e6c03](https://github.com/dispoclavier/nouvel-azerty/commit/77e6c03e211b9db27b6886662cbf2de42ebcb22c), kbfrFRsr.C [d3e1bdd](https://github.com/dispoclavier/nouvel-azerty/commit/d3e1bddf21591aabe7f58f7acf48128da495e653)
-			* Redonder "³" U+00B3 par "É" U+00C9. ibidem
-		* Groupe 2 : Redonder "²" U+00B2 par "é" U+00E9 et "É" U+00C9. ibidem
-		* Groupe 3 : Redonder "³" U+00B3 par "é" U+00E9 et "É" U+00C9. ibidem
-	* Cornu : Déboguer "Ừ" U+1EEA. ibidem
-	* Accent circonflexe : Déboguer "Ŭ" U+016C. ibidem
+			* Redonder "³" U+00B3 par "É" U+00C9. *ibidem*
+		* Groupe 2 : Redonder "²" U+00B2 par "é" U+00E9 et "É" U+00C9. *ibidem*
+		* Groupe 3 : Redonder "³" U+00B3 par "é" U+00E9 et "É" U+00C9. *ibidem*
+	* Cornu : Déboguer "Ừ" U+1EEA. *ibidem*
+	* Accent circonflexe : Déboguer "Ŭ" U+016C. *ibidem*
 	* Tréma :
-		* Déboguer "Ǜ" U+01DB. ibidem
-		* Redonder "⸺" U+2E3A par "–" U+2013, "⸻" U+2E3B par "—" U+2014. ibidem
+		* Déboguer "Ǜ" U+01DB. *ibidem*
+		* Redonder "⸺" U+2E3A par "–" U+2013, "⸻" U+2E3B par "—" U+2014. *ibidem*
 		* Redonder "⹀" U+2E40 par "-", l’enlever du groupe 1. compose-2.yml [1192b90](https://github.com/dispoclavier/nouvel-azerty/commit/1192b90c34ae4e6e95c006570317bca7f67a2658), kbfrFRs.C [5de5a1c](https://github.com/dispoclavier/nouvel-azerty/commit/5de5a1c98c27f304465042980794a192e8a8512b), kbfrFRsr.C [dd49f4d](https://github.com/dispoclavier/nouvel-azerty/commit/dd49f4dae9adc0a8f67cbc7e143f709822de55d2)
 * Installation :
 	* Sous Windows : Fichiers .klc :
@@ -1941,7 +1941,7 @@ Aide à la production autonome de pilotes personnalisés et d’installateurs so
 	* Sous Linux : Déboguer, corriger, compléter et mettre à jour le script. installer.sh [590d72e](https://github.com/dispoclavier/nouvel-azerty/commit/590d72ed168f1795ad437501bbe95516e8179318), [88810ee](https://github.com/dispoclavier/nouvel-azerty/commit/88810eeae0cc5e7f99b0a5a4922c66c9284c503c), [0238803](https://github.com/dispoclavier/nouvel-azerty/commit/02388033494d3c600b38ce205931c0981dd475aa), [e7f1fc6](https://github.com/dispoclavier/nouvel-azerty/commit/e7f1fc635061d70b250e7ba428c496a159fdf1be), [5ad9bde](https://github.com/dispoclavier/nouvel-azerty/commit/5ad9bde450b43c39240558c8f095453d06c0a828), [113d63b](https://github.com/dispoclavier/nouvel-azerty/commit/113d63bb123558cd49e6f3ac079ad3953b74ef86)
 * Activation sous Linux :
 	* Corriger une annotation. activer.sh [3a74548](https://github.com/dispoclavier/nouvel-azerty/commit/3a745488dcb983e87992fdaa60e338c91a708e95)
-	* Améliorer la maintenabilité du script. ibidem
+	* Améliorer la maintenabilité du script. *ibidem*
 	* Améliorer la robustesse du script de fusion. comp.sh [435a0bf](https://github.com/dispoclavier/nouvel-azerty/commit/435a0bf375f98bd92bf7ac5301872d081ad8e9c9)
 * Personnalisation :
 	* Sous Linux :
@@ -1992,13 +1992,13 @@ Prise en charge d’un émoji supplémentaire sur touche vive
 	* Convertir les touches mortes simples d’XCompose en C. dead-key-convert.pl [58d3c22](https://github.com/dispoclavier/nouvel-azerty/commit/58d3c2294dead063d317747af194fb67d0ae01ed), kbfredis.C [e2062be](https://github.com/dispoclavier/nouvel-azerty/commit/e2062be76f506149c71f61197e810e791da730dc), kbfrFRs.C [0563872](https://github.com/dispoclavier/nouvel-azerty/commit/05638729cb98e370a4d54b4df30d2dd425069011)
 	* Prendre en charge les demi-codets hauts. dead-key-convert.pl [228e8de](https://github.com/dispoclavier/nouvel-azerty/commit/228e8de2dfd811d20843709cd7a4f6dd656608e6), [ad8fcb3](https://github.com/dispoclavier/nouvel-azerty/commit/ad8fcb3e1c7c8b3f7cf140fa51afc9e7bb1b8986), [28b1f18](https://github.com/dispoclavier/nouvel-azerty/commit/28b1f18fea37267e3300b5528c9d6a014c8701a2), [1337c45](https://github.com/dispoclavier/nouvel-azerty/commit/1337c45f970d465ed5357053dbbd13fd98fd8333), [7dc449d](https://github.com/dispoclavier/nouvel-azerty/commit/7dc449d71fa63a9f6cab651b1f653cdab5709f87), [5dabd2a](https://github.com/dispoclavier/nouvel-azerty/commit/5dabd2a39e8847c89f3ac38514e162ba16482fcf), kbfredis.C [c7f17d4](https://github.com/dispoclavier/nouvel-azerty/commit/c7f17d407333cab18f59d9b7ccd4a90ea1f01fe1), [bce4e8f](https://github.com/dispoclavier/nouvel-azerty/commit/bce4e8ff153c2e142c3a313a4821fe509768ad5a), [6b3445a](https://github.com/dispoclavier/nouvel-azerty/commit/6b3445a8dcf48b057b9c16927f1fa885821f0697), [5ddca95](https://github.com/dispoclavier/nouvel-azerty/commit/5ddca95c07f2a6f6ca06066a1805f8314f230c6c), kbfrFRs.C [0563872](https://github.com/dispoclavier/nouvel-azerty/commit/05638729cb98e370a4d54b4df30d2dd425069011), [dcc9e7b](https://github.com/dispoclavier/nouvel-azerty/commit/dcc9e7b6926ef3a412333f8c82163f78f75c6bfe), [7fcc8e1](https://github.com/dispoclavier/nouvel-azerty/commit/7fcc8e14be3892752be14afb7825720c18b3c6ac)
 	* Simplifier la saisie de "𐞍" U+1078D, "𐞔" U+10794, "𐞜" U+1079C, "𐞝" U+1079D, "𐞡" U+107A1, "𐞢" U+107A2, "𐞧" U+107A7, "𐞴" U+107B4. compose-2.yml [f65ce6e](https://github.com/dispoclavier/nouvel-azerty/commit/f65ce6e0983576c1489a2df9af72323b6367105c)
-	* Accent circonflexe groupe 2 : Prendre en charge "🙶" U+1F676. ibidem
-	* Accent aigu groupe 2 : Prendre en charge "🙷" U+1F677. ibidem
+	* Accent circonflexe groupe 2 : Prendre en charge "🙶" U+1F676. *ibidem*
+	* Accent aigu groupe 2 : Prendre en charge "🙷" U+1F677. *ibidem*
 	* Tréma :
-		* Groupe 2 : Prendre en charge "🙸" U+1F678. ibidem
-		* Supprimer le demi-codet haut U+D835 des symboles mathématiques alphanumériques. ibidem
-	* Drapeau : Supprimer le demi-codet haut U+D835 des symboles mathématiques alphanumériques. ibidem
-	* Groupes 11 et 12 : Améliorer la prise en charge du demi-codet haut U+D83E des flèches. ibidem
+		* Groupe 2 : Prendre en charge "🙸" U+1F678. *ibidem*
+		* Supprimer le demi-codet haut U+D835 des symboles mathématiques alphanumériques. *ibidem*
+	* Drapeau : Supprimer le demi-codet haut U+D835 des symboles mathématiques alphanumériques. *ibidem*
+	* Groupes 11 et 12 : Améliorer la prise en charge du demi-codet haut U+D83E des flèches. *ibidem*
 * Documentation :
 	* Corriger et compléter les modes d’emploi. readme.md alias Mode-d-emploi-commun.md [bdc4fb2](https://github.com/dispoclavier/nouvel-azerty/commit/bdc4fb2a3154765ce199a13ecb8ad06a1954184d), [bba3dfb](https://github.com/dispoclavier/nouvel-azerty/commit/bba3dfbd8af043d7f89c9857ba5a2a8e47844762), [f69bb7e](https://github.com/dispoclavier/nouvel-azerty/commit/f69bb7e8a6d29f9bfea080be5946e42b20918bf6), [4193fae](https://github.com/dispoclavier/nouvel-azerty/commit/4193faed977af52630c8a2381455c45b6c2b8f9f), linux/readme.md alias Mode-d-emploi-sous-Linux.md [efc166f](https://github.com/dispoclavier/nouvel-azerty/commit/efc166f66eb0370739b37d58ee253266b28030ba), [dc88756](https://github.com/dispoclavier/nouvel-azerty/commit/dc88756ff6bb08399fb7e45a19fe169d1bd7225c), [9ba26bb](https://github.com/dispoclavier/nouvel-azerty/commit/9ba26bb204933c3ee79cb6274e179b899cc95011), windows/readme.md alias Mode-d-emploi-sous-Windows.md [dcf4231](https://github.com/dispoclavier/nouvel-azerty/commit/dcf423167fa52a6ae0b1875bf68b846817e2ae46), [26b72c1](https://github.com/dispoclavier/nouvel-azerty/commit/26b72c16effdfa745cf4130f787845bb3c360425), [4d33148](https://github.com/dispoclavier/nouvel-azerty/commit/4d33148d594dec3d1a5365e4088a4d2b36f61a9e), [ed4c8af](https://github.com/dispoclavier/nouvel-azerty/commit/ed4c8af3f0e9d0a65e96c09b18e0fe00b8b11a0b), [d0ee7a6](https://github.com/dispoclavier/nouvel-azerty/commit/d0ee7a6833497a2d4880f53c3671dd51b3f3a76f)
 	* Documenter le bogue de la touche C11 de l’AZERTY. windows/readme.md alias Mode-d-emploi-sous-Windows.md [26b72c1](https://github.com/dispoclavier/nouvel-azerty/commit/26b72c16effdfa745cf4130f787845bb3c360425), kbfrFRs.C [c22acd3](https://github.com/dispoclavier/nouvel-azerty/commit/c22acd3fab99782947ef3e14e8893476935325b4)
@@ -2024,37 +2024,37 @@ Reconception, rectification et simplification de séquences de composition
 	* Prendre en charge les filets "─" U+2500.."╿" U+257F. compose-1.yml [2d9fe01](https://github.com/dispoclavier/nouvel-azerty/commit/2d9fe018da074d60c5f40d6a57798d0df83650cd), [184dcaa](https://github.com/dispoclavier/nouvel-azerty/commit/184dcaae7988e1816792983ec2b0dd4caa61e265)
 	* Prendre en charge "ꜗ" U+A717, "ꜘ" U+A718, "ꜙ" U+A719, "ꜚ" U+A71A, qui sont dans point en chef (sans composition) et dans cornu. compose-1.yml [20cfb06](https://github.com/dispoclavier/nouvel-azerty/commit/20cfb0651da809faed004af544be7ff89999572a)
 	* Redonder les guillemets "‘" U+2018, "’" U+2019, "‚" U+201A, "“" U+201C, "”" U+201D, "„" U+201E. compose-1.yml [21b7535](https://github.com/dispoclavier/nouvel-azerty/commit/21b7535de26a51d8f0a8012299c7f66f853ffa18)
-	* Redonder le point médian "·" U+00B7, qui était dans point en chef. ibidem
-	* Rectifier les séquences de "⫡" U+2AE1. ibidem
+	* Redonder le point médian "·" U+00B7, qui était dans point en chef. *ibidem*
+	* Rectifier les séquences de "⫡" U+2AE1. *ibidem*
 	* Améliorer la prise en charge de "⨣" U+2A23. compose-1.yml [986a2e8](https://github.com/dispoclavier/nouvel-azerty/commit/986a2e86a3d87150ea7d30af36409eaef4db8748)
-	* Redonder "¦" U+00A6 par double frappe de la touche de composition. ibidem
+	* Redonder "¦" U+00A6 par double frappe de la touche de composition. *ibidem*
 	* Simplifier la saisie de "⪁" U+2A81, "⪂" U+2A82. compose-1.yml [0f40ccf](https://github.com/dispoclavier/nouvel-azerty/commit/0f40ccf4ac4f8ab9e5bc3cd7fcad35b1497eba80)
 	* Simplifier, corriger ou compléter les séquences de "↨" U+21A8, "↩" U+21A9, "↪" U+21AA, "↬" U+21AC, "↭" U+21AD, "↮" U+21AE, "↯" U+21AF, "↰" U+21B0, "↶" U+21B6, "↷" U+21B7, "↽" U+21BD, "↾" U+21BE, "↿" U+21BF, "⇀" U+21C0, "⇁" U+21C1, "⇂" U+21C2, "⇃" U+21C3, "⇄" U+21C4, "⇅" U+21C5, "⇆" U+21C6, "⇇" U+21C7, "⇈" U+21C8, "⇉" U+21C9, "⇊" U+21CA, "⇋" U+21CB, "⇌" U+21CC, "⇎" U+21CE, "⇏" U+21CF, "⇚" U+21DA, "⇥" U+21E5, "⇵" U+21F5, "⇶" U+21F6, "⇷" U+21F7, "⇸" U+21F8, "⇹" U+21F9, "⇺" U+21FA, "⇼" U+21FC, "⇿" U+21FF. compose-1.yml [c856506](https://github.com/dispoclavier/nouvel-azerty/commit/c856506ff3f3e740949ee6b03413d2354dafc272), compose-2.yml [b72a8e5](https://github.com/dispoclavier/nouvel-azerty/commit/b72a8e5752e39e1c82c920dacdd54b93ca145ef7)
-	* Prendre en charge "﬩" U+FB29 en tant que symbole mathématique. ibidem
+	* Prendre en charge "﬩" U+FB29 en tant que symbole mathématique. *ibidem*
 	* Compléter ou rectifier les séquences de "¡" U+00A1, "•" U+2022, "‣" U+2023, "∎" U+220E, "▪" U+25AA, "▮" U+25AE, "▴" U+25B4, "▵" U+25B5, "▾" U+25BE, "▿" U+25BF, "◂" U+25C2, "◦" U+25E6, "☆" U+2606. compose-1.yml [d424a41](https://github.com/dispoclavier/nouvel-azerty/commit/d424a41a2a53831e0d461a71cc1b59ee292544e7)
-	* Simplifier, corriger ou compléter les séquences de "∉" U+2209, "∊" U+220A, "∌" U+220C, "∍" U+220D, "∙" U+2219, "√" U+221A, "∛" U+221B, "∜" U+221C, "∝" U+221D. ibidem
+	* Simplifier, corriger ou compléter les séquences de "∉" U+2209, "∊" U+220A, "∌" U+220C, "∍" U+220D, "∙" U+2219, "√" U+221A, "∛" U+221B, "∜" U+221C, "∝" U+221D. *ibidem*
 * Transformations :
 	* Rétablir la symétrie des enchaînements de touches mortes, suite à la dissociation des équivalents en composition. compose-2.yml [c32ffcc](https://github.com/dispoclavier/nouvel-azerty/commit/c32ffcc62ad3ff8ae66897924d31ab01730d9e91), [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89)
 		* Accent circonflexe et accent aigu : Idem. compose-2.yml [63745d3](https://github.com/dispoclavier/nouvel-azerty/commit/63745d31059ee53796f7f93a7515f14a08729b95), [d2a4a05](https://github.com/dispoclavier/nouvel-azerty/commit/d2a4a059bd8e421dc473ca835838ed331f66ab7a), [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89)
-		* Tréma et accent aigu : Idem. ibidem
+		* Tréma et accent aigu : Idem. *ibidem*
 		* Grec-ou-cerclé et tréma et accent aigu : Idem. compose-1.yml [1230ef2](https://github.com/dispoclavier/nouvel-azerty/commit/1230ef2da60b5ffcb573bbd8b56678122554cbb6), [21b7535](https://github.com/dispoclavier/nouvel-azerty/commit/21b7535de26a51d8f0a8012299c7f66f853ffa18), [21b7535](https://github.com/dispoclavier/nouvel-azerty/commit/21b7535de26a51d8f0a8012299c7f66f853ffa18)
-		* Grec-ou-cerclé et tréma et tonos : Idem. ibidem
+		* Grec-ou-cerclé et tréma et tonos : Idem. *ibidem*
 		* Exposant et tourné et brève : Idem. compose-2.yml [19b1f60](https://github.com/dispoclavier/nouvel-azerty/commit/19b1f603bbe7e0f0f88e0a94063d1bbfe967f216), [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89)
-		* Exposant et réfléchi et rayé : Idem. ibidem
-		* Exposant et crochet rétroflexe et brève : Idem. ibidem
-		* Exposant et brève : Idem. ibidem
-		* Exposant et rayé : Idem. ibidem
-		* Exposant et petite capitale et brève : Idem. ibidem
-		* Exposant et petite capitale et rayé : Idem. ibidem
-		* Indice-ou-petite-capitale et brève : Idem. ibidem
-		* Indice-ou-petite-capitale et rayé : Idem. ibidem
+		* Exposant et réfléchi et rayé : Idem. *ibidem*
+		* Exposant et crochet rétroflexe et brève : Idem. *ibidem*
+		* Exposant et brève : Idem. *ibidem*
+		* Exposant et rayé : Idem. *ibidem*
+		* Exposant et petite capitale et brève : Idem. *ibidem*
+		* Exposant et petite capitale et rayé : Idem. *ibidem*
+		* Indice-ou-petite-capitale et brève : Idem. *ibidem*
+		* Indice-ou-petite-capitale et rayé : Idem. *ibidem*
 	* Exposant : Désactiver l’équivalent en composition de "⁺" U+207A, "⁻" U+207B, "⁾" U+207E, en composition en tant que symboles mathématiques. compose-2.yml [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89), [67f38c8](https://github.com/dispoclavier/nouvel-azerty/commit/67f38c8c2d76a92701afb1e8b1a28c35f377aa59)
 	* Tourné : Améliorer la prise en charge de "⸸" U+2E38. compose-2.yml [dbe8193](https://github.com/dispoclavier/nouvel-azerty/commit/dbe8193eaa54bb9aa5f8a4c35a2fca7890ec7416)
 	* Réfléchi :
 		* Prendre en charge "⮈" U+2B88 par "_" dans les groupes 0, 1 et 12, par rapport à "⮊" U+2B8A dans le groupe 12 de "\_". compose-2.yml [66ee349](https://github.com/dispoclavier/nouvel-azerty/commit/66ee34943f8c8c3e2c3894cadc0e700d32ef587f)
 		* Redonder "⦰" U+29B0 par "}". compose-2.yml [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89)
 	* Tilde :
-		* Redonder "⧤" U+29E4. ibidem
+		* Redonder "⧤" U+29E4. *ibidem*
 		* Caractère de base ASCII de "͠" U+0360 : Changer de "?" en "=". compose-2.yml [d57828a](https://github.com/dispoclavier/nouvel-azerty/commit/d57828adffc367830d3a52152af215c113e7afbc)
 	* Grec-ou-cerclé :
 		* Redonder "⊚" U+229A, "⊝" U+229D, "⦶" U+29B6, "⧀" U+29C0, "⧁" U+29C1, "⨸" U+2A38 sans les équivalents en composition. compose-2.yml [5a00d53](https://github.com/dispoclavier/nouvel-azerty/commit/5a00d539548302c022f9277a0a989bfc5863ce8c), [4b5268e](https://github.com/dispoclavier/nouvel-azerty/commit/4b5268e03c4619f06b1c6eec1f5e892101cfbe00), [67f38c8](https://github.com/dispoclavier/nouvel-azerty/commit/67f38c8c2d76a92701afb1e8b1a28c35f377aa59)
@@ -2068,90 +2068,90 @@ Reconception, rectification et simplification de séquences de composition
 	* Crosse : Diacritique espaçant : Redonder "˞" U+02DE à la place de "˽" U+02FD, qui est dans crochet rétroflexe > crochet palatal. compose-2.yml [6214504](https://github.com/dispoclavier/nouvel-azerty/commit/621450437fd27b9f46410119752e0f9dc273ba6c)
 	* Point en chef :
 		* Prendre en charge "ꜗ" U+A717, qui était dans macron. compose-2.yml [278348c](https://github.com/dispoclavier/nouvel-azerty/commit/278348c54e2b70c60c6747e559bab6eda7f4ccb4),
-		* Prendre en charge "ꜘ" U+A718, qui était dans barré. ibidem
-		* Prendre en charge "ꜙ" U+A719, qui était dans rayé. ibidem et compose-2.yml [66ee349](https://github.com/dispoclavier/nouvel-azerty/commit/66ee34943f8c8c3e2c3894cadc0e700d32ef587f)
+		* Prendre en charge "ꜘ" U+A718, qui était dans barré. *ibidem*
+		* Prendre en charge "ꜙ" U+A719, qui était dans rayé. *ibidem* et compose-2.yml [66ee349](https://github.com/dispoclavier/nouvel-azerty/commit/66ee34943f8c8c3e2c3894cadc0e700d32ef587f)
 		* Redonder "∔" U+2214, "∸" U+2238. compose-2.yml [66ee349](https://github.com/dispoclavier/nouvel-azerty/commit/66ee34943f8c8c3e2c3894cadc0e700d32ef587f)
 		* Redonder "⩑" U+2A51, "⩒" U+2A52. compose-2.yml [e0c82bf](https://github.com/dispoclavier/nouvel-azerty/commit/e0c82bf7f3c8e0b5f3ada1703203e48af9d40e7c)
 		* Redonder "≐" U+2250, "⋵" U+22F5, "⧊" U+29CA, "⨰" U+2A30. compose-2.yml [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89)
-		* Supprimer "·" U+00B7, qui va en composition. ibidem
+		* Supprimer "·" U+00B7, qui va en composition. *ibidem*
 		* Redonder "⩧" U+2A67, "⩪" U+2A6A, "⩭" U+2A6D, "⪁" U+2A81, "⪂" U+2A82, "⫃" U+2AC3, "⫄" U+2AC4. compose-2.yml [d57828a](https://github.com/dispoclavier/nouvel-azerty/commit/d57828adffc367830d3a52152af215c113e7afbc)
 	* Brève inversée :
 		* Supprimer les filets "╭" U+256D.."╰" U+2570, qui vont en composition. compose-2.yml [dce207f](https://github.com/dispoclavier/nouvel-azerty/commit/dce207faecef896a03c010d6d4fe8afc4f8ba10b)
 		* Caractère de base ASCII de "͡" U+0361 : Changer de "?" en "=". compose-2.yml [d57828a](https://github.com/dispoclavier/nouvel-azerty/commit/d57828adffc367830d3a52152af215c113e7afbc)
-		* Brève inversée souscrite : Caractère de base ASCII de "᷼" U+1DFC : Changer de "?" en "=". ibidem
+		* Brève inversée souscrite : Caractère de base ASCII de "᷼" U+1DFC : Changer de "?" en "=". *ibidem*
 	* Brève :
 		* Supprimer les filets "─" U+2500.."╬" U+256C, "╱" U+2571.."╿" U+257F, qui vont en composition. compose-2.yml [dce207f](https://github.com/dispoclavier/nouvel-azerty/commit/dce207faecef896a03c010d6d4fe8afc4f8ba10b)
 		* Caractère de base ASCII de "͝" U+035D : Changer de "?" en "=". compose-2.yml [d57828a](https://github.com/dispoclavier/nouvel-azerty/commit/d57828adffc367830d3a52152af215c113e7afbc)
-		* Brève souscrite : Caractère de base ASCII de "͜" U+035C : Changer de "?" en "=". ibidem
+		* Brève souscrite : Caractère de base ASCII de "͜" U+035C : Changer de "?" en "=". *ibidem*
 	* Rayé :
 		* Redonder "⦵" U+29B5 par "}". compose-2.yml [67f38c8](https://github.com/dispoclavier/nouvel-azerty/commit/67f38c8c2d76a92701afb1e8b1a28c35f377aa59)
 		* Supprimer "ꜙ" U+A719, qui va dans point en chef et en composition. compose-2.yml [278348c](https://github.com/dispoclavier/nouvel-azerty/commit/278348c54e2b70c60c6747e559bab6eda7f4ccb4)
 	* Cornu : Redonder "⥆" U+2946, "⥅" U+2945. compose-2.yml [67f38c8](https://github.com/dispoclavier/nouvel-azerty/commit/67f38c8c2d76a92701afb1e8b1a28c35f377aa59)
 	* Indice-ou-petite-capitale : Désactiver l’équivalent en composition de "₋" U+208B, "₎" U+208E, en composition en tant que symboles mathématiques. compose-2.yml [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89)
 	* Macron :
-		* Redonder "⧶" U+29F6, "⨛" U+2A1B. ibidem
-		* Redonder "⦱" U+29B1 par "}". ibidem
+		* Redonder "⧶" U+29F6, "⨛" U+2A1B. *ibidem*
+		* Redonder "⦱" U+29B1 par "}". *ibidem*
 		* Redonder "⊼" U+22BC, "⊽" U+22BD. compose-2.yml [d57828a](https://github.com/dispoclavier/nouvel-azerty/commit/d57828adffc367830d3a52152af215c113e7afbc)
-		* Caractère de base ASCII de "͞" U+035E : Changer de "?" en "=". ibidem
+		* Caractère de base ASCII de "͞" U+035E : Changer de "?" en "=". *ibidem*
 		* Supprimer "ꜗ" U+A717, qui va dans point en chef et en composition. compose-2.yml [278348c](https://github.com/dispoclavier/nouvel-azerty/commit/278348c54e2b70c60c6747e559bab6eda7f4ccb4)
 		* Redonder "⋶" U+22F6 par "L", "⋷" U+22F7 par "l". compose-2.yml [67f38c8](https://github.com/dispoclavier/nouvel-azerty/commit/67f38c8c2d76a92701afb1e8b1a28c35f377aa59)
-		* Redonder "⋽" U+22FD par "M", "⋾" U+22FE par "m". ibidem
-		* Redonder "⩂" U+2A42 par "'", "⩃" U+2A43 par "{". ibidem
+		* Redonder "⋽" U+22FD par "M", "⋾" U+22FE par "m". *ibidem*
+		* Redonder "⩂" U+2A42 par "'", "⩃" U+2A43 par "{". *ibidem*
 		* Redonder "⫧" U+2AE7. compose-2.yml [d57828a](https://github.com/dispoclavier/nouvel-azerty/commit/d57828adffc367830d3a52152af215c113e7afbc)
 		* Macron souscrit :
-			* Redonder "⊻" U+22BB. ibidem
+			* Redonder "⊻" U+22BB. *ibidem*
 			* Redonder "⦋" U+298B, "⦌" U+298C, "⦥" U+29A5, "⧋" U+29CB, "⨜" U+2A1C, "⨱" U+2A31. compose-2.yml [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89)
 			* Redonder "⦤" U+29A4. compose-2.yml [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89), [d57828a](https://github.com/dispoclavier/nouvel-azerty/commit/d57828adffc367830d3a52152af215c113e7afbc)
 			* Redonder "⩟" U+2A5F. compose-2.yml [e0c82bf](https://github.com/dispoclavier/nouvel-azerty/commit/e0c82bf7f3c8e0b5f3ada1703203e48af9d40e7c)
 			* Redonder "⫨" U+2AE8. compose-2.yml [d57828a](https://github.com/dispoclavier/nouvel-azerty/commit/d57828adffc367830d3a52152af215c113e7afbc)
 			* Caractères de base de "͟" U+035F :
-				* Changer de "?" en "=". ibidem
-				* Supprimer "\"" et "€" U+20AC. ibidem
+				* Changer de "?" en "=". *ibidem*
+				* Supprimer "\"" et "€" U+20AC. *ibidem*
 		* Ligne souscrite : Redonder "⩠" U+2A60, "⩣" U+2A63. compose-2.yml [e0c82bf](https://github.com/dispoclavier/nouvel-azerty/commit/e0c82bf7f3c8e0b5f3ada1703203e48af9d40e7c), [d57828a](https://github.com/dispoclavier/nouvel-azerty/commit/d57828adffc367830d3a52152af215c113e7afbc)
 	* Barré :
 		* Redonder "≢" U+2262 dans le groupe 1 à la place de "≠" U+2260, qui va dans le groupe 0. compose-2.yml [d57828a](https://github.com/dispoclavier/nouvel-azerty/commit/d57828adffc367830d3a52152af215c113e7afbc)
-		* Redonder "≰" U+2270 et "≱" U+2271 dans les groupes 1 et 2 à la place de "≮" U+226E et "≯" U+226F, qui vont dans le groupe 0. ibidem
+		* Redonder "≰" U+2270 et "≱" U+2271 dans les groupes 1 et 2 à la place de "≮" U+226E et "≯" U+226F, qui vont dans le groupe 0. *ibidem*
 		* Redonder "∤" U+2224 dans le groupe 0 sans équivalent en composition. compose-2.yml [66ee349](https://github.com/dispoclavier/nouvel-azerty/commit/66ee34943f8c8c3e2c3894cadc0e700d32ef587f)
-		* Redonder "∦" U+2226 dans le groupe 1 à la place de "∤" U+2224, qui va dans le groupe 0. ibidem
+		* Redonder "∦" U+2226 dans le groupe 1 à la place de "∤" U+2224, qui va dans le groupe 0. *ibidem*
 		* Supprimer "ꜘ" U+A718, qui va dans point en chef et en composition. compose-2.yml [278348c](https://github.com/dispoclavier/nouvel-azerty/commit/278348c54e2b70c60c6747e559bab6eda7f4ccb4)
 	* Rond en chef :
 		* Redonder "ꭘ" U+AB58 par "X", "ꭔ" U+AB54 par "q". compose-2.yml [66ee349](https://github.com/dispoclavier/nouvel-azerty/commit/66ee34943f8c8c3e2c3894cadc0e700d32ef587f)
-		* Redonder "°" U+00B0 par "8" à la place de "∗" U+2217, qui est par "5". ibidem
+		* Redonder "°" U+00B0 par "8" à la place de "∗" U+2217, qui est par "5". *ibidem*
 		* Redonder "⟟" U+27DF par "T" et "t". compose-2.yml [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89)
-		* Redonder "⦲" U+29B2 par "}". ibidem
+		* Redonder "⦲" U+29B2 par "}". *ibidem*
 		* Redonder "⫯" U+2AEF. compose-2.yml [d57828a](https://github.com/dispoclavier/nouvel-azerty/commit/d57828adffc367830d3a52152af215c113e7afbc)
-		* Rond souscrit : Redonder "⫰" U+2AF0, "⫱" U+2AF1. ibidem
+		* Rond souscrit : Redonder "⫰" U+2AF0, "⫱" U+2AF1. *ibidem*
 	* Accent circonflexe :
-		* Caractère de base ASCII de "᷍" U+1DCD : Changer de "?" en "=". ibidem
-		* Changer le caractère de base de "᪰" U+1AB0 de "^" en "d" ou "D". ibidem
-		* Supprimer la redondance par "d" ou "D" de "⌀" U+2300, qui est sur touche vive, dans le groupe 1 de "(" et en composition. ibidem
-		* Redonder "⩯" U+2A6F. ibidem
+		* Caractère de base ASCII de "᷍" U+1DCD : Changer de "?" en "=". *ibidem*
+		* Changer le caractère de base de "᪰" U+1AB0 de "^" en "d" ou "D". *ibidem*
+		* Supprimer la redondance par "d" ou "D" de "⌀" U+2300, qui est sur touche vive, dans le groupe 1 de "(" et en composition. *ibidem*
+		* Redonder "⩯" U+2A6F. *ibidem*
 		* Désactiver l’équivalent en composition de "‘" U+2018. compose-2.yml [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89)
 		* Améliorer la prise en charge de "⸶" U+2E36. compose-2.yml [dbe8193](https://github.com/dispoclavier/nouvel-azerty/commit/dbe8193eaa54bb9aa5f8a4c35a2fca7890ec7416)
-	* Hatchek : Améliorer la prise en charge de "⸷" U+2E37. ibidem
+	* Hatchek : Améliorer la prise en charge de "⸷" U+2E37. *ibidem*
 	* Point souscrit : Redonder "⩦" U+2A66. compose-2.yml [88e4556](https://github.com/dispoclavier/nouvel-azerty/commit/88e45568700fa3e0aa2c63cf705b6b67d1287b89)
 	* Point souscrit et point en chef :
-		* Renommer de « point en chef et point souscrit ». ibidem
-		* Redonder "≑" U+2251. ibidem
-	* Tréma : Désactiver l’équivalent en composition de "‚" U+201A. ibidem
+		* Renommer de « point en chef et point souscrit ». *ibidem*
+		* Redonder "≑" U+2251. *ibidem*
+	* Tréma : Désactiver l’équivalent en composition de "‚" U+201A. *ibidem*
 	* Groupes des symboles :
 		* Groupes de "'" : Prendre en charge l’apostrophe typographique comme caractère de base. compose-3.yml [075700b](https://github.com/dispoclavier/nouvel-azerty/commit/075700be17fb3e6b12aa4be9af7111efd09ee72d)
 		* Groupes de "*" : Mettre "∗" U+2217 dans le groupe 12 à la place de "※" U+203B, qui prend la place laissée par "∗" U+2217 dans le groupe 11. compose-3.yml [b3df10f](https://github.com/dispoclavier/nouvel-azerty/commit/b3df10fe04964c901f601a9c63112322386f7012)
 		* Groupes de "+" :
-			* Mettre "⁜" U+205C dans le groupe 11 à la place de "✜" U+271C. ibidem
-			* Prendre en charge "﬩" U+FB29 à la place laissée par "⁜" U+205C dans le groupe 12. ibidem
+			* Mettre "⁜" U+205C dans le groupe 11 à la place de "✜" U+271C. *ibidem*
+			* Prendre en charge "﬩" U+FB29 à la place laissée par "⁜" U+205C dans le groupe 12. *ibidem*
 		* Groupes de "=" : Mettre "⚖" U+2696 du groupe 9 dans le groupe 5 à la place de "☕" U+2615, qui va dans le groupe 9 à la place laissée par "⚖" U+2696. compose-3.yml [74a4686](https://github.com/dispoclavier/nouvel-azerty/commit/74a468640eb9fc578ba25a5f3017514137ecffe2)
-		* Groupes de "#" : Mettre "▪" U+25AA du groupe 5 dans le groupe 4 à la place de "⏹" U+23F9, qui va dans le groupe 10 à la place de "⮽" U+2BBD, qui va dans le groupe 8 à la place de "⬛" U+2B1B, qui va dans le groupe 7 à la place de "◼" U+25FC, qui va dans le groupe 6 à la place de "◾" U+25FE, qui va dans le groupe 5 à la place laissée par "▪" U+25AA. ibidem
-		* Groupes de "/" : Mettre "▫" U+25AB du groupe 5 dans le groupe 4 à la place de "⛆" U+26C6, qui va dans le groupe 8 à la place de "⬜" U+2B1C, qui va dans le groupe 7 à la place de "◻" U+25FB, qui va dans le groupe 6 à la place de "◽" U+25FD, qui va dans le groupe 5 à la place laissée par "▫" U+25AB. ibidem
+		* Groupes de "#" : Mettre "▪" U+25AA du groupe 5 dans le groupe 4 à la place de "⏹" U+23F9, qui va dans le groupe 10 à la place de "⮽" U+2BBD, qui va dans le groupe 8 à la place de "⬛" U+2B1B, qui va dans le groupe 7 à la place de "◼" U+25FC, qui va dans le groupe 6 à la place de "◾" U+25FE, qui va dans le groupe 5 à la place laissée par "▪" U+25AA. *ibidem*
+		* Groupes de "/" : Mettre "▫" U+25AB du groupe 5 dans le groupe 4 à la place de "⛆" U+26C6, qui va dans le groupe 8 à la place de "⬜" U+2B1C, qui va dans le groupe 7 à la place de "◻" U+25FB, qui va dans le groupe 6 à la place de "◽" U+25FD, qui va dans le groupe 5 à la place laissée par "▫" U+25AB. *ibidem*
 		* Groupes de "@" :
-			* Mettre "⏺" U+23FA du groupe 4 dans le groupe 10 à la place de "❍" U+274D, qui va dans le groupe 6 à la place de "○" U+25CB, qui va dans le groupe 5 à la place de "●" U+25CF, qui va dans le groupe 4 à la place laissée par "⏺" U+23FA. ibidem
-			* Mettre "⚫" U+26AB du groupe 3 dans le groupe 2 à la place de "⚪" U+26AA, qui va dans le groupe 3 à la place laissée par "⚫" U+26AB. ibidem
-		* Groupes de "<" : Mettre "⏪" U+23EA du groupe 6 dans le groupe 10 à la place de "▲" U+25B2, qui va dans le groupe 6 à la place laissée par "⏪" U+23EA. ibidem
-		* Groupes de ">" : Mettre "⏩" U+23E9 du groupe 6 dans le groupe 10 à la place de "▼" U+25BC, qui va dans le groupe 6 à la place laissée par "⏩" U+23E9. ibidem
-		* Groupes de "|" : Mettre "⏯" U+23EF du groupe 6 dans le groupe 7 à la place de "⏸" U+23F8, qui va dans le groupe 10 à la place de "Ⓜ" U+24C2, qui va dans le groupe 6 à la place laissée par "⏯" U+23EF. ibidem
-		* Groupes de "_" : Ajouter "⬝" U+2B1D à la place de "♚" U+265A, qui prend la place de "♛" U+265B, qui prend la place de "♜" U+265C, qui prend la place de "♝" U+265D, qui prend la place de "♞" U+265E, qui prend la place de "♟" U+265F, qui prend la place de "⮈" U+2B88, qui va dans réfléchi. ibidem et compose-3.yml [92f0932](https://github.com/dispoclavier/nouvel-azerty/commit/92f0932217cf3a9187a3fa76efa93f849b553dda)
+			* Mettre "⏺" U+23FA du groupe 4 dans le groupe 10 à la place de "❍" U+274D, qui va dans le groupe 6 à la place de "○" U+25CB, qui va dans le groupe 5 à la place de "●" U+25CF, qui va dans le groupe 4 à la place laissée par "⏺" U+23FA. *ibidem*
+			* Mettre "⚫" U+26AB du groupe 3 dans le groupe 2 à la place de "⚪" U+26AA, qui va dans le groupe 3 à la place laissée par "⚫" U+26AB. *ibidem*
+		* Groupes de "<" : Mettre "⏪" U+23EA du groupe 6 dans le groupe 10 à la place de "▲" U+25B2, qui va dans le groupe 6 à la place laissée par "⏪" U+23EA. *ibidem*
+		* Groupes de ">" : Mettre "⏩" U+23E9 du groupe 6 dans le groupe 10 à la place de "▼" U+25BC, qui va dans le groupe 6 à la place laissée par "⏩" U+23E9. *ibidem*
+		* Groupes de "|" : Mettre "⏯" U+23EF du groupe 6 dans le groupe 7 à la place de "⏸" U+23F8, qui va dans le groupe 10 à la place de "Ⓜ" U+24C2, qui va dans le groupe 6 à la place laissée par "⏯" U+23EF. *ibidem*
+		* Groupes de "_" : Ajouter "⬝" U+2B1D à la place de "♚" U+265A, qui prend la place de "♛" U+265B, qui prend la place de "♜" U+265C, qui prend la place de "♝" U+265D, qui prend la place de "♞" U+265E, qui prend la place de "♟" U+265F, qui prend la place de "⮈" U+2B88, qui va dans réfléchi. *ibidem* et compose-3.yml [92f0932](https://github.com/dispoclavier/nouvel-azerty/commit/92f0932217cf3a9187a3fa76efa93f849b553dda)
 		* Groupes de "[" : Mettre "⟦" U+27E6 du groupe 10 dans le groupe 4 à la place de "♔" U+2654, qui prend la place de "♕" U+2655, qui prend la place de "♖" U+2656, qui prend la place de "♗" U+2657, qui prend la place de "♘" U+2658, qui prend la place de "♙" U+2659, qui prend la place laissée par "⟦" U+27E6. compose-3.yml [92f0932](https://github.com/dispoclavier/nouvel-azerty/commit/92f0932217cf3a9187a3fa76efa93f849b553dda)
-		* Groupes de "]" : Mettre "⟧" U+27E7 du groupe 10 dans le groupe 4 à la place de "◊" U+25CA, qui prend la place laissée par "⟧" U+27E7. ibidem
+		* Groupes de "]" : Mettre "⟧" U+27E7 du groupe 10 dans le groupe 4 à la place de "◊" U+25CA, qui prend la place laissée par "⟧" U+27E7. *ibidem*
 	* Groupes des lettres : Remplir les places vides avec le numéro du groupe. compose-3.yml [c3fc88d](https://github.com/dispoclavier/nouvel-azerty/commit/c3fc88d3824d63fd1bda1c1c6d34c7e2d8131759), [cea6029](https://github.com/dispoclavier/nouvel-azerty/commit/cea6029db089f23c7761edf9b830b15bcb9fd8a8), generate-deadkey-tables.pl [858df5a](https://github.com/dispoclavier/nouvel-azerty/commit/858df5aa869acebf5f1479db14a14700793dc53f), [d7c45fe](https://github.com/dispoclavier/nouvel-azerty/commit/d7c45fe59b8d1ea6906bfe15f1ee76d72201c02b)
 * Installation, activation :
 	* Rectifier les mots-clés balises au début et à la fin du fichier Compose.yml. compose-1.yml [d424a41](https://github.com/dispoclavier/nouvel-azerty/commit/d424a41a2a53831e0d461a71cc1b59ee292544e7), compose-3.yml [92f0932](https://github.com/dispoclavier/nouvel-azerty/commit/92f0932217cf3a9187a3fa76efa93f849b553dda), installer.sh [0defb75](https://github.com/dispoclavier/nouvel-azerty/commit/0defb7509be305fc463c6c17e80fbb9428541884), activer.sh [ee8fbfa](https://github.com/dispoclavier/nouvel-azerty/commit/ee8fbfa504dcb77fc5df52f299b2f7cfb3a145b1)
@@ -2201,20 +2201,20 @@ Rectification ou simplification de certaines séquences de composition
 * Disposition :
 	* Mode ASCII : AltFr :
 		* B07 : Redonder le point d’interrogation (aussi en Maj) à la place de la virgule, qui est sur C10. dispocla.cpp [1b7a98a](https://github.com/dispoclavier/nouvel-azerty/commit/1b7a98ac2f886804dded572df08529d689df77ce), kbfrFRs.klc [f835de6](https://github.com/dispoclavier/nouvel-azerty/commit/f835de68f40d2736936d8a0d3feb767d201d3468), kbfrFRs.C [a778bb5](https://github.com/dispoclavier/nouvel-azerty/commit/a778bb52b745b4e4fbb25f23324d50b649669069), kbfredis.klc [b436621](https://github.com/dispoclavier/nouvel-azerty/commit/b4366215cb044a0f65dc399a94cc64d4f478a866), kbfredis.C [bcd0465](https://github.com/dispoclavier/nouvel-azerty/commit/bcd0465eff0029e2a19de1a4a87ec93f1bc62e74), linux/readme.md [7546107](https://github.com/dispoclavier/nouvel-azerty/commit/7546107da66076f5fc712893c153e2846a749915), windows/readme.md [db18230](https://github.com/dispoclavier/nouvel-azerty/commit/db1823061903937f073744f2b863bebf192a1cad)
-		* B08 : Redonder le point d’exclamation (aussi en Maj) à la place du point, qui est sur D10. ibidem
-		* B09 : Accueillir "😒" U+1F612 à la place de "😃" U+1F603, qui n’est pas très fréquent. dispocla.cpp [67628de](https://github.com/dispoclavier/nouvel-azerty/commit/67628dee23300fb985b258b346116f626b1a0a8a), [da79a94](https://github.com/dispoclavier/nouvel-azerty/commit/da79a9495e70559f0a42443e18dc8ea397d542f5), nouvel-azerty.json [3f4d68c](https://github.com/dispoclavier/nouvel-azerty/commit/3f4d68cd2b21d550f0078ec7ff480b054aa67c88), nouvel-azerty-verrcap.json [5fac7cc](https://github.com/dispoclavier/nouvel-azerty/commit/5fac7cc00d8ce7b4b9ded019a553c2b94137c4f2), nouvel-azerty-verrmod.json [170ae79](https://github.com/dispoclavier/nouvel-azerty/commit/170ae79cbd68d8a009e2627ed909dc1fe0ab4260), nouvel-azerty-verrmod-verrcap.json [f50688a](https://github.com/dispoclavier/nouvel-azerty/commit/f50688a1dd324050376c8b91d75056e3f14cd195), ibidem
-	* Mode français : B07 : Redonder sur touche vive le séparateur invisible "⁣" U+2063 à la place de "😒" U+1F612, qui va sur B09. ibidem
-	* Sous Windows : Déboguer la touche "moins" (E11). ibidem, kbfrFRs.H [0445df6](https://github.com/dispoclavier/nouvel-azerty/commit/0445df6d054dfec850526d8bebd91d457540cd4d), kbfredis.H [74eda28](https://github.com/dispoclavier/nouvel-azerty/commit/74eda28e7e4bb186dfee878a5d3adde763a2cfdd)
+		* B08 : Redonder le point d’exclamation (aussi en Maj) à la place du point, qui est sur D10. *ibidem*
+		* B09 : Accueillir "😒" U+1F612 à la place de "😃" U+1F603, qui n’est pas très fréquent. dispocla.cpp [67628de](https://github.com/dispoclavier/nouvel-azerty/commit/67628dee23300fb985b258b346116f626b1a0a8a), [da79a94](https://github.com/dispoclavier/nouvel-azerty/commit/da79a9495e70559f0a42443e18dc8ea397d542f5), nouvel-azerty.json [3f4d68c](https://github.com/dispoclavier/nouvel-azerty/commit/3f4d68cd2b21d550f0078ec7ff480b054aa67c88), nouvel-azerty-verrcap.json [5fac7cc](https://github.com/dispoclavier/nouvel-azerty/commit/5fac7cc00d8ce7b4b9ded019a553c2b94137c4f2), nouvel-azerty-verrmod.json [170ae79](https://github.com/dispoclavier/nouvel-azerty/commit/170ae79cbd68d8a009e2627ed909dc1fe0ab4260), nouvel-azerty-verrmod-verrcap.json [f50688a](https://github.com/dispoclavier/nouvel-azerty/commit/f50688a1dd324050376c8b91d75056e3f14cd195), *ibidem*
+	* Mode français : B07 : Redonder sur touche vive le séparateur invisible "⁣" U+2063 à la place de "😒" U+1F612, qui va sur B09. *ibidem*
+	* Sous Windows : Déboguer la touche "moins" (E11). *ibidem*, kbfrFRs.H [0445df6](https://github.com/dispoclavier/nouvel-azerty/commit/0445df6d054dfec850526d8bebd91d457540cd4d), kbfredis.H [74eda28](https://github.com/dispoclavier/nouvel-azerty/commit/74eda28e7e4bb186dfee878a5d3adde763a2cfdd)
 * Composition :
 	* Déboguer les séquences de "⋽" U+22FD en annulant une [suppression faite par accident](https://github.com/dispoclavier/nouvel-azerty/commit/b5f6783e5e7aab62c3d398aab596d8f50a2de086#diff-6ae5ae8eee6e3533cc8889ce0f10b2d6db4de1acaf99d4ddb60920440b879f2dR5675) en amont de la version 4.25.0. compose-1.yml [748aae0](https://github.com/dispoclavier/nouvel-azerty/commit/748aae05fbcd9f157274725204949d76f5b33a08)
 	* Rectifier la séquence de "⦬" U+29AC après la version 4.25.0. compose-1.yml [ac148a1](https://github.com/dispoclavier/nouvel-azerty/commit/ac148a1ba51cf8ef443309ab554879f59be3f35a)
 	* Prendre en charge "❄" U+2744. compose-1.yml [6f73de7](https://github.com/dispoclavier/nouvel-azerty/commit/6f73de7717b799e3776e4b5a575403a123cfc496), [749b224](https://github.com/dispoclavier/nouvel-azerty/commit/749b2243b936372dcb154c6b8ec4ad56caa7b5e4), compose-3.yml [4f9dd88](https://github.com/dispoclavier/nouvel-azerty/commit/4f9dd885cbc434c7f331abfa4d028d906461646f), [be999dc](https://github.com/dispoclavier/nouvel-azerty/commit/be999dc7693ee4010ac0b65e6e628654acac9b0b)
-	* Simplifier la saisie de "☀" U+2600. ibidem
+	* Simplifier la saisie de "☀" U+2600. *ibidem*
 	* Prendre en charge "❤" U+2764, "♥" U+2665 séparément suite au réaménagement de la touche morte accent circonflexe. compose-1.yml [642cd00](https://github.com/dispoclavier/nouvel-azerty/commit/642cd0052bf3940b2438aa3458b501e1c205a7b6)
-	* Prendre en charge "•" U+2022, "‣" U+2023, "▪" U+25AA, "▫" U+25AB, "▹" U+25B9, "◦" U+25E6, "➢" U+27A2, "➣" U+27A3 pour compléter les séquences avec "<" et un chiffre. ibidem
-	* Simplifier la saisie de "⃮" U+20EE, "⃯" U+20EF, "⋑" U+22D1, "⋮" U+22EE, "▴" U+25B4, "▵" U+25B5. ibidem
-	* Supprimer les séquences redondantes erronées de "⋭" U+22ED. ibidem
-	* Rectifier les séquences de "⇓" U+21D3, "∯" U+222F, "♠" U+2660, "♣" U+2663. ibidem et [90bc457](https://github.com/dispoclavier/nouvel-azerty/commit/90bc457cdc7b604d4a8d6faf94ea49ed612a4538)
+	* Prendre en charge "•" U+2022, "‣" U+2023, "▪" U+25AA, "▫" U+25AB, "▹" U+25B9, "◦" U+25E6, "➢" U+27A2, "➣" U+27A3 pour compléter les séquences avec "<" et un chiffre. *ibidem*
+	* Simplifier la saisie de "⃮" U+20EE, "⃯" U+20EF, "⋑" U+22D1, "⋮" U+22EE, "▴" U+25B4, "▵" U+25B5. *ibidem*
+	* Supprimer les séquences redondantes erronées de "⋭" U+22ED. *ibidem*
+	* Rectifier les séquences de "⇓" U+21D3, "∯" U+222F, "♠" U+2660, "♣" U+2663. *ibidem* et [90bc457](https://github.com/dispoclavier/nouvel-azerty/commit/90bc457cdc7b604d4a8d6faf94ea49ed612a4538)
 	* Simplifier et documenter les séquences de "⤄" U+2904, "⤅" U+2905, "⤊" U+290A, "⤋" U+290B, "⤐" U+2910, "⤑" U+2911, "⤖" U+2916, "⤞" U+291E, "⤟" U+291F, "⤠" U+2920, "⤤" U+2924, "⤥" U+2925, "⤧" U+2927, "⤪" U+292A, "⤭" U+292D, "⤮" U+292E, "⤰" U+2930, "⤱" U+2931, "⤲" U+2932. compose-1.yml [006c816](https://github.com/dispoclavier/nouvel-azerty/commit/006c816e3241aaff1b6dd42b10c0cf5f2b6fd4bd)
 	* Mettre à jour et documenter la séquence de "⦽" U+29BD ; adapter celles de "⧀" U+29C0. compose-1.yml [4c4e436](https://github.com/dispoclavier/nouvel-azerty/commit/4c4e436f1315d25e37ef3b995277f65e76021abb), [b9b806d](https://github.com/dispoclavier/nouvel-azerty/commit/b9b806dadd4ad35b3404e33c4d1996d6ef6b5e08), [c40e9e1](https://github.com/dispoclavier/nouvel-azerty/commit/c40e9e1c6ae02691a0d247fbdc26c26220ebb79c)
 	* Mettre à jour et simplifier les séquences de "⧪" U+29EA, "⧬" U+29EC, "⧭" U+29ED. compose-1.yml [2a7c850](https://github.com/dispoclavier/nouvel-azerty/commit/2a7c850d52db6defd80ad24f506d0b2fcc6ef6dc)
@@ -2226,21 +2226,21 @@ Rectification ou simplification de certaines séquences de composition
 	* Rectifier les séquences de "⥷" U+2977, "⭃" U+2B43, "⥺" U+297A, "⭄" U+2B44, "⥇" U+2947, "⬾" U+2B3E. compose-1.yml [7ac242b](https://github.com/dispoclavier/nouvel-azerty/commit/7ac242b3af8e34a893223d4dd8c1e24b37736c4a)
 	* Rectifier la séquence de "⤾" U+293E. compose-1.yml [c0c63bc](https://github.com/dispoclavier/nouvel-azerty/commit/c0c63bc806b8280b9a93c02cf0a25e0ae0f0b3a7)
 	* Mettre à jour les séquences de "⥐" U+2950. compose-1.yml [83045e3](https://github.com/dispoclavier/nouvel-azerty/commit/83045e328c4407e3f1d2f2ac03d7c70663cfb19c)
-	* Simplifier la saisie de "⥀" U+2940, "⥁" U+2941, "⥏" U+294F. ibidem
-	* Adapter les séquences de "⩹" U+2A79, "⩺" U+2A7A. ibidem
+	* Simplifier la saisie de "⥀" U+2940, "⥁" U+2941, "⥏" U+294F. *ibidem*
+	* Adapter les séquences de "⩹" U+2A79, "⩺" U+2A7A. *ibidem*
 	* Rectifier ou compléter les séquences de "⦞" U+299E, "⦡" U+29A1, "⧖" U+29D6, "⧗" U+29D7. compose-1.yml [e8379dd](https://github.com/dispoclavier/nouvel-azerty/commit/e8379dd550377ba238eee9b5985e40925f5f8d5b), [67e64f1](https://github.com/dispoclavier/nouvel-azerty/commit/67e64f1c8581be72cb96538e375a8ad1832e5713)
 	* Rectifier les séquences de "⧚" U+29DA, "⧛" U+29DB. compose-1.yml [f9140f5](https://github.com/dispoclavier/nouvel-azerty/commit/f9140f58a7759f51e30d46040c79539ef44ba8ca), [a7f5913](https://github.com/dispoclavier/nouvel-azerty/commit/a7f5913d64859d600bbf86017735639d4976b070)
-	* Simplifier la saisie de "⑥" U+2465, "⑦" U+2466, "⑧" U+2467, "⑨" U+2468, "⧘" U+29D8, "⧙" U+29D9. ibidem
+	* Simplifier la saisie de "⑥" U+2465, "⑦" U+2466, "⑧" U+2467, "⑨" U+2468, "⧘" U+29D8, "⧙" U+29D9. *ibidem*
 	* Simplifier la saisie de "⨢" U+2A22, "⨣" U+2A23. compose-1.yml [8e15584](https://github.com/dispoclavier/nouvel-azerty/commit/8e15584c36144da1f4b7fed6b7b4acf2487ed8a3), [6ed0e90](https://github.com/dispoclavier/nouvel-azerty/commit/6ed0e9048a44f1b899c170214d1720f40cf47b15)
 	* Rectifier les séquences de "⃮" U+20EE, "⃯" U+20EF. compose-1.yml [45d10e1](https://github.com/dispoclavier/nouvel-azerty/commit/45d10e18f513ae00b44455ff9f0cabd4f8b5ddf1)
-	* Simplifier la saisie de "ϐ" U+03D0, "ϑ" U+03D1, "ϑ" U+03D1, "ϒ" U+03D2, "ϕ" U+03D5, "ϰ" U+03F0, "ϱ" U+03F1, "ϴ" U+03F4, "ϴ" U+03F4, "ϵ" U+03F5, "϶" U+03F6, "‖" U+2016, "⁺" U+207A, "⁼" U+207C, "⁽" U+207D, "₊" U+208A, "₌" U+208C, "⃓" U+20D3, "⃮" U+20EE, "⃯" U+20EF, "ℇ" U+2107, "ℊ" U+210A, "ℌ" U+210C, "ℍ" U+210D, "ℎ" U+210E, "ℏ" U+210F, "ℑ" U+2111, "ℓ" U+2113, "ℕ" U+2115, "ℚ" U+211A, "ℜ" U+211C, "ℝ" U+211D, "ℤ" U+2124, "ℨ" U+2128, "℩" U+2129, "ℯ" U+212F, "ℷ" U+2137, "ℼ" U+213C, "ℽ" U+213D, "ℾ" U+213E, "ℿ" U+213F, "⅀" U+2140, "⅁" U+2141, "⅄" U+2144, "ⅆ" U+2146, "ⅇ" U+2147, "ⅈ" U+2148, "ⅉ" U+2149. ibidem et compose-1.yml [1dccbfb](https://github.com/dispoclavier/nouvel-azerty/commit/1dccbfbb98813746f824e76dc1f26aaddfbbfb4d), [48350a3](https://github.com/dispoclavier/nouvel-azerty/commit/48350a344bca00bb80c48c8a94b2e82f6497ff4f), [6c1ca09](https://github.com/dispoclavier/nouvel-azerty/commit/6c1ca09f77b5f1d79d23234c8bfb687ebcaddca4)
+	* Simplifier la saisie de "ϐ" U+03D0, "ϑ" U+03D1, "ϑ" U+03D1, "ϒ" U+03D2, "ϕ" U+03D5, "ϰ" U+03F0, "ϱ" U+03F1, "ϴ" U+03F4, "ϴ" U+03F4, "ϵ" U+03F5, "϶" U+03F6, "‖" U+2016, "⁺" U+207A, "⁼" U+207C, "⁽" U+207D, "₊" U+208A, "₌" U+208C, "⃓" U+20D3, "⃮" U+20EE, "⃯" U+20EF, "ℇ" U+2107, "ℊ" U+210A, "ℌ" U+210C, "ℍ" U+210D, "ℎ" U+210E, "ℏ" U+210F, "ℑ" U+2111, "ℓ" U+2113, "ℕ" U+2115, "ℚ" U+211A, "ℜ" U+211C, "ℝ" U+211D, "ℤ" U+2124, "ℨ" U+2128, "℩" U+2129, "ℯ" U+212F, "ℷ" U+2137, "ℼ" U+213C, "ℽ" U+213D, "ℾ" U+213E, "ℿ" U+213F, "⅀" U+2140, "⅁" U+2141, "⅄" U+2144, "ⅆ" U+2146, "ⅇ" U+2147, "ⅈ" U+2148, "ⅉ" U+2149. *ibidem* et compose-1.yml [1dccbfb](https://github.com/dispoclavier/nouvel-azerty/commit/1dccbfbb98813746f824e76dc1f26aaddfbbfb4d), [48350a3](https://github.com/dispoclavier/nouvel-azerty/commit/48350a344bca00bb80c48c8a94b2e82f6497ff4f), [6c1ca09](https://github.com/dispoclavier/nouvel-azerty/commit/6c1ca09f77b5f1d79d23234c8bfb687ebcaddca4)
 	* Corriger une séquence de "⨣" U+2A23. compose-1.yml [439fa55](https://github.com/dispoclavier/nouvel-azerty/commit/439fa5538931f0f777be44a6969492599066a033)
 	* Simplifier la saisie de "⨢" U+2A22. compose-1.yml [81c31c7](https://github.com/dispoclavier/nouvel-azerty/commit/81c31c7690af71b2cedc374d2c6c7eadfbe0791b)
 	* Compléter, simplifier et mettre à jour les séquences de "⇆" U+21C6, "⟵" U+27F5, "⟶" U+27F6, "⟷" U+27F7, "⟸" U+27F8, "⟹" U+27F9, "⟺" U+27FA, "⟻" U+27FB, "⟼" U+27FC, "⟽" U+27FD, "⟾" U+27FE. compose-1.yml [bb3410c](https://github.com/dispoclavier/nouvel-azerty/commit/bb3410c6ec6234150fe6d180652ac016b14a728a), [1562be3](https://github.com/dispoclavier/nouvel-azerty/commit/1562be3e51b8fceadab03b396a534c385b09c698)
 	* Rectifier les séquences de "↱" U+21B1. compose-1.yml [c704e9c](https://github.com/dispoclavier/nouvel-azerty/commit/c704e9c50416c21c25aa9f399bebb6e3fc3ce2f4)
-	* Simplifier la saisie de "⨥" U+2A25, "⨧" U+2A27, "⨨" U+2A28, "⨩" U+2A29, "⨫" U+2A2B, "⨬" U+2A2C, "⨭" U+2A2D. ibidem
+	* Simplifier la saisie de "⨥" U+2A25, "⨧" U+2A27, "⨨" U+2A28, "⨩" U+2A29, "⨫" U+2A2B, "⨬" U+2A2C, "⨭" U+2A2D. *ibidem*
 	* Rectifier les séquences de "≮" U+226E. compose-1.yml [ce651e2](https://github.com/dispoclavier/nouvel-azerty/commit/ce651e2da42b228cc5cfb6772feaca61ecda5120)
-	* Simplifier la saisie de "↔" U+2194. ibidem
+	* Simplifier la saisie de "↔" U+2194. *ibidem*
 	* Adapter les séquences de "⧺" U+29FA. compose-1.yml [47e4f66](https://github.com/dispoclavier/nouvel-azerty/commit/47e4f66bf5d85172c24d58068dc549ca8c3facb4)
 	* Simplifier la saisie de "↛" U+219B. compose-1.yml [7555ff0](https://github.com/dispoclavier/nouvel-azerty/commit/7555ff0d80afe1c2c414bc69385bd910d473906a)
 * Transformations :
@@ -2248,19 +2248,19 @@ Rectification ou simplification de certaines séquences de composition
 		* Groupes de "B" : Mettre "Ꞵ" U+A7B4, "ꞵ" U+A7B5 dans le groupe 2 aux places de "Ɓ" U+0181, "ɓ" U+0253, qui prennent les places laissées par "Ꞵ" U+A7B4, "ꞵ" U+A7B5 dans le groupe 3. compose-3.yml [5a1f2bb](https://github.com/dispoclavier/nouvel-azerty/commit/5a1f2bb50e586ed546385353d1e872e7266b894c)
 		* Groupes de "E" :
 			* Mettre "Ɛ" U+0190, "ɛ" U+025B dans le groupe 2 aux places de "Ə" U+018F, "ə" U+0259, qui prennent les places laissées par "Ɛ" U+0190, "ɛ" U+025B dans le groupe 3. compose-3.yml [c876ad6](https://github.com/dispoclavier/nouvel-azerty/commit/c876ad685c3b752dd04e61a6d106cd11315e2fa2), [aed31c6](https://github.com/dispoclavier/nouvel-azerty/commit/aed31c60cb69df2a81d2e2ca49125247106850f2)
-			* Mettre "ʚ" U+029A du groupe 5 de "E" dans le groupe 5 de "e" à la place de "ɞ" U+025E, qui prend la place du doublon de "ə" U+0259 dans le groupe 4. ibidem
-			* Supprimer le doublon de "Ə" U+018F dans le groupe 4. ibidem
+			* Mettre "ʚ" U+029A du groupe 5 de "E" dans le groupe 5 de "e" à la place de "ɞ" U+025E, qui prend la place du doublon de "ə" U+0259 dans le groupe 4. *ibidem*
+			* Supprimer le doublon de "Ə" U+018F dans le groupe 4. *ibidem*
 		* Groupes de "F" :
-			* Minuscule : Mettre "ɸ" U+0278 dans le groupe 2 à la place de "ꬵ" U+AB35, qui prend la place laissée par "ɸ" U+0278 dans le groupe 3. ibidem
-			* Majuscule : Mettre "ⱷ" U+2C77 dans le groupe 2 à la place de "ʩ" U+02A9, qui prend la place laissée par "ⱷ" U+2C77 dans le groupe 3. ibidem
+			* Minuscule : Mettre "ɸ" U+0278 dans le groupe 2 à la place de "ꬵ" U+AB35, qui prend la place laissée par "ɸ" U+0278 dans le groupe 3. *ibidem*
+			* Majuscule : Mettre "ⱷ" U+2C77 dans le groupe 2 à la place de "ʩ" U+02A9, qui prend la place laissée par "ⱷ" U+2C77 dans le groupe 3. *ibidem*
 		* Groupes de "G" : Mettre "Ɣ" U+0194, "ɣ" U+0263 dans le groupe 2 aux places de "Ȝ" U+021C, "ȝ" U+021D, qui vont dans le groupe 4 aux places de "Ɤ" U+A7CB, "ɤ" U+0264, qui prennent les places laissées par "Ɣ" U+0194, "ɣ" U+0263 dans le groupe 3. compose-3.yml [5a1f2bb](https://github.com/dispoclavier/nouvel-azerty/commit/5a1f2bb50e586ed546385353d1e872e7266b894c)
 		* Groupes de "H" : Mettre "Ɥ" U+A78D, "ɥ" U+0265 dans le groupe 2 aux places de "Ꜧ" U+A726, "ꜧ" U+A727, qui prennent les places laissées par "Ɥ" U+A78D, "ɥ" U+0265 dans le groupe 4. compose-3.yml [c876ad6](https://github.com/dispoclavier/nouvel-azerty/commit/c876ad685c3b752dd04e61a6d106cd11315e2fa2)
 		* Groupes de "I" :
-			* Sortir "ℹ" U+2139, qui est aussi dans le groupe 8 de "{" sur "I", du groupe 12 et le mettre dans le groupe 4 à la place de "Ꞽ" U+A7BC, "ꞽ" U+A7BD, qui vont dans le groupe 3 à la place de "Ɩ" U+0196, "ɩ" U+0269, qui sont dans le groupe 1. ibidem
-			* Propager "ꟾ" U+A7FE de la majuscule à la minuscule du groupe 12 de "I", "i". ibidem
-		* Groupes de "L" : Mettre "Ꟛ" U+A7DA, "ꟛ" U+A7DB dans le groupe 2 aux places de "Ꝇ" U+A746, "ꝇ" U+A747, qui prennent les places laissées par "Ꟛ" U+A7DA, "ꟛ" U+A7DB dans le groupe 3. ibidem
-		* Groupes de "M" : Mettre "Ɯ" U+019C, "ɯ" U+026F dans le groupe 2 aux places de "Ɱ" U+2C6E, "ɱ" U+0271, qui prennent les places laissées par "Ɯ" U+019C, "ɯ" U+026F dans le groupe 4. ibidem
-		* Groupes de "O" : Mettre "Ɔ" U+0186, "ɔ" U+0254 dans le groupe 2 aux places de "Ȣ" U+0222, "ȣ" U+0223, qui prennent les places laissées par "Ɔ" U+0186, "ɔ" U+0254 dans le groupe 3. ibidem
+			* Sortir "ℹ" U+2139, qui est aussi dans le groupe 8 de "{" sur "I", du groupe 12 et le mettre dans le groupe 4 à la place de "Ꞽ" U+A7BC, "ꞽ" U+A7BD, qui vont dans le groupe 3 à la place de "Ɩ" U+0196, "ɩ" U+0269, qui sont dans le groupe 1. *ibidem*
+			* Propager "ꟾ" U+A7FE de la majuscule à la minuscule du groupe 12 de "I", "i". *ibidem*
+		* Groupes de "L" : Mettre "Ꟛ" U+A7DA, "ꟛ" U+A7DB dans le groupe 2 aux places de "Ꝇ" U+A746, "ꝇ" U+A747, qui prennent les places laissées par "Ꟛ" U+A7DA, "ꟛ" U+A7DB dans le groupe 3. *ibidem*
+		* Groupes de "M" : Mettre "Ɯ" U+019C, "ɯ" U+026F dans le groupe 2 aux places de "Ɱ" U+2C6E, "ɱ" U+0271, qui prennent les places laissées par "Ɯ" U+019C, "ɯ" U+026F dans le groupe 4. *ibidem*
+		* Groupes de "O" : Mettre "Ɔ" U+0186, "ɔ" U+0254 dans le groupe 2 aux places de "Ȣ" U+0222, "ȣ" U+0223, qui prennent les places laissées par "Ɔ" U+0186, "ɔ" U+0254 dans le groupe 3. *ibidem*
 		* Groupes de "U" : Redonder "Ʋ" U+01B2, "ʋ" U+028B dans le groupe 1 aux places de "Ʊ" U+01B1, "ʊ" U+028A, qui vont dans le groupe 1 de "Y", "y". compose-3.yml [5a1f2bb](https://github.com/dispoclavier/nouvel-azerty/commit/5a1f2bb50e586ed546385353d1e872e7266b894c)
 		* Groupes de "V" : Mettre "Ꞷ" U+A7B6, "ꞷ" U+A7B7 dans le groupe 2 aux places de "Ʋ" U+01B2, "ʋ" U+028B, qui prennent les places laissées par "Ꞷ" U+A7B6, "ꞷ" U+A7B7 dans le groupe 3. compose-3.yml [47e1f03](https://github.com/dispoclavier/nouvel-azerty/commit/47e1f034d678e830aac8034050e4138ef4e8f2b3)
 		* Groupes de "X" : Mettre "Ꭓ" U+A7B3, "ꭓ" U+AB53 dans le groupe 2 aux places de "ꭘ" U+AB58, "ꭖ" U+AB56, qui prennent les places laissées par "Ꭓ" U+A7B3, "ꭓ" U+AB53 dans le groupe 3. compose-3.yml [c876ad6](https://github.com/dispoclavier/nouvel-azerty/commit/c876ad685c3b752dd04e61a6d106cd11315e2fa2)
@@ -2268,7 +2268,7 @@ Rectification ou simplification de certaines séquences de composition
 	* Lettres composées pour les langues du Togo : Prendre en charge les voyelles des groupes 2 et 3. compose-2.yml [a6d06d7](https://github.com/dispoclavier/nouvel-azerty/commit/a6d06d7a4d7aa351bccb4a2aa3986d36f8b669b4), [2c2d952](https://github.com/dispoclavier/nouvel-azerty/commit/2c2d952df5f95ac8c7929fd439eb0b09d05f986f), [fc60404](https://github.com/dispoclavier/nouvel-azerty/commit/fc60404a53064e8deaaf1ba5f327f1f67649b5f2), [27cf612](https://github.com/dispoclavier/nouvel-azerty/commit/27cf61243426ef4fd6c5644847d45222ee42b7a7), [e756e0f](https://github.com/dispoclavier/nouvel-azerty/commit/e756e0f330500b63c7f004d6512514d50b37f381), [9a2656e](https://github.com/dispoclavier/nouvel-azerty/commit/9a2656e84c2928c5138eac0f476917bae9490b30)
 	* Groupes des symboles :
 		* Groupes de "|" : Redonder l’obèle "†" U+2020 dans le groupe 1, le double obèle "‡" U+2021 dans le groupe 2, l’astérisme "⁂" U+2042 dans le groupe 3, à la place des cases à cocher "☐" U+2610, "☑" U+2611, "☒" U+2612, qui vont dans les trois premiers groupes de "#" et qui sont en composition. compose-3.yml [8e13367](https://github.com/dispoclavier/nouvel-azerty/commit/8e13367631c66f561fc5b348a3d90128cc744b3d)
-		* Groupes de "#" : Remettre les cases à cocher "☐" U+2610, "☑" U+2611, "☒" U+2612 dans les trois premiers groupes, malgré la panne des équivalents en composition. ibidem
+		* Groupes de "#" : Remettre les cases à cocher "☐" U+2610, "☑" U+2611, "☒" U+2612 dans les trois premiers groupes, malgré la panne des équivalents en composition. *ibidem*
 		* Groupes de "`" : Mettre "❆" U+2746 à la place de "❄" U+2744, qui va dans le groupe 1 bis et en composition. compose-3.yml [b701895](https://github.com/dispoclavier/nouvel-azerty/commit/b7018954a1abd8352ac9f57b773555dd8c944c14)
 	* Exposant : Exposant et indice-ou-petite-capitale : Améliorer la prise en charge de la barre de fraction "⁄" U+2044. compose-2.yml [962cce4](https://github.com/dispoclavier/nouvel-azerty/commit/962cce42aba2c3b20b24c939ec3f12939691b647), compose-1.yml [1d68090](https://github.com/dispoclavier/nouvel-azerty/commit/1d68090cad95777f33cc58b8766e2249c49cb942)
 	* Tourné : Redonder "‿" U+203F sans équivalent en composition. compose-2.yml [953f79d](https://github.com/dispoclavier/nouvel-azerty/commit/953f79d565d2fd10020cc98e5dcddc4f8e8548aa)
@@ -2276,16 +2276,16 @@ Rectification ou simplification de certaines séquences de composition
 		* Améliorer la prise en charge de "⁌" U+204C, "⁍" U+204D. compose-2.yml [933fc16](https://github.com/dispoclavier/nouvel-azerty/commit/933fc165dd53c6d6724e0b51c289e0b366db7892)
 		* Supprimer "Ɜ" U+A7AB, "ɜ" U+025C dans les groupes 3 à 5 suite au réaménagement des groupes des lettres. compose-2.yml [0e64944](https://github.com/dispoclavier/nouvel-azerty/commit/0e6494436e1f5e65e613e261d6da73c849716f46)
 		* Réfléchi et crochet :
-			* Remplacer "ᵆ" U+1D46, "ᶛ" U+1D9B par "ɝ" U+025D. ibidem
-			* Supprimer "ɝ" U+025D dans les groupes 3 à 5 suite au réaménagement des groupes des lettres. ibidem
-		* Réfléchi et crochet rétroflexe : Supprimer "ᶔ" U+1D94 dans le groupe 3 suite au réaménagement des groupes des lettres. ibidem
+			* Remplacer "ᵆ" U+1D46, "ᶛ" U+1D9B par "ɝ" U+025D. *ibidem*
+			* Supprimer "ɝ" U+025D dans les groupes 3 à 5 suite au réaménagement des groupes des lettres. *ibidem*
+		* Réfléchi et crochet rétroflexe : Supprimer "ᶔ" U+1D94 dans le groupe 3 suite au réaménagement des groupes des lettres. *ibidem*
 	* Tilde :
 		* Redonder "⨤" U+2A24 sans équivalent en composition. compose-2.yml [d723e98](https://github.com/dispoclavier/nouvel-azerty/commit/d723e985d995d45f08c5ef68e9e907cece1a152a), compose-1.yml [6dbb70b](https://github.com/dispoclavier/nouvel-azerty/commit/6dbb70b8aaec1fc54a91c022baa2d86c046322ed)
-		* Améliorer la prise en charge de "⁓" U+2053. ibidem
+		* Améliorer la prise en charge de "⁓" U+2053. *ibidem*
 		* Tilde médian ou souscrit : Redonder "⨦" U+2A26. compose-2.yml [677d02c](https://github.com/dispoclavier/nouvel-azerty/commit/677d02c0779cd82ace91a5cef816fb2af096d5b0)
 	* Point souscrit : Redonder "⨪" U+2A2A. compose-2.yml [ac885cc](https://github.com/dispoclavier/nouvel-azerty/commit/ac885ccaa8755f39445de3c78111c2c50ac5ebfd)
 	* Ogonek : Désactiver l’équivalent en composition de "⃣" U+20E3. compose-2.yml [2e3c2aa](https://github.com/dispoclavier/nouvel-azerty/commit/2e3c2aaa19f25f5ede9775abf6363011eb8c70cc)
-	* Crochet en chef : Désactiver l’équivalent en composition de "⃣" U+20E3. ibidem
+	* Crochet en chef : Désactiver l’équivalent en composition de "⃣" U+20E3. *ibidem*
 	* Barré : Redonder "≮" U+226E, "≯" U+226F dans le groupe 0, sans impliquer la touche morte groupe. compose-2.yml [5fe63b1](https://github.com/dispoclavier/nouvel-azerty/commit/5fe63b12b08fd0e6c71e60d448d31d285095dee6)
 	* Rond en chef :
 		* Redonder "⨢" U+2A22. compose-2.yml [d2bc8dc](https://github.com/dispoclavier/nouvel-azerty/commit/d2bc8dcad83d114bd6961301ab1802f9a520d2b4)
@@ -2293,12 +2293,12 @@ Rectification ou simplification de certaines séquences de composition
 	* Accent circonflexe :
 		* Redonder "⨣" U+2A23. compose-2.yml [d2bc8dc](https://github.com/dispoclavier/nouvel-azerty/commit/d2bc8dcad83d114bd6961301ab1802f9a520d2b4)
 		* Redonder les chiffres en exposant "⁰" U+2070, "¹" U+00B9, "²" U+00B2, "³" U+00B3, "⁴" U+2074, "⁵" U+2075, "⁶" U+2076, "⁷" U+2077, "⁸" U+2078, "⁹" U+2079 sans équivalents en composition. compose-2.yml [4413a1b](https://github.com/dispoclavier/nouvel-azerty/commit/4413a1b514d28bda78eacce4db21f52effda99f0)
-		* Adapter la prise en charge de "᪰" U+1AB0, désormais par "^". ibidem
+		* Adapter la prise en charge de "᪰" U+1AB0, désormais par "^". *ibidem*
 		* Redonder "⁂" U+2042 par "*". compose-2.yml [b2f5789](https://github.com/dispoclavier/nouvel-azerty/commit/b2f57893e94413cbb54fac7993136cc522b915fb)
-		* Accent circonflexe souscrit : Adapter le raccourci, désormais en double frappe de cornu. ibidem
+		* Accent circonflexe souscrit : Adapter le raccourci, désormais en double frappe de cornu. *ibidem*
 	* Drapeau :
 		* Désactiver les équivalents en composition de "‌" U+200C, "⁠" U+2060. compose-2.yml [2e3c2aa](https://github.com/dispoclavier/nouvel-azerty/commit/2e3c2aaa19f25f5ede9775abf6363011eb8c70cc)
-		* Corriger l’équivalent en composition du demi-codet haut U+D83C. ibidem
+		* Corriger l’équivalent en composition du demi-codet haut U+D83C. *ibidem*
 	* Point souscrit : Redonder "⨥" U+2A25. compose-2.yml [e5fa902](https://github.com/dispoclavier/nouvel-azerty/commit/e5fa90243a958d5d8e862fd6f61bb77d8122de11), compose-1.yml [f6fb44f](https://github.com/dispoclavier/nouvel-azerty/commit/f6fb44fd13c3b8f80af0e01892e8fcfcf536de68)
 	* Tréma :
 		* Redonder "⁑" U+2051 par "*" sans équivalent en composition. compose-2.yml [2e3c2aa](https://github.com/dispoclavier/nouvel-azerty/commit/2e3c2aaa19f25f5ede9775abf6363011eb8c70cc), [43fa20e](https://github.com/dispoclavier/nouvel-azerty/commit/43fa20e8ef2aa3a316dc28048765cb69c54bf20e)
@@ -2333,7 +2333,7 @@ Introduction du concept de « groupe 1 bis »
 	* Corriger les séquences de "⧤" U+29E4, "⧥" U+29E5. compose-1.yml [d093206](https://github.com/dispoclavier/nouvel-azerty/commit/d0932063616f358c2411ab3fc09cf235565850e1)
 	* Corriger ou simplifier les séquences de "⋍" U+22CD, "⭇" U+2B47. compose-1.yml [5b02559](https://github.com/dispoclavier/nouvel-azerty/commit/5b0255949897d65ec7e712a76593207ddaa886fe)
 	* Corriger les séquences de "⇴" U+21F4, "⇽" U+21FD, "⇾" U+21FE, "⋮" U+22EE, "⌀" U+2300, "♂" U+2642, "⤒" U+2912, "⤓" U+2913, "⥡" U+2961. compose-1.yml [eca3b50](https://github.com/dispoclavier/nouvel-azerty/commit/eca3b5040d2f139ccb1174431048cb52252418c5), [b5f6783](https://github.com/dispoclavier/nouvel-azerty/commit/b5f6783e5e7aab62c3d398aab596d8f50a2de086)
-	* Simplifier la saisie de "↧" U+21A7, "⇑" U+21D1, "⇓" U+21D3, "⇔" U+21D4, "⇕" U+21D5, "⇖" U+21D6, "⇗" U+21D7, "⇘" U+21D8, "⇙" U+21D9, "⇤" U+21E4, "⋭" U+22ED, "⤒" U+2912. ibidem
+	* Simplifier la saisie de "↧" U+21A7, "⇑" U+21D1, "⇓" U+21D3, "⇔" U+21D4, "⇕" U+21D5, "⇖" U+21D6, "⇗" U+21D7, "⇘" U+21D8, "⇙" U+21D9, "⇤" U+21E4, "⋭" U+22ED, "⤒" U+2912. *ibidem*
 	* Corriger les séquences de "⋴" U+22F4, "⩡" U+2A61. compose-1.yml [b7717d7](https://github.com/dispoclavier/nouvel-azerty/commit/b7717d71e2123af8ca5a74753b222f1f0df8444f), [c16967c](https://github.com/dispoclavier/nouvel-azerty/commit/c16967c1b8ac6bf3982dd2da71de363b265b937a), [deec65c](https://github.com/dispoclavier/nouvel-azerty/commit/deec65cd343442b41ce90108888371057f58ecd3), [b5f6783](https://github.com/dispoclavier/nouvel-azerty/commit/b5f6783e5e7aab62c3d398aab596d8f50a2de086)
 	* Mettre à jour les séquences de "⊼" U+22BC, "⊽" U+22BD, "⋶" U+22F6, "⋷" U+22F7, "⋽" U+22FD, "⋾" U+22FE. compose-1.yml [7dbc74b](https://github.com/dispoclavier/nouvel-azerty/commit/7dbc74bc447fc5c713477c3de1d5bd12dfeff53d), [5318554](https://github.com/dispoclavier/nouvel-azerty/commit/5318554c48fadd9d797a0422403d750783c73758), [b5f6783](https://github.com/dispoclavier/nouvel-azerty/commit/b5f6783e5e7aab62c3d398aab596d8f50a2de086)
 	* Rectifier, compléter ou simplifier les séquences de "⤈" U+2908, "⤉" U+2909, "⤌" U+290C, "⤍" U+290D, "⤎" U+290E, "⤏" U+290F, "⤐" U+2910, "⤙" U+2919, "⤚" U+291A, "⤛" U+291B, "⤜" U+291C, "⤡" U+2921, "⤢" U+2922, "⤣" U+2923, "⤤" U+2924, "⤥" U+2925, "⤦" U+2926, "⤳" U+2933, "⤴" U+2934, "⤵" U+2935, "⤶" U+2936, "⤷" U+2937, "⥅" U+2945, "⥆" U+2946, "⥉" U+2949. compose-1.yml [2078900](https://github.com/dispoclavier/nouvel-azerty/commit/2078900a0fbd8a522269e04860fb64b00342494f), [b5f6783](https://github.com/dispoclavier/nouvel-azerty/commit/b5f6783e5e7aab62c3d398aab596d8f50a2de086)
@@ -2348,7 +2348,7 @@ Introduction du concept de « groupe 1 bis »
 * Transformations :
 	* Groupes des symboles :
 		* Redonder "†" U+2020 dans le groupe 8 de "%" à la place de "⛯" U+26EF, qui va dans le groupe 8 de "\\" à la place de "♽" U+267D, qui va dans le groupe 7 à la place de "♼" U+267C, qui va dans le groupe 6 à la place de "♻" U+267B, qui va dans le groupe 4 à la place de "∜" U+221C, qui va dans le groupe 3 à la place de "∛" U+221B, qui va dans le groupe 2 à la place de "√" U+221A, qui va dans le groupe 1 à la place de "☆" U+2606, qui va dans le groupe 1 de "%" à la place de "‰" U+2030, qui va dans le groupe 11 à la place de "⏫" U+23EB, qui va dans le groupe 10 de "'" à la place de "⤴" U+2934, qui va dans le groupe 6 à la place de "➿" U+27BF, qui va dans le groupe 10 de "/" à la place de "⋈" U+22C8, qui va dans le groupe 12 de ">" à la place de "⛛" U+26DB, qui va dans le groupe 11 à la place de "▼" U+25BC, qui va dans le groupe 10 à la place de "☛" U+261B, qui est en composition par « ¦ipd » ou « ¦fri » mais n’est pas d’émoji et n’est pas recommandé. compose-3.yml [c0fc525](https://github.com/dispoclavier/nouvel-azerty/commit/c0fc525d8602b46114979d8091e8202a4893156b), [ed8d3c2](https://github.com/dispoclavier/nouvel-azerty/commit/ed8d3c298a43a7ba832dca2de4d097fd39bbf4a1)
-		* Redonder "∄" U+2204 dans le groupe 4 de "%" à la place de "↯" U+21AF, qui va dans le groupe 3 à la place de "⚡" U+26A1, qui va dans le groupe 2 à la place de "‱" U+2031, qui va dans le groupe 12 à la place de "⏬" U+23EC, qui va dans le groupe 10 de "}" à la place de "⤵" U+2935, qui va dans le groupe 5 de "'" à la place de "➰" U+27B0, qui va dans le groupe 11 de "/" à la place de "▲" U+25B2, qui va dans le groupe 10 de "<" à la place de "☚" U+261A, qui est en composition par « ¦ipg » ou « ¦fli » mais n’est pas d’émoji et n’est pas recommandé. ibidem
+		* Redonder "∄" U+2204 dans le groupe 4 de "%" à la place de "↯" U+21AF, qui va dans le groupe 3 à la place de "⚡" U+26A1, qui va dans le groupe 2 à la place de "‱" U+2031, qui va dans le groupe 12 à la place de "⏬" U+23EC, qui va dans le groupe 10 de "}" à la place de "⤵" U+2935, qui va dans le groupe 5 de "'" à la place de "➰" U+27B0, qui va dans le groupe 11 de "/" à la place de "▲" U+25B2, qui va dans le groupe 10 de "<" à la place de "☚" U+261A, qui est en composition par « ¦ipg » ou « ¦fli » mais n’est pas d’émoji et n’est pas recommandé. *ibidem*
 	* Réfléchi : Prendre en charge "∽" U+223D, qui est aussi en composition par « ¦~\ ». compose-2.yml [9ef34fc](https://github.com/dispoclavier/nouvel-azerty/commit/9ef34fc4f96ad6b6bd965bb649679a517a036f5b), compose-1.yml [5b02559](https://github.com/dispoclavier/nouvel-azerty/commit/5b0255949897d65ec7e712a76593207ddaa886fe)
 * Documentation :
 	* Renommer le « groupe extra » en « groupe 1 bis ». compose-3.yml [8c2c0fd](https://github.com/dispoclavier/nouvel-azerty/commit/8c2c0fd72bef520195db45c6b8d9a9ad154eff88)
@@ -2364,17 +2364,17 @@ Rectification de la touche morte exposant
 
 * Composition :
 	* Prendre en charge l’émoji "☀" U+2600 par « ¦sol », « ¦SOL », « ¦sun », « ¦SUN ». compose-1.yml [c4923d0](https://github.com/dispoclavier/nouvel-azerty/commit/c4923d0ab7f738e911a7552de60b6c3877891b52)
-	* Prendre en charge l’émoji "☠" U+2620 par « ¦tox », « ¦TOX ». ibidem
+	* Prendre en charge l’émoji "☠" U+2620 par « ¦tox », « ¦TOX ». *ibidem*
 * Transformations :
 	* Groupes des symboles :
 		* Groupes de "$" :
 			* Ajouter "☼" U+263C dans le groupe 4 à la place de l’émoji "☀" U+2600, qui va dans un groupe extra et en composition. compose-3.yml [01d15e9](https://github.com/dispoclavier/nouvel-azerty/commit/01d15e93e1ab22206a075a9927fb191c5003d215), [c363b25](https://github.com/dispoclavier/nouvel-azerty/commit/c363b256878da34a2baf6e7d86e3430ddf1976c4), [14ff1e4](https://github.com/dispoclavier/nouvel-azerty/commit/14ff1e4372ea62a721aa3f3284b409511ae438e9), [35a0eae](https://github.com/dispoclavier/nouvel-azerty/commit/35a0eaed2eed6107e944e1833107ea5904904b01)
-			* Ajouter un groupe extra pour l’émoji "☀" U+2600. ibidem
+			* Ajouter un groupe extra pour l’émoji "☀" U+2600. *ibidem*
 		* Groupes de "~" :
-			* Ajouter "☥" U+2625 dans le groupe 5 à la place de l’émoji "☠" U+2620, qui va dans un groupe extra et en composition. ibidem
-			* Ajouter un groupe extra pour l’émoji "☠" U+2620. ibidem
+			* Ajouter "☥" U+2625 dans le groupe 5 à la place de l’émoji "☠" U+2620, qui va dans un groupe extra et en composition. *ibidem*
+			* Ajouter un groupe extra pour l’émoji "☠" U+2620. *ibidem*
 	* Exposant groupe 1 par "u" : Mettre "ᶷ" U+1DB7 à la place de "ᶿ" U+1DBF, qui est par "t". compose-2.yml [7a216e6](https://github.com/dispoclavier/nouvel-azerty/commit/7a216e61d3c65f7ac8aeee54e923c22d935f7095)
-	* Exposant groupe 2 par "u" : Redonder "ᶿ" U+1DBF à la place de "ᶷ" U+1DB7, qui est dans exposant groupe 1. ibidem
+	* Exposant groupe 2 par "u" : Redonder "ᶿ" U+1DBF à la place de "ᶷ" U+1DB7, qui est dans exposant groupe 1. *ibidem*
 	* Exposant et crochet rétroflexe : Rectifier la prise en charge de "𐞹" U+107B9, par "k" et "!" au lieu de "m". compose-2.yml [56ae33e](https://github.com/dispoclavier/nouvel-azerty/commit/56ae33eae52518643340c42a3a0314ecab84b42a)
 * Documentation :
 	* Corriger et compléter des annotations. compose-2.yml [d717a87](https://github.com/dispoclavier/nouvel-azerty/commit/d717a8770f1bf3f70ee0ad01e21ec6573a56bc9e), [21ccde6](https://github.com/dispoclavier/nouvel-azerty/commit/21ccde69698f9cb501bfbc3ae30fbdf8728cac14), compose-3.yml [9385cd1](https://github.com/dispoclavier/nouvel-azerty/commit/9385cd106731dadaf9d0ec6936b7a4a49dec3fa8), [35a0eae](https://github.com/dispoclavier/nouvel-azerty/commit/35a0eaed2eed6107e944e1833107ea5904904b01), dispocla.cpp [2849192](https://github.com/dispoclavier/nouvel-azerty/commit/28491921e564bc4d3f3376a90960dc920b3f0dd9)
@@ -2426,10 +2426,10 @@ Simplification ou correction de plusieurs séquences de composition
 	* Exposant :
 		* Reprendre "⁂" U+2042, qui était dans accent circonflexe. compose-2.yml [0a72cc6](https://github.com/dispoclavier/nouvel-azerty/commit/0a72cc6c39b50fe691827786ae014c534e5bb6ed)
 		* Exposant et indice-ou-petite-capitale et rayé : Abréger la saisie de "ᶧ" U+1DA7. compose-2.yml [9f856a8](https://github.com/dispoclavier/nouvel-azerty/commit/9f856a82e1dd8b0c18d61ef15027827c81a3f12b)
-		* Combinant en chef et cédille : Abréger la saisie de "ᷗ" U+1DD7. ibidem
+		* Combinant en chef et cédille : Abréger la saisie de "ᷗ" U+1DD7. *ibidem*
 	* Tilde et perluète : Redonder "△" U+25B3 à la place de "ǃ" U+01C3 comme caractère espaçant vedette, pour la cohérence avec "⃤" U+20E4 et la silhouette de la perluète. compose-2.yml [e2916a6](https://github.com/dispoclavier/nouvel-azerty/commit/e2916a6cad4db68b44a89ea35cf8c7f973d0a374)
 	* Accent circonflexe : Supprimer "⁂" U+2042, qui va dans exposant. compose-2.yml [0a72cc6](https://github.com/dispoclavier/nouvel-azerty/commit/0a72cc6c39b50fe691827786ae014c534e5bb6ed)
-	* Hatchek : Simplifier le raccourci par accent circonflexe en remplaçant par la double frappe la triple frappe, désormais utilisée pour l’accent circonflexe souscrit, augmenté d’une facilité par l’accord accent circonflexe et rond en chef. ibidem
+	* Hatchek : Simplifier le raccourci par accent circonflexe en remplaçant par la double frappe la triple frappe, désormais utilisée pour l’accent circonflexe souscrit, augmenté d’une facilité par l’accord accent circonflexe et rond en chef. *ibidem*
 * Documentation : Corriger et compléter des annotations. compose-1.yml [5f99d7a](https://github.com/dispoclavier/nouvel-azerty/commit/5f99d7a6eca6d996c7319866173f5e918ea3390b), [fbd6680](https://github.com/dispoclavier/nouvel-azerty/commit/fbd6680fe8c9f79ebf08b55899cf8d19f9db9530), [1bb5e82](https://github.com/dispoclavier/nouvel-azerty/commit/1bb5e82ef535715cfcc3dd31eafb49cb2edc67b9), compose-2.yml [e2916a6](https://github.com/dispoclavier/nouvel-azerty/commit/e2916a6cad4db68b44a89ea35cf8c7f973d0a374), [9f856a8](https://github.com/dispoclavier/nouvel-azerty/commit/9f856a82e1dd8b0c18d61ef15027827c81a3f12b), [0a72cc6](https://github.com/dispoclavier/nouvel-azerty/commit/0a72cc6c39b50fe691827786ae014c534e5bb6ed), compose-3.yml [a7f700b](https://github.com/dispoclavier/nouvel-azerty/commit/a7f700b7397ba7c4ca412769291d25f8a93c71c0)
 
 ## 4.19.0 (2025-01-26)
@@ -2440,23 +2440,23 @@ Débogage, simplification ou correction de plusieurs séquences de composition
 
 * Composition :
 	* Déboguer "⫊" U+2ACA. compose-1.yml [c54f712](https://github.com/dispoclavier/nouvel-azerty/commit/c54f7127f27bb73ec533caca54bf656682415d06)
-	* Simplifier ou corriger les séquences de "⁄" U+2044, "ℋ" U+210B, "ℐ" U+2110, "ℒ" U+2112, "ℛ" U+211B, "ℱ" U+2131, "ℴ" U+2134, "⌀" U+2300, "⨢" U+2A22, "⫂" U+2AC2, "⫉" U+2AC9, "⫊" U+2ACA, "⫓" U+2AD3, "⫖" U+2AD6, "⫗" U+2AD7. ibidem
+	* Simplifier ou corriger les séquences de "⁄" U+2044, "ℋ" U+210B, "ℐ" U+2110, "ℒ" U+2112, "ℛ" U+211B, "ℱ" U+2131, "ℴ" U+2134, "⌀" U+2300, "⨢" U+2A22, "⫂" U+2AC2, "⫉" U+2AC9, "⫊" U+2ACA, "⫓" U+2AD3, "⫖" U+2AD6, "⫗" U+2AD7. *ibidem*
 * Transformations :
 	* Simplifier les lettres composées pour les langues du Togo. compose-2.yml [6b4f097](https://github.com/dispoclavier/nouvel-azerty/commit/6b4f0974b0545e6db1234052a6a3e29e3d0441df)
 	* Groupes des lettres :
 		* Groupe 1 :
 			* Mettre "ʿ" U+02BF par "l" U+006C au lieu de "K", à la place de "ℓ" U+2113, qui est par "L". compose-3.yml [8df19c1](https://github.com/dispoclavier/nouvel-azerty/commit/8df19c1e1fc6d85cb080720eaf5eeeacfca265d6)
-			* Mettre "ʾ" U+02BE par "m" au lieu de "k", à la place de "ɩ" U+0269. ibidem
-			* Redonder "ʔ" U+0294 par "M" à la place de "Ɩ" U+0196. ibidem
-			* Mettre "Ɩ" U+0196, "ɩ" U+0269 par "I", "i" à la place de "Ĳ" U+0132, "ĳ" U+0133, qui vont par "J", "j" à la place de "Ɲ" U+019D, "ɲ" U+0272, qui vont par "N", "n" à la place de "Ŋ" U+014A, "ŋ" U+014B, qui vont par "G", "g" à la place de "Ə" U+018F, "ə" U+0259, qui vont par "H", "h" à la place de "Ǝ" U+018E, "ǝ" U+01DD, qui vont par "E", "e" à la place de "€" U+20AC, qui est sur AltGr + E et sur AltFr + E. ibidem
-			* Redonder "Ɑ" U+2C6D, "ɑ" U+0251 par "K", "k" aux places laissées par "ʿ" U+02BF, "ʾ" U+02BE. ibidem
+			* Mettre "ʾ" U+02BE par "m" au lieu de "k", à la place de "ɩ" U+0269. *ibidem*
+			* Redonder "ʔ" U+0294 par "M" à la place de "Ɩ" U+0196. *ibidem*
+			* Mettre "Ɩ" U+0196, "ɩ" U+0269 par "I", "i" à la place de "Ĳ" U+0132, "ĳ" U+0133, qui vont par "J", "j" à la place de "Ɲ" U+019D, "ɲ" U+0272, qui vont par "N", "n" à la place de "Ŋ" U+014A, "ŋ" U+014B, qui vont par "G", "g" à la place de "Ə" U+018F, "ə" U+0259, qui vont par "H", "h" à la place de "Ǝ" U+018E, "ǝ" U+01DD, qui vont par "E", "e" à la place de "€" U+20AC, qui est sur AltGr + E et sur AltFr + E. *ibidem*
+			* Redonder "Ɑ" U+2C6D, "ɑ" U+0251 par "K", "k" aux places laissées par "ʿ" U+02BF, "ʾ" U+02BE. *ibidem*
 		* Groupe 2 :
-			* Mettre "Ə" U+018F, "ə" U+0259 à la place de "Ǝ" U+018E, "ǝ" U+01DD, qui sont dans le groupe 1. ibidem
-			* Mettre "Ŋ" U+014A, "ŋ" à la place de "Ɲ" U+019D, "ɲ", qui sont dans le groupe 1. ibidem
+			* Mettre "Ə" U+018F, "ə" U+0259 à la place de "Ǝ" U+018E, "ǝ" U+01DD, qui sont dans le groupe 1. *ibidem*
+			* Mettre "Ŋ" U+014A, "ŋ" à la place de "Ɲ" U+019D, "ɲ", qui sont dans le groupe 1. *ibidem*
 	* Macron :
 		* Supprimer "ꭗ" U+AB57, qui est dans le groupe 5. compose-2.yml [6b4f097](https://github.com/dispoclavier/nouvel-azerty/commit/6b4f0974b0545e6db1234052a6a3e29e3d0441df)
-		* Supprimer "ꭙ" U+AB59, qui est dans le groupe 11. ibidem
-	* Accent grave : Utiliser "*" au lieu de "x" comme caractère de base de "˟" U+02DF. ibidem
+		* Supprimer "ꭙ" U+AB59, qui est dans le groupe 11. *ibidem*
+	* Accent grave : Utiliser "*" au lieu de "x" comme caractère de base de "˟" U+02DF. *ibidem*
 * Documentation : Corriger et compléter des annotations. compose-1.yml [c54f712](https://github.com/dispoclavier/nouvel-azerty/commit/c54f7127f27bb73ec533caca54bf656682415d06), compose-2.yml [6b4f097](https://github.com/dispoclavier/nouvel-azerty/commit/6b4f0974b0545e6db1234052a6a3e29e3d0441df), compose-3.yml [8df19c1](https://github.com/dispoclavier/nouvel-azerty/commit/8df19c1e1fc6d85cb080720eaf5eeeacfca265d6)
 
 ## 4.18.0 (2025-01-21)
@@ -2480,21 +2480,21 @@ Amélioration de la prise en charge des symboles de recyclage
 * Composition :
 	* Déboguer "ℊ" U+210A, "ℋ" U+210B, "ℐ" U+2110, "ℒ" U+2112, "ℓ" U+2113, "℘" U+2118, "ℛ" U+211B, "ℬ" U+212C, "ℯ" U+212F, "ℰ" U+2130, "ℱ" U+2131, "ℳ" U+2133, "ℴ" U+2134. compose-1.yml [74fec91](https://github.com/dispoclavier/nouvel-azerty/commit/74fec9174c2db2b021320e5cc0cae29e254bd8f7)
 	* Prendre en charge les nombres cerclés à la place de la touche morte Brève inversée. compose-1.yml [27e3c4d](https://github.com/dispoclavier/nouvel-azerty/commit/27e3c4d699cf1cc20ee1dfbcf78ae6dd26e4dfa8)
-	* Simplifier la saisie des nombres cerclés. ibidem, compose-1.yml [7a5cb48](https://github.com/dispoclavier/nouvel-azerty/commit/7a5cb485b7065b34ea5325e234f728b7dc5a23a7)
+	* Simplifier la saisie des nombres cerclés. *ibidem*, compose-1.yml [7a5cb48](https://github.com/dispoclavier/nouvel-azerty/commit/7a5cb485b7065b34ea5325e234f728b7dc5a23a7)
 	* Redonder les symboles de recyclage "♲" U+2672, "♳" U+2673, "♴" U+2674, "♵" U+2675, "♶" U+2676, "♷" U+2677, "♸" U+2678, "♹" U+2679, "♺" U+267A, "♻" U+267B par des sigles. compose-1.yml [d7c5ebc](https://github.com/dispoclavier/nouvel-azerty/commit/d7c5ebcafd010b25b5fa65187831fda98d6e73fb), [f6383f4](https://github.com/dispoclavier/nouvel-azerty/commit/f6383f4e84ab90e1f04f3c2034dc831f403cf69e), [6f8ceeb](https://github.com/dispoclavier/nouvel-azerty/commit/6f8ceebb64353638181c8ea1aa51e49adb900944), [90ee438](https://github.com/dispoclavier/nouvel-azerty/commit/90ee438b4f7443052c501f6c39146fe67f1b3219), [09dcc1c](https://github.com/dispoclavier/nouvel-azerty/commit/09dcc1c1efb3e982ea25302da7b5ee4866dc4288), compose-2.yml [02a50f2](https://github.com/dispoclavier/nouvel-azerty/commit/02a50f2d473f340d2fdf449d3e5834620abb0ab8), compose-3.yml [e2d8f8f](https://github.com/dispoclavier/nouvel-azerty/commit/e2d8f8fa90cec54e93b2120394536d53b3bbde39)
 	* Simplifier la séquence « ¦0/3 » de "↉" U+2189 en « ¦0/ ». compose-1.yml [b9351a4](https://github.com/dispoclavier/nouvel-azerty/commit/b9351a4b4a5cf16439dab59c5cdf69cd9777a0b8)
 	* Supprimer les caractères non critiques à la fin des séquences de "⇇" U+21C7, "⇈" U+21C8, "⇊" U+21CA, "∯" U+222F, "⋑" U+22D1, "⟁" U+27C1, "⦀" U+2980, "⧈" U+29C8, "⩎" U+2A4E, "⩏" U+2A4F, "⩓" U+2A53, "⪢" U+2AA2. compose-1.yml [7a5cb48](https://github.com/dispoclavier/nouvel-azerty/commit/7a5cb485b7065b34ea5325e234f728b7dc5a23a7)
-	* Simplifier ou corriger les séquences de "⧉" U+29C9. ibidem, compose-1.yml [fcc0cfe](https://github.com/dispoclavier/nouvel-azerty/commit/fcc0cfe45e58f0958e6257db876af94d5e0a9212)
+	* Simplifier ou corriger les séquences de "⧉" U+29C9. *ibidem*, compose-1.yml [fcc0cfe](https://github.com/dispoclavier/nouvel-azerty/commit/fcc0cfe45e58f0958e6257db876af94d5e0a9212)
 	* Simplifier ou corriger les séquences de "ℬ" U+212C, "ℵ" U+2135, "ℶ" U+2136, "∛" U+221B, "∜" U+221C, "∰" U+2230, "♈" U+2648, "♎" U+264E, "♒" U+2652, "♠" U+2660, "♣" U+2663, "⟠" U+27E0, "⟵" U+27F5, "⧞" U+29DE, "⧻" U+29FB, "⨌" U+2A0C, "⨹" U+2A39, "⨻" U+2A3B, "⩘" U+2A58, "⩚" U+2A5A, "⫸" U+2AF8, "⬱" U+2B31, "꜡" U+A721, "👈" U+1F448, "👉" U+1F449. compose-1.yml [fcc0cfe](https://github.com/dispoclavier/nouvel-azerty/commit/fcc0cfe45e58f0958e6257db876af94d5e0a9212)
 	* Simplifier ou corriger les séquences de "϶" U+03F6, "•" U+2022, "ℂ" U+2102, "ℭ" U+212D, "ℰ" U+2130, "ℸ" U+2138, "ⅅ" U+2145, "∄" U+2204, "∇" U+2207, "∐" U+2210, "≜" U+225C, "⋒" U+22D2, "⋓" U+22D3, "⌧" U+2327, "⎄" U+2384, "⎈" U+2388, "⎋" U+238B, "▪" U+25AA, "▫" U+25AB, "◦" U+25E6, "♋" U+264B, "✉" U+2709, "⤾" U+293E, "⫒" U+2AD2. compose-1.yml [25d7ca8](https://github.com/dispoclavier/nouvel-azerty/commit/25d7ca85d883a34b0919af308b878cc0167a7567)
 	* Simplifier ou corriger les séquences de "‣" U+2023, "⁌" U+204C, "⁍" U+204D, "ℇ" U+2107, "Ω" U+2126, "℧" U+2127, "∅" U+2205, "∎" U+220E, "⊛" U+229B, "⌧" U+2327, "▫" U+25AB, "▴" U+25B4, "▵" U+25B5, "▾" U+25BE, "▿" U+25BF, "◂" U+25C2, "◑" U+25D1, "◒" U+25D2, "◓" U+25D3, "◦" U+25E6, "☆" U+2606, "☚" U+261A, "☛" U+261B, "⛎" U+26CE, "⟴" U+27F4, "⦷" U+29B7, "⦹" U+29B9, "⦺" U+29BA, "⦻" U+29BB, "⦼" U+29BC, "⦽" U+29BD, "⧀" U+29C0, "⧁" U+29C1, "⧬" U+29EC, "⧭" U+29ED, "⨀" U+2A00, "🅭" U+1F16D, "🅯" U+1F16F. compose-1.yml [d7c5ebc](https://github.com/dispoclavier/nouvel-azerty/commit/d7c5ebcafd010b25b5fa65187831fda98d6e73fb)
 	* Simplifier ou corriger les séquences de "᷉" U+1DC9, "᷏" U+1DCF, "᷐" U+1DD0, "᷒" U+1DD2, "⁡" U+2061, "⁢" U+2062, "⁣" U+2063, "⁤" U+2064, "⃐" U+20D0, "⃑" U+20D1, "⃔" U+20D4, "⃕" U+20D5, "⃖" U+20D6, "⃗" U+20D7, "⃚" U+20DA, "⃜" U+20DC, "⃡" U+20E1, "⃥" U+20E5, "⃦" U+20E6, "⃫" U+20EB, "⃬" U+20EC, "⃭" U+20ED, "⃮" U+20EE, "⃯" U+20EF, "⅋" U+214B, "↼" U+21BC, "⥊" U+294A, "⥌" U+294C, "⥎" U+294E, "⥏" U+294F, "⥚" U+295A, "⥜" U+295C, "⥢" U+2962, "⥣" U+2963, "⥦" U+2966, "⥪" U+296A, "⥯" U+296F, "⩯" U+2A6F, "⫨" U+2AE8, "⫩" U+2AE9, "ꝰ" U+A770, "𐞈" U+10788, "𐞉" U+10789, "𐞊" U+1078A, "𐞐" U+10790, "𐞞" U+1079E, "𐞟" U+1079F, "𐞫" U+107AB, "𐞭" U+107AD, "𐞮" U+107AE. compose-1.yml [38e6b9c](https://github.com/dispoclavier/nouvel-azerty/commit/38e6b9c2dbf82307ab6a5bc8eebb11f6410613db)
 * Transformations :
 	* Lettres composées pour les langues du Togo : Flexibiliser la sélection de groupe. compose-2.yml [cd7aa79](https://github.com/dispoclavier/nouvel-azerty/commit/cd7aa794ad459cc97efa717d1e00c76865a72934)
-	* Exposant et crosse : Dupliquer la plupart des lettres d’exposant et boucle. ibidem
+	* Exposant et crosse : Dupliquer la plupart des lettres d’exposant et boucle. *ibidem*
 	* Suscrit :
-		* Suscrit et cédille : Ajouter pour redonder "ᷗ" U+1DD7. ibidem
-		* Suscrit et tréma : Ajouter pour redonder "ᷲ" U+1DF2, "ᷳ" U+1DF3, "ᷴ" U+1DF4. ibidem
+		* Suscrit et cédille : Ajouter pour redonder "ᷗ" U+1DD7. *ibidem*
+		* Suscrit et tréma : Ajouter pour redonder "ᷲ" U+1DF2, "ᷳ" U+1DF3, "ᷴ" U+1DF4. *ibidem*
 	* Grec-ou-cerclé :
 		* Prendre en charge les nombres cerclés. compose-2.yml [07b6f3f](https://github.com/dispoclavier/nouvel-azerty/commit/07b6f3f9334f005f22d50a0570e65cd4a80ef453)
 		* Redonder "⨸" U+2A38. compose-2.yml [6d79c07](https://github.com/dispoclavier/nouvel-azerty/commit/6d79c07750106186bb7172ac933c28388a870eff)
@@ -2502,7 +2502,7 @@ Amélioration de la prise en charge des symboles de recyclage
 			* Prendre en charge les nombres double-cerclés. compose-2.yml [07b6f3f](https://github.com/dispoclavier/nouvel-azerty/commit/07b6f3f9334f005f22d50a0570e65cd4a80ef453)
 			* Redonder "⧀" U+29C0, "⧁" U+29C1, "⨷" U+2A37, "⨸" U+2A38. compose-2.yml [6d79c07](https://github.com/dispoclavier/nouvel-azerty/commit/6d79c07750106186bb7172ac933c28388a870eff)
 		* Double-cerclé : Supprimer. compose-2.yml [07b6f3f](https://github.com/dispoclavier/nouvel-azerty/commit/07b6f3f9334f005f22d50a0570e65cd4a80ef453)
-	* Brève inversée : Supprimer les nombres cerclés. ibidem
+	* Brève inversée : Supprimer les nombres cerclés. *ibidem*
 	* Accent aigu : Accent aigu et accent grave et accent aigu : Simplifier en supprimant les caractères de base. compose-2.yml [cd7aa79](https://github.com/dispoclavier/nouvel-azerty/commit/cd7aa794ad459cc97efa717d1e00c76865a72934)
 * Documentation :
 	* Intégrer l’article indéfini dans les noms des dossiers téléchargeables et dans les noms de fichier de la documentation en PDF. linux/Lisez-moi-svp.txt [69f833c](https://github.com/dispoclavier/nouvel-azerty/commit/69f833cbd7b26f4bfdfae2a9039924286a02a67a), linux/readme.md [5eac510](https://github.com/dispoclavier/nouvel-azerty/commit/5eac51051dcb1921dc357bd60826b4503e7de87c), windows/readme.md [0fac9aa](https://github.com/dispoclavier/nouvel-azerty/commit/0fac9aa9d6f5a87651170aacb91e9513e6e7461c), Note-de-version.md [29c9fca](https://github.com/dispoclavier/nouvel-azerty/commit/29c9fca067f536144ee4863de0529117e6efc9a6)
@@ -2519,20 +2519,20 @@ Amélioration de l’ergonomie des variantes redisposées en mode français par 
 Désormais avec paquetage pour Windows
 
 * Implémentation : Réimplémenter ce nouvel AZERTY sous Windows :
-	* Convertir en AZERTY la variante redisposée. kbfrFRs.klc [df66c78](https://github.com/dispoclavier/nouvel-azerty/commit/df66c7826f6f7d8e83cf325b8d9e1fbf6c498a9a), kbcommon.H [48bb029](https://github.com/dispoclavier/nouvel-azerty/commit/48bb029946c17ba27c741c3921f0a2d9007aa33b), kbfrFRs.C [44ab692](https://github.com/dispoclavier/nouvel-azerty/commit/44ab692a30f868ae0aa16b0bea2a6f768a5599eb), kbfrFRs.H ibidem, kbfrFRs.DEF ibidem, kbfrFRs.RC [c38441a](https://github.com/dispoclavier/nouvel-azerty/commit/c38441a2b8c14fb6da73b8a10ccf6bbc986baaea)
-	* Mettre en ligne la variante redisposée. kbfredis.klc [6728979](https://github.com/dispoclavier/nouvel-azerty/commit/67289790dda2b79e8f63bb25e63173276429e9aa), kbfredis.C [d01b210](https://github.com/dispoclavier/nouvel-azerty/commit/d01b2102f2355738d5d9465dca3f6221beaf24fd), kbfredis.H ibidem, kbfredis.DEF ibidem, kbfredis.RC [98a7b66](https://github.com/dispoclavier/nouvel-azerty/commit/98a7b66bf0f481f55ad4d8101367e937d295bc6a)
+	* Convertir en AZERTY la variante redisposée. kbfrFRs.klc [df66c78](https://github.com/dispoclavier/nouvel-azerty/commit/df66c7826f6f7d8e83cf325b8d9e1fbf6c498a9a), kbcommon.H [48bb029](https://github.com/dispoclavier/nouvel-azerty/commit/48bb029946c17ba27c741c3921f0a2d9007aa33b), kbfrFRs.C [44ab692](https://github.com/dispoclavier/nouvel-azerty/commit/44ab692a30f868ae0aa16b0bea2a6f768a5599eb), kbfrFRs.H *ibidem*, kbfrFRs.DEF *ibidem*, kbfrFRs.RC [c38441a](https://github.com/dispoclavier/nouvel-azerty/commit/c38441a2b8c14fb6da73b8a10ccf6bbc986baaea)
+	* Mettre en ligne la variante redisposée. kbfredis.klc [6728979](https://github.com/dispoclavier/nouvel-azerty/commit/67289790dda2b79e8f63bb25e63173276429e9aa), kbfredis.C [d01b210](https://github.com/dispoclavier/nouvel-azerty/commit/d01b2102f2355738d5d9465dca3f6221beaf24fd), kbfredis.H *ibidem*, kbfredis.DEF *ibidem*, kbfredis.RC [98a7b66](https://github.com/dispoclavier/nouvel-azerty/commit/98a7b66bf0f481f55ad4d8101367e937d295bc6a)
 * Disposition : Variantes redisposées : Mode français : Permuter "\\"" U+0022 sur E03 et la touche morte tréma sur E05. dispocla.cpp [ac53b5e](https://github.com/dispoclavier/nouvel-azerty/commit/ac53b5e88670a7dca3436ce69997858d571eff68), kbfredis.klc [f1cb9ac](https://github.com/dispoclavier/nouvel-azerty/commit/f1cb9ac6f5d0aacdcf3726a4efe4a25c1bbdb812), kbfredis.C [ea24800](https://github.com/dispoclavier/nouvel-azerty/commit/ea24800c52ef2c355aa10e228f5db07ff2400efa)
 * Composition :
 	* Simplifier la séquence « ¦00% » de "‱" U+2031 en « ¦00 ». compose-1.yml [e3b30fb](https://github.com/dispoclavier/nouvel-azerty/commit/e3b30fb2e61a6d9719d211df1662374e98410692)
 	* Supprimer les séquences de "ẛ" U+1E9B basées sur « ¦fs ». compose-1.yml [dc470a2](https://github.com/dispoclavier/nouvel-azerty/commit/dc470a21de993fc77ed063110098f589ef1dd310)
 * Transformations :
-	* Grec-ou-cerclé et crochet en chef : Déboguer tout. ibidem
+	* Grec-ou-cerclé et crochet en chef : Déboguer tout. *ibidem*
 	* Point en chef :
 		* Déboguer "ė" U+0117. compose-2.yml [f6fac7a](https://github.com/dispoclavier/nouvel-azerty/commit/f6fac7a492318eaab3e5a596b6bc2c9873ea9540)
 		* Ajouter "ẛ" U+1E9B dans les groupes 1 à 3. compose-2.yml [89b51d5](https://github.com/dispoclavier/nouvel-azerty/commit/89b51d5741f5d0cc34e2d1d2e9659e1b9c91b697)
-	* Tilde : Redonder "⁑" U+2051. ibidem
-	* Tréma et rond en chef : Déboguer tout ("᪱" U+1AB1). ibidem
-	* Tréma : Supprimer "⁑" U+2051 pour les déboguer suite au conflit avec "᪱" U+1AB1. ibidem
+	* Tilde : Redonder "⁑" U+2051. *ibidem*
+	* Tréma et rond en chef : Déboguer tout ("᪱" U+1AB1). *ibidem*
+	* Tréma : Supprimer "⁑" U+2051 pour les déboguer suite au conflit avec "᪱" U+1AB1. *ibidem*
 * Documentation :
 	* Ajouter le mode d’emploi de ce nouvel AZERTY sous Windows. windows/readme.md [73bfc8b](https://github.com/dispoclavier/nouvel-azerty/commit/73bfc8b91e35ed676fc52e1fa4d5240771e1aab7)
 	* Mettre à jour le mode d’emploi de ce nouvel AZERTY sous Linux. linux/readme.md [63d9617](https://github.com/dispoclavier/nouvel-azerty/commit/63d9617c97263eae5c312e21737bc3c529d64ff9)
@@ -2546,12 +2546,12 @@ Facilitation de la saisie des indices et adaptation à l’implémentation sous 
 
 * Disposition : Mode ASCII : Maj + AltGr :
 	* Redonder les chiffres et signes en indice à la place des chiffres et signes en exposant, qui sont en Maj + AltFr. dispocla.cpp [8c195a3](https://github.com/dispoclavier/nouvel-azerty/commit/8c195a30b0ac950798165939cb5b344fdc69c966), dispotypes.c [a70b9a7](https://github.com/dispoclavier/nouvel-azerty/commit/a70b9a7675d5553cdd193e541c6dfe1172a2fab5)
-	* Redonder "_" sur D11 à la place de "^", qui y est en AltGr, et en Maj + AltGr en mode français. ibidem
-	* Redonder "₌" U+208C sur D12 à la place de "$", qui y est en Maj + AltGr en mode français. ibidem
-	* Redonder "₍" U+208D et "₎" U+208E sur C11 et C12 à la place de "%" et "*", qui y sont en Maj. ibidem
+	* Redonder "_" sur D11 à la place de "^", qui y est en AltGr, et en Maj + AltGr en mode français. *ibidem*
+	* Redonder "₌" U+208C sur D12 à la place de "$", qui y est en Maj + AltGr en mode français. *ibidem*
+	* Redonder "₍" U+208D et "₎" U+208E sur C11 et C12 à la place de "%" et "*", qui y sont en Maj. *ibidem*
 * Composition :
 	* Redonder "¦" U+00A6 par « ¦!^ » pour la compatibilité latérale avec les séquences de composition françaises traditionnelles selon en_US.UTF-8/Compose. compose-1.yml [00f4777](https://github.com/dispoclavier/nouvel-azerty/commit/00f4777674b173d8881556a670e57906d53b2d77)
-	* Redonder "⁋" U+204B par « ¦!p » et « ¦!P ». ibidem
+	* Redonder "⁋" U+204B par « ¦!p » et « ¦!P ». *ibidem*
 * Documentation :
 	* Mettre à jour le mode d’emploi. linux/readme.md [58c7837](https://github.com/dispoclavier/nouvel-azerty/commit/58c78378ba7a6017e52d2065c6480dec17d93b09)
 	* Corriger le journal des modifications. CHANGELOG.md [8894a3a](https://github.com/dispoclavier/nouvel-azerty/commit/8894a3abf5d812f2cbe58bcc68aecb7760441828), [d8a7fbd](https://github.com/dispoclavier/nouvel-azerty/commit/d8a7fbd0932cf65cf5ef7b6ba62fdf7f1bcad9d6), [a0eab99](https://github.com/dispoclavier/nouvel-azerty/commit/a0eab99f4efe236cc0cfdcde16ead1c433783215)
@@ -2567,8 +2567,8 @@ Meilleure prise en charge des deux flèches les plus courantes
 
 * Disposition :
 	* Redonder le signe plus invisible "⁤" U+2064 sur AltGr + AltFr + H à la place du gluon "⁠" U+2060, qui est dans le groupe 10 du trait d’union ASCII ainsi qu’en séquence avec l’espace sur Maj + AltFr + Espace, et qui n’est pas d’usage courant en écriture latine. dispocla.cpp [43d829c](https://github.com/dispoclavier/nouvel-azerty/commit/43d829c742478248b5e6c71156102dc205d6591d)
-	* Redonder "→" U+2192 sur AltGr + AltFr + G à la place de "–" U+2013, qui prend la place de "⁄" U+2044 sur AltGr + AltFr + F, qui est au même niveau sur la touche de l’oblique B09. ibidem
-	* Redonder "⇒" U+21D2 sur Maj + AltGr + AltFr + G à la place de "👏" U+1F44F, qui prend la place de "😐" U+1F610 (sur C01), qui n’est pas des plus utilisés et dont l’usage plus technique ne justifie pas une place sur touche vive. ibidem
+	* Redonder "→" U+2192 sur AltGr + AltFr + G à la place de "–" U+2013, qui prend la place de "⁄" U+2044 sur AltGr + AltFr + F, qui est au même niveau sur la touche de l’oblique B09. *ibidem*
+	* Redonder "⇒" U+21D2 sur Maj + AltGr + AltFr + G à la place de "👏" U+1F44F, qui prend la place de "😐" U+1F610 (sur C01), qui n’est pas des plus utilisés et dont l’usage plus technique ne justifie pas une place sur touche vive. *ibidem*
 * Documentation :
 	* Mettre à jour le mode d’emploi. linux/readme.md [6b9454c](https://github.com/dispoclavier/nouvel-azerty/commit/6b9454cce93f83309974f2bb4ae90838fd213608)
 	* Corriger des annotations. dispocla.cpp [8b2e6be](https://github.com/dispoclavier/nouvel-azerty/commit/8b2e6bedf634a7a0441098a641bc08bc3ac88fec)
@@ -2596,9 +2596,9 @@ Amélioration de l’utilité des groupes des symboles grâce à l’assurance d
 
 * Composition : Ajouter "↴" U+21B4, "↸" U+21B8. compose-1.yml [1ed0bed](https://github.com/dispoclavier/nouvel-azerty/commit/1ed0bedb0e12e5fa45322881f140b3684859f2da)
 * Transformations : Groupes des symboles :
-	* Permuter "∓" U+2213 et "➕" U+2795, "×" U+00D7 et "✖" U+2716, "÷" U+00F7 et "➗" U+2797. ibidem, compose-3.yml [717e162](https://github.com/dispoclavier/nouvel-azerty/commit/717e162ba294440f4000370d4f266e7f4bac2c2c)
-	* Mettre "➖" U+2796 dans le groupe 2 à la place de "⁃" U+2043, qui prend la place de "−" U+2212, qui prend la place laissée par "➖" U+2796, ibidem
-	* Redonder "≠" U+2260 à la place de "≡" U+2261, qui prend la place du trait d’union insécable "‑" U+2011, qui est sur touche vive. ibidem
+	* Permuter "∓" U+2213 et "➕" U+2795, "×" U+00D7 et "✖" U+2716, "÷" U+00F7 et "➗" U+2797. *ibidem*, compose-3.yml [717e162](https://github.com/dispoclavier/nouvel-azerty/commit/717e162ba294440f4000370d4f266e7f4bac2c2c)
+	* Mettre "➖" U+2796 dans le groupe 2 à la place de "⁃" U+2043, qui prend la place de "−" U+2212, qui prend la place laissée par "➖" U+2796, *ibidem*
+	* Redonder "≠" U+2260 à la place de "≡" U+2261, qui prend la place du trait d’union insécable "‑" U+2011, qui est sur touche vive. *ibidem*
 * Documentation : Corriger et compléter des annotations. dispocla.cpp [af33434](https://github.com/dispoclavier/nouvel-azerty/commit/af33434952283d7d62a5f83c5dbe9f78fb2d8df9), [20e4bf1](https://github.com/dispoclavier/nouvel-azerty/commit/20e4bf14c0ee49635dd2d7748a140455274fae6b), compose-2.yml [ca98c7d](https://github.com/dispoclavier/nouvel-azerty/commit/ca98c7d96dcde5ad08a3dbb8ffcbcf8b7337b69b)
 
 ## 4.10.0 (2024-10-28)
@@ -2607,7 +2607,7 @@ Amélioration de l’ergonomie des variantes redisposées
 
 * Disposition : Variantes redisposées :
 	* Égaliser la touche morte accent grave avec les variantes non redisposées en la mettant en AltGr, sur C12 à la place du tiret bas, qui prend la place du guillemet simple générique sur E12, qui prend la place laissée par la touche morte accent grave sur E07. dispocla.cpp [474fcec](https://github.com/dispoclavier/nouvel-azerty/commit/474fcec8ec797be2c2a9f36011fe34fdf41dc7ef)
-	* Variantes régionales : Laisser le guillemet simple générique sur E12 à la place du tiret bas, qui est sur AltGr + C07. ibidem
+	* Variantes régionales : Laisser le guillemet simple générique sur E12 à la place du tiret bas, qui est sur AltGr + C07. *ibidem*
 * Transformations : Groupe 1 : Supprimer les alternatives obsolètes pour "‑" U+2011, "―" U+2015. compose-2.yml [e5d8048](https://github.com/dispoclavier/nouvel-azerty/commit/e5d8048a79de7a1c154e1d33805621d7c181c55f)
 * Documentation : Tableaux des touches mortes : Mettre à jour la place de la touche morte tréma, sur E05. generate-deadkey-tables.pl [b5caeaf](https://github.com/dispoclavier/nouvel-azerty/commit/b5caeafc4e620a971e993d9362f80e9eca9ce0de), generate-multikey-tables.pl [fc232fd](https://github.com/dispoclavier/nouvel-azerty/commit/fc232fd5715d6bd7286f370a9ea415fe543da85e)
 
@@ -2617,11 +2617,11 @@ Correction des touches E11 et E12, et C11, C12, D11, D12
 
 * Disposition :
 	* Redonder "⁻" U+207B sur Maj + AltFr + E11 à la place de "E", qui va sur AltGr + AltFr à la place de "*️⃣", qui est sur Maj + AltGr + AltFr. dispocla.cpp [699fead](https://github.com/dispoclavier/nouvel-azerty/commit/699feadefd59f1b557d0dd76773190d8a5d7fa49), dispotypes.c [e3e99d8](https://github.com/dispoclavier/nouvel-azerty/commit/e3e99d82624cbdd16993fa0de99bf5573fa3c99c)
-	* Redonder "⁺" U+207A sur Maj + AltFr + E12 à la place de "F", qui va sur AltGr + AltFr à la place de "#️⃣", qui est sur Maj + AltGr + AltFr. ibidem
-	* Permuter "C" et l’alias rétrocompatible de la touche morte tréma sur D11. ibidem
-	* Permuter "D" et "£" U+00A3 sur D12. ibidem
-	* Permuter "A" et "%" sur C11. ibidem
-	* Permuter "B" et "µ" U+00B5 sur C12. ibidem
+	* Redonder "⁺" U+207A sur Maj + AltFr + E12 à la place de "F", qui va sur AltGr + AltFr à la place de "#️⃣", qui est sur Maj + AltGr + AltFr. *ibidem*
+	* Permuter "C" et l’alias rétrocompatible de la touche morte tréma sur D11. *ibidem*
+	* Permuter "D" et "£" U+00A3 sur D12. *ibidem*
+	* Permuter "A" et "%" sur C11. *ibidem*
+	* Permuter "B" et "µ" U+00B5 sur C12. *ibidem*
 
 ## 4.8.0 (2024-10-25)
 
@@ -2633,12 +2633,12 @@ Simplification de séquences de composition
 	* Permuter la touche morte tréma, qui va sur E05, et le guillemet simple générique, qui prend la place laissée par la touche morte tréma sur E12. dispocla.cpp [7a46213](https://github.com/dispoclavier/nouvel-azerty/commit/7a4621354858142eeadf7294ed6783a73e8ae1f5)
 	* Variantes redisposées :
 		* Mettre la touche morte tréma sur E05 à la place du guillemet simple générique "'" U+0027, qui va sur E12 à la place du trait d’union insécable "‑" U+2011, qui est sur Maj + E06. dispocla.cpp [a6470bc](https://github.com/dispoclavier/nouvel-azerty/commit/a6470bc6fca79af95412a386fcfea05a463d8b21), [7a46213](https://github.com/dispoclavier/nouvel-azerty/commit/7a4621354858142eeadf7294ed6783a73e8ae1f5)
-		* Redonder "_" U+005F sur la place laissée par la touche morte tréma en AltGr de C12, la touche du tiret. ibidem
+		* Redonder "_" U+005F sur la place laissée par la touche morte tréma en AltGr de C12, la touche du tiret. *ibidem*
 * Composition :
 	* Lettres-symboles cursives mathématiques comme "ℛ" U+211B : Simplifier la saisie de « ¦R//␣ » en « ¦R~␣ ». compose-1.yml [2189b98](https://github.com/dispoclavier/nouvel-azerty/commit/2189b98287add7c019e27f0f95fdd4f1939ab5b1)
-	* Lettres-symboles italiques ajourées mathématiques comme "ⅅ" U+2145 : Simplifier la saisie de « ¦DD//␣ » en « ¦DD/␣ ». ibidem
-	* Symbole Répons "℟" U+211F : Simplifier la séquence « ¦R/␣ » en « ¦R/ ». ibidem
-* Documentation : Corriger des annotations. ibidem, [02e284f](https://github.com/dispoclavier/nouvel-azerty/commit/02e284f8ab38b0f37c6d6b1452059c61024d3402)
+	* Lettres-symboles italiques ajourées mathématiques comme "ⅅ" U+2145 : Simplifier la saisie de « ¦DD//␣ » en « ¦DD/␣ ». *ibidem*
+	* Symbole Répons "℟" U+211F : Simplifier la séquence « ¦R/␣ » en « ¦R/ ». *ibidem*
+* Documentation : Corriger des annotations. *ibidem*, [02e284f](https://github.com/dispoclavier/nouvel-azerty/commit/02e284f8ab38b0f37c6d6b1452059c61024d3402)
 
 ## 4.7.0 (2024-10-20)
 
@@ -2659,29 +2659,29 @@ Robustesse des scripts d’installation et d’activation
 * Transformations :
 	* Groupe 1 :
 		* Redonder le symbole micro "µ" U+00B5 par le guillemet "»" U+00BB pour la rétrocompatibilité. compose-2.yml [70bee3f](https://github.com/dispoclavier/nouvel-azerty/commit/70bee3f365ab0135a870b4ee3e1e19ad5aea489e), [fb6c67d](https://github.com/dispoclavier/nouvel-azerty/commit/fb6c67dba124bbd95be8e7372cee252e534ae142), [aefcc83](https://github.com/dispoclavier/nouvel-azerty/commit/aefcc83781f3e8d9c334780f7c59a1abfdbea6f3)
-		* Redonder le "%" par le guillemet "«" U+00AB pour la symétrie. ibidem
+		* Redonder le "%" par le guillemet "«" U+00AB pour la symétrie. *ibidem*
 		* Redonder le symbole livre "£" U+00A3 par le guillemet "›" U+203A pour la rétrocompatibilité à la place de "❯" U+276F, qui est dans le groupe 3 de "]". compose-2.yml [22c3e17](https://github.com/dispoclavier/nouvel-azerty/commit/22c3e17e75e747a0ec807dfdc4b52bb38331fee2)
-		* Redonder le "¨" U+00A8 par le guillemet "‹" U+2039 pour la symétrie à la place de "❮" U+276E, qui est par "[". ibidem
+		* Redonder le "¨" U+00A8 par le guillemet "‹" U+2039 pour la symétrie à la place de "❮" U+276E, qui est par "[". *ibidem*
 		* Redonder les "$" U+0024, "¤" U+00A4, "^" U+005E et "=" U+003D dans le groupe 1 des touches mortes accent aigu, accent grave, accent circonflexe et tréma qui y sont disposées en mode français sur la disposition de base, pour la rétrocompatibilité et la cohérence. compose-2.yml [bdab051](https://github.com/dispoclavier/nouvel-azerty/commit/bdab05193d4f1996e1c6881c4964d5b0b860d239)
-		* Redonder le "&" dans le groupe 1 de l’exposant deux pour la rétrocompatibilité. ibidem
+		* Redonder le "&" dans le groupe 1 de l’exposant deux pour la rétrocompatibilité. *ibidem*
 	* Groupes des symboles :
 		* Groupes de "#" :
 			* Réserver la place de "☐" U+2610, qui va dans le groupe 1 de "|" à la place de "∣" U+2223, qui va dans le groupe 11 à la place de "µ" U+00B5, qui est sur touche vive et va dans le groupe 1 de "»" U+00BB. compose-3.yml [ad2162a](https://github.com/dispoclavier/nouvel-azerty/commit/ad2162a03398cb8e2a4e97b92cd34ed564f6b1be), [f44a7d4](https://github.com/dispoclavier/nouvel-azerty/commit/f44a7d47e151ff8d7da93ac19c2aedd53dfc45d5), [8aed8ef](https://github.com/dispoclavier/nouvel-azerty/commit/8aed8efaac1b0470c6635b058b83986776ae90d2)
-			* Réserver la place de "☑" U+2611, qui va dans le groupe 2 de "|" à la place de "‖" U+2016, qui va dans le groupe 12 de ":" à la place de "※" U+203B, qui va dans le groupe 12 de "*" à la place de "❖" U+2756, qui va dans le groupe 12 de "@" à la place de "❍" U+274D, qui va dans le groupe 10 à la place de l’antiliant "‌" U+200C, qui est dans le groupe 10 de "^". ibidem
-			* Réserver la place de "☒" U+2612, qui va dans le groupe 3 de "|" à la place de "∥" U+2225, qui va dans le groupe 12 à la place de "¦" U+00A6, qui va dans le groupe 11 de ":" à la place de "⁝" U+205D, qui retourne dans point souscrit par "3" à la place de "⃨" U+20E8, qui change de saisie par "_", et qui devient redondé dans indice-ou-petite-capitale par "…" U+2026. ibidem
+			* Réserver la place de "☑" U+2611, qui va dans le groupe 2 de "|" à la place de "‖" U+2016, qui va dans le groupe 12 de ":" à la place de "※" U+203B, qui va dans le groupe 12 de "*" à la place de "❖" U+2756, qui va dans le groupe 12 de "@" à la place de "❍" U+274D, qui va dans le groupe 10 à la place de l’antiliant "‌" U+200C, qui est dans le groupe 10 de "^". *ibidem*
+			* Réserver la place de "☒" U+2612, qui va dans le groupe 3 de "|" à la place de "∥" U+2225, qui va dans le groupe 12 à la place de "¦" U+00A6, qui va dans le groupe 11 de ":" à la place de "⁝" U+205D, qui retourne dans point souscrit par "3" à la place de "⃨" U+20E8, qui change de saisie par "_", et qui devient redondé dans indice-ou-petite-capitale par "…" U+2026. *ibidem*
 		* Groupes de "}" : Redonder "Ω" U+03A9 à la place de "Ω" U+2126, qui est dans les groupes 4 et 12 du O, et en composition par « ¦ohm ». compose-3.yml [333b30d](https://github.com/dispoclavier/nouvel-azerty/commit/333b30d6869eeda14a3fe2e8aed73f987a83e97d)
 	* Grec-ou-cerclé :
 		* Ajouter les lettres et diacritiques grecs polytoniques en combinaison avec accent aigu, accent grave, accent circonflexe, tréma, hatchek, macron, crochet en chef, brève inversée, brève, point souscrit. compose-1.yml [899995b](https://github.com/dispoclavier/nouvel-azerty/commit/899995b1418616c872158a02179d468a1178fc90)
 		* Redonder "ι" U+1FBE par espace insécable à la place de "ι" U+03B9, qui est par "i". compose-2.yml [70bee3f](https://github.com/dispoclavier/nouvel-azerty/commit/70bee3f365ab0135a870b4ee3e1e19ad5aea489e)
-		* Supprimer "⊗" U+2297 (sauf par "×" U+00D7), "⊙" U+2299, "⊚" U+229A (sauf par "°" U+00B0), qui sont dans grec-ou-cerclé. ibidem
+		* Supprimer "⊗" U+2297 (sauf par "×" U+00D7), "⊙" U+2299, "⊚" U+229A (sauf par "°" U+00B0), qui sont dans grec-ou-cerclé. *ibidem*
 	* Point souscrit : Rajouter "⁝" U+205D par "3" à la place de "⃨" U+20E8, qui change de saisie par "_". compose-2.yml [de89aba](https://github.com/dispoclavier/nouvel-azerty/commit/de89aba8279e2747b82aff3ed7a3c21d9f1a6899)
-	* Indice-ou-petite-capitale : Redonder "⃨" U+20E8 par "…" U+2026. ibidem
-	* Barré : Redonder "∤" U+2224 dans le groupe 11, "∦" U+2226 dans le groupe 12. ibidem, compose-2.yml [de89aba](https://github.com/dispoclavier/nouvel-azerty/commit/de89aba8279e2747b82aff3ed7a3c21d9f1a6899), [ad9acb8](https://github.com/dispoclavier/nouvel-azerty/commit/ad9acb8603da8092d2222bedde9d935811f6300f)
+	* Indice-ou-petite-capitale : Redonder "⃨" U+20E8 par "…" U+2026. *ibidem*
+	* Barré : Redonder "∤" U+2224 dans le groupe 11, "∦" U+2226 dans le groupe 12. *ibidem*, compose-2.yml [de89aba](https://github.com/dispoclavier/nouvel-azerty/commit/de89aba8279e2747b82aff3ed7a3c21d9f1a6899), [ad9acb8](https://github.com/dispoclavier/nouvel-azerty/commit/ad9acb8603da8092d2222bedde9d935811f6300f)
 	* Tréma : Remplacer les caractères de base du tiret double cadratin "⸺" U+2E3A, par "°" U+00B0 au lieu de "–" U+2013, et du tiret triple cadratin "⸻" U+2E3B, par "+" U+002B au lieu de "—" U+2014. compose-2.yml [70bee3f](https://github.com/dispoclavier/nouvel-azerty/commit/70bee3f365ab0135a870b4ee3e1e19ad5aea489e)
 * Activation : Assurer la compatibilité multiplateforme du script en remplaçant la valeur ":0" d’une variable d’environnement par son nom "$DISPLAY". activer.sh [015f9e5](https://github.com/dispoclavier/nouvel-azerty/commit/fe015f9e592db39d03407a36ca72daba23952205)
 * Installation sous Linux :
 	* Adapter le script au lancement par clic. installer.sh [ee26432](https://github.com/dispoclavier/nouvel-azerty/commit/ee264323102a6cd217198f1e08117ecf3d7b954e)
-	* Corriger des messages. ibidem, [0f150fe](https://github.com/dispoclavier/nouvel-azerty/commit/0f150fef4301cb453553ec687efbdcd266cf8a81), [dc6056e](https://github.com/dispoclavier/nouvel-azerty/commit/dc6056ed43e16972bbc2d95a63c672766d1d6032)
+	* Corriger des messages. *ibidem*, [0f150fe](https://github.com/dispoclavier/nouvel-azerty/commit/0f150fef4301cb453553ec687efbdcd266cf8a81), [dc6056e](https://github.com/dispoclavier/nouvel-azerty/commit/dc6056ed43e16972bbc2d95a63c672766d1d6032)
 * Documentation :
 	* Corriger les informations sur l’installation. compose-1.yml [8f3df49](https://github.com/dispoclavier/nouvel-azerty/commit/8f3df4982258ad5df65b97761d762c15fd04e02f), [4f90f74](https://github.com/dispoclavier/nouvel-azerty/commit/4f90f742919440d99f04d2a7129ac8c3e129b4ce)
 	* Corriger des annotations. dispocla.cpp [ff6db0d](https://github.com/dispoclavier/nouvel-azerty/commit/ff6db0d8783a360245ffb2e0d51f97ef7d28d242), dispotypes.c [dd6abe0](https://github.com/dispoclavier/nouvel-azerty/commit/dd6abe0e5424b29d2555786d2412c191379295b7), compose-1.yml [899995b](https://github.com/dispoclavier/nouvel-azerty/commit/899995b1418616c872158a02179d468a1178fc90), [8f3df49](https://github.com/dispoclavier/nouvel-azerty/commit/8f3df4982258ad5df65b97761d762c15fd04e02f), [021b40d](https://github.com/dispoclavier/nouvel-azerty/commit/021b40df65b6f797e779a5fe5448f21b228f8f99), [fe56e4f](https://github.com/dispoclavier/nouvel-azerty/commit/fe56e4fa16005c18287e9dacc1e5f0c32c90fad3), compose-2.yml [70bee3f](https://github.com/dispoclavier/nouvel-azerty/commit/70bee3f365ab0135a870b4ee3e1e19ad5aea489e), [de89aba](https://github.com/dispoclavier/nouvel-azerty/commit/de89aba8279e2747b82aff3ed7a3c21d9f1a6899), [4227850](https://github.com/dispoclavier/nouvel-azerty/commit/42278508030f2a1594446c1db86b213b4a208ff0), [2cf837f](https://github.com/dispoclavier/nouvel-azerty/commit/2cf837f890aa0907c9d8fd4269b16145dc287eb8), compose-3.yml [1ecb108](https://github.com/dispoclavier/nouvel-azerty/commit/1ecb1083d6b62b217b40779c48949172039d1943), [333b30d](https://github.com/dispoclavier/nouvel-azerty/commit/333b30d6869eeda14a3fe2e8aed73f987a83e97d)
@@ -2739,12 +2739,12 @@ Redisposition des trois premiers groupes du tiret bas
 * Transformations :
 	* Groupes des symboles : Redonder "‣" U+2023 à la place de "◦" U+25E6, qui prend la place de "•" U+2022, qui prend la place de "―" U+2015, qui est sur touche vive ou dans le groupe 1 de "ɔ" U+0254, "Ɔ" U+0186, "ñ" U+00F1, "Ñ" U+00D1, "ʻ" U+02BB, "‑" U+2011, dans raie haute et en composition par « ¦8- ». compose-3.yml [d93a4d9](https://github.com/dispoclavier/nouvel-azerty/commit/d93a4d994914a50073429b5e6aade265eec61281)
 	* Accent aigu : Supprimer "ʻ" U+02BB (par ","), qui est dans le groupe 1 de "`" et va dans accent circonflexe (par ","). compose-2.yml [6994434](https://github.com/dispoclavier/nouvel-azerty/commit/6994434b505b5808e887099048acbd26c1da451d)
-	* Accent circonflexe : Redonder "ʻ" U+02BB (par ",") à la place de "ʼ" U+02BC, qui est dans le groupe 1 de "'" et "’" U+2019. ibidem
-	* Accent grave : Supprimer "ʻ" U+02BB (par ","), qui est dans le groupe 1 de "`" et va dans accent circonflexe (par ","). ibidem
-	* Cédille et accent aigu : Rétablir la symétrie des séquences. ibidem
+	* Accent circonflexe : Redonder "ʻ" U+02BB (par ",") à la place de "ʼ" U+02BC, qui est dans le groupe 1 de "'" et "’" U+2019. *ibidem*
+	* Accent grave : Supprimer "ʻ" U+02BB (par ","), qui est dans le groupe 1 de "`" et va dans accent circonflexe (par ","). *ibidem*
+	* Cédille et accent aigu : Rétablir la symétrie des séquences. *ibidem*
 * Documentation :
 	* Améliorer la lisibilité des intertitres des groupes des symboles. compose-3.yml [d93a4d9](https://github.com/dispoclavier/nouvel-azerty/commit/d93a4d994914a50073429b5e6aade265eec61281), compose-1.yml [f57e338](https://github.com/dispoclavier/nouvel-azerty/commit/f57e3380a1d6ddd40c86891a0a7cc0bd630bcf75), compose-2.yml [6994434](https://github.com/dispoclavier/nouvel-azerty/commit/6994434b505b5808e887099048acbd26c1da451d)
-	* Corriger des annotations. ibidem
+	* Corriger des annotations. *ibidem*
 
 ## 4.3.1 (2024-09-22)
 
@@ -2752,26 +2752,26 @@ Débogage par résolution de 34 conflits suite à l’amélioration de la méth
 
 * Composition :
 	* Adapter les séquences de "🅭" U+1F16D par « ¦OCC », "©" U+00A9 par « ¦oc », « ¦()c », pour déboguer "©" U+00A9. compose-1.yml [cf47ccf](https://github.com/dispoclavier/nouvel-azerty/commit/cf47ccf1703b54cd0c7b116363632eef6964a769)
-	* Déboguer "№" U+2116 par « ¦no_ », « ¦NO_ », « ¦No_ », « ¦nO_ ». ibidem
-	* Déboguer "▾" U+25BE par « ¦nbt ». ibidem
-	* Déboguer "▿" U+25BF par « ¦nbs ». ibidem
-	* Déboguer "‰" U+2030 par « ¦0% ». ibidem
-	* Déboguer "₱" U+20B1 par « ¦p= », « ¦P- ». ibidem
-	* Déboguer "₴" U+20B4 par « ¦S= », « ¦S- ». ibidem
-	* Déboguer "¤" U+00A4 par « ¦Xo », « ¦xO ». ibidem
-	* Déboguer "⇪" U+21EA par « ¦caps ». ibidem
-	* Déboguer "⇪" U+2BB8 par « ¦CAPS ». ibidem
-	* Déboguer "‬" U+202C par « ¦d< », « ¦p< », « ¦p> ». ibidem
-	* Déboguer "€" U+20AC par « ¦C= », « ¦E= ». ibidem
-	* Déboguer "℈" U+2108 par « ¦E% », « ¦scr ». ibidem
-	* Déboguer "♫" U+266B par « ¦h- », « ¦E# ». ibidem
-	* Améliorer les séquences de "⇭" U+21ED par « ¦nml », « ¦NML » pour l’intuitivité. ibidem
-	* Ajuster les séquences de "⎄" U+2384 par « ¦cmp », « ¦CMP » pour déboguer "℅" U+2105. ibidem
-	* Ajuster les séquences de "⟲" U+27F2 par « ¦␣G\␣ » pour déboguer "ℷ" U+2137. ibidem
-	* Ajuster les séquences de "♮" U+266E par « ¦n# », « ¦0# » pour déboguer "♪" U+266A. ibidem
-	* Ajuster les séquences de "⫛" U+2ADB par « ¦nI␣ » pour déboguer "⫙" U+2AD9. ibidem
-	* Ajuster les séquences de "⧵" U+29F5 par « ¦o\ », « ¦␣␣␣␣\ » pour déboguer "⦰" U+29B0. ibidem
-	* Ajuster les séquences de "♣" U+2663 par « ¦8o# » pour déboguer "⑧" U+2467. ibidem
+	* Déboguer "№" U+2116 par « ¦no_ », « ¦NO_ », « ¦No_ », « ¦nO_ ». *ibidem*
+	* Déboguer "▾" U+25BE par « ¦nbt ». *ibidem*
+	* Déboguer "▿" U+25BF par « ¦nbs ». *ibidem*
+	* Déboguer "‰" U+2030 par « ¦0% ». *ibidem*
+	* Déboguer "₱" U+20B1 par « ¦p= », « ¦P- ». *ibidem*
+	* Déboguer "₴" U+20B4 par « ¦S= », « ¦S- ». *ibidem*
+	* Déboguer "¤" U+00A4 par « ¦Xo », « ¦xO ». *ibidem*
+	* Déboguer "⇪" U+21EA par « ¦caps ». *ibidem*
+	* Déboguer "⇪" U+2BB8 par « ¦CAPS ». *ibidem*
+	* Déboguer "‬" U+202C par « ¦d< », « ¦p< », « ¦p> ». *ibidem*
+	* Déboguer "€" U+20AC par « ¦C= », « ¦E= ». *ibidem*
+	* Déboguer "℈" U+2108 par « ¦E% », « ¦scr ». *ibidem*
+	* Déboguer "♫" U+266B par « ¦h- », « ¦E# ». *ibidem*
+	* Améliorer les séquences de "⇭" U+21ED par « ¦nml », « ¦NML » pour l’intuitivité. *ibidem*
+	* Ajuster les séquences de "⎄" U+2384 par « ¦cmp », « ¦CMP » pour déboguer "℅" U+2105. *ibidem*
+	* Ajuster les séquences de "⟲" U+27F2 par « ¦␣G\␣ » pour déboguer "ℷ" U+2137. *ibidem*
+	* Ajuster les séquences de "♮" U+266E par « ¦n# », « ¦0# » pour déboguer "♪" U+266A. *ibidem*
+	* Ajuster les séquences de "⫛" U+2ADB par « ¦nI␣ » pour déboguer "⫙" U+2AD9. *ibidem*
+	* Ajuster les séquences de "⧵" U+29F5 par « ¦o\ », « ¦␣␣␣␣\ » pour déboguer "⦰" U+29B0. *ibidem*
+	* Ajuster les séquences de "♣" U+2663 par « ¦8o# » pour déboguer "⑧" U+2467. *ibidem*
 * Transformations :
 	* Rond en chef : Redonder "°" U+00B0 par "0" à la place de "∗" U+2217, qui est par "5" et par "8" et en composition. compose-2.yml [f1d465e](https://github.com/dispoclavier/nouvel-azerty/commit/f1d465e92b885ae0659bfaa5d3d418f18b7f2b13)
 	* Tilde et perluète : Redonder "⃤" U+20E4 par espace, "ǃ" U+01C3 par espace insécable. compose-2.yml [200f140](https://github.com/dispoclavier/nouvel-azerty/commit/200f140f51a74d099094538508884a94f12e4dbf)
@@ -2945,55 +2945,55 @@ Le symbole racine cède sa place sur touche vive au symbole rapport, plus utile 
 		* Suscrit :
 			* Groupe 1 :
 				* Ajouter "ᫌ" U+1ACC, "ᫍ" U+1ACD, "ᫎ" U+1ACE. compose-2.yml [c050474](https://github.com/dispoclavier/nouvel-azerty/commit/c050474fd0b841ff9f71ad315cce4594230ccbdf)
-				* Supprimer "ᷣ" U+1DE3, qui va dans le groupe 2. ibidem
-			* Groupe 2 : Ajouter pour "ᷣ" U+1DE3. ibidem
-			* Groupe 12 : Ajouter "ᫌ" U+1ACC, "ᫍ" U+1ACD, "ᫎ" U+1ACE. ibidem
+				* Supprimer "ᷣ" U+1DE3, qui va dans le groupe 2. *ibidem*
+			* Groupe 2 : Ajouter pour "ᷣ" U+1DE3. *ibidem*
+			* Groupe 12 : Ajouter "ᫌ" U+1ACC, "ᫍ" U+1ACD, "ᫎ" U+1ACE. *ibidem*
 	* Double accent aigu : Adapter les séquences de "̎" U+030E. compose-2.yml [5fee200](https://github.com/dispoclavier/nouvel-azerty/commit/5fee20031626452970da5f23e1fc52e624abc4b9)
 		* Triple accent aigu : Ajouter pour  "᫋" U+1ACB. compose-2.yml [c050474](https://github.com/dispoclavier/nouvel-azerty/commit/c050474fd0b841ff9f71ad315cce4594230ccbdf)
 	* Tilde :
 		* Ajouter "˔" U+02D4, "˕" U+02D5, "꭪" U+AB6A, "꭫" U+AB6B. compose-2.yml [67b2c87](https://github.com/dispoclavier/nouvel-azerty/commit/67b2c87366708c633f0f740b721d79c84e0469d1)
 		* Ajouter "͠" U+0360 à la place de "”" U+201D, qui est dans accent aigu. compose-2.yml [34dac7f](https://github.com/dispoclavier/nouvel-azerty/commit/34dac7f4edca177b1629186c8092adca575ffd1d)
-		* Simplifier la saisie de "⁓" U+2053. ibidem
+		* Simplifier la saisie de "⁓" U+2053. *ibidem*
 		* Redonder "͌" U+034C à la place de "≃" U+2243, qui est en composition et va dans le groupe 1 de "\~" (et y était dans le groupe 2). compose-2.yml [c050474](https://github.com/dispoclavier/nouvel-azerty/commit/c050474fd0b841ff9f71ad315cce4594230ccbdf)
 		* Supprimer "̰" U+0330, qui est dans tilde médian. compose-2.yml [34dac7f](https://github.com/dispoclavier/nouvel-azerty/commit/34dac7f4edca177b1629186c8092adca575ffd1d)
-		* Supprimer "̴" U+0334, qui va dans tilde médian. ibidem
-	* Tilde et tourné : Ajouter pour "̾" U+033E, "ⸯ" U+2E2F. ibidem
-	* Tilde et barré : Ajouter pour "͊" U+034A. ibidem
+		* Supprimer "̴" U+0334, qui va dans tilde médian. *ibidem*
+	* Tilde et tourné : Ajouter pour "̾" U+033E, "ⸯ" U+2E2F. *ibidem*
+	* Tilde et barré : Ajouter pour "͊" U+034A. *ibidem*
 	* Tilde et tréma : Ajouter "͋" U+034B. compose-2.yml [c050474](https://github.com/dispoclavier/nouvel-azerty/commit/c050474fd0b841ff9f71ad315cce4594230ccbdf)
 	* Tilde > Tilde médian :
 		* Rajouter "̴" U+0334. compose-2.yml [34dac7f](https://github.com/dispoclavier/nouvel-azerty/commit/34dac7f4edca177b1629186c8092adca575ffd1d)
 		* Ajouter "᷽" U+1DFD à la place de "≈" U+2248, qui est en composition et va dans le groupe 2 de "\~". compose-2.yml [c050474](https://github.com/dispoclavier/nouvel-azerty/commit/c050474fd0b841ff9f71ad315cce4594230ccbdf)
-	* Grec-ou-cerclé et indice-ou-petite-capitale : Ajouter "ᴦ" U+1D26, "ᴧ" U+1D27, "ᴨ" U+1D28, "ᴩ" U+1D29, "ᴪ" U+1D2A, "ᵦ" U+1D66, "ᵧ" U+1D67, "ᵨ" U+1D68, "ᵩ" U+1D69, "ᵪ" U+1D6A. ibidem
+	* Grec-ou-cerclé et indice-ou-petite-capitale : Ajouter "ᴦ" U+1D26, "ᴧ" U+1D27, "ᴨ" U+1D28, "ᴩ" U+1D29, "ᴪ" U+1D2A, "ᵦ" U+1D66, "ᵧ" U+1D67, "ᵨ" U+1D68, "ᵩ" U+1D69, "ᵪ" U+1D6A. *ibidem*
 	* Point en chef : Ajouter "͒" U+0352, "͘" U+0358, "᪴" U+1AB4, "᷸" U+1DF8, "᷺" U+1DFA. compose-2.yml [adebfe4](https://github.com/dispoclavier/nouvel-azerty/commit/adebfe4b6b60fc71b4c3e96da2d419a4dc2e2e96)
 	* Point en chef et accent aigu : Ajouter "᷁" U+1DC1. compose-2.yml [34dac7f](https://github.com/dispoclavier/nouvel-azerty/commit/34dac7f4edca177b1629186c8092adca575ffd1d)
-	* Point en chef et accent grave : Ajouter "᷀" U+1DC0. ibidem
-	* Brève : Corriger les séquences de "͝" U+035D. ibidem
-	* Brève et macron : Ajouter pour "᷋" U+1DCB. ibidem
+	* Point en chef et accent grave : Ajouter "᷀" U+1DC0. *ibidem*
+	* Brève : Corriger les séquences de "͝" U+035D. *ibidem*
+	* Brève et macron : Ajouter pour "᷋" U+1DCB. *ibidem*
 	* Brève et point en chef : Ajouter pour "̐" U+0310. compose-2.yml [c050474](https://github.com/dispoclavier/nouvel-azerty/commit/c050474fd0b841ff9f71ad315cce4594230ccbdf)
 	* Brève > Brève souscrite : Corriger les séquences de "͜" U+035C (compose-2.yml [34dac7f](https://github.com/dispoclavier/nouvel-azerty/commit/34dac7f4edca177b1629186c8092adca575ffd1d))
-	* Ogonek > Ogonek en chef : Ajouter pour "᷎" U+1DCE. ibidem
+	* Ogonek > Ogonek en chef : Ajouter pour "᷎" U+1DCE. *ibidem*
 	* Indice-ou-petite-capitale : Ajouter "ᴦ" U+1D26, "ᴧ" U+1D27, "ᴨ" U+1D28, "ᴩ" U+1D29, "ᴪ" U+1D2A, "ᵦ" U+1D66, "ᵧ" U+1D67, "ᵨ" U+1D68, "ᵩ" U+1D69, "ᵪ" U+1D6A. compose-2.yml [c050474](https://github.com/dispoclavier/nouvel-azerty/commit/c050474fd0b841ff9f71ad315cce4594230ccbdf)
-	* Indice-ou-petite-capitale et groupe 6 : Ajouter pour "ᴦ" U+1D26, "ᴧ" U+1D27, "ᴨ" U+1D28, "ᴩ" U+1D29, "ᴪ" U+1D2A, "ᵦ" U+1D66, "ᵧ" U+1D67, "ᵨ" U+1D68, "ᵩ" U+1D69, "ᵪ" U+1D6A. ibidem
+	* Indice-ou-petite-capitale et groupe 6 : Ajouter pour "ᴦ" U+1D26, "ᴧ" U+1D27, "ᴨ" U+1D28, "ᴩ" U+1D29, "ᴪ" U+1D2A, "ᵦ" U+1D66, "ᵧ" U+1D67, "ᵨ" U+1D68, "ᵩ" U+1D69, "ᵪ" U+1D6A. *ibidem*
 	* Indice-ou-petite-capitale > Souscrit :
 		* Ajouter "ᪿ" U+1ABF à la place de "̫" U+032B, qui est dans le groupe 12 de m. compose-2.yml [adebfe4](https://github.com/dispoclavier/nouvel-azerty/commit/adebfe4b6b60fc71b4c3e96da2d419a4dc2e2e96)
 		* Ajouter "᪵" U+1AB5. compose-2.yml [c050474](https://github.com/dispoclavier/nouvel-azerty/commit/c050474fd0b841ff9f71ad315cce4594230ccbdf)
-	* Indice-ou-petite-capitale > Souscrit et tourné : Ajouter pour "ᫀ" U+1AC0. ibidem
+	* Indice-ou-petite-capitale > Souscrit et tourné : Ajouter pour "ᫀ" U+1AC0. *ibidem*
 	* Macron : Ajouter "͞" U+035E, "︦" U+FE26. compose-2.yml [34dac7f](https://github.com/dispoclavier/nouvel-azerty/commit/34dac7f4edca177b1629186c8092adca575ffd1d)
-	* Macron et brève : Ajouter pour "᷌" U+1DCC. ibidem
-	* Macron > Macron souscrit : Ajouter "͟" U+035F, "︭" U+FE2D. ibidem
+	* Macron et brève : Ajouter pour "᷌" U+1DCC. *ibidem*
+	* Macron > Macron souscrit : Ajouter "͟" U+035F, "︭" U+FE2D. *ibidem*
 	* Barré et tilde : Supprimer avec "≄" U+2244. compose-2.yml [5fee200](https://github.com/dispoclavier/nouvel-azerty/commit/5fee20031626452970da5f23e1fc52e624abc4b9)
-	* Barré et tilde médian : Supprimer avec "≉" U+2249. ibidem
+	* Barré et tilde médian : Supprimer avec "≉" U+2249. *ibidem*
 	* Rond en chef > Rond souscrit : Redonder "͚" U+035A. compose-2.yml [34dac7f](https://github.com/dispoclavier/nouvel-azerty/commit/34dac7f4edca177b1629186c8092adca575ffd1d)
 	* Accent circonflexe :
-		* Ajouter "᪰" U+1AB0 à la place de "•" U+2022, qui est dans le groupe 2 de "_". ibidem
-		* Ajouter "᷍" U+1DCD à la place de "◦" U+25E6, qui est dans le groupe 3 de "_". ibidem
-	* Drapeau : Ajouter "͇" U+0347 à la place de "⚐" U+2690, qui prend la place de "⚑" U+2691 par l’espace fine insécable. ibidem
+		* Ajouter "᪰" U+1AB0 à la place de "•" U+2022, qui est dans le groupe 2 de "_". *ibidem*
+		* Ajouter "᷍" U+1DCD à la place de "◦" U+25E6, qui est dans le groupe 3 de "_". *ibidem*
+	* Drapeau : Ajouter "͇" U+0347 à la place de "⚐" U+2690, qui prend la place de "⚑" U+2691 par l’espace fine insécable. *ibidem*
 	* Point souscrit : Ajouter "⃨" U+20E8 à la place de "⁝" U+205D, qui va dans le groupe 11 de ":". compose-2.yml [adebfe4](https://github.com/dispoclavier/nouvel-azerty/commit/adebfe4b6b60fc71b4c3e96da2d419a4dc2e2e96)
 	* Tréma et rond en chef : Ajouter pour "᪱" U+1AB1. compose-2.yml [34dac7f](https://github.com/dispoclavier/nouvel-azerty/commit/34dac7f4edca177b1629186c8092adca575ffd1d)
-	* Tréma > Tréma souscrit : Redonder "‥" U+2025 à la place de "˸" U+02F8, qui va dans exposant. ibidem
+	* Tréma > Tréma souscrit : Redonder "‥" U+2025 à la place de "˸" U+02F8, qui va dans exposant. *ibidem*
 * Documentation :
 	* Mettre à jour le nom anglais de l’espace fine insécable ­" " U+202F. compose-1.yml [386fa78](https://github.com/dispoclavier/nouvel-azerty/commit/386fa78123de7ef4a18af4a55603a43e1af3bce9), [9241b1a](https://github.com/dispoclavier/nouvel-azerty/commit/9241b1a2e3553150261c7fdb6031416a801af3e4), [1462c6a](https://github.com/dispoclavier/nouvel-azerty/commit/1462c6a62467e5ff96069499b6b9b40e1f7ebf4c), compose-2.yml [7d92df0](https://github.com/dispoclavier/nouvel-azerty/commit/7d92df027cb5b73ef4794480c4f8a2eb5c68a359)
-	* Corriger l’abréviation de l’espace fine " " U+2009 et autres. ibidem, compose-3.yml [fce1ab7](https://github.com/dispoclavier/nouvel-azerty/commit/fce1ab7fdc020921f9558010170516dbdae27710)
+	* Corriger l’abréviation de l’espace fine " " U+2009 et autres. *ibidem*, compose-3.yml [fce1ab7](https://github.com/dispoclavier/nouvel-azerty/commit/fce1ab7fdc020921f9558010170516dbdae27710)
 	* Mettre à jour les commentaires. compose-1.yml [6c30d09](https://github.com/dispoclavier/nouvel-azerty/commit/6c30d09f968239d96b81d904070d01b2fcdc45a6), compose-2.yml [79578fa](https://github.com/dispoclavier/nouvel-azerty/commit/79578fa0ad3fc9300e5379f08472c54a55520d4f), compose-3.yml [7e943f5](https://github.com/dispoclavier/nouvel-azerty/commit/7e943f55e1d8fdeb76ece7275469944cdd16d3b7)
 	* Corriger le mode d’emploi. linux/readme.md [7e9a5ab](https://github.com/dispoclavier/nouvel-azerty/commit/7e9a5abc88c3378946db1732998e926f227f9a3c), [4a08530](https://github.com/dispoclavier/nouvel-azerty/commit/4a08530899d595c3c9402cdd94ac6cd31a4ea8c0), [da0daaf](https://github.com/dispoclavier/nouvel-azerty/commit/da0daaf7873c444db994d52ac07e4fb7b812a84e)
 	* Orthographe. compose-1.yml [3746f5e](https://github.com/dispoclavier/nouvel-azerty/commit/3746f5e053db16f0e93514714b88ae1bd01226b4), compose-2.yml [67b2c87](https://github.com/dispoclavier/nouvel-azerty/commit/67b2c87366708c633f0f740b721d79c84e0469d1), compose-3.yml [92a0ade](https://github.com/dispoclavier/nouvel-azerty/commit/92a0ade87078b18982e09104b8e625b2a6e64aee)
@@ -3004,7 +3004,7 @@ Permutation des ponctuations espacées et non espacées sur AltFr et Maj
 
 * Disposition :
 	* Mettre les ponctuations espacées à la place des ponctuations non espacées en Maj, qui prennent les places en AltFr laissées par les ponctuations espacées. dispocla.cpp [ba9f321](https://github.com/dispoclavier/nouvel-azerty/commit/ba9f321504bc8042429bf931eb6f47d403d7fe13), dispotypes [e41b05b](https://github.com/dispoclavier/nouvel-azerty/commit/e41b05b03fa268244027b9a8ca2caba8035889e2)
-	* Redonder l’opérateur point "⋅" U+22C5 sur AltGr + AltFr + X à la place du liant "‍" U+200D, qui prend la place de l’antiliant "‌" U+200C sur AltGr + AltFr + W, qui prend la place du ":" sur AltGr + AltFr + Q, qui est sur AltFr + la touche du deux-points. ibidem
+	* Redonder l’opérateur point "⋅" U+22C5 sur AltGr + AltFr + X à la place du liant "‍" U+200D, qui prend la place de l’antiliant "‌" U+200C sur AltGr + AltFr + W, qui prend la place du ":" sur AltGr + AltFr + Q, qui est sur AltFr + la touche du deux-points. *ibidem*
 * Documentation :
 	* Mettre à jour le mode d’emploi. linux/readme.md [3ab3d33](https://github.com/dispoclavier/nouvel-azerty/commit/3ab3d3331d0a3196936feb33a66bcba6e22cd8ff)
 	* Mettre à jour le code source. compose-1.yml [0e1aedf](https://github.com/dispoclavier/nouvel-azerty/commit/0e1aedfb0b6646f672fa511567adf3141b071532), compose-2.yml [eaf2807](https://github.com/dispoclavier/nouvel-azerty/commit/eaf2807c711908fa26273a72ee573fc2c3c88f24)
@@ -3015,41 +3015,41 @@ Prise en charge des barres de ton manquantes
 
 * Composition :
 	* Ajouter les barres de ton additionnelles "꜈" U+A708, "꜉" U+A709, "꜊" U+A70A, "꜋" U+A70B, "꜌" U+A70C, "꜍" U+A70D, "꜎" U+A70E, "꜏" U+A70F, "꜐" U+A710, "꜑" U+A711, "꜒" U+A712, "꜓" U+A713, "꜔" U+A714, "꜕" U+A715, "꜖" U+A716. compose-1.yml [d8d4de5](https://github.com/dispoclavier/nouvel-azerty/commit/d8d4de52fb8ad1448957d5b7c022eae17bc5291e)
-	* Adapter la séquence de "⁨" U+2068. ibidem
+	* Adapter la séquence de "⁨" U+2068. *ibidem*
 * Documentation. linux/readme.md [8d712f9](https://github.com/dispoclavier/nouvel-azerty/commit/8d712f9d7129d5c46e4d1ca31ae65a7ba7360a83), compose-2.yml [e19e126](https://github.com/dispoclavier/nouvel-azerty/commit/e19e126dbfd8556c815c431353a5494e0c12633b), compose-3.yml [02651af](https://github.com/dispoclavier/nouvel-azerty/commit/02651afcc59bd886f0d4d8b2464b7ed57ca17948), dispocla.cpp [f281e69](https://github.com/dispoclavier/nouvel-azerty/commit/f281e69890dad1ae7bee4d234cf91cead365f0b8), [1b293ba](https://github.com/dispoclavier/nouvel-azerty/commit/1b293ba200c30f1dc02010e04c30a02be76d2588), [69e64f5](https://github.com/dispoclavier/nouvel-azerty/commit/69e64f587b8a88f6097af357d062ddbe6ba17108)
 
 ## 3.5.0 (2024-08-08)
 
 * Composition :
 	* Redonder "⁌" U+204C, "⁍" U+204D. compose-1.yml [9b7b785](https://github.com/dispoclavier/nouvel-azerty/commit/9b7b785d697158546d5edd532688941c0e359da8), [817b5d8](https://github.com/dispoclavier/nouvel-azerty/commit/817b5d8439cbd175ddaf714a14bc9884fd8e7b49)
-	* Simplifier la saisie de "∎" U+220E, "◂" U+25C2, "‣" U+2023, "●" U+25CF, "▬" U+25AC, "◦" U+25E6, "▫" U+25AB, "▮" U+25AE, "▭" U+25AD, "▵" U+25B5, "▿" U+25BF, "☆" U+2606, "•" U+2022, "▪" U+25AA, "▴" U+25B4, "▾" U+25BE. ibidem
-	* Corriger les séquences de "☚" U+261A, "☛" U+261B. ibidem
+	* Simplifier la saisie de "∎" U+220E, "◂" U+25C2, "‣" U+2023, "●" U+25CF, "▬" U+25AC, "◦" U+25E6, "▫" U+25AB, "▮" U+25AE, "▭" U+25AD, "▵" U+25B5, "▿" U+25BF, "☆" U+2606, "•" U+2022, "▪" U+25AA, "▴" U+25B4, "▾" U+25BE. *ibidem*
+	* Corriger les séquences de "☚" U+261A, "☛" U+261B. *ibidem*
 	* Ajouter "👈" U+1F448, "👉" U+1F449. compose-1.yml [817b5d8](https://github.com/dispoclavier/nouvel-azerty/commit/817b5d8439cbd175ddaf714a14bc9884fd8e7b49)
 * Transformations :
 	* Groupes des symboles : (compose-3.yml [80afd99](https://github.com/dispoclavier/nouvel-azerty/commit/80afd99bc85cc719bf6b935c863533feb1921347))
 		* Ajouter "⸿" U+2E3F à la place de "⁖" U+2056, qui prend la place de "⚐" U+2690, qui prend la place de "⁌" U+204C, qui va en composition avec les autres puces spécialisées, où elle est suivie par "⁍" U+204D. compose-3.yml [80d680b](https://github.com/dispoclavier/nouvel-azerty/commit/80d680bfcfb87809e6466ab6f5eb2857ecc5964d)
-		* Redonder "⁘" U+2058 à l’ancienne place de "⁍" U+204D. ibidem
-		* Permuter "⌘" U+2318 et "∎" U+220E. ibidem
+		* Redonder "⁘" U+2058 à l’ancienne place de "⁍" U+204D. *ibidem*
+		* Permuter "⌘" U+2318 et "∎" U+220E. *ibidem*
 		* Arrêter la prise en charge des diacritiques phototypes "🏻" U+1F3FB, "🏼" U+1F3FC, "🏽" U+1F3FD, "🏾" U+1F3FE, "🏿" U+1F3FF, inappropriée sur une disposition de clavier sans prise en charge extensive des émojis. compose-3.yml [7f517cc](https://github.com/dispoclavier/nouvel-azerty/commit/7f517cc69e6ef3d04350148c0e103fe5abec98f3)
-		* Redonder "☚" U+261A à la place de "⸿" U+2E3F, qui prend la place laissée par "🏿" U+1F3FF. ibidem
-		* Redonder "☛" U+261B à la place de "►" U+25BA, qui prend la place de "✀" U+2700, qui prend la place de "✂" U+2702, qui prend la place de "∐" U+2210, qui prend la place de "¶" U+00B6, qui prend la place de "℗" U+2117, qui est en composition. ibidem
-		* Permuter "○" U+25CB et "●" U+25CF, "▢" U+25A2 et "⯀" U+2BC0. ibidem
-		* Ajouter "⛯" U+26EF à la place de "⚯" U+26AF, qui prend la place de "⚮" U+26AE, qui prend la place de "∝" U+221D, qui prend la place laissée par "🏽" U+1F3FD. ibidem
-		* Mettre "⤴" U+2934 à la place laissée par "🏼" U+1F3FC. ibidem
-		* Mettre "⤵" U+2935 à la place laissée par "🏾" U+1F3FE. ibidem
-		* Redonder "⁚" U+205A à la place laissée par "⤴" U+2934. ibidem
-		* Redonder l’antiliant "‌" U+200C pour la mnémonique graphique à la place laissée par "🏻" U+1F3FB. ibidem
-		* Redonder "⟰" U+27F0 à la place laissée par "⤵" U+2935. ibidem
+		* Redonder "☚" U+261A à la place de "⸿" U+2E3F, qui prend la place laissée par "🏿" U+1F3FF. *ibidem*
+		* Redonder "☛" U+261B à la place de "►" U+25BA, qui prend la place de "✀" U+2700, qui prend la place de "✂" U+2702, qui prend la place de "∐" U+2210, qui prend la place de "¶" U+00B6, qui prend la place de "℗" U+2117, qui est en composition. *ibidem*
+		* Permuter "○" U+25CB et "●" U+25CF, "▢" U+25A2 et "⯀" U+2BC0. *ibidem*
+		* Ajouter "⛯" U+26EF à la place de "⚯" U+26AF, qui prend la place de "⚮" U+26AE, qui prend la place de "∝" U+221D, qui prend la place laissée par "🏽" U+1F3FD. *ibidem*
+		* Mettre "⤴" U+2934 à la place laissée par "🏼" U+1F3FC. *ibidem*
+		* Mettre "⤵" U+2935 à la place laissée par "🏾" U+1F3FE. *ibidem*
+		* Redonder "⁚" U+205A à la place laissée par "⤴" U+2934. *ibidem*
+		* Redonder l’antiliant "‌" U+200C pour la mnémonique graphique à la place laissée par "🏻" U+1F3FB. *ibidem*
+		* Redonder "⟰" U+27F0 à la place laissée par "⤵" U+2935. *ibidem*
 	* Réfléchi :
 		* Ajouter "⌐" U+2310. compose-2.yml [1422800](https://github.com/dispoclavier/nouvel-azerty/commit/14228002156f979d83c02316b08580df7c3966b6)
-		* Simplifier la saisie de "⁋" U+204B. ibidem
-		* Redonder "⁌" U+204C, "⁍" U+204D. ibidem
-	* Réfléchi et groupe 1 : Redonder "Ƹ" U+01B8, "ƹ" U+01B9. ibidem
-	* Grec-ou-cerclé : Adapter les séquences de "⊗" U+2297. ibidem
+		* Simplifier la saisie de "⁋" U+204B. *ibidem*
+		* Redonder "⁌" U+204C, "⁍" U+204D. *ibidem*
+	* Réfléchi et groupe 1 : Redonder "Ƹ" U+01B8, "ƹ" U+01B9. *ibidem*
+	* Grec-ou-cerclé : Adapter les séquences de "⊗" U+2297. *ibidem*
 	* Grec-ou-cerclé inversé :
-		* Utiliser réfléchi au lieu de tourné. ibidem
-		* Ajouter "🅐" U+1F150.."🅩" U+1F169, "🅰" U+1F170.."🆉" U+1F189. ibidem
-	* Grec-ou-cerclé et tilde : Ajouter comme touche morte carré avec "🄰" U+1F130.."🅉" U+1F149. ibidem
+		* Utiliser réfléchi au lieu de tourné. *ibidem*
+		* Ajouter "🅐" U+1F150.."🅩" U+1F169, "🅰" U+1F170.."🆉" U+1F189. *ibidem*
+	* Grec-ou-cerclé et tilde : Ajouter comme touche morte carré avec "🄰" U+1F130.."🅉" U+1F149. *ibidem*
 
 ## 3.4.3 (2024-07-31)
 
@@ -3057,10 +3057,10 @@ Prise en charge de lettres manquantes
 
 * Transformations :
 	* Exposant et tourné : Ajouter "ꭩ" U+AB69. compose-2.yml [6962d96](https://github.com/dispoclavier/nouvel-azerty/commit/6962d966f780f4d8109fa431e68e69b8efb65ed8)
-	* Tourné et tilde : Ajouter "ꭨ" U+AB68. ibidem
-	* Grec-ou-cerclé et indice-ou-petite-capitale : Ajouter "ꭥ" U+AB65. ibidem
+	* Tourné et tilde : Ajouter "ꭨ" U+AB68. *ibidem*
+	* Grec-ou-cerclé et indice-ou-petite-capitale : Ajouter "ꭥ" U+AB65. *ibidem*
 	* Tourné : Supprimer "ⸯ" U+2E2F. compose-2.yml [57cc11e](https://github.com/dispoclavier/nouvel-azerty/commit/57cc11eb43515cb98c12c6ac2f7a6657032c85bc)
-	* Grec-ou-cerclé : Supprimer "⊝" U+229D par "_". ibidem
+	* Grec-ou-cerclé : Supprimer "⊝" U+229D par "_". *ibidem*
 
 ## 3.4.2 (2024-07-31)
 
@@ -3070,22 +3070,22 @@ Prise en charge de lettres manquantes
 
 * Composition :
 	* Restaurer "⋊" U+22CA, perdu dans la version 1.7.3. compose-1.yml [181f80f](https://github.com/dispoclavier/nouvel-azerty/commit/181f80f696d182232b23792169a111cbc6fe45a2)
-	* Mettre "Ƣ" U+01A2, "ƣ" U+01A3 à la place de "Ȝ" U+021C, "ȝ" U+021D, qui est dans le groupe 2. ibidem
-	* Ajouter "ꝰ" U+A770. ibidem
+	* Mettre "Ƣ" U+01A2, "ƣ" U+01A3 à la place de "Ȝ" U+021C, "ȝ" U+021D, qui est dans le groupe 2. *ibidem*
+	* Ajouter "ꝰ" U+A770. *ibidem*
 * Transformations :
 	* Exposant et groupe 1 : Ajouter "ꟹ" U+A7F9. compose-2.yml [ac18a8c](https://github.com/dispoclavier/nouvel-azerty/commit/ac18a8c59b721a2e105bd62c218a36f7a992f25f)
-	* Exposant et rayé : Ajouter "ꟸ" U+A7F8. ibidem
-	* Réfléchi : Ajouter "Ꟶ" U+A7F5, "ꟶ" U+A7F6. ibidem
-	* Rayé, double raie : Ajouter "Ꟈ" U+A7C7, "ꟈ" U+A7C8, "Ꟊ" U+A7C9, "ꟊ" U+A7CA. ibidem
+	* Exposant et rayé : Ajouter "ꟸ" U+A7F8. *ibidem*
+	* Réfléchi : Ajouter "Ꟶ" U+A7F5, "ꟶ" U+A7F6. *ibidem*
+	* Rayé, double raie : Ajouter "Ꟈ" U+A7C7, "ꟈ" U+A7C8, "Ꟊ" U+A7C9, "ꟊ" U+A7CA. *ibidem*
 	* Groupes des lettres :
 		* Groupe 4 :
 			* Ajouter "Ꟗ" U+A7D6 à la place de "℈" U+2108, qui est en composition. compose-3.yml [9633960](https://github.com/dispoclavier/nouvel-azerty/commit/96339608a6cf13d6900e72770a237d5c61d20465)
-			* Ajouter "ꟗ" U+A7D7 à la place de "ʆ" U+0286, qui est en boucle. ibidem
-		* Groupe 5 : Ajouter "Ꟁ" U+A7C0, "ꟁ" U+A7C1 à la place de "ʘ" U+0298 par "O", qui est dans le groupe 5 par "B". ibidem
+			* Ajouter "ꟗ" U+A7D7 à la place de "ʆ" U+0286, qui est en boucle. *ibidem*
+		* Groupe 5 : Ajouter "Ꟁ" U+A7C0, "ꟁ" U+A7C1 à la place de "ʘ" U+0298 par "O", qui est dans le groupe 5 par "B". *ibidem*
 		* Groupe 11 :
-			* Ajouter "Ꟑ" U+A7D0, "ꟑ" U+A7D1 à la place de "Ƣ" U+01A2, "ƣ" U+01A3, qui va en composition. ibidem
-			* Ajouter "Ꟙ" U+A7D8, "ꟙ" U+A7D9 à la place de "Ƨ" U+01A7, "ƨ" U+01A8, qui est en composition. ibidem
-			* Ajouter "ꟓ" U+A7D3 et "ꟕ" U+A7D5. ibidem
+			* Ajouter "Ꟑ" U+A7D0, "ꟑ" U+A7D1 à la place de "Ƣ" U+01A2, "ƣ" U+01A3, qui va en composition. *ibidem*
+			* Ajouter "Ꟙ" U+A7D8, "ꟙ" U+A7D9 à la place de "Ƨ" U+01A7, "ƨ" U+01A8, qui est en composition. *ibidem*
+			* Ajouter "ꟓ" U+A7D3 et "ꟕ" U+A7D5. *ibidem*
 
 ## 3.4.1 (2024-07-30)
 
@@ -3095,9 +3095,9 @@ Débogages
 
 * Composition :
 	* Mettre à jour le symbole monétaire par code ISO "Лв" U+041B U+0432 Som KYRGYZSTAN vers "⃀" U+20C0 SOM SIGN. compose-1.yml [9ea34e0](https://github.com/dispoclavier/nouvel-azerty/commit/9ea34e023b55c39301a7bb5bdd808fb065e2346b)
-	* Corriger les séquences de "⟎" U+27CE pour déboguer "ą" U+0105. ibidem
-	* Corriger les séquences de "⩗" U+2A57 pour déboguer "℣" U+2123. ibidem
-	* Supprimer des doublons pour "⋀" U+22C0. ibidem
+	* Corriger les séquences de "⟎" U+27CE pour déboguer "ą" U+0105. *ibidem*
+	* Corriger les séquences de "⩗" U+2A57 pour déboguer "℣" U+2123. *ibidem*
+	* Supprimer des doublons pour "⋀" U+22C0. *ibidem*
 * Transformations : Indice-ou-petite-capitale et réfléchi : Corriger les séquences de "ᴙ" U+1D19 pour déboguer "ᴎ" U+1D0E et "ᴙ" U+1D19. compose-2.yml [9b4a4c0](https://github.com/dispoclavier/nouvel-azerty/commit/9b4a4c0efdc8000b8abb604fcf7368013b255261)
 
 ## 3.4.0 (2024-07-30)
@@ -3110,19 +3110,19 @@ Poursuite de l’amélioration de la prise en charge de l’écriture latine
 
 * Composition :
 	* Corriger les séquences de "⁡" U+2061, "⁢" U+2062, "⁣" U+2063, "⁤" U+2064, "∇" U+2207, "∋" U+220B, "∌" U+220C, "∍" U+220D, "∐" U+2210, "∧" U+2227, "⊃" U+2283, "⊅" U+2285, "⊇" U+2287, "⊉" U+2289, "⊋" U+228B, "⊐" U+2290, "⊒" U+2292, "⊥" U+22A5, "⋀" U+22C0, "⋄" U+22C4, "⋏" U+22CF, "⋑" U+22D1, "⋣" U+22E3, "⋥" U+22E5, "⋺" U+22FA, "⋻" U+22FB, "⋼" U+22FC, "⋽" U+22FD, "⋾" U+22FE, "⟎" U+27CE, "⟏" U+27CF, "⟑" U+27D1, "⧘" U+29D8, "⧙" U+29D9, "⧚" U+29DA, "⧛" U+29DB, "⨇" U+2A07, "⨯" U+2A2F, "⨿" U+2A3F, "⩕" U+2A55, "⩗" U+2A57, "⩘" U+2A58, "⩙" U+2A59, "⩚" U+2A5A, "⩜" U+2A5C, "⩞" U+2A5E, "⩟" U+2A5F, "⩠" U+2A60, "⪃" U+2A83, "⪄" U+2A84, "⪾" U+2ABE, "⫀" U+2AC0, "⫂" U+2AC2, "⫄" U+2AC4, "⫆" U+2AC6, "⫈" U+2AC8, "⫊" U+2ACA, "⫌" U+2ACC, "⫐" U+2AD0, "⫑" U+2AD1, "⫒" U+2AD2, "⫓" U+2AD3, "⫖" U+2AD6, "⫘" U+2AD8, "⫪" U+2AEA, "⫫" U+2AEB, "⫾" U+2AFE. compose-1.yml [97ca5cb](https://github.com/dispoclavier/nouvel-azerty/commit/97ca5cb715405f1b28ce988c050921c7105dd1b3)
-	* Ajouter "⁐" U+2050. ibidem
-	* Redonder "⧠" U+29E0 et adapter les séquences de "❒" U+2752, "❑" U+2751, "❐" U+2750, "❏" U+274F. ibidem
+	* Ajouter "⁐" U+2050. *ibidem*
+	* Redonder "⧠" U+29E0 et adapter les séquences de "❒" U+2752, "❑" U+2751, "❐" U+2750, "❏" U+274F. *ibidem*
 * Transformations :
 	* Groupes des symboles :
 		* Ajouter "‸" U+2038 à la place de "✈" U+2708, qui prend la place de "∡" U+2221, qui est en composition. compose-3.yml [137dc95](https://github.com/dispoclavier/nouvel-azerty/commit/137dc958d8624d619e2d687ad6aebf65dc17ad46)
-		* Ajouter "⁃" U+2043 à la place de "⹀" U+2E40, qui est dans plusieurs touches mortes et en composition. ibidem
-		* Ajouter "⁖" U+2056 à la place de "‏" U+200F, qui est en composition. ibidem
-		* Redonder "✀" U+2700 à la place de "►" U+25BA, qui prend la place de "‎" U+200E, qui est en composition. ibidem
+		* Ajouter "⁃" U+2043 à la place de "⹀" U+2E40, qui est dans plusieurs touches mortes et en composition. *ibidem*
+		* Ajouter "⁖" U+2056 à la place de "‏" U+200F, qui est en composition. *ibidem*
+		* Redonder "✀" U+2700 à la place de "►" U+25BA, qui prend la place de "‎" U+200E, qui est en composition. *ibidem*
 	* Tilde : Ajouter "⁓" U+2053. compose-2.yml [b4470e1](https://github.com/dispoclavier/nouvel-azerty/commit/b4470e18c39451256e6020b3d51f18506905822d)
-	* Symbole monétaire : Ajouter "⃀" U+20C0 à la place de "$", qui est sur touche vive. ibidem
-	* Brève inversée : Redonder "⁐" U+2050. ibidem
-	* Indice-ou-petite-capitale : Ajouter "ₜ" U+209C. ibidem
-	* Accent circonflexe > Accent circonflexe souscrit : Redonder "‸" U+2038 à la place de "ꞈ" U+A788, qui est avec le caractère de base espace fine insécable. ibidem
+	* Symbole monétaire : Ajouter "⃀" U+20C0 à la place de "$", qui est sur touche vive. *ibidem*
+	* Brève inversée : Redonder "⁐" U+2050. *ibidem*
+	* Indice-ou-petite-capitale : Ajouter "ₜ" U+209C. *ibidem*
+	* Accent circonflexe > Accent circonflexe souscrit : Redonder "‸" U+2038 à la place de "ꞈ" U+A788, qui est avec le caractère de base espace fine insécable. *ibidem*
 
 ## 3.3.0 (2024-07-26)
 
@@ -3131,30 +3131,30 @@ Amélioration de la prise en charge de l’écriture latine
 * Composition :
 	* Paléographie médiévale :
 		* Ajouter "ᷓ" U+1DD3, "ᷔ" U+1DD4, "ᷕ" U+1DD5, "ᷖ" U+1DD6. compose-1.yml [17d8731](https://github.com/dispoclavier/nouvel-azerty/commit/17d8731adc64bb15ea3b6aa8bb66e88ceab9c451)
-		* Redonder "᷏" U+1DCF, "᷐" U+1DD0, "᷑" U+1DD1, "᷒" U+1DD2. ibidem
+		* Redonder "᷏" U+1DCF, "᷐" U+1DD0, "᷑" U+1DD1, "᷒" U+1DD2. *ibidem*
 	* Chiffres romains non décomposables :
-		* Ajouter "ↀ" U+2180, "ↂ" U+2182, "ↈ" U+2188, "ↁ" U+2181, "ↇ" U+2187, "ↅ" U+2185, "ↆ" U+2186. ibidem
+		* Ajouter "ↀ" U+2180, "ↂ" U+2182, "ↈ" U+2188, "ↁ" U+2181, "ↇ" U+2187, "ↅ" U+2185, "ↆ" U+2186. *ibidem*
 	* Symboles de touches modificatrices :
-		* Mettre "⟰" U+27F0 à la place de "⬆" U+2B06. ibidem
-		* Simplifier les séquences. ibidem
+		* Mettre "⟰" U+27F0 à la place de "⬆" U+2B06. *ibidem*
+		* Simplifier les séquences. *ibidem*
 	* Symboles de touche de composition :
-		* Prendre en charge "¦" U+00A6. ibidem
-		* Corriger la séquence de "⎄" U+2384. ibidem
+		* Prendre en charge "¦" U+00A6. *ibidem*
+		* Corriger la séquence de "⎄" U+2384. *ibidem*
 * Transformations :
 	* Exposant et groupe 1 :
 		* Ajouter "ˀ" U+02C0. compose-2.yml [32f4db9](https://github.com/dispoclavier/nouvel-azerty/commit/32f4db95799bdfb438dcb58efebb243c58e7745a)
-		* Ajouter "ᵞ" U+1D5E en Majuscule. ibidem
-		* Redonder "ᵠ" U+1D60. ibidem
+		* Ajouter "ᵞ" U+1D5E en Majuscule. *ibidem*
+		* Redonder "ᵠ" U+1D60. *ibidem*
 	* Indice-ou-petite-capitale et réfléchi :
-		* Ajouter "ᴎ" U+1D0E, "ᴙ" U+1D19. ibidem
+		* Ajouter "ᴎ" U+1D0E, "ᴙ" U+1D19. *ibidem*
 	* Réfléchi :
-		* Redonder "ᴎ" U+1D0E, "ᴙ" U+1D19. ibidem
+		* Redonder "ᴎ" U+1D0E, "ᴙ" U+1D19. *ibidem*
 	* Exposant > Suscrit :
 		* Groupe 1 :
-			* Ajouter "ᷘ" U+1DD8, "ᷙ" U+1DD9, "ᷣ" U+1DE3, "ᷥ" U+1DE5, "ᷧ" U+1DE7, "ᷩ" U+1DE9, "ᷪ" U+1DEA, "ᷬ" U+1DEC, "ᷭ" U+1DED, "ᷯ" U+1DEF, "ᷰ" U+1DF0. ibidem
-			* Redonder "ᷓ" U+1DD3. ibidem
-		* Groupe 12 : Redonder "ᷘ" U+1DD8. ibidem
-	* Tourné : Redonder "ɟ" U+025F à la place de "ⅎ" U+214E, qui passe en double pression. Permuter "Ⅎ" U+2132 et "ꓞ" U+A4DE. ibidem
+			* Ajouter "ᷘ" U+1DD8, "ᷙ" U+1DD9, "ᷣ" U+1DE3, "ᷥ" U+1DE5, "ᷧ" U+1DE7, "ᷩ" U+1DE9, "ᷪ" U+1DEA, "ᷬ" U+1DEC, "ᷭ" U+1DED, "ᷯ" U+1DEF, "ᷰ" U+1DF0. *ibidem*
+			* Redonder "ᷓ" U+1DD3. *ibidem*
+		* Groupe 12 : Redonder "ᷘ" U+1DD8. *ibidem*
+	* Tourné : Redonder "ɟ" U+025F à la place de "ⅎ" U+214E, qui passe en double pression. Permuter "Ⅎ" U+2132 et "ꓞ" U+A4DE. *ibidem*
 * Documentation :
 	* Corriger. compose-1.yml [17d8731](https://github.com/dispoclavier/nouvel-azerty/commit/17d8731adc64bb15ea3b6aa8bb66e88ceab9c451), compose-2.yml [32f4db9](https://github.com/dispoclavier/nouvel-azerty/commit/32f4db95799bdfb438dcb58efebb243c58e7745a), compose-3.yml [6b97818](https://github.com/dispoclavier/nouvel-azerty/commit/6b97818f83578fca6bf66b88b527e2ca79ac2745)
 	* Déboguer linux/readme.md. [31e6af7](https://github.com/dispoclavier/nouvel-azerty/commit/31e6af71d04aed655f64cfbbab1a8b7f7e5038ce)
@@ -3187,13 +3187,13 @@ Meilleure prise en charge des émojis
 * Composition : Ajouter "⯀" U+2BC0 au nombre des puces. compose-1.yml [d9f67b1](https://github.com/dispoclavier/nouvel-azerty/commit/d9f67b10ebbf30578fa3df535076dc3410961392)
 * Transformations : Groupes des symboles :
 	* Redonder "▪" U+25AA dans le groupe 5 de "#" à la place de "☐" U+2610, qui est dans le groupe 1 et en composition. compose-3.yml [1218076](https://github.com/dispoclavier/nouvel-azerty/commit/121807642941fe311b5e4455c4217e101c756517)
-	* Redonder "◾" U+25FE dans le groupe 6 de "#" à la place de "☑" U+2611, qui est dans le groupe 2 et en composition. ibidem
-	* Redonder "◼" U+25FC dans le groupe 7 de "#" à la place de "☒" U+2612, qui est dans le groupe 3 et en composition. ibidem
-	* Redonder "⬛" U+2B1B dans le groupe 8 de "#" à la place de "⯀" U+2BC0, qui est en composition. ibidem
-	* Redonder "▫" U+25AB dans le groupe 5 de "/" à la place de "⛆" U+26C6, qui prend la place de "〰" U+3030, qui prend la place de "⊤" U+22A4, qui est en composition. ibidem
-	* Redonder "◽" U+25FD dans le groupe 6 de "/" à la place de "⊢" U+22A2, qui est en composition. ibidem
-	* Redonder "◻" U+25FB dans le groupe 7 de "/" à la place de "⊣" U+22A3, qui est en composition. ibidem
-	* Redonder "⬜" U+2B1C dans le groupe 8 de "/" à la place de "⊥" U+22A5, qui est en composition. ibidem
+	* Redonder "◾" U+25FE dans le groupe 6 de "#" à la place de "☑" U+2611, qui est dans le groupe 2 et en composition. *ibidem*
+	* Redonder "◼" U+25FC dans le groupe 7 de "#" à la place de "☒" U+2612, qui est dans le groupe 3 et en composition. *ibidem*
+	* Redonder "⬛" U+2B1B dans le groupe 8 de "#" à la place de "⯀" U+2BC0, qui est en composition. *ibidem*
+	* Redonder "▫" U+25AB dans le groupe 5 de "/" à la place de "⛆" U+26C6, qui prend la place de "〰" U+3030, qui prend la place de "⊤" U+22A4, qui est en composition. *ibidem*
+	* Redonder "◽" U+25FD dans le groupe 6 de "/" à la place de "⊢" U+22A2, qui est en composition. *ibidem*
+	* Redonder "◻" U+25FB dans le groupe 7 de "/" à la place de "⊣" U+22A3, qui est en composition. *ibidem*
+	* Redonder "⬜" U+2B1C dans le groupe 8 de "/" à la place de "⊥" U+22A5, qui est en composition. *ibidem*
 * Documentation. linux/readme.md [e96eda7](https://github.com/dispoclavier/nouvel-azerty/commit/e96eda7fac758277190d7e41251ed60a263c1969), dispocla.cpp [35f423f](https://github.com/dispoclavier/nouvel-azerty/commit/35f423f998a9af26189352f6d4eb8ed5bb376860), compose-2.yml [a119d4b](https://github.com/dispoclavier/nouvel-azerty/commit/a119d4b856f60bb01bcf44fb5c25a1c332e4cd18)
 
 ## 3.1.0 (2024-07-07)
@@ -3221,7 +3221,7 @@ Les exposants changent de niveau, d’AltGr + AltFr à Maj + AltFr, afin
 * Ajouter les options manquantes. dispocla.cpp [18f13bd](https://github.com/dispoclavier/nouvel-azerty/commit/18f13bd5e82596554c21bf8877926015dae7b5e1)
 * Différencier les descripteurs du deuxième groupe de disposition. dispocla.cpp [0923f88](https://github.com/dispoclavier/nouvel-azerty/commit/0923f88245b0747d29ce96600621d1c1ff4795a6)
 * Supprimer la prise en charge du digramme breton, non disposé. compose-1.yml [1d21d06](https://github.com/dispoclavier/nouvel-azerty/commit/1d21d0677c1b3e49a532111d83660bb646fed1b7)
-* Rectifier et compléter la documentation. ibidem, compose-1.yml [1f3776e](https://github.com/dispoclavier/nouvel-azerty/commit/1f3776e536fbe430d3ecd064c237eb1a47dc4816), [06deaac](https://github.com/dispoclavier/nouvel-azerty/commit/06deaacdff00d8c9486bff786924751d60d6052f), dispocla.cpp [7cf2831](https://github.com/dispoclavier/nouvel-azerty/commit/7cf2831394f9e7df65484b630010abde0aa1c6ac), [6feb19d](https://github.com/dispoclavier/nouvel-azerty/commit/6feb19ddad97d4f6f34bfd77263e58dc1baa81ab)
+* Rectifier et compléter la documentation. *ibidem*, compose-1.yml [1f3776e](https://github.com/dispoclavier/nouvel-azerty/commit/1f3776e536fbe430d3ecd064c237eb1a47dc4816), [06deaac](https://github.com/dispoclavier/nouvel-azerty/commit/06deaacdff00d8c9486bff786924751d60d6052f), dispocla.cpp [7cf2831](https://github.com/dispoclavier/nouvel-azerty/commit/7cf2831394f9e7df65484b630010abde0aa1c6ac), [6feb19d](https://github.com/dispoclavier/nouvel-azerty/commit/6feb19ddad97d4f6f34bfd77263e58dc1baa81ab)
 * Mode d’emploi :
 	* Mettre à jour. linux/readme.md [b1e3cb9](https://github.com/dispoclavier/nouvel-azerty/commit/b1e3cb9fe1f399c03633553a350aea8d31baeead), [103add8](https://github.com/dispoclavier/nouvel-azerty/commit/103add83fb6129d1642bde54385fc696079ed1cb), [785c7ca](https://github.com/dispoclavier/nouvel-azerty/commit/785c7caa8220a52909d854ac4f2a8cf9dc27fff1)
 	* Améliorer et compléter. linux/readme.md [95bc470](https://github.com/dispoclavier/nouvel-azerty/commit/95bc47000498f18bced4126714b44e7b906fc436), [305b322](https://github.com/dispoclavier/nouvel-azerty/commit/305b322ef276e17f274dd2859f7b552707e29a4e), [d78e4c2](https://github.com/dispoclavier/nouvel-azerty/commit/d78e4c28f39183fca9f6724fab71f6945aca70e3), [0a0e506](https://github.com/dispoclavier/nouvel-azerty/commit/0a0e506b0e0c5207b10ef423eae84dad8f6be830)
@@ -3230,8 +3230,8 @@ Les exposants changent de niveau, d’AltGr + AltFr à Maj + AltFr, afin
 
 * Installation sous Linux :
 	* Corriger les conditions du script. installer.sh [d523755](https://github.com/dispoclavier/nouvel-azerty/commit/d5237552c515ba2441574ec7eff110e1507fb3f5)
-	* Clarifier et compléter des messages du script. ibidem
-	* Harmoniser les retraits de début de ligne des messages du script. ibidem
+	* Clarifier et compléter des messages du script. *ibidem*
+	* Harmoniser les retraits de début de ligne des messages du script. *ibidem*
 * Documentation :
 	* Mode d’emploi : Améliorer et compléter. linux/readme.md [5aee580](https://github.com/dispoclavier/nouvel-azerty/commit/5aee5804715e314faf18409ba726e380a91a7fe1), [1dffe31](https://github.com/dispoclavier/nouvel-azerty/commit/1dffe3190810907c466282964baa0bd0ec60c5dc), [be7dc68](https://github.com/dispoclavier/nouvel-azerty/commit/be7dc6820c16f4594bd2b2e3f18d0c561544221f), [f609e19](https://github.com/dispoclavier/nouvel-azerty/commit/f609e19c15a6d73ae49fd988120a3b2cbd4e2862), [0e9742a](https://github.com/dispoclavier/nouvel-azerty/commit/0e9742afdf4737520ffd38a7c775b97e23a29945), [54ab01c](https://github.com/dispoclavier/nouvel-azerty/commit/54ab01c8c5c6fb7385cd8c7ddce33904aae1d1ba), [7cb6d32](https://github.com/dispoclavier/nouvel-azerty/commit/7cb6d32fc8e7755308a4c86fc9a218afb09da42d), [a5e76da](https://github.com/dispoclavier/nouvel-azerty/commit/a5e76da2847ca456b3066d75b92527e50b4bfa80), [81d6e16](https://github.com/dispoclavier/nouvel-azerty/commit/81d6e16b2f805a6dcb66666f986ab302760e7fde)
 	* Alerter sur Linux Mint. linux/readme.md [428dd59](https://github.com/dispoclavier/nouvel-azerty/commit/428dd59d1be592abde77b0a6286453362040bfe3), [e10dfc1](https://github.com/dispoclavier/nouvel-azerty/commit/e10dfc1932d5f2ae9c1ce2a30f5490caa9fad3c0), [823bba6](https://github.com/dispoclavier/nouvel-azerty/commit/823bba6fe9ea1cb6029b4c1b25160a001c500d15), [a74b9d6](https://github.com/dispoclavier/nouvel-azerty/commit/a74b9d6e0ba35cfdb1789d90991dabb79ac1abda), [5b7b147](https://github.com/dispoclavier/nouvel-azerty/commit/5b7b1475dec9c3a1d9c538d72938dd059e85d9fd), [d360eef](https://github.com/dispoclavier/nouvel-azerty/commit/d360eeff4a662da20179efa3530d7abf9aea68a0), [388d38e](https://github.com/dispoclavier/nouvel-azerty/commit/388d38e87dbe1878fc9c8f5984cc5a2b8e36dcdf), [17347e7](https://github.com/dispoclavier/nouvel-azerty/commit/17347e7eca3bfc1dbf6ba99e7281d4fded8a5b56)
@@ -3241,8 +3241,8 @@ Les exposants changent de niveau, d’AltGr + AltFr à Maj + AltFr, afin
 
 * Installation sous Linux :
 	* Corriger des messages du script. installer.sh [6630958](https://github.com/dispoclavier/nouvel-azerty/commit/6630958a206e5077693a12a1d4e78edf0d87885c)
-	* Clarifier des messages du script. ibidem
-	* Harmoniser les retraits de début de ligne des messages du script. ibidem et installer.sh [07a3f1c](https://github.com/dispoclavier/nouvel-azerty/commit/07a3f1c3883b6ad9cb747c62baf36dd333e5300d)
+	* Clarifier des messages du script. *ibidem*
+	* Harmoniser les retraits de début de ligne des messages du script. *ibidem* et installer.sh [07a3f1c](https://github.com/dispoclavier/nouvel-azerty/commit/07a3f1c3883b6ad9cb747c62baf36dd333e5300d)
 * Documentation. compose-1.yml [0fac783](https://github.com/dispoclavier/nouvel-azerty/commit/0fac7837f998d0ce20ca9da83ebc1c76a74a7d86), compose-2.yml [0c9738a](https://github.com/dispoclavier/nouvel-azerty/commit/0c9738aa8f835ec9cc90fa4c8b9636031f00ae51), compose-3.yml [b518c7e](https://github.com/dispoclavier/nouvel-azerty/commit/b518c7e650eeacc6a0990dafc7049e683f6f3065), [359c1e1](https://github.com/dispoclavier/nouvel-azerty/commit/359c1e174374664d22cc6b4a64f9f46ecbd3b59c)
 
 ## 2.3.5 (2024-06-19)
@@ -3255,11 +3255,11 @@ Script d’installation qui prend en charge aussi les redispositions des sous-va
 
 * Sous-variantes :
 	* Prendre en charge aussi les agencements ANSI purs. evdev.c [d98b5de](https://github.com/dispoclavier/nouvel-azerty/commit/d98b5de4daa2c29fb690f2d175b41a6301996deb)
-	* Restaurer les touches de fonction 19 et 24 (désactivées pour la version 1.1.1). ibidem
+	* Restaurer les touches de fonction 19 et 24 (désactivées pour la version 1.1.1). *ibidem*
 * Installation sous Linux :
 	* Gérer les redispositions de touches des sous-variantes pendant l’installation. installer.sh [bc51116](https://github.com/dispoclavier/nouvel-azerty/commit/bc51116238f53b2be4f7f28b31ab950a59078dd6), [df8aac7](https://github.com/dispoclavier/nouvel-azerty/commit/df8aac7e8389ec85af0a13c035c9aa6852f7448d)
-	* Déverrouiller les fichiers sauvegardés pendant la désinstallation. ibidem
-	* Améliorer la robustesse du script. ibidem
+	* Déverrouiller les fichiers sauvegardés pendant la désinstallation. *ibidem*
+	* Améliorer la robustesse du script. *ibidem*
 	* Améliorer l’intelligibilité des messages du script. installer.sh [3a56c32](https://github.com/dispoclavier/nouvel-azerty/commit/3a56c32fe8e10b186e1c69156222c269901889be)
 * Documentation. compose-1.yml [c44a9d8](https://github.com/dispoclavier/nouvel-azerty/commit/c44a9d86810711b6ac1c1be019ded28bb9132bfb)
 
@@ -3297,10 +3297,10 @@ Script d’installation amélioré
 	* Opérateurs :
 		* Plus :
 			* Majuscule : Redonder ":" à la place de "+". dispocla.cpp [f3bdb52](https://github.com/dispoclavier/nouvel-azerty/commit/f3bdb52d165f418ad11315bf662ef4e80ef47e6d), [317541d](https://github.com/dispoclavier/nouvel-azerty/commit/317541d16dab837be37bb1f0f434a2ab1dd43b0d), dispotypes.c [4eef10d](https://github.com/dispoclavier/nouvel-azerty/commit/4eef10d6fc4f76bfd98c8b8ba33d9e87958b21e1), [90d5a43](https://github.com/dispoclavier/nouvel-azerty/commit/90d5a43d2e09c83433c18160a9ec01a4ab11ce43)
-			* Mode ASCII : Rajouter "0x". ibidem
-		* Moins : Mode ASCII : Mettre "=" à la place de "#". Rajouter "\\x{". ibidem
-		* Multiplier : Mode ASCII : Redonder "}". ibidem
-		* Diviser : Mode ASCII : Mettre "\\u{" à la place de la barre de fraction "⁄" U+2044. ibidem
+			* Mode ASCII : Rajouter "0x". *ibidem*
+		* Moins : Mode ASCII : Mettre "=" à la place de "#". Rajouter "\\x{". *ibidem*
+		* Multiplier : Mode ASCII : Redonder "}". *ibidem*
+		* Diviser : Mode ASCII : Mettre "\\u{" à la place de la barre de fraction "⁄" U+2044. *ibidem*
 	* Point :
 		* Mode ASCII : Mettre l’espace fine insécable " " U+202F à la place de l’espace " " U+0020. dispocla.cpp [317541d](https://github.com/dispoclavier/nouvel-azerty/commit/317541d16dab837be37bb1f0f434a2ab1dd43b0d), [4109119](https://github.com/dispoclavier/nouvel-azerty/commit/41091193b9bb027145bd41b1561164bdf4ba727f)
 		* Rectifier le code et la documentation. dispocla.cpp [e1803c3](https://github.com/dispoclavier/nouvel-azerty/commit/e1803c3f3bb56cf01d6063087fc8f22eb09e715e), [959b970](https://github.com/dispoclavier/nouvel-azerty/commit/959b9707531e0768d77a8b29ddb39f169c065efe), [3f12966](https://github.com/dispoclavier/nouvel-azerty/commit/3f12966eb664f25c5f0d24cb6b253cd61eb339c6)
@@ -3315,7 +3315,7 @@ Script d’installation amélioré
 
 * Disposition : Mode ASCII : Touches C11, C12, D11, D12 :
 	* en Maj + AltGr/Option et en AltFr + AltGr/Option : Mettre "⁽" U+207D à la place de "%" ou de "A" U+0041, "⁾" U+207E à la place de "*" ou de "B" U+0042, "^" à la place de "C" U+0043, "⁼" U+207C à la place de "$" ou de "D" U+0044. dispocla.cpp [78281d0](https://github.com/dispoclavier/nouvel-azerty/commit/78281d0d195d5b5497eb7c86c632e1121e0fb048), [4fd1c54](https://github.com/dispoclavier/nouvel-azerty/commit/4fd1c54304db7fbf2cfaad628e7444d411a6681f), [bfd180c](https://github.com/dispoclavier/nouvel-azerty/commit/bfd180c48541a316185d747ba7cdece768088cfe)
-	* en Maj + AltFr : Mettre "_" à la place de la touche morte tréma, "₌" U+208C à la place de "£" U+00A3, "₍" U+208D à la place de "%", "₎" U+208E à la place de "µ" U+00B5. ibidem
+	* en Maj + AltFr : Mettre "_" à la place de la touche morte tréma, "₌" U+208C à la place de "£" U+00A3, "₍" U+208D à la place de "%", "₎" U+208E à la place de "µ" U+00B5. *ibidem*
 * Personnalisation :
 	* Simplifier le code de la touche 1 des variantes pour le breton et pour l’Afrique francophone. dispocla.cpp [5d77c5e](https://github.com/dispoclavier/nouvel-azerty/commit/5d77c5e35c309b7af9a17351bb550e750bbd7a72), dispotypes.c [982d5d6](https://github.com/dispoclavier/nouvel-azerty/commit/982d5d62ab5b76d04b2fe594b2003d607447bea1)
 	* Compacter le code pour faciliter la maintenance. dispocla.cpp [aba7eb0](https://github.com/dispoclavier/nouvel-azerty/commit/aba7eb063e7e121cbf2f86e7e8bb35efcc81e57c)
@@ -3331,7 +3331,7 @@ Script d’installation amélioré
 
 * Disposition :
 	* Déboguer "′" U+2032 sur la touche D02. dispotypes.c [a1d471a](https://github.com/dispoclavier/nouvel-azerty/commit/a1d471a49c216dd940c81e0d695957e93baf3614), dispocla.cpp [91aa602](https://github.com/dispoclavier/nouvel-azerty/commit/91aa602d43a1756e9cd053b0c817dae459869588)
-	* Déboguer la touche D01 des variantes redisposées. ibidem
+	* Déboguer la touche D01 des variantes redisposées. *ibidem*
 * Personnalisation : Améliorer la maintenabilité du code. dispotypes.c [a1d471a](https://github.com/dispoclavier/nouvel-azerty/commit/a1d471a49c216dd940c81e0d695957e93baf3614), [b7f2ae8](https://github.com/dispoclavier/nouvel-azerty/commit/b7f2ae8ed5d9e5aff78392c5720a352be3376c0c), [c98825a](https://github.com/dispoclavier/nouvel-azerty/commit/c98825a9c4119d45a0935bdea732d7310ab92f5e), dispocla.cpp [91aa602](https://github.com/dispoclavier/nouvel-azerty/commit/91aa602d43a1756e9cd053b0c817dae459869588), [b8c19bf](https://github.com/dispoclavier/nouvel-azerty/commit/b8c19bf8378b37d9c617326c8666a2d2aef8e978), [21780af](https://github.com/dispoclavier/nouvel-azerty/commit/21780af35e9a2ba556e34614156b599c0e3cbeb4)
 
 ## 2.0.5 (2024-05-28)
@@ -3342,8 +3342,8 @@ Script d’installation amélioré
 
 * Disposition :
 	* Déboguer les touches 2, 7, 9 en mode ASCII. dispotypes.c [6eb5ada](https://github.com/dispoclavier/nouvel-azerty/commit/6eb5ada1baafa5e1a3ad9ad65ccdef221c0edfab)
-	* Déboguer la touche 1 des variantes pour le breton. dispocla.cpp [5e36f73](https://github.com/dispoclavier/nouvel-azerty/commit/5e36f731ad7327582e8c298e18a49321933caa8a), dispotypes ibidem
-* Vues de disposition : Optimiser pour un rendu intelligible. ibidem
+	* Déboguer la touche 1 des variantes pour le breton. dispocla.cpp [5e36f73](https://github.com/dispoclavier/nouvel-azerty/commit/5e36f731ad7327582e8c298e18a49321933caa8a), dispotypes *ibidem*
+* Vues de disposition : Optimiser pour un rendu intelligible. *ibidem*
 * Commutateur : Documentation. evdev-additions.xml [e983458](https://github.com/dispoclavier/nouvel-azerty/commit/e983458faf769aeeb30da32b6fd9a88c332cb945), [9447c03](https://github.com/dispoclavier/nouvel-azerty/commit/9447c031b59d82360d041a27e962a94187aa8b6c)
 * Sous-variantes : Documentation. evdev.c [ca470f1](https://github.com/dispoclavier/nouvel-azerty/commit/ca470f166bb947ece0ba07354ec10b03202ddf3e)
 
@@ -3368,19 +3368,19 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 	* Redonder l’apostrophe ASCII "'" sur la touche 5 à la place de la touche morte accent grave, qui prend la place de la touche de composition, qui prend la place de "ʳ" U+02B3 sur AltGr/Option + +=, qui est sur AltGr/Option + AltFr + R et dans la touche morte exposant. En mode ASCII, redonder la touche de composition à son ancienne place, la nouvelle place d’accent grave. dispocla.cpp [55890e8](https://github.com/dispoclavier/nouvel-azerty/commit/55890e81e154fb3479635595a9cc8eed74f2a420), [7a48fec](https://github.com/dispoclavier/nouvel-azerty/commit/7a48fec7cc58116bb2ebf58e5b16337eca67064f), dispotypes.c [073788e](https://github.com/dispoclavier/nouvel-azerty/commit/073788e985a58998b309ce5920e19611a600e72c)
 	* Symboles ASCII :
 		* Mettre "{" à la place de "'", qui prend la place de "\\"" U+0022, qui est sur la touche du 3 en mode français et sur la touche de l’accent circonflexe en mode ASCII, et qui est remplacé par "€" U+20AC à la place laissée par "{". dispocla.cpp [55890e8](https://github.com/dispoclavier/nouvel-azerty/commit/55890e81e154fb3479635595a9cc8eed74f2a420)
-		* Mettre "}" à la place de "`", qui prend la place de "\\" U+005C, qui prend la place laissée par "}". ibidem
-		* Mettre "[" en dessous de "{" à la place de "]", qui prend la place de "_", qui prend la place laissée par "[". ibidem
+		* Mettre "}" à la place de "`", qui prend la place de "\\" U+005C, qui prend la place laissée par "}". *ibidem*
+		* Mettre "[" en dessous de "{" à la place de "]", qui prend la place de "_", qui prend la place laissée par "[". *ibidem*
 		* Raccourcis contrôle : Déboguer Ctrl + "+" pour les applications ne fonctionnant pas avec Ctrl + "=". dispotypes.c [073788e](https://github.com/dispoclavier/nouvel-azerty/commit/073788e985a58998b309ce5920e19611a600e72c)
 	* Touches mortes en Maj + AltGr/Option :
 		* Faire suivre crosse ou crochet à la place d’accent aigu, qui prend la place de double accent aigu, qui prend la place laissée par crosse ou crochet. dispocla.cpp [55890e8](https://github.com/dispoclavier/nouvel-azerty/commit/55890e81e154fb3479635595a9cc8eed74f2a420), [d908a99](https://github.com/dispoclavier/nouvel-azerty/commit/d908a997202108277a749a45d432dda0dbde25b2)
 		* Faire suivre crochet rétroflexe à la place d’accent grave, qui prend la place de réfléchi, qui prend la place laissée par crochet rétroflexe. dispocla.cpp [55890e8](https://github.com/dispoclavier/nouvel-azerty/commit/55890e81e154fb3479635595a9cc8eed74f2a420)
-		* Faire suivre ogonek à la place de crochet en chef, qui prend la place d’indice-ou-petite-capitale, qui prend la place laissée par ogonek. ibidem
+		* Faire suivre ogonek à la place de crochet en chef, qui prend la place d’indice-ou-petite-capitale, qui prend la place laissée par ogonek. *ibidem*
 	* Symboles en Maj + AltFr :
 		* Permuter "″" U+2033 et "U+", qui passe de la touche E à la touche U. dispocla.cpp [55890e8](https://github.com/dispoclavier/nouvel-azerty/commit/55890e81e154fb3479635595a9cc8eed74f2a420)
-		* Ajouter "\\u{" à la place de "′" U+2032 (touche I, nouvelle touche de "{"), qui prend la place de "‰" U+2030 (touche Z, à côté de "″" U+2033), qui est dans le groupe 1 de "%" et est tombé en désuétude. ibidem
-		* Faire suivre "‾" U+203E de Maj + AltGr/Option + AltFr + L sur Maj + AltFr + J, la nouvelle touche de "_", à la place de "⟨" U+27E8, qui est dans le groupe 1 de "[". Redonder "&#x" sur K à la place de "⟩" U+27E9, qui est dans le groupe 1 de "]". ibidem
+		* Ajouter "\\u{" à la place de "′" U+2032 (touche I, nouvelle touche de "{"), qui prend la place de "‰" U+2030 (touche Z, à côté de "″" U+2033), qui est dans le groupe 1 de "%" et est tombé en désuétude. *ibidem*
+		* Faire suivre "‾" U+203E de Maj + AltGr/Option + AltFr + L sur Maj + AltFr + J, la nouvelle touche de "_", à la place de "⟨" U+27E8, qui est dans le groupe 1 de "[". Redonder "&#x" sur K à la place de "⟩" U+27E9, qui est dans le groupe 1 de "]". *ibidem*
 	* Séquences et émojis en Maj + AltGr/Option + AltFr :
-		* Faire suivre "&amp;quot;" de la touche U sur la touche E à la place de "😁" U+1F601, qui prend la place de "🙏" U+1F64F sur la touche O, qui prend la place de "&amp;apos;" sur la touche I, qui prend la place laissée par "&amp;quot;" sur la touche U. ibidem
+		* Faire suivre "&amp;quot;" de la touche U sur la touche E à la place de "😁" U+1F601, qui prend la place de "🙏" U+1F64F sur la touche O, qui prend la place de "&amp;apos;" sur la touche I, qui prend la place laissée par "&amp;quot;" sur la touche U. *ibidem*
 		* Ajouter "🤣" U+1F923, 4ᵉ émoji le plus utilisé du monde, à la place laissée par "‾" U+203E. dispocla.cpp [b0c9790](https://github.com/dispoclavier/nouvel-azerty/commit/b0c97906ee69331484dea6f3076a756bcd7ff0b5)
 * Sortie multi-caractères : Déboguer pour les compilateurs défectueux qui ont besoin de commentaires de fin de ligne pour lire les séquences de composition (malgré ce qui est [spécifié](https://linux.die.net/man/3/xcompose) sous « File Format »). compose-1.yml [11eab8e](https://github.com/dispoclavier/nouvel-azerty/commit/11eab8eee4d86e79ca9175f4e04c12411fe40c72), [2e4fa01](https://github.com/dispoclavier/nouvel-azerty/commit/2e4fa0154d9a6ee4032d588153d2bfdee8bb3236)
 * Composition :
@@ -3393,43 +3393,43 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 * Transformations :
 	* Groupes des symboles :
 		* Prendre en charge "€" U+20AC comme caractère de base aux côtés de "\\"" U+0022. compose-3.yml [4137c0d](https://github.com/dispoclavier/nouvel-azerty/commit/4137c0dc378711bd7ace334dd555f87619063418)
-		* Mettre à jour les symboles de base. ibidem
+		* Mettre à jour les symboles de base. *ibidem*
 		* Faire suivre "―" U+2015 à la place de "⟨" U+27E8, qui prend la place de "⟩" U+27E9, qui prend la place laissée par "―" U+2015. compose-3.yml [d535c12](https://github.com/dispoclavier/nouvel-azerty/commit/d535c12126bbee9d9fd9cd806b927a097b35e505)
-		* Faire suivre "❰" U+2770 à la place de "❱" U+2771, qui prend la place de "•" U+2022, qui prend la place laissée par "❰" U+2770. ibidem
-		* Faire suivre "❮" U+276E à la place de "❯" U+276F, qui prend la place de "◦" U+25E6, qui prend la place laissée par "❮" U+276E. ibidem
-		* Faire suivre "❑" U+2751 à la place de "❏" U+274F, qui prend la place de "⮊" U+2B8A, qui prend la place laissée par "❑" U+2751. ibidem
-		* Regrouper "❒" U+2752 à la place de "⟧" U+27E7, qui prend la place de "◊" U+25CA, qui prend la place de "➢" U+27A2, qui est dans accent circonflexe, où se trouve aussi "➣" U+27A3. ibidem
-		* Regrouper "❐" U+2750 à la place de "➲" U+27B2, qui prend la place de "⟦" U+27E6, qui prend la place de "‪" U+202A, qui est en composition. Ajouter "⮈" U+2B88 à la place de l’enchâssement droite-à-gauche U+202B, qui est en composition. ibidem
-		* Faire suivre "ʻ" U+02BB à la place de "✅" U+2705, qui prend la place de "▻" U+25BB, qui n’est pris en charge que dans les versions 1.7.3 et 1.7.4. ibidem
-		* Permuter "ʼ" U+02BC et "〃" U+3003. ibidem
-		* Mettre "∅" U+2205 à la place de "Ω" U+2126, qui prend la place laissée par "ʻ" U+02BB. À la place laissée par "∅" U+2205, redonder "¶" U+00B6, normalement sur touche vive sur la touche du P. ibidem
-		* Mettre "⏳" U+23F3 à la place de "⊲" U+22B2, qui prend la place laissée par "❐" U+2750. Mettre "⌛" U+231B à la place de "⊳" U+22B3, qui prend la place laissée par "❒" U+2752. Ajouter "⧖" U+29D6 à la place laissée par "⏳" U+23F3. Ajouter "⧗" U+29D7 à la place laissée par "⌛" U+231B. ibidem
-		* Permuter "♦" U+2666 et "♣" U+2663 pour la mnémonique. ibidem
+		* Faire suivre "❰" U+2770 à la place de "❱" U+2771, qui prend la place de "•" U+2022, qui prend la place laissée par "❰" U+2770. *ibidem*
+		* Faire suivre "❮" U+276E à la place de "❯" U+276F, qui prend la place de "◦" U+25E6, qui prend la place laissée par "❮" U+276E. *ibidem*
+		* Faire suivre "❑" U+2751 à la place de "❏" U+274F, qui prend la place de "⮊" U+2B8A, qui prend la place laissée par "❑" U+2751. *ibidem*
+		* Regrouper "❒" U+2752 à la place de "⟧" U+27E7, qui prend la place de "◊" U+25CA, qui prend la place de "➢" U+27A2, qui est dans accent circonflexe, où se trouve aussi "➣" U+27A3. *ibidem*
+		* Regrouper "❐" U+2750 à la place de "➲" U+27B2, qui prend la place de "⟦" U+27E6, qui prend la place de "‪" U+202A, qui est en composition. Ajouter "⮈" U+2B88 à la place de l’enchâssement droite-à-gauche U+202B, qui est en composition. *ibidem*
+		* Faire suivre "ʻ" U+02BB à la place de "✅" U+2705, qui prend la place de "▻" U+25BB, qui n’est pris en charge que dans les versions 1.7.3 et 1.7.4. *ibidem*
+		* Permuter "ʼ" U+02BC et "〃" U+3003. *ibidem*
+		* Mettre "∅" U+2205 à la place de "Ω" U+2126, qui prend la place laissée par "ʻ" U+02BB. À la place laissée par "∅" U+2205, redonder "¶" U+00B6, normalement sur touche vive sur la touche du P. *ibidem*
+		* Mettre "⏳" U+23F3 à la place de "⊲" U+22B2, qui prend la place laissée par "❐" U+2750. Mettre "⌛" U+231B à la place de "⊳" U+22B3, qui prend la place laissée par "❒" U+2752. Ajouter "⧖" U+29D6 à la place laissée par "⏳" U+23F3. Ajouter "⧗" U+29D7 à la place laissée par "⌛" U+231B. *ibidem*
+		* Permuter "♦" U+2666 et "♣" U+2663 pour la mnémonique. *ibidem*
 		* Mettre "†" U+2020 à la place de "µ" U+00B5, qui est normalement sur touche vive et qui prend la place de "∣" U+2223, qui est dans macron 1 et dans composition. Mettre "‡" U+2021 à la place de "∥" U+2225, qui est dans macron 4 et dans composition. Mettre "⹋" U+2E4B à la place de "‖" U+2016, qui est dans macron 2 et dans composition. compose-3.yml [46bf78c](https://github.com/dispoclavier/nouvel-azerty/commit/46bf78c15f1899121c2b306e72510701f7bbf648), [14f8844](https://github.com/dispoclavier/nouvel-azerty/commit/14f88440592521e180c14ab475af44be966c7620)
 		* Mettre "∣" U+2223 à la place de "†" U+2020, qui est dans tilde 1. Mettre "‖" U+2016 à la place de "‡" U+2021, qui est dans tilde 2. Mettre "∥" U+2225 à la place de "⹋" U+2E4B, qui est dans tilde 3, avec "⸶" U+2E36 dans tilde 4, "⸸" U+2E38 dans tilde 5, et "⸷" U+2E37 dans tilde 6. compose-3.yml [c96516e](https://github.com/dispoclavier/nouvel-azerty/commit/c96516ecc88a40c2b6d538b5bda6a1ea3fb626a2), [6367a5a](https://github.com/dispoclavier/nouvel-azerty/commit/6367a5a76e794eeeb24a4dc8bd2ee54e7647368e), [f91879e](https://github.com/dispoclavier/nouvel-azerty/commit/f91879ecf13c591d9bdd4d6d9ed4b9a80af4b58d), compose-2.yml [4fa70b9](https://github.com/dispoclavier/nouvel-azerty/commit/4fa70b903241008b75d894271604ca07ccbfdf42)
 		* Permuter "ˑ" U+02D1 et "ː" U+02D0. compose-3.yml [80fb096](https://github.com/dispoclavier/nouvel-azerty/commit/80fb0969cc0c0b465357b8e6ee9552eca3b21074)
 		* Mettre "⤴" U+2934 et "⤵" U+2935 aux places de "※" U+203B et "⌨" U+2328, qui prennent les places de "⊲" U+22B2 et "⊳" U+22B3, qui sont dans composition. Mettre "∖" U+2216 à la place laissée par "⤵" U+2935. Permuter "∕" U+2215 et "▲" U+25B2, "⛛" U+26DB et "▼" U+25BC. Redonder "♮" U+266E à la place laissée par "∖" U+2216. Redonder "〃" U+3003 à la place laissée par "⤴" U+2934. compose-3.yml [4eea50a](https://github.com/dispoclavier/nouvel-azerty/commit/4eea50af7ba3c9cf85617669dfcb342b28e373be)
-		* Ajouter "∡" U+2221 à la place de "⦜" U+299C, qui prend la place de "▪" U+25AA, qui est dans circonflexe 4. Ajouter "∟" U+221F à la place de "‣" U+2023, qui est dans circonflexe 6. ibidem
-		* Dupliquer "@" par la touche morte grec-ou-cerclé (duplication nécessaire depuis la version 1.7.0). ibidem
+		* Ajouter "∡" U+2221 à la place de "⦜" U+299C, qui prend la place de "▪" U+25AA, qui est dans circonflexe 4. Ajouter "∟" U+221F à la place de "‣" U+2023, qui est dans circonflexe 6. *ibidem*
+		* Dupliquer "@" par la touche morte grec-ou-cerclé (duplication nécessaire depuis la version 1.7.0). *ibidem*
 		* Mettre "∟" U+221F à la place de "⦜" U+299C, qui prend la place de "◊" U+25CA, qui prend la place laissée par "∟" U+221F. Mettre "∠" U+2220 à la place de "⚛" U+269B, qui prend la place de "∡" U+2221, qui prend la place de "⚓" U+2693, qui prend la place de "♿" U+267F, qui prend la place laissée par "∠" U+2220. Permuter "⛵" U+26F5 et "⛷" U+26F7. Permuter "⛴" U+26F4 et "⚽" U+26BD. compose-3.yml [075cf20](https://github.com/dispoclavier/nouvel-azerty/commit/075cf20a74214ad255ffffb38c8c3e029017ffa4)
 		* Permuter "⧖" U+29D6 et "⧗" U+29D7. compose-3.yml [0d80301](https://github.com/dispoclavier/nouvel-azerty/commit/0d803019a6173d4eabbc76a805648e56f0a17bc0)
 		* Mettre "∧" U+2227 à la place de "¬" U+00AC, qui prend la place de "∨" U+2228, qui prend la place laissée par "¬" U+00AC. compose-3.yml [96c5653](https://github.com/dispoclavier/nouvel-azerty/commit/96c5653869fe9fc3c407623f19a49a8df9ba3d7d)
-		* Permuter "⛆" U+26C6 et "〰" U+3030 pour que la pluie soit dans le même groupe que "☔" U+2614. ibidem
-		* Mettre "∫" U+222B à la place de "〃" U+3003, qui est dans le groupe 12 de "€" U+20AC et "\\"" U+0022 et prend la place de "∬" U+222C, qui prend la place de "ˌ" U+02CC, qui prend la place de "⚧" U+26A7, qui prend la place de "⮽" U+2BBD, qui prend la place de "▢" U+25A2, qui prend la place laissée par "∫" U+222B. Mettre "∭" U+222D à la place de "ˈ" U+02C8, qui prend la place de "∝" U+221D, qui prend la place laissée par "∭" U+222D. ibidem et compose-2.yml [2c72d23](https://github.com/dispoclavier/nouvel-azerty/commit/2c72d237681dc4e6e09f653977f4a53030fdbeb7)
+		* Permuter "⛆" U+26C6 et "〰" U+3030 pour que la pluie soit dans le même groupe que "☔" U+2614. *ibidem*
+		* Mettre "∫" U+222B à la place de "〃" U+3003, qui est dans le groupe 12 de "€" U+20AC et "\\"" U+0022 et prend la place de "∬" U+222C, qui prend la place de "ˌ" U+02CC, qui prend la place de "⚧" U+26A7, qui prend la place de "⮽" U+2BBD, qui prend la place de "▢" U+25A2, qui prend la place laissée par "∫" U+222B. Mettre "∭" U+222D à la place de "ˈ" U+02C8, qui prend la place de "∝" U+221D, qui prend la place laissée par "∭" U+222D. *ibidem* et compose-2.yml [2c72d23](https://github.com/dispoclavier/nouvel-azerty/commit/2c72d237681dc4e6e09f653977f4a53030fdbeb7)
 	* Dupliquer "\\"" U+0022 par "€" U+20AC. compose-2.yml [cbd46d7](https://github.com/dispoclavier/nouvel-azerty/commit/cbd46d7566a9a70801a536c050e665a6082260c4)
 	* Mettre à jour l’ordre des répertoires de touches mortes. compose-2.yml [79bc1ba](https://github.com/dispoclavier/nouvel-azerty/commit/79bc1ba9d80262d0b5564eefae30b4b1e4b4deb9)
 	* Mettre à jour les symboles de base. compose-2.yml [6603624](https://github.com/dispoclavier/nouvel-azerty/commit/660362419d1d97088c6da803853a43d9f6b0fef7), [e491173](https://github.com/dispoclavier/nouvel-azerty/commit/e49117376c902d4c21acce6e0ea66def18e54ee0), [2c72d23](https://github.com/dispoclavier/nouvel-azerty/commit/2c72d237681dc4e6e09f653977f4a53030fdbeb7)
 	* Dupliquer ";" par "§" U+00A7. compose-2.yml [e491173](https://github.com/dispoclavier/nouvel-azerty/commit/e49117376c902d4c21acce6e0ea66def18e54ee0)
 	* Grec-ou-cerclé : Simplifier la saisie de "⊗" U+2297. compose-2.yml [4fa70b9](https://github.com/dispoclavier/nouvel-azerty/commit/4fa70b903241008b75d894271604ca07ccbfdf42)
 	* Double accent aigu : Dupliquer "\\"" U+0022 par "€" U+20AC. compose-2.yml [559f988](https://github.com/dispoclavier/nouvel-azerty/commit/559f9880394d3724b67f06ba4e717c6e219817a3)
-	* Tourné : Redonder "⁀" U+2040, "‿" U+203F. Inversé : Déplacer "⁔" U+2054 de la parenthèse fermante à la parenthèse ouvrante. Redonder "‿" U+203F par la parenthèse fermante. ibidem et compose-3.yml [12dd14a](https://github.com/dispoclavier/nouvel-azerty/commit/12dd14a90dcb04c72845e64dc5fc5e45f1149751)
+	* Tourné : Redonder "⁀" U+2040, "‿" U+203F. Inversé : Déplacer "⁔" U+2054 de la parenthèse fermante à la parenthèse ouvrante. Redonder "‿" U+203F par la parenthèse fermante. *ibidem* et compose-3.yml [12dd14a](https://github.com/dispoclavier/nouvel-azerty/commit/12dd14a90dcb04c72845e64dc5fc5e45f1149751)
 	* Rond en chef : Redonder "∗" U+2217 par "0" et par "4". compose-2.yml [1510bb0](https://github.com/dispoclavier/nouvel-azerty/commit/1510bb04a2e041e24f0862ed64d34c606731bb4f)
 	* Accent circonflexe :
 		* Redonder "•" U+2022 par "1" U+0031 à la place de "♤" U+2664, "◦" U+25E6 par "2" U+0032 à la place de "♢" U+2662, "▪" U+25AA par "4" U+0034 à la place de "♡" U+2661, "▫" U+25AB par "5" U+0035 à la place de "♧" U+2667, "‣" U+2023 par "6" U+0036 à la place de "♠" U+2660. Ajouter "▹" U+25B9 par "7" U+0037 à la place de "♦" U+2666. Redonder "➢" U+27A2 par "9" U+0039 à la place de "♣" U+2663. Ajouter "➣" U+27A3 par "0" U+0030. Redonder "′" U+2032 par "²" U+00B2, "″" U+2033 par "³" U+00B3. compose-2.yml [6603624](https://github.com/dispoclavier/nouvel-azerty/commit/660362419d1d97088c6da803853a43d9f6b0fef7)
-		* Mettre à jour le caractère de base et l’ordre de "♡" U+2661, "♧" U+2667, "♢" U+2662, "♤" U+2664, ibidem
-	* Accent grave : Supprimer "(" et ")". ibidem
+		* Mettre à jour le caractère de base et l’ordre de "♡" U+2661, "♧" U+2667, "♢" U+2662, "♤" U+2664, *ibidem*
+	* Accent grave : Supprimer "(" et ")". *ibidem*
 	* Tilde :
-		* Permuter "⸷" U+2E37 et "⸸" U+2E38. ibidem
+		* Permuter "⸷" U+2E37 et "⸸" U+2E38. *ibidem*
 		* Simplifier la saisie de "”" U+201D et "’" U+2019. compose-2.yml [368d4aa](https://github.com/dispoclavier/nouvel-azerty/commit/368d4aa29927567a004b9c1a22fa1175104db332)
 	* Barré : Barre courte : Redonder "Ꝙ" U+A758, "ꝙ" U+A759. compose-2.yml [2c72d23](https://github.com/dispoclavier/nouvel-azerty/commit/2c72d237681dc4e6e09f653977f4a53030fdbeb7)
 * Commutateur : Variante Breton et français redisposée : Ajouter l’icône « br » manquante. evdev-additions.xml [4d148fe](https://github.com/dispoclavier/nouvel-azerty/commit/4d148fe24cae47953da873f6b3a9997330923b1b)
@@ -3438,12 +3438,12 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 
 * Composition :
 	* Ajouter "☧" U+2627. compose-1.yml [9818410](https://github.com/dispoclavier/nouvel-azerty/commit/9818410af3054c84ab44dd700cbee88120c95921)
-	* Simplifier la saisie de "℀" U+2100, "⅍" U+214D, "℁" U+2101, "℅" U+2105, "℆" U+2106, "♩" U+2669, "♪" U+266A, "♫" U+266B, "♬" U+266C, "♭" U+266D, "♮" U+266E. Adapter les séquences de "₦" U+20A6, "⫓" U+2AD3, "⫔" U+2AD4, "⫖" U+2AD6. ibidem
+	* Simplifier la saisie de "℀" U+2100, "⅍" U+214D, "℁" U+2101, "℅" U+2105, "℆" U+2106, "♩" U+2669, "♪" U+266A, "♫" U+266B, "♬" U+266C, "♭" U+266D, "♮" U+266E. Adapter les séquences de "₦" U+20A6, "⫓" U+2AD3, "⫔" U+2AD4, "⫖" U+2AD6. *ibidem*
 * Transformations :
 	* Groupes des symboles :
 		* Remplacer "Ω" U+03A9 par "⚘" U+2698. compose-3.yml [b532280](https://github.com/dispoclavier/nouvel-azerty/commit/b532280a25cd0ecfa00341d44ae182403b2dda82)
-		* Permuter "✈" U+2708 et "ª" U+00AA. Permuter "⚒" U+2692 et "º" U+00BA. ibidem
-		* Mettre "⹀" U+2E40 à la place de "‐" U+2010, qui prend la place de "➟" U+279F, qui prend la place laissée par "⹀" U+2E40. ibidem
+		* Permuter "✈" U+2708 et "ª" U+00AA. Permuter "⚒" U+2692 et "º" U+00BA. *ibidem*
+		* Mettre "⹀" U+2E40 à la place de "‐" U+2010, qui prend la place de "➟" U+279F, qui prend la place laissée par "⹀" U+2E40. *ibidem*
 		* Permuter "➖" U+2796 et "⹀" U+2E40. Redonder "∓" U+2213 à la place de "➕" U+2795, qui prend la place de "+", qui est sur touches vives. compose-3.yml [acc6735](https://github.com/dispoclavier/nouvel-azerty/commit/acc6735b2da465dccd07db81983eb6b01a787704)
 	* Crosse : Corriger les séquences de "⁕" U+2055. compose-2.yml [e9bdab5](https://github.com/dispoclavier/nouvel-azerty/commit/e9bdab524a700ba870f0c12506ebba37bf2cc63e)
 * Documentation : Procédure de vérification d’absence de conflits entre touches mortes. compose-1.yml [0112702](https://github.com/dispoclavier/nouvel-azerty/commit/01127020fa74acf1f31feb2b4055f96d26242878)
@@ -3452,46 +3452,46 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 
 * Composition :
 	* Déboguer "℧" U+2127, "℥" U+2125. compose-1.yml [cf7f487](https://github.com/dispoclavier/nouvel-azerty/commit/cf7f487e4bb31ff85ecd1de94fccac3ccadb320f)
-	* Corriger les séquences de "⋊" U+22CA. Adapter les séquences de "⨞" U+2A1E. ibidem
-	* Ajouter "ª" U+00AA, "º" U+00BA. ibidem
-	* Limiter les séquences de "₳" U+20B3. ibidem
-	* Corriger les séquences de "⟠" U+27E0, "⩜" U+2A5C, "⩟" U+2A5F, "⩠" U+2A60, "⩝" U+2A5D, "⩞" U+2A5E, "⩚" U+2A5A, "⩙" U+2A59, "⊝" U+229D. ibidem
-	* Simplifier la saisie de "⩢" U+2A62, "⩛" U+2A5B. ibidem
-	* Tirets : Mettre "‑" U+2011 à la place de "‒" U+2012, qui prend la place de "―" U+2015, qui prend la place de "⹀" U+2E40, qui prend la place laissée par "‑" U+2011. ibidem
-	* Redonder "❏" U+274F, "❐" U+2750, "❑" U+2751, "❒" U+2752. ibidem
+	* Corriger les séquences de "⋊" U+22CA. Adapter les séquences de "⨞" U+2A1E. *ibidem*
+	* Ajouter "ª" U+00AA, "º" U+00BA. *ibidem*
+	* Limiter les séquences de "₳" U+20B3. *ibidem*
+	* Corriger les séquences de "⟠" U+27E0, "⩜" U+2A5C, "⩟" U+2A5F, "⩠" U+2A60, "⩝" U+2A5D, "⩞" U+2A5E, "⩚" U+2A5A, "⩙" U+2A59, "⊝" U+229D. *ibidem*
+	* Simplifier la saisie de "⩢" U+2A62, "⩛" U+2A5B. *ibidem*
+	* Tirets : Mettre "‑" U+2011 à la place de "‒" U+2012, qui prend la place de "―" U+2015, qui prend la place de "⹀" U+2E40, qui prend la place laissée par "‑" U+2011. *ibidem*
+	* Redonder "❏" U+274F, "❐" U+2750, "❑" U+2751, "❒" U+2752. *ibidem*
 * Transformations :
 	* Groupes des symboles :
 		* Permuter "⋅" U+22C5 et "‧" U+2027. Redonder "⋅" U+22C5 à la place de "ˑ" U+02D1, qui prend la place de "꞉" U+A789 sur B10, qui prend la place de "ː" U+02D0, qui prend la place de "⊢" U+22A2, qui prend la place de "⋌" U+22CC, qui est en composition. compose-3.yml [58ba0da](https://github.com/dispoclavier/nouvel-azerty/commit/58ba0da5aee3909c5ed375419708c053a95f1a41)
-		* Redonder "−" U+2212 à la place de "‐" U+2010, qui prend la place de "⊖" U+2296, qui est dans grec-ou-cerclé et en composition. ibidem
-		* Redonder "+" à la place de "⊕" U+2295, qui est dans grec-ou-cerclé et en composition. ibidem
-		* Redonder "×" U+00D7 à la place de "❖" U+2756, qui prend la place de "✂" U+2702, qui prend la place de "✖" U+2716, qui prend la place de "⊗" U+2297, qui est dans grec-ou-cerclé et en composition. ibidem
-		* Redonder "÷" U+00F7 à la place de "♥" U+2665 sur B01, qui prend la place de "❤" U+2764, qui prend la place de "‧" U+2027 sur la même touche B07, qui devient redondant. ibidem
-		* Mettre "✅" U+2705 à la place de "✔" U+2714, qui prend la place de "✓" U+2713, qui prend la place de "✘" U+2718, qui prend la place de "⚠" U+26A0 sur B01, qui prend la place de "ª" U+00AA, qui passe en composition et prend la place de "✈" U+2708, qui prend la place de "※" U+203B, qui prend la place de "꞉" U+A789 sur B09 dans le groupe 11, qui devient redondant. ibidem
-		* Mettre "ʻ" U+02BB à la place de "º" U+00BA, qui passe en composition et prend la place de "⛔" U+26D4, qui prend la place de "〰" U+3030, qui prend la place de "♠" U+2660, qui prend la place de "⛆" U+26C6, qui prend la place de "♣" U+2663, qui prend la place de "⁛" U+205B, qui prend la place de "⊥" U+22A5, qui prend la place de "⋊" U+22CA, qui est en composition. ibidem
-		* Mettre "⭕" U+2B55 à la place de "∅" U+2205, qui prend la place de "Ω" U+2126, qui prend la place laissée par "ʻ" U+02BB. ibidem
-		* Mettre "❌" U+274C à la place de "∗" U+2217, qui prend la place de "❎" U+274E, qui prend la place de "✴" U+2734, qui prend la place de "✳" U+2733, qui prend la place de "✨" U+2728, qui prend la place laissée par "❌" U+274C. ibidem
-		* Ajouter "▻" U+25BB à la place de "►" U+25BA, qui prend la place de "➗" U+2797, qui prend la place de "♦" U+2666, qui prend la place de "♥" U+2665 sur B07 dans le groupe 3, qui devient redondant. ibidem
-		* Redonder "⸫" U+2E2B à la place de "⊣" U+22A3, qui prend la place de "⋋" U+22CB, qui est en composition. ibidem
-		* Redonder "⸪" U+2E2A à la place de "⊤" U+22A4, qui prend la place de "⋉" U+22C9, qui est en composition. ibidem
-		* Redonder "⹀" U+2E40 à la place de "➸" U+27B8, qui prend la place laissée par "✅" U+2705. ibidem
-		* Redonder "Ω" U+03A9 à la place laissée par "⭕" U+2B55. ibidem
+		* Redonder "−" U+2212 à la place de "‐" U+2010, qui prend la place de "⊖" U+2296, qui est dans grec-ou-cerclé et en composition. *ibidem*
+		* Redonder "+" à la place de "⊕" U+2295, qui est dans grec-ou-cerclé et en composition. *ibidem*
+		* Redonder "×" U+00D7 à la place de "❖" U+2756, qui prend la place de "✂" U+2702, qui prend la place de "✖" U+2716, qui prend la place de "⊗" U+2297, qui est dans grec-ou-cerclé et en composition. *ibidem*
+		* Redonder "÷" U+00F7 à la place de "♥" U+2665 sur B01, qui prend la place de "❤" U+2764, qui prend la place de "‧" U+2027 sur la même touche B07, qui devient redondant. *ibidem*
+		* Mettre "✅" U+2705 à la place de "✔" U+2714, qui prend la place de "✓" U+2713, qui prend la place de "✘" U+2718, qui prend la place de "⚠" U+26A0 sur B01, qui prend la place de "ª" U+00AA, qui passe en composition et prend la place de "✈" U+2708, qui prend la place de "※" U+203B, qui prend la place de "꞉" U+A789 sur B09 dans le groupe 11, qui devient redondant. *ibidem*
+		* Mettre "ʻ" U+02BB à la place de "º" U+00BA, qui passe en composition et prend la place de "⛔" U+26D4, qui prend la place de "〰" U+3030, qui prend la place de "♠" U+2660, qui prend la place de "⛆" U+26C6, qui prend la place de "♣" U+2663, qui prend la place de "⁛" U+205B, qui prend la place de "⊥" U+22A5, qui prend la place de "⋊" U+22CA, qui est en composition. *ibidem*
+		* Mettre "⭕" U+2B55 à la place de "∅" U+2205, qui prend la place de "Ω" U+2126, qui prend la place laissée par "ʻ" U+02BB. *ibidem*
+		* Mettre "❌" U+274C à la place de "∗" U+2217, qui prend la place de "❎" U+274E, qui prend la place de "✴" U+2734, qui prend la place de "✳" U+2733, qui prend la place de "✨" U+2728, qui prend la place laissée par "❌" U+274C. *ibidem*
+		* Ajouter "▻" U+25BB à la place de "►" U+25BA, qui prend la place de "➗" U+2797, qui prend la place de "♦" U+2666, qui prend la place de "♥" U+2665 sur B07 dans le groupe 3, qui devient redondant. *ibidem*
+		* Redonder "⸫" U+2E2B à la place de "⊣" U+22A3, qui prend la place de "⋋" U+22CB, qui est en composition. *ibidem*
+		* Redonder "⸪" U+2E2A à la place de "⊤" U+22A4, qui prend la place de "⋉" U+22C9, qui est en composition. *ibidem*
+		* Redonder "⹀" U+2E40 à la place de "➸" U+27B8, qui prend la place laissée par "✅" U+2705. *ibidem*
+		* Redonder "Ω" U+03A9 à la place laissée par "⭕" U+2B55. *ibidem*
 	* Exposant : Déboguer "⁄" U+2044. compose-2.yml [ecc5889](https://github.com/dispoclavier/nouvel-azerty/commit/ecc5889cb8c2b741878468796abf9479668391d7)
-	* Indice-ou-petite-capitale : Déboguer "⁄" U+2044. ibidem
-	* Accent aigu : Supprimer "‐" U+2010. ibidem
-	* Accent circonflexe : Supprimer "‌" U+200C. ibidem
-	* Tilde : Supprimer "’" U+2019 par "'". ibidem
-	* Tréma : Supprimer "‑" U+2011. ibidem
+	* Indice-ou-petite-capitale : Déboguer "⁄" U+2044. *ibidem*
+	* Accent aigu : Supprimer "‐" U+2010. *ibidem*
+	* Accent circonflexe : Supprimer "‌" U+200C. *ibidem*
+	* Tilde : Supprimer "’" U+2019 par "'". *ibidem*
+	* Tréma : Supprimer "‑" U+2011. *ibidem*
 
 ## 1.7.2 (2024-03-15)
 
 * Composition : Déboguer "‬" U+202C. compose-1.yml [df24b01](https://github.com/dispoclavier/nouvel-azerty/commit/df24b01bd6e9e9220642158a8937810128f68bc9)
 * Transformations : Groupes des symboles :
 	* Redonder "±" U+00B1 dans le groupe 1 de + sur H à la place de "⚠" U+26A0, qui prend la place de "∕" U+2215, qui prend la place de "▲" U+25B2, qui prend la place de "▼" U+25BC, qui prend la place de "⛛" U+26DB, qui prend la place de "◊" U+25CA, qui prend la place de "➢" U+27A2, qui prend la place de "❖" U+2756, qui prend la place de "∘" U+2218, qui est en composition. compose-3.yml [e976bdb](https://github.com/dispoclavier/nouvel-azerty/commit/e976bdbe70e82c57a1df45ffa21b0bb1f6e2299e)
-	* Permuter "Ⓜ" U+24C2 et "∣" U+2223. ibidem
-	* Mettre "⛄" U+26C4 à la place de "¬" U+00AC, qui prend la place de "∖" U+2216, qui prend la place de "♮" U+266E, qui prend la place de "‬" U+202C, qui prend la place laissée par "⛄" U+26C4. ibidem
-	* Mettre "☃" U+2603 à la place de "⛅" U+26C5, qui prend la place de "❄" U+2744, qui prend la place de "☁" U+2601, qui prend la place laissée par "☃" U+2603. ibidem
-	* Ajouter "☏" U+260F à la place de "☎" U+260E, qui prend la place de "⌨" U+2328, qui prend la place de "❒" U+2752, qui prend la place de "❑" U+2751, qui prend la place de "⤴" U+2934, qui prend la place de "⁜" U+205C, qui prend la place de "˖" U+02D6, qui est dans cornu. ibidem
-	* Redonder "⁞" U+205E à la place de "⋯" U+22EF, qui prend la place de "꞉" U+A789, qui prend la place de "❐" U+2750, qui prend la place de "❏" U+274F, qui prend la place de "⤵" U+2935, qui prend la place de "⏎" U+23CE, qui est en composition. ibidem
+	* Permuter "Ⓜ" U+24C2 et "∣" U+2223. *ibidem*
+	* Mettre "⛄" U+26C4 à la place de "¬" U+00AC, qui prend la place de "∖" U+2216, qui prend la place de "♮" U+266E, qui prend la place de "‬" U+202C, qui prend la place laissée par "⛄" U+26C4. *ibidem*
+	* Mettre "☃" U+2603 à la place de "⛅" U+26C5, qui prend la place de "❄" U+2744, qui prend la place de "☁" U+2601, qui prend la place laissée par "☃" U+2603. *ibidem*
+	* Ajouter "☏" U+260F à la place de "☎" U+260E, qui prend la place de "⌨" U+2328, qui prend la place de "❒" U+2752, qui prend la place de "❑" U+2751, qui prend la place de "⤴" U+2934, qui prend la place de "⁜" U+205C, qui prend la place de "˖" U+02D6, qui est dans cornu. *ibidem*
+	* Redonder "⁞" U+205E à la place de "⋯" U+22EF, qui prend la place de "꞉" U+A789, qui prend la place de "❐" U+2750, qui prend la place de "❏" U+274F, qui prend la place de "⤵" U+2935, qui prend la place de "⏎" U+23CE, qui est en composition. *ibidem*
 * Documentation : Touches mortes : Simplifier les identifiants. compose-2.yml [df24b01](https://github.com/dispoclavier/nouvel-azerty/commit/df24b01bd6e9e9220642158a8937810128f68bc9)
 
 
@@ -3502,8 +3502,8 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 	* Exposant :
 		* Redonder "”" U+201D, "’" U+2019. compose-2.yml [66de15c](https://github.com/dispoclavier/nouvel-azerty/commit/66de15cc74d44ea26a3742bd394b71d31345dad3)
 		* Redonder "⁄" U+2044. compose-2.yml [72ec518](https://github.com/dispoclavier/nouvel-azerty/commit/72ec5183dabcd2be4cb289bd892b04c6f7094c65)
-	* Indice-ou-petite-capitale : Redonder "⁄" U+2044. ibidem
-	* Drapeau : Compatibilité. ibidem
+	* Indice-ou-petite-capitale : Redonder "⁄" U+2044. *ibidem*
+	* Drapeau : Compatibilité. *ibidem*
 
 ## 1.7.0 (2024-03-02)
 
@@ -3517,8 +3517,8 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 * Composition :
 	* Ajouter "℣" U+2123, "℟" U+211F, "ꭈ" U+AB48. compose-1.yml [5de859b](https://github.com/dispoclavier/nouvel-azerty/commit/5de859b516c4eacd3c57c36f6b5da89ceacb0fb3), [bdf672e](https://github.com/dispoclavier/nouvel-azerty/commit/bdf672eed9f5279f37032658b624c993880ddc0b), [66d2d69](https://github.com/dispoclavier/nouvel-azerty/commit/66d2d69a5656bc06cd31c8d0a903e79a12279ffd), [f7b6b07](https://github.com/dispoclavier/nouvel-azerty/commit/f7b6b07e4104bc260d09c4881b76a3df6bd02da1), [37b670f](https://github.com/dispoclavier/nouvel-azerty/commit/37b670fc15f3df846e1f10f1e625a8e6908745ed)
 	* Ajouter "℄" U+2104. compose-1.yml [4d57287](https://github.com/dispoclavier/nouvel-azerty/commit/4d57287c33ddf1700da9269c7932bb23d8cf9d91)
-	* Redonder "℃" U+2103, "℉" U+2109. ibidem
-	* Simplifier la saisie de "℀" U+2100, "℅" U+2105, "©" U+00A9, "®" U+00AE. ibidem
+	* Redonder "℃" U+2103, "℉" U+2109. *ibidem*
+	* Simplifier la saisie de "℀" U+2100, "℅" U+2105, "©" U+00A9, "®" U+00AE. *ibidem*
 	* Changer les séquences de "☚" U+261A, "☛" U+261B. Ajouter "℈" U+2108, "℔" U+2114, "⅊" U+214A, "℞" U+211E, "℥" U+2125, "℧" U+2127, "⅌" U+214C, "⅏" U+214F, "℠" U+2120, "℡" U+2121, "℻" U+213B, "Å" U+212B, "K" U+212A. Redonder "Ω" U+2126, "℗" U+2117. compose-1.yml [37b670f](https://github.com/dispoclavier/nouvel-azerty/commit/37b670fc15f3df846e1f10f1e625a8e6908745ed), [18f59a5](https://github.com/dispoclavier/nouvel-azerty/commit/18f59a55f4b71aa793716c56dab3199e1fcc71b7)
 * Transformations :
 	* Groupes des lettres :
@@ -3544,7 +3544,7 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 
 * Disposition : Variantes : Polynésie :
 	* Restaurer la touche morte accent grave. dispocla.cpp [dc8c459](https://github.com/dispoclavier/nouvel-azerty/commit/dc8c459efc700caa76344415f461a6d68f29efe6), [66de23c](https://github.com/dispoclavier/nouvel-azerty/commit/66de23c18921158c464c915a8baa7f117e826671)
-	* Utiliser la touche E08 (ou E07 sur la variante redisposée) pour la touche morte macron et pour le ʻeta polynésien afin de l’avoir sur touche vive. ibidem
+	* Utiliser la touche E08 (ou E07 sur la variante redisposée) pour la touche morte macron et pour le ʻeta polynésien afin de l’avoir sur touche vive. *ibidem*
 * Transformations : Groupes des symboles : Redonder "―" U+2015 et "‑" U+2011 par "ʻ" U+02BB et la touche morte macron sur E08 ou E07 des variantes pour la Polynésie. compose-2.yml [5506742](https://github.com/dispoclavier/nouvel-azerty/commit/55067425c798e52db60680c8ed445d86917392a2), dispocla.cpp [ff3a66d](https://github.com/dispoclavier/nouvel-azerty/commit/ff3a66d129082374dc9d814fa20b16ae11448ba3)
 * Documentation. dispocla.cpp [9959c6c](https://github.com/dispoclavier/nouvel-azerty/commit/9959c6c9ec4961f59085ad5e3c53d83ff7f526b3), [d523e98](https://github.com/dispoclavier/nouvel-azerty/commit/d523e982523ad0b94aba1d74764c2cb4d0756641), [d5f1aef](https://github.com/dispoclavier/nouvel-azerty/commit/d5f1aef6c1cd367d09f4168269386836e259797b), compose-2.yml [98fd57a](https://github.com/dispoclavier/nouvel-azerty/commit/98fd57a526fd6418560a292a53ba2071d375a1c9), compose-3.yml [38b12b0](https://github.com/dispoclavier/nouvel-azerty/commit/38b12b0763755b030210de705fbc34caaa2c236a)
 
@@ -3552,8 +3552,8 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 
 * Disposition : Variantes : Ajouter des variantes redisposées :
 	* Breton et français disposition de clavier semi-automatique redisposée. dispocla.cpp [df98b31](https://github.com/dispoclavier/nouvel-azerty/commit/df98b3125d4f39de7e60a5c81333daa32e6063b9), [ef0eba1](https://github.com/dispoclavier/nouvel-azerty/commit/ef0eba1031c37950960ccfe59297cc638b4d485e), compose-1.yml [edd54e1](https://github.com/dispoclavier/nouvel-azerty/commit/edd54e1af53ff129c4ee63050ad0b221e338d88f), [259a61d](https://github.com/dispoclavier/nouvel-azerty/commit/259a61da12da22541050ae6faa2b9c9e10015c3e), evdev-additions.xml [b2317cd](https://github.com/dispoclavier/nouvel-azerty/commit/b2317cdfe18dadd19f5805fb4e6774d5662e3809), dispotypes.c [e6c157b](https://github.com/dispoclavier/nouvel-azerty/commit/e6c157b7bb4a235ee3641af0387dbe9b82c9c390), dispoled.c [69ab89f](https://github.com/dispoclavier/nouvel-azerty/commit/69ab89fbd6f88a1df2111c3e89ff8057b32a8c1e)
-	* Polynésie française disposition de clavier semi-automatique redisposée. ibidem
-	* Afrique francophone disposition de clavier semi-automatique redisposée. ibidem
+	* Polynésie française disposition de clavier semi-automatique redisposée. *ibidem*
+	* Afrique francophone disposition de clavier semi-automatique redisposée. *ibidem*
 * Composition : Adapter les séquences de "⋘" U+22D8 et "⋙" U+22D9. compose-1.yml [1f22bd3](https://github.com/dispoclavier/nouvel-azerty/commit/1f22bd396686d6c7d6924fbb493590547f6cd172)
 * Transformations :
 	* Groupes des symboles :
@@ -3570,10 +3570,10 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 * Disposition : Touches d’édition : Déboguer en supprimant la prise en charge dédiée. dispocla.cpp [636715c](https://github.com/dispoclavier/nouvel-azerty/commit/636715cccf34da2a46a448ab5651ae03e31c288c)
 * Transformations :
 	* Exposant : Redonder "ʼ" U+02BC. compose-2.yml [9e82a33](https://github.com/dispoclavier/nouvel-azerty/commit/9e82a33c55b5047c85ac0f36ba2f72568de5b719)
-	* Accent aigu : Redonder "ʻ" U+02BB. ibidem
-	* Accent grave : Redonder "ʻ" U+02BB. ibidem
-	* Accent circonflexe : Redonder "ʼ" U+02BC. ibidem
-	* Cédille & accent aigu : Supprimer l’autre sens. ibidem
+	* Accent aigu : Redonder "ʻ" U+02BB. *ibidem*
+	* Accent grave : Redonder "ʻ" U+02BB. *ibidem*
+	* Accent circonflexe : Redonder "ʼ" U+02BC. *ibidem*
+	* Cédille & accent aigu : Supprimer l’autre sens. *ibidem*
 * Documentation :
 	* Mettre à jour l’ordre. compose-2.yml [5ddffe3](https://github.com/dispoclavier/nouvel-azerty/commit/5ddffe388e8be20d81bbd81da861ef6120d53f03)
 	* Groupes des symboles. compose-3.yml [276e31b](https://github.com/dispoclavier/nouvel-azerty/commit/276e31bd42001ef8a81ad0b6c447b62fb2f6fee3), [20d4eb1](https://github.com/dispoclavier/nouvel-azerty/commit/20d4eb19bc94f0ffdac5bcf33dda98ce59733b13)
@@ -3602,7 +3602,7 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 
 * Composition :
 	* Déboguer "⫴" U+2AF4, "⟧" U+27E7, "⋘" U+22D8. compose-1.yml [7d54a6f](https://github.com/dispoclavier/nouvel-azerty/commit/7d54a6f5cae08b862526e5b722282aa82980bc72) (aussi [1b197a0](https://github.com/dispoclavier/nouvel-azerty/commit/1b197a039e765268c3b80d609a3a3194c8698e88))
-	* Ajouter la termination par espace insécable pour tous les symboles terminés par espace. ibidem
+	* Ajouter la termination par espace insécable pour tous les symboles terminés par espace. *ibidem*
 	* Nouvelle répartition pour rester en dessous de 2 Mo par fichier. compose-1.yml [71a5e2d](https://github.com/dispoclavier/nouvel-azerty/commit/71a5e2d0c91c4359ad2e3d4fb4a35a6e1fbe62b4), compose-2.yml [8a64209](https://github.com/dispoclavier/nouvel-azerty/commit/8a64209bb0c0c63b70661b8b3ba11885af366bc7), compose-3.yml [60d1889](https://github.com/dispoclavier/nouvel-azerty/commit/60d1889ac60af7ce367b377b441a6dd97e97b82d)
 * Transformations : Hatchek > Hatchek souscrit : Ajouter "˰" U+02F0, "˱" U+02F1, "˲" U+02F2. compose-2.yml [c267636](https://github.com/dispoclavier/nouvel-azerty/commit/c267636c75deb04aef6efe56f1175dd17269dab9) (aussi [e29ce4d](https://github.com/dispoclavier/nouvel-azerty/commit/e29ce4d2b18f50002cdbaec02b08b6226f2a6f3d))
 
@@ -3610,66 +3610,66 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 
 * Transformations :
 	* Exposant & crochet rétroflexe & sanglé : Dupliquer "𐞝" U+1079D depuis Exposant & crochet rétroflexe & brève. compose-1.yml [18ee048](https://github.com/dispoclavier/nouvel-azerty/commit/18ee0489ab9b4e355702b29b75a3871af9fa458d)
-	* Crochet rétroflexe & groupe 4 : Supprimer "ꞎ" U+A78E. ibidem
-	* Crochet rétroflexe & sanglé : Dupliquer "ꞎ" U+A78E depuis Crochet rétroflexe & brève. ibidem
-	* Brève > Sanglé : Remplacer "‿" U+203F par "⏑" U+23D1. ibidem
-	* Brève > Sanglé & crochet palatal : Dupliquer "𝼓" U+1DF13 depuis Brève & crochet palatal. ibidem
-	* Rayé > Raie haute : Ajouter "͆" U+0346, "˂" U+02C2, "˃" U+02C3, "˄" U+02C4, "˅" U+02C5. ibidem
-	* Crochet en chef > Glottal : Ajouter "҆" U+0486, "᾿" U+1FBF. ibidem
-	* Macron > Ligne souscrite : Déplacer ici depuis indice-ou-petite-capitale > ligne souscrite. ibidem
-	* Barré > Barre courte, Double barre : Permuter les identifiants et les diacritiques. ibidem
+	* Crochet rétroflexe & groupe 4 : Supprimer "ꞎ" U+A78E. *ibidem*
+	* Crochet rétroflexe & sanglé : Dupliquer "ꞎ" U+A78E depuis Crochet rétroflexe & brève. *ibidem*
+	* Brève > Sanglé : Remplacer "‿" U+203F par "⏑" U+23D1. *ibidem*
+	* Brève > Sanglé & crochet palatal : Dupliquer "𝼓" U+1DF13 depuis Brève & crochet palatal. *ibidem*
+	* Rayé > Raie haute : Ajouter "͆" U+0346, "˂" U+02C2, "˃" U+02C3, "˄" U+02C4, "˅" U+02C5. *ibidem*
+	* Crochet en chef > Glottal : Ajouter "҆" U+0486, "᾿" U+1FBF. *ibidem*
+	* Macron > Ligne souscrite : Déplacer ici depuis indice-ou-petite-capitale > ligne souscrite. *ibidem*
+	* Barré > Barre courte, Double barre : Permuter les identifiants et les diacritiques. *ibidem*
 	* Hatchek > Hatchek souscrit : Ajouter "˯" U+02EF. compose-2.yml [55e43b0](https://github.com/dispoclavier/nouvel-azerty/commit/55e43b09032bedfd58393d985a58a3ee8a0024e0)
-	* Cédille > Cédille en chef : Ajouter "ʻ" U+02BB. ibidem
-	* Tréma > Tréma souscrit : Ajouter "˸" U+02F8. ibidem
-	* Virgule souscrite, Virgule en chef : Redonder "Ꞻ" U+A7BA, "ꞻ" U+A7BB, "Ꞽ" U+A7BC, "ꞽ" U+A7BD, "Ꞿ" U+A7BE, "ꞿ" U+A7BF. ibidem
+	* Cédille > Cédille en chef : Ajouter "ʻ" U+02BB. *ibidem*
+	* Tréma > Tréma souscrit : Ajouter "˸" U+02F8. *ibidem*
+	* Virgule souscrite, Virgule en chef : Redonder "Ꞻ" U+A7BA, "ꞻ" U+A7BB, "Ꞽ" U+A7BC, "ꞽ" U+A7BD, "Ꞿ" U+A7BE, "ꞿ" U+A7BF. *ibidem*
 
 ## 1.1.5 (2023-11-02)
 
 * Sous-variantes : Verrouillage capitales : Remettre sur la touche traditionnelle par défaut, corriger l’erreur de la v1.1.2. evdev.c [d9a7bc0](https://github.com/dispoclavier/nouvel-azerty/commit/d9a7bc0bb805d0e1b1f736b2f2799f63bf48d56f)
 * Composition : Déboguer "⦄" U+2984, "⫻" U+2AFB. compose-1.yml [3714679](https://github.com/dispoclavier/nouvel-azerty/commit/3714679605da4b54b7c5d0135b54beea2163aea2)
 * Transformations :
-	* Crochet rétroflexe > Crochet palatal : Déboguer "˽" U+02FD. ibidem
+	* Crochet rétroflexe > Crochet palatal : Déboguer "˽" U+02FD. *ibidem*
 	* Barré > Double barré : Remplacer "̷" U+0337 par "⃫" U+20EB. compose-1.yml [b8b45a7](https://github.com/dispoclavier/nouvel-azerty/commit/b8b45a79f9065549de0d40fce143ef5df62c6acf) ; associé : compose-2.yml [2d52334](https://github.com/dispoclavier/nouvel-azerty/commit/2d52334a4f816b6c987dff9d786abf5141f7d6a3)
-	* Ajouter Courte barre avec "̷" U+0337 et "ꜙ" U+A719. ibidem
+	* Ajouter Courte barre avec "̷" U+0337 et "ꜙ" U+A719. *ibidem*
 * Transformations :
 	* Crosse > Boucle : Ajouter "͚" U+035A, "˓" U+02D3, "˒" U+02D2. compose-1.yml [9f8d263](https://github.com/dispoclavier/nouvel-azerty/commit/9f8d26396908e33a41594afffbfcb88ea958a64e)
-	* Crosse > Fioriture : Ajouter "͚" U+035A, "˓" U+02D3, "˒" U+02D2. ibidem
-	* Crochet rétroflexe > Paraphe : Ajouter "͜" U+035C, "‿" U+203F. ibidem
+	* Crosse > Fioriture : Ajouter "͚" U+035A, "˓" U+02D3, "˒" U+02D2. *ibidem*
+	* Crochet rétroflexe > Paraphe : Ajouter "͜" U+035C, "‿" U+203F. *ibidem*
 * Documentation. compose-1.yml [9f8d263](https://github.com/dispoclavier/nouvel-azerty/commit/9f8d26396908e33a41594afffbfcb88ea958a64e), compose-2.yml [b911cae](https://github.com/dispoclavier/nouvel-azerty/commit/b911caebaeeae8c72710626314cf4ed764ba269b)
 
 ## 1.1.4 (2023-11-01)
 
 * Transformations :
 	* Permuter les séquences avec espace fine insécable et espace insécable pour corriger l’affichage des tableaux. compose-1.yml [6bfb758](https://github.com/dispoclavier/nouvel-azerty/commit/6bfb7585f90d7bb66a4d4639f7c73a437e7f97bd), compose-2.yml [77ca45c](https://github.com/dispoclavier/nouvel-azerty/commit/77ca45c867df4309ca182dae5bdbce9a4ce6d999)
-	* Tourné : Remplacer "≀" U+2240 par "ⸯ" U+2E2F. ibidem
-	* Point en chef : Ajouter "˙" U+02D9 par espace insécable. ibidem
-	* Rond en chef : Ajouter "⸰" U+2E30 par ".". ibidem
-	* Point souscrit : Ajouter "⸳" U+2E33 par espace insécable et espace fine insécable. ibidem
-	* Virgule souscrite : Ajouter "⸴" U+2E34 par espace insécable et espace fine insécable. ibidem
+	* Tourné : Remplacer "≀" U+2240 par "ⸯ" U+2E2F. *ibidem*
+	* Point en chef : Ajouter "˙" U+02D9 par espace insécable. *ibidem*
+	* Rond en chef : Ajouter "⸰" U+2E30 par ".". *ibidem*
+	* Point souscrit : Ajouter "⸳" U+2E33 par espace insécable et espace fine insécable. *ibidem*
+	* Virgule souscrite : Ajouter "⸴" U+2E34 par espace insécable et espace fine insécable. *ibidem*
 	* Drapeau :
 		* Remplacer "‌" U+200C par "⚐" U+2690 avec les caractères de base espace ou césure conditionnelle. compose-2.yml [581516e](https://github.com/dispoclavier/nouvel-azerty/commit/581516edbf0de795d92989216ef7900222560427)
-		* Ajouter "⚑" U+2691 et "🏴" U+1F3F4. ibidem
-		* Corriger la casse. ibidem
+		* Ajouter "⚑" U+2691 et "🏴" U+1F3F4. *ibidem*
+		* Corriger la casse. *ibidem*
 * Transformations :
 	* Exposant : Ajouter "‾" U+203E. compose-1.yml [f3e6573](https://github.com/dispoclavier/nouvel-azerty/commit/f3e65739016c562854b0644bc9a9d1ac95e049bf)
 		* Suscrit :
-			* Remplacer "̎" U+030E par "̿" U+033F. ibidem
-			* Ajouter "﹌" U+FE4C, "﹋" U+FE4B. ibidem
-	* Tourné : Ajouter "ʻ" U+02BB. ibidem
-		* Inversé : Ajouter "̕" U+0315, "ʼ" U+02BC. ibidem
-	* Crosse : Ajouter "˽" U+02FD. ibidem
-	* Crochet rétroflexe : Ajouter "˾" U+02FE. ibidem
-	* Crochet palatal : Ajouter "˽" U+02FD. ibidem
-	* Tilde > Double tilde médian : Ajouter "\~" U+007E pour la cohérence. ibidem
-	* Grec-ou-cerclé : Ajouter "ι" U+03B9 par espace insécable ou espace fine insécable. ibidem
-		* Cerclé : Ajouter  "⃝" U+20DD, "⚪" U+26AA. ibidem
-	* Point en chef > Ligne verticale en chef : Ajouter "̎" U+030E, "ˈ" U+02C8. ibidem
-	* Brève inversée > Brève inversée souscrite : Ajouter "⁔" U+2054. ibidem
-	* Brève > Brève souscrite : Ajouter "‿" U+203F. ibidem
-	* Rayé > Double raie : Ajouter "꞊" U+A78A. ibidem
-	* Crochet en chef : Ajouter "ʾ" U+02BE, "ʿ" U+02BF. ibidem
+			* Remplacer "̎" U+030E par "̿" U+033F. *ibidem*
+			* Ajouter "﹌" U+FE4C, "﹋" U+FE4B. *ibidem*
+	* Tourné : Ajouter "ʻ" U+02BB. *ibidem*
+		* Inversé : Ajouter "̕" U+0315, "ʼ" U+02BC. *ibidem*
+	* Crosse : Ajouter "˽" U+02FD. *ibidem*
+	* Crochet rétroflexe : Ajouter "˾" U+02FE. *ibidem*
+	* Crochet palatal : Ajouter "˽" U+02FD. *ibidem*
+	* Tilde > Double tilde médian : Ajouter "\~" U+007E pour la cohérence. *ibidem*
+	* Grec-ou-cerclé : Ajouter "ι" U+03B9 par espace insécable ou espace fine insécable. *ibidem*
+		* Cerclé : Ajouter  "⃝" U+20DD, "⚪" U+26AA. *ibidem*
+	* Point en chef > Ligne verticale en chef : Ajouter "̎" U+030E, "ˈ" U+02C8. *ibidem*
+	* Brève inversée > Brève inversée souscrite : Ajouter "⁔" U+2054. *ibidem*
+	* Brève > Brève souscrite : Ajouter "‿" U+203F. *ibidem*
+	* Rayé > Double raie : Ajouter "꞊" U+A78A. *ibidem*
+	* Crochet en chef : Ajouter "ʾ" U+02BE, "ʿ" U+02BF. *ibidem*
 	* Réfléchi : Ajouter "ʽ" U+02BD. compose-2.yml [5cd31ad](https://github.com/dispoclavier/nouvel-azerty/commit/5cd31ad2cdfa4d1988dc42dd50372a9c5d729cab)
-	* Virgule souscrite > Virgule en chef : Ajouter "ʼ" U+02BC. ibidem
+	* Virgule souscrite > Virgule en chef : Ajouter "ʼ" U+02BC. *ibidem*
 
 ## 1.1.3 (2023-10-31)
 
@@ -3692,9 +3692,9 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 ## 1.1.1 (2023-10-27)
 
 * Transformations : Corriger la répartition des diacritiques combinants. compose-1.yml [c279c4e](https://github.com/dispoclavier/nouvel-azerty/commit/c279c4e671677025e2381d9f92478b9239d6b29c), compose-2.yml [403ceca](https://github.com/dispoclavier/nouvel-azerty/commit/403ceca95b46d3559d6fb1b0f7039c61a0b73fc2)
-	* Exposant : Remplacer "̍" U+030D par "̅" U+0305. ibidem
-	* Tourné : Remplacer "̅" U+0305 par "̒" U+0312. ibidem
-	* Réfléchi : Ajouter "̔" U+0314. ibidem
+	* Exposant : Remplacer "̍" U+030D par "̅" U+0305. *ibidem*
+	* Tourné : Remplacer "̅" U+0305 par "̒" U+0312. *ibidem*
+	* Réfléchi : Ajouter "̔" U+0314. *ibidem*
 * Sources de disposition fusionnées : Limiter les touches sans symboles à AB11 et AE13. evdev.c [fcdee06](https://github.com/dispoclavier/nouvel-azerty/commit/fcdee06e45540fc039bca322aeb581d7206e7a8c)
 * Sous-variantes : Permuter correctement la touche d’Effacement arrière. evdev.c [d5068d3](https://github.com/dispoclavier/nouvel-azerty/commit/d5068d3580a84fce5b5e5a8c258e69305fa8c524)
 
@@ -3702,14 +3702,14 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 
 * Sous-variantes :
 	* Ajouter des sous-variantes avec Effacement arrière sur Menu ou sur Contrôle droite. evdev.c [e62f925](https://github.com/dispoclavier/nouvel-azerty/commit/e62f925935d81418d2642e5adfd4d37debafdc29), [0f8e732](https://github.com/dispoclavier/nouvel-azerty/commit/0f8e7327dcf48e8561580cd0d21ea03a37bdc1df), [cae8105](https://github.com/dispoclavier/nouvel-azerty/commit/cae8105b2e3655b6f959861816cf04325d34b332)
-	* Ajouter des sous-variantes avec Effacement arrière sur Menu pour claviers ANSI en AZERTY. ibidem
-	* Améliorer les suffixes. ibidem
+	* Ajouter des sous-variantes avec Effacement arrière sur Menu pour claviers ANSI en AZERTY. *ibidem*
+	* Améliorer les suffixes. *ibidem*
 * Transformations :
 	* Crochet palatal : Ajouter le diacritique combinant "̡" U+0321. compose-1.yml [57644a5](https://github.com/dispoclavier/nouvel-azerty/commit/57644a5f6bebe6e0e5797df9ef3a9e7260361751)
-	* Tourné : Ajouter "ꓭ" U+A4ED, "ꓷ" U+A4F7, "ꓩ" U+A4E9, "ꓠ" U+A4E0, "ꓳ" U+A4F3, "ꓒ" U+A4D2, "ꓤ" U+A4E4, "ꓢ" U+A4E2, "ꓵ" U+A4F5, "ꓫ" U+A4EB, "ꓜ" U+A4DC. ibidem
+	* Tourné : Ajouter "ꓭ" U+A4ED, "ꓷ" U+A4F7, "ꓩ" U+A4E9, "ꓠ" U+A4E0, "ꓳ" U+A4F3, "ꓒ" U+A4D2, "ꓤ" U+A4E4, "ꓢ" U+A4E2, "ꓵ" U+A4F5, "ꓫ" U+A4EB, "ꓜ" U+A4DC. *ibidem*
 	* Inversé :
-		* Ajouter "ꓯ" U+A4EF, "ꓭ" U+A4ED, "ꓛ" U+A4DB, "ꓷ" U+A4F7, "ꓱ" U+A4F1, "ꓞ" U+A4DE, "ꓨ" U+A4E8, "ꓧ" U+A4E7, "ꓲ" U+A4F2, "ꓩ" U+A4E9, "ꓘ" U+A4D8, "ꓶ" U+A4F6, "ꓠ" U+A4E0, "ꓳ" U+A4F3, "ꓒ" U+A4D2, "ꓤ" U+A4E4, "ꓢ" U+A4E2, "ꓕ" U+A4D5, "ꓵ" U+A4F5, "ꓥ" U+A4E5, "ꓫ" U+A4EB, "𑾰" U+11FB0, "ꓜ" U+A4DC. ibidem
-		* Supprimer "Ɐ" U+2C6F, "ꟷ" U+A7F7, "ʁ" U+0281. ibidem
+		* Ajouter "ꓯ" U+A4EF, "ꓭ" U+A4ED, "ꓛ" U+A4DB, "ꓷ" U+A4F7, "ꓱ" U+A4F1, "ꓞ" U+A4DE, "ꓨ" U+A4E8, "ꓧ" U+A4E7, "ꓲ" U+A4F2, "ꓩ" U+A4E9, "ꓘ" U+A4D8, "ꓶ" U+A4F6, "ꓠ" U+A4E0, "ꓳ" U+A4F3, "ꓒ" U+A4D2, "ꓤ" U+A4E4, "ꓢ" U+A4E2, "ꓕ" U+A4D5, "ꓵ" U+A4F5, "ꓥ" U+A4E5, "ꓫ" U+A4EB, "𑾰" U+11FB0, "ꓜ" U+A4DC. *ibidem*
+		* Supprimer "Ɐ" U+2C6F, "ꟷ" U+A7F7, "ʁ" U+0281. *ibidem*
 	* Tréma : Redonder "Ø" U+00D8, "ø" U+00F8. compose-2.yml [3068d68](https://github.com/dispoclavier/nouvel-azerty/commit/3068d686bf5ecfc2c7dc153da98f7bd5812c4f3e)
 * Documentation. compose-1.yml [57644a5](https://github.com/dispoclavier/nouvel-azerty/commit/57644a5f6bebe6e0e5797df9ef3a9e7260361751), [40b9b8f](https://github.com/dispoclavier/nouvel-azerty/commit/40b9b8fef20fa0c0d615fb68d3433994d2f90442), compose-2.yml [419310d](https://github.com/dispoclavier/nouvel-azerty/commit/419310d3cc5aefaf16584f1c3bee10677f94ff57)
 
@@ -3723,18 +3723,18 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 * Composition :
 	* Déboguer "ſ" U+017F, "ȸ" U+0238, "₳" U+20B3, "❜" U+275C, "⸺" U+2E3A, "⸻" U+2E3B. compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
 	* Déboguer "↉" U+2189. compose-1.yml [dc23892](https://github.com/dispoclavier/nouvel-azerty/commit/dc23892ccbd2b0fd6e51daf7cf1bca44cd4095c2)
-	* Corriger "○" U+25CB, "●" U+25CF, "◑" U+25D1, "◔" U+25D4, "◕" U+25D5, "◴" U+25F4, "◵" U+25F5, "◶" U+25F6, "◷" U+25F7. ibidem
+	* Corriger "○" U+25CB, "●" U+25CF, "◑" U+25D1, "◔" U+25D4, "◕" U+25D5, "◴" U+25F4, "◵" U+25F5, "◶" U+25F6, "◷" U+25F7. *ibidem*
 	* Adapter "⇉" U+21C9, "⇶" U+21F6, "≅" U+2245, "≆" U+2246, "⤐" U+2910, "⤳" U+2933, "⥱" U+2971. "⧇" U+29C7, "⨣" U+2A23, "⨺" U+2A3A, "⩰" U+2A70, "⫐" U+2AD0, "⫒" U+2AD2. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0)
-	* Supprimer "⁨" U+2068 par « ¦fsi », "₫" U+20AB par « ¦D= » (maintenu par « ¦d= »), "⋒" U+22D2 par « ¦dblcap », "⋓" U+22D3 par « ¦dblcup ». ibidem
+	* Supprimer "⁨" U+2068 par « ¦fsi », "₫" U+20AB par « ¦D= » (maintenu par « ¦d= »), "⋒" U+22D2 par « ¦dblcap », "⋓" U+22D3 par « ¦dblcup ». *ibidem*
 	* Supprimer "¦" U+00A6 par « ¦|: » et par « ¦:| ». compose-1.yml [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df)
 	* Déboguer "⊼" U+22BC, "⍽" U+237D. compose-1.yml [c8eb228](https://github.com/dispoclavier/nouvel-azerty/commit/c8eb2280b056d964ad08ef28681c19487db958ad)
-	* Adapter "⇭" U+21ED, "⊼" U+22BC, "♠" U+2660, "⟤" U+27E4, "⪤" U+2AA4, "⪥" U+2AA5, "⭄" U+2B44. ibidem
-	* Supprimer "♭" U+266D par « ¦-# », "♯" U+266F par « ¦+# ». ibidem
+	* Adapter "⇭" U+21ED, "⊼" U+22BC, "♠" U+2660, "⟤" U+27E4, "⪤" U+2AA4, "⪥" U+2AA5, "⭄" U+2B44. *ibidem*
+	* Supprimer "♭" U+266D par « ¦-# », "♯" U+266F par « ¦+# ». *ibidem*
 	* Déboguer "♥" U+2665, "ꝴ" U+A774. compose-2.yml [a089368](https://github.com/dispoclavier/nouvel-azerty/commit/a0893686afff6fd180597a1dde2e0e3241b8aee8), [5975c24](https://github.com/dispoclavier/nouvel-azerty/commit/5975c24f4c36c04838752189b746bc9b0843f3d6)
-	* Adapter "♧" U+2667. ibidem
+	* Adapter "♧" U+2667. *ibidem*
 	* Déboguer "ꝴ" U+A774. compose-1.yml [76bd931](https://github.com/dispoclavier/nouvel-azerty/commit/76bd931410ab9bc143b0c19cbcadd593b8446a48)
-	* Adapter "⪛" U+2A9B, "⪜" U+2A9C, "⫍" U+2ACD, "⫎" U+2ACE. ibidem
-	* Supprimer " " U+00A0 par « ¦␣␣ », "␣" U+2423 par « ¦␣⍽ », " " U+202F par « ¦␣ ». à cause de conflits. ibidem
+	* Adapter "⪛" U+2A9B, "⪜" U+2A9C, "⫍" U+2ACD, "⫎" U+2ACE. *ibidem*
+	* Supprimer " " U+00A0 par « ¦␣␣ », "␣" U+2423 par « ¦␣⍽ », " " U+202F par « ¦␣ ». à cause de conflits. *ibidem*
 	* Adapter "≎" U+224E, "⨧" U+2A27. compose-1.yml [ce7072e](https://github.com/dispoclavier/nouvel-azerty/commit/ce7072e6c127c02426129ede66c4bca73542995b)
 	* Supprimer "‭" U+202D par « ¦o> », U+202E par « ¦o< », "🄯" U+1F12F par « ¦%oc » (maintenu par « ¦%OC »). compose-1.yml [ce7072e](https://github.com/dispoclavier/nouvel-azerty/commit/ce7072e6c127c02426129ede66c4bca73542995b)
 	* Supprimer la termination par espace pour les séquences les plus longues. compose-1.yml [be9366c](https://github.com/dispoclavier/nouvel-azerty/commit/be9366ce76362789212a21f5df80d4856c0c9b5a)
@@ -3743,55 +3743,55 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 		* Supprimer "" U+000B, y déplacer "▢" U+25A2. compose-2.yml [a089368](https://github.com/dispoclavier/nouvel-azerty/commit/a0893686afff6fd180597a1dde2e0e3241b8aee8)
 		* Déredonder "□" U+25A1 et "■" U+25A0, y redonder "☐" U+2610, "☑" U+2611, "☒" U+2612. compose-2.yml [a089368](https://github.com/dispoclavier/nouvel-azerty/commit/a0893686afff6fd180597a1dde2e0e3241b8aee8)
 		* Déboguer "ʼ" U+02BC par « ¦#' », "∼" U+223C par « ¦#~ », "ˑ" U+02D1 par « ¦#: », "ʻ" U+02BB par « ¦#` », "✘" U+2718 par « ¦#< ». compose-1.yml [dc0a154](https://github.com/dispoclavier/nouvel-azerty/commit/dc0a15485cc60e631a9f03e515c6a5aca5bc3218), compose-2.yml [e3af08f](https://github.com/dispoclavier/nouvel-azerty/commit/e3af08fbc8f2415e9661b14eab326e074f2269d1)
-		* Supprimer les accès rapides par touche morte diacritique. ibidem
+		* Supprimer les accès rapides par touche morte diacritique. *ibidem*
 	* Exposant :
 		* Ajouter "᫈" U+1AC8. compose-1.yml [ce7072e](https://github.com/dispoclavier/nouvel-azerty/commit/ce7072e6c127c02426129ede66c4bca73542995b)
 		* Déboguer "⁺" U+207A, "⁻" U+207B, "⁾" U+207E. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
 	* Tourné : Déboguer "ᴑ" U+1D11.
 	* Réfléchi :
 		* Supprimer "∽" U+223D et les "❶" U+2776 à "❿" U+277F redondés. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
-		* Déplacer ici "∖" U+2216, "⟍" U+27CD, "⧵" U+29F5. "⧹" U+29F9, ibidem
+		* Déplacer ici "∖" U+2216, "⟍" U+27CD, "⧵" U+29F5. "⧹" U+29F9, *ibidem*
 	* Tilde :
 		* Déboguer "≃" U+2243, "≈" U+2248. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
-		* Adapter "̰" U+0330, "̴" U+0334. ibidem
+		* Adapter "̰" U+0330, "̴" U+0334. *ibidem*
 	* Grec-ou-cerclé :
 		* Déboguer "⊖" U+2296. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
-		* Adapter "❶" U+2776 à "❿" U+277F. ibidem
+		* Adapter "❶" U+2776 à "❿" U+277F. *ibidem*
 	* Accent aigu : Adapter "˶" U+02F6. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
 	* Brève inversée :
 		* Déboguer "˓" U+02D3, "͡" U+0361. compose-1.yml [ce7072e](https://github.com/dispoclavier/nouvel-azerty/commit/ce7072e6c127c02426129ede66c4bca73542995b)
-		* Supprimer "˒" U+02D2. ibidem
+		* Supprimer "˒" U+02D2. *ibidem*
 		* Déboguer "͡" U+0361. compose-1.yml [76bd931](https://github.com/dispoclavier/nouvel-azerty/commit/76bd931410ab9bc143b0c19cbcadd593b8446a48)
-		* Adapter "᷼" U+1DFC. ibidem
+		* Adapter "᷼" U+1DFC. *ibidem*
 	* Brève :
 		* Déboguer "˒" U+02D2. compose-1.yml [ce7072e](https://github.com/dispoclavier/nouvel-azerty/commit/ce7072e6c127c02426129ede66c4bca73542995b)
-		* Supprimer "˓" U+02D3. ibidem
+		* Supprimer "˓" U+02D3. *ibidem*
 		* Adapter "͝" U+035D, "͜" U+035C. compose-1.yml [76bd931](https://github.com/dispoclavier/nouvel-azerty/commit/76bd931410ab9bc143b0c19cbcadd593b8446a48)
 	* Rayé:
 		* Déboguer "⁅" U+2045, "⁆" U+2046, "ꜻ" U+A73B, "ꞓ" U+A793. compose-1.yml [c8eb228](https://github.com/dispoclavier/nouvel-azerty/commit/c8eb2280b056d964ad08ef28681c19487db958ad)
-		* Supprimer "⊼" U+22BC dans le groupe 0. ibidem
-		* Déboguer "⁆" U+2046. ibidem
+		* Supprimer "⊼" U+22BC dans le groupe 0. *ibidem*
+		* Déboguer "⁆" U+2046. *ibidem*
 	* Cornu/cranté/cramponné :
 		* Supprimer "̟" U+031F, "᫈" U+1AC8. compose-1.yml [ce7072e](https://github.com/dispoclavier/nouvel-azerty/commit/ce7072e6c127c02426129ede66c4bca73542995b)
-		* Déboguer "↓" U+2193. ibidem
+		* Déboguer "↓" U+2193. *ibidem*
 	* Indice-ou-petite-capitale : Déboguer "͔" U+0354, "͕" U+0355, "₋" U+208B, "₎" U+208E.
 	* Ogonek : Déboguer "ǫ" U+01EB. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
 	* Macron : Déboguer "ƃ" U+0183. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
 	* Barré :
 		* Supprimer "∤" U+2224 et "≁" U+2241 dans le groupe 0. compose-1.yml [76bd931](https://github.com/dispoclavier/nouvel-azerty/commit/76bd931410ab9bc143b0c19cbcadd593b8446a48)
-		* Déplacer "≠" U+2260, "≮" U+226E et "≯" U+226F dans le groupe 1. ibidem
+		* Déplacer "≠" U+2260, "≮" U+226E et "≯" U+226F dans le groupe 1. *ibidem*
 		* Supprimer les flèches émojis redondées. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
-		* Déplacer ici "⁄" U+2044, "∕" U+2215, "⟋" U+27CB, "⧸" U+29F8. ibidem
+		* Déplacer ici "⁄" U+2044, "∕" U+2215, "⟋" U+27CB, "⧸" U+29F8. *ibidem*
 	* Rond en chef : Déboguer "∮" U+222E. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
 	* Accent circonflexe :
 		* Déboguer "❛" U+275B. compose-2.yml [a089368](https://github.com/dispoclavier/nouvel-azerty/commit/a0893686afff6fd180597a1dde2e0e3241b8aee8)
-		* Supprimer "‌" U+200C par ".". ibidem
-	* Hatchek : Déboguer "̬" U+032C. ibidem
+		* Supprimer "‌" U+200C par ".". *ibidem*
+	* Hatchek : Déboguer "̬" U+032C. *ibidem*
 	* Hatchek : Déboguer "₀" U+2080. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
 	* Drapeau : Déboguer "⹀" U+2E40. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
 	* Accent grave :
 		* Déboguer "˴" U+02F4. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
-		* Adapter "˵" U+02F5. ibidem
+		* Adapter "˵" U+02F5. *ibidem*
 	* Tréma : Supprimer "≤" U+2264."≥" U+2265, "⊆" U+2286. compose-1.yml [93c9fe6](https://github.com/dispoclavier/nouvel-azerty/commit/93c9fe6483f8a0a75e6b604da4b1a087614721a0), [b35266a](https://github.com/dispoclavier/nouvel-azerty/commit/b35266aa9928dfd426678be46690cc88d53888df), compose-2.yml [6560a3a](https://github.com/dispoclavier/nouvel-azerty/commit/6560a3a379683d9146307c29fbe6c4fae9c544d9)
 	* Améliorer le rendu des surrogats hauts sous les systèmes ne les utilisant pas. compose-1.yml [fb60dfb](https://github.com/dispoclavier/nouvel-azerty/commit/fb60dfb6edac409a1309a97cdc0f54cebc0f5862), compose-2.yml [80d347c](https://github.com/dispoclavier/nouvel-azerty/commit/80d347cf92bd6913981506e7f2879603921258e9)
 * Documentation :
@@ -3802,13 +3802,13 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 
 * Composition :
 	* Déboguer "¢" U+00A2. compose-1.yml [43ee671](https://github.com/dispoclavier/nouvel-azerty/commit/43ee671a295299b8d2c6dea90cf3bd7aa5c59a4f), compose-2.yml [addb73e](https://github.com/dispoclavier/nouvel-azerty/commit/addb73ef888be119bbfa9063147a81b1a78f0d8d)
-	* Déboguer "⟮" U+27EE, "⟯" U+27EF, "‬" U+202C, "≛" U+225B, "⋊" U+22CA, "◁" U+25C1, "⟜" U+27DC, "⦧" U+29A7. ibidem
+	* Déboguer "⟮" U+27EE, "⟯" U+27EF, "‬" U+202C, "≛" U+225B, "⋊" U+22CA, "◁" U+25C1, "⟜" U+27DC, "⦧" U+29A7. *ibidem*
 * Transformations :
-	* Exposant : Déboguer "̽" U+033D. ibidem
-	* Grec-ou-cerclé : Supprimer l’accord rayé-crochet rétroflexe. ibidem
-	* Groupe : Déboguer les caractères morts "①" U+2460 à "⑫" U+246B. ibidem
-	* Point souscrit : Déboguer "̍" U+030D. ibidem
-	* Tréma : Supprimer "‖" U+2016 par "|". ibidem
+	* Exposant : Déboguer "̽" U+033D. *ibidem*
+	* Grec-ou-cerclé : Supprimer l’accord rayé-crochet rétroflexe. *ibidem*
+	* Groupe : Déboguer les caractères morts "①" U+2460 à "⑫" U+246B. *ibidem*
+	* Point souscrit : Déboguer "̍" U+030D. *ibidem*
+	* Tréma : Supprimer "‖" U+2016 par "|". *ibidem*
 
 ## 1.0.11 (2023-09-19)
 
@@ -3816,40 +3816,40 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 	* Double accent aigu : Redonder "⓵" U+24F5 à "⓾" U+24FE. compose-1.yml [0621f67](https://github.com/dispoclavier/nouvel-azerty/commit/0621f676489af0ccc1ac2d8cf96e0208c73ffc50), compose-2.yml [d60c810](https://github.com/dispoclavier/nouvel-azerty/commit/d60c810371d83c17f60b1040a22b95f9ef2faa83)
 	* Réfléchi : Redonder "❶" U+2776 à "❿" U+277F. compose-1.yml [60e7148](https://github.com/dispoclavier/nouvel-azerty/commit/60e7148c1ba8c54745cf17993625dc2135f8f733), compose-2.yml [2ca90bf](https://github.com/dispoclavier/nouvel-azerty/commit/2ca90bf0054af91b80128a7210cd75c0d18a5808)
 	* Brève inversée : Déboguer "͡" U+0361. compose-1.yml [0621f67](https://github.com/dispoclavier/nouvel-azerty/commit/0621f676489af0ccc1ac2d8cf96e0208c73ffc50), compose-2.yml [d60c810](https://github.com/dispoclavier/nouvel-azerty/commit/d60c810371d83c17f60b1040a22b95f9ef2faa83)
-	* Brève inversée souscrite : Ajouter "᷼" U+1DFC. ibidem
-	* Brève : Adapter "͝" U+035D. ibidem
-	* Brève souscrite : Adapter "͜" U+035C. ibidem
+	* Brève inversée souscrite : Ajouter "᷼" U+1DFC. *ibidem*
+	* Brève : Adapter "͝" U+035D. *ibidem*
+	* Brève souscrite : Adapter "͜" U+035C. *ibidem*
 	* Rayé : Corriger les séquences avec chiffre du pavé numérique. compose-1.yml [60e7148](https://github.com/dispoclavier/nouvel-azerty/commit/60e7148c1ba8c54745cf17993625dc2135f8f733), compose-2.yml [2ca90bf](https://github.com/dispoclavier/nouvel-azerty/commit/2ca90bf0054af91b80128a7210cd75c0d18a5808)
 	* Cornu/cranté/cramponné : Redonder "←" U+2190 à "↙" U+2199. compose-1.yml [0621f67](https://github.com/dispoclavier/nouvel-azerty/commit/0621f676489af0ccc1ac2d8cf96e0208c73ffc50), compose-2.yml [d60c810](https://github.com/dispoclavier/nouvel-azerty/commit/d60c810371d83c17f60b1040a22b95f9ef2faa83)
 	* Cornu/cranté/cramponné : Corriger les séquences avec chiffre du pavé numérique. compose-1.yml [60e7148](https://github.com/dispoclavier/nouvel-azerty/commit/60e7148c1ba8c54745cf17993625dc2135f8f733), compose-2.yml [2ca90bf](https://github.com/dispoclavier/nouvel-azerty/commit/2ca90bf0054af91b80128a7210cd75c0d18a5808)
-	* Ogonek : Redonder "➀" U+2780 à "➉" U+2789. ibidem
-	* Crochet en chef : Redonder "➊" U+278A à "➓" U+2793. ibidem
-	* Macron : Redonder "⫾" U+2AFE, "∣" U+2223, "‖" U+2016, "⦀" U+2980, "∥" U+2225, "¦" U+00A6, "⫴" U+2AF4, "⫿" U+2AFF, "⏸" U+23F8, "⫼" U+2AFC. ibidem
-	* Barré : Redonder les émojis flèches "↕" U+2195, "↙" U+2199, "⬇" U+2B07, "↘" U+2198, "⬅" U+2B05, "↔" U+2194, "➡" U+27A1, "↖" U+2196, "⬆" U+2B06, "↗" U+2197. ibidem
-	* Rond en chef : Corriger les séquences avec chiffre du pavé numérique. ibidem
-	* Accent circonflexe : Redonder "❤" U+2764 et "♠" U+2660 à "♧" U+2667. ibidem
+	* Ogonek : Redonder "➀" U+2780 à "➉" U+2789. *ibidem*
+	* Crochet en chef : Redonder "➊" U+278A à "➓" U+2793. *ibidem*
+	* Macron : Redonder "⫾" U+2AFE, "∣" U+2223, "‖" U+2016, "⦀" U+2980, "∥" U+2225, "¦" U+00A6, "⫴" U+2AF4, "⫿" U+2AFF, "⏸" U+23F8, "⫼" U+2AFC. *ibidem*
+	* Barré : Redonder les émojis flèches "↕" U+2195, "↙" U+2199, "⬇" U+2B07, "↘" U+2198, "⬅" U+2B05, "↔" U+2194, "➡" U+27A1, "↖" U+2196, "⬆" U+2B06, "↗" U+2197. *ibidem*
+	* Rond en chef : Corriger les séquences avec chiffre du pavé numérique. *ibidem*
+	* Accent circonflexe : Redonder "❤" U+2764 et "♠" U+2660 à "♧" U+2667. *ibidem*
 	* Drapeau : Redonder "⇐" U+21D0 à "⇙" U+21D9. compose-1.yml [0621f67](https://github.com/dispoclavier/nouvel-azerty/commit/0621f676489af0ccc1ac2d8cf96e0208c73ffc50), compose-2.yml [d60c810](https://github.com/dispoclavier/nouvel-azerty/commit/d60c810371d83c17f60b1040a22b95f9ef2faa83)
 	* Cédille : Ajouter "⒈" U+2488 à "⒑" U+2491. compose-1.yml [60e7148](https://github.com/dispoclavier/nouvel-azerty/commit/60e7148c1ba8c54745cf17993625dc2135f8f733), compose-2.yml [2ca90bf](https://github.com/dispoclavier/nouvel-azerty/commit/2ca90bf0054af91b80128a7210cd75c0d18a5808)
-	* Virgule souscrite : Ajouter "⒒" U+2492 à "⒛" U+249B. ibidem
+	* Virgule souscrite : Ajouter "⒒" U+2492 à "⒛" U+249B. *ibidem*
 * Documentation : Corriger et déployer l’information sur la configuration de la disposition de clavier de login. dispocla.cpp [66f0650](https://github.com/dispoclavier/nouvel-azerty/commit/66f065004e61d650dac7481400a1054cda27d99b), [7e12e97](https://github.com/dispoclavier/nouvel-azerty/commit/7e12e9739dfc10dd36b65350a1396a8d4bf58808) ; [7e12e97](https://github.com/dispoclavier/nouvel-azerty/commit/7e12e9739dfc10dd36b65350a1396a8d4bf58808) (1.7.1)
 
 ## 1.0.10 (2023-09-07)
 
 * Transformations : Groupes des symboles :
 	* Ajouter "―" U+2015 dans le groupe 1 du tiret bas. compose-1.yml [dab5b38](https://github.com/dispoclavier/nouvel-azerty/commit/dab5b38dfd2792fc739926bbcb7b00682b123de0), [05e88f5](https://github.com/dispoclavier/nouvel-azerty/commit/05e88f5ba6f33b0cbad3d0a80f906a626e928f53), compose-2.yml [585d0de](https://github.com/dispoclavier/nouvel-azerty/commit/585d0dee67043d97c4ef7b23f8afdb375bacc95a)
-	* Supprimer les séparateurs de ligne U+2028 et de paragraphe U+2029. ibidem
-	* Déplacer "➢" U+27A2, "➲" U+27B2, "▪" U+25AA, "‣" U+2023, "◦" U+25E6, "•" U+2022, "❖" U+2756, "⮊" U+2B8A, "¦" U+00A6, "⛰" U+26F0, "⏯" U+23EF, "✅" U+2705, "⛛" U+26DB, "⌘" U+2318 l’un à la place de l’autre. ibidem
-	* Supprimer "±" U+00B1, "∓" U+2213, "₊" U+208A, "₋" U+208B. ibidem
-	* Déplacer "˖" U+02D6. ibidem
-	* Ajouter "✚" U+271A, "✙" U+2719, "✜" U+271C, "➸" U+27B8, "➟" U+279F. ibidem
-* Documentation. ibidem, dispocla.cpp [e2a5f4a](https://github.com/dispoclavier/nouvel-azerty/commit/e2a5f4a7c50836b19c106d1013eac6ced86d34a7)
+	* Supprimer les séparateurs de ligne U+2028 et de paragraphe U+2029. *ibidem*
+	* Déplacer "➢" U+27A2, "➲" U+27B2, "▪" U+25AA, "‣" U+2023, "◦" U+25E6, "•" U+2022, "❖" U+2756, "⮊" U+2B8A, "¦" U+00A6, "⛰" U+26F0, "⏯" U+23EF, "✅" U+2705, "⛛" U+26DB, "⌘" U+2318 l’un à la place de l’autre. *ibidem*
+	* Supprimer "±" U+00B1, "∓" U+2213, "₊" U+208A, "₋" U+208B. *ibidem*
+	* Déplacer "˖" U+02D6. *ibidem*
+	* Ajouter "✚" U+271A, "✙" U+2719, "✜" U+271C, "➸" U+27B8, "➟" U+279F. *ibidem*
+* Documentation. *ibidem*, dispocla.cpp [e2a5f4a](https://github.com/dispoclavier/nouvel-azerty/commit/e2a5f4a7c50836b19c106d1013eac6ced86d34a7)
 
 ## 1.0.9 (2023-08-31)
 
 * Disposition :
 	* Redonder "§" U+00A7 sur Maj + AltFr + S. Déplacer "😒" U+1F612 de là sur AltGr + AltFr + B07 en mode français, "💙" U+1F499 de là sur Maj + AltGr + AltFr + B07 en mode français. dispocla.cpp [a7fc71a](https://github.com/dispoclavier/nouvel-azerty/commit/a7fc71a1d1437f2fc70b6892acac377c9f1f6af3), [93162ea](https://github.com/dispoclavier/nouvel-azerty/commit/93162ea09f509de0d3fc4bb9978ad31c4bf924a6)
 	* Ajouter l’antiliant "‌" U+200C (seulement par touche morte jusqu’alors) sur Maj + AltFr + X. Déplacer le deux-points isolé redondé de là sur Maj + AltFr + W, "😢" U+1F622 de là sur Maj + AltGr + AltFr + W, "😭" U+1F62D de là sur AltGr + AltFr + B08 en mode français, "📢" U+1F4E2 de là sur Maj + AltGr + AltFr + B08 en mode numérique. Y supprimer "📣" U+1F4E3 (reste en mode français). dispocla.cpp [2cfd78d](https://github.com/dispoclavier/nouvel-azerty/commit/2cfd78d8032af18c8cd8b5cb62da647a4b034d11)
-	* Redonder "⁄" U+2044 sur Maj + AltFr + Q. Déplacer "😐" U+1F610 de là sur Maj + AltGr + AltFr + Q. Y supprimer "😑" U+1F611. ibidem
+	* Redonder "⁄" U+2044 sur Maj + AltFr + Q. Déplacer "😐" U+1F610 de là sur Maj + AltGr + AltFr + Q. Y supprimer "😑" U+1F611. *ibidem*
 * Transformations :
 	* Tréma : Ajouter "‐" U+2010, "⸺" U+2E3A et "⸻" U+2E3B. compose-1.yml [aac2dd6](https://github.com/dispoclavier/nouvel-azerty/commit/aac2dd6d65ccff619d0a2b9c718ef072ea23d408), [3b89562](https://github.com/dispoclavier/nouvel-azerty/commit/3b89562fd042be2e400b526349ae946745ef2454), [ac3fb81](https://github.com/dispoclavier/nouvel-azerty/commit/ac3fb812af391ce90941c8dae47f5b819a4d4b9d), compose-2.yml [c21a6c0](https://github.com/dispoclavier/nouvel-azerty/commit/c21a6c06dd2f73dcaf78da757ae5c7ab706fb5f8), [efd6e96](https://github.com/dispoclavier/nouvel-azerty/commit/efd6e96415eee69fc49c78793d3151bcae5fd10c), [d56ee24](https://github.com/dispoclavier/nouvel-azerty/commit/d56ee249087c6e3c429ccb5f6f1c1889e86661d8)
 	* Groupe :
@@ -3886,7 +3886,7 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 	* Déboguer la saisie de "⎋" U+238B. compose-1.yml [5d3f7a6](https://github.com/dispoclavier/nouvel-azerty/commit/5d3f7a618c77f2e01d23def1d93efeac0722a7ec)
 	* Ajouter le caractère de "▮" U+25AE (openrectbullet). compose-1.yml [c1d9ec1](https://github.com/dispoclavier/nouvel-azerty/commit/c1d9ec15431e67f09f93d1b81f52ffa866207b7c)
 	* Ajouter les contrôles bidirectionnels manquants. compose-1.yml [b253e1f](https://github.com/dispoclavier/nouvel-azerty/commit/b253e1f1a02f88667875ac9ee50832f1150c4005)
-	* Ajouter la séquence "en_US.UTF-8/Compose". ibidem
+	* Ajouter la séquence "en_US.UTF-8/Compose". *ibidem*
 * Transformations : Point souscrit : Alerter sur la confusion des glyphes entre "⸪" U+2E2A, "⸫" U+2E2B, "⸬" U+2E2C. compose-2.yml [1782bca](https://github.com/dispoclavier/nouvel-azerty/commit/1782bcaa2011deaa6f039302de3b2fa4f4b518c9)
 * Personnalisation :
 	* Simplifier le code de la barre d’espace. dispocla.cpp [4c4a106](https://github.com/dispoclavier/nouvel-azerty/commit/4c4a106ff4921c1adae901f0e5e3b6e54a076c47), dispotypes.c [763d8b0](https://github.com/dispoclavier/nouvel-azerty/commit/763d8b0dc11221c335c1375e59f3f28960901cee)
@@ -3912,22 +3912,22 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 * Composition :
 	* Corriger les séquences de "⋶" U+22F6, "⋷" U+22F7, "⋽" U+22FD, "⋾" U+22FE. compose-1.yml [4bd82a7](https://github.com/dispoclavier/nouvel-azerty/commit/4bd82a7cba326cca12e43042fb9977488d522d00)
 	* Résoudre les conflits de "Ƨ" U+01A7 à "ƅ" U+0185 avec "˩" U+02E9 à "˥" U+02E5. compose-1.yml [57c4a09](https://github.com/dispoclavier/nouvel-azerty/commit/57c4a09e0775f80f8c377131c1d3e928e27808a4)
-	* Simplifier la saisie de "˩" U+02E9 à "˥" U+02E5. ibidem
-	* Résoudre le conflit de "🅭" U+1F16D avec "©" U+00A9. ibidem
+	* Simplifier la saisie de "˩" U+02E9 à "˥" U+02E5. *ibidem*
+	* Résoudre le conflit de "🅭" U+1F16D avec "©" U+00A9. *ibidem*
 	* Simplifier la saisie de "🅯" U+1F16F. compose-1.yml [4dab06f](https://github.com/dispoclavier/nouvel-azerty/commit/4dab06f19342b00324d8a92aa1fba4348e31169c)
-	* Simplifier la saisie de "✀" U+2700 à "✄" U+2704. ibidem
+	* Simplifier la saisie de "✀" U+2700 à "✄" U+2704. *ibidem*
 	* Corriger la séquence de "♥️" U+2665. compose-1.yml [b9922dd](https://github.com/dispoclavier/nouvel-azerty/commit/b9922dd39253485c707e4047eb088987e505fea4)
 	* Ôter le sélecteur de variante style émoji de la sortie de "♥" U+2665, "⚡" U+26A1 et "✴" U+2734. compose-1.yml [13eefac](https://github.com/dispoclavier/nouvel-azerty/commit/13eefacd48cf9e73fa36cde0d6e64ce5e32ff667), compose-2.yml [5c9eec9](https://github.com/dispoclavier/nouvel-azerty/commit/5c9eec960f100518f62b3c62e2a094473719fae1), [48372c5](https://github.com/dispoclavier/nouvel-azerty/commit/48372c506def69f974704d75084bcbdf6f3163bb)
 	* Corriger les séquences de "‖" U+2016, "⃛" U+20DB, "⃜" U+20DC, "⇇" U+21C7, "⇇" U+21C7, "⇈" U+21C8, "⇉" U+21C9, "⇊" U+21CA, "⇶" U+21F6, "√" U+221A, "∛" U+221B, "∜" U+221C, "∬" U+222C, "∭" U+222D, "∯" U+222F, "∰" U+2230, "⋐" U+22D0, "⋑" U+22D1, "⋒" U+22D2, "⋓" U+22D3, "♠" U+2660, "♡" U+2661, "⟁" U+27C1, "⦀" U+2980, "⧈" U+29C8, "⧉" U+29C9, "⧻" U+29FB, "⨌" U+2A0C, "⩎" U+2A4E, "⩏" U+2A4F, "⩓" U+2A53, "⩔" U+2A54, "⪡" U+2AA1, "⪢" U+2AA2, "⪣" U+2AA3, "⫷" U+2AF7, "⫸" U+2AF8, "⬱" U+2B31. compose-1.yml [0ef0194](https://github.com/dispoclavier/nouvel-azerty/commit/0ef019419172a2b22b343a75241cda914335eca4)
-	* Simplifier la saisie de "★" U+2605, "☆" U+2606, "♀" U+2640, "♂" U+2642. ibidem
+	* Simplifier la saisie de "★" U+2605, "☆" U+2606, "♀" U+2640, "♂" U+2642. *ibidem*
 	* Corriger les séquences de  "⃮" U+20EE, "⃯" U+20EF, "ℏ" U+210F, "ℼ" U+213C, "ℽ" U+213D, "ℾ" U+213E, "ℿ" U+213F, "⨋" U+2A0B. compose-1.yml [ce4c440](https://github.com/dispoclavier/nouvel-azerty/commit/ce4c440827307ba04b20e9e75b14b5a288bc2eda)
-	* Simplifier la saisie de "⃓" U+20D3, "⃚" U+20DA, "⃬" U+20EC, "⃭" U+20ED, "℩" U+2129, "⅀" U+2140. ibidem
-	* Compléter la séquence de "ẞ" U+1E9E par "S" majuscule suivi du "s" minuscule. ibidem
+	* Simplifier la saisie de "⃓" U+20D3, "⃚" U+20DA, "⃬" U+20EC, "⃭" U+20ED, "℩" U+2129, "⅀" U+2140. *ibidem*
+	* Compléter la séquence de "ẞ" U+1E9E par "S" majuscule suivi du "s" minuscule. *ibidem*
 	* Corriger les séquences de "↯" U+21AF, "↶" U+21B6, "↷" U+21B7, "⤸" U+2938, "⤻" U+293B, "⦔" U+2994. compose-1.yml [196fa3b](https://github.com/dispoclavier/nouvel-azerty/commit/196fa3bc630eb9f1e587a654a653970944516dc6)
-	* Simplifier la saisie de "⦓" U+2993. ibidem
+	* Simplifier la saisie de "⦓" U+2993. *ibidem*
 * Transformations :
 	* Accent circonflexe : Désactiver l’équivalent en composition des chiffres en exposant à cause du conflit entre "³" U+00B3 et "❤" U+2764. compose-2.yml [3cf1d35](https://github.com/dispoclavier/nouvel-azerty/commit/3cf1d35f46b3c380e05deb33fdd0078545931bb0), [7e0b9ce](https://github.com/dispoclavier/nouvel-azerty/commit/7e0b9ce9db86588ebe67c9056a5f33dc302d7004)
-	* Hatchek : Désactiver l’équivalent en composition des chiffres en indice à cause du conflit entre "³" U+00B3 et "❤" U+2764, pour la cohérence avec la touche morte accent circonflexe. ibidem
+	* Hatchek : Désactiver l’équivalent en composition des chiffres en indice à cause du conflit entre "³" U+00B3 et "❤" U+2764, pour la cohérence avec la touche morte accent circonflexe. *ibidem*
 
 ## 1.0.4 (2023-07-30)
 
@@ -3937,19 +3937,19 @@ Version 2.0 due à la nécessité de redonder en AltGr le symbole euro, de redis
 	* Groupes des symboles :
 		* Permuter les symboles "⊳" U+22B3 et "⊲" U+22B2 ainsi que "⊢" U+22A2 et "⊣" U+22A3. compose-2.yml [aa77809](https://github.com/dispoclavier/nouvel-azerty/commit/aa77809a03a69eb462cec0d540f6d4dd76b79ab0)
 		* Remplacer "∁" U+2201 par "⟂" U+27C2. compose-2.yml [13c46b3](https://github.com/dispoclavier/nouvel-azerty/commit/13c46b3783638c6ad6d7c1c62cf3606b071e29cc), [77a281f](https://github.com/dispoclavier/nouvel-azerty/commit/77a281f994ad25cd1e9bb8928eae881596702292), [cae6903](https://github.com/dispoclavier/nouvel-azerty/commit/cae6903280ed2105c27422d9c6524ade4c229cbd)
-		* Permuter "ː" U+02D0 et "ˑ" U+02D1. ibidem
-		* Réarranger "⊢" U+22A2, "⊣" U+22A3, "⊥" U+22A5, "⊤" U+22A4. ibidem
-		* Déplacer "⋱" U+22F1, "⋰" U+22F0. ibidem
-		* Dupliquer "꞉" U+A789. ibidem
+		* Permuter "ː" U+02D0 et "ˑ" U+02D1. *ibidem*
+		* Réarranger "⊢" U+22A2, "⊣" U+22A3, "⊥" U+22A5, "⊤" U+22A4. *ibidem*
+		* Déplacer "⋱" U+22F1, "⋰" U+22F0. *ibidem*
+		* Dupliquer "꞉" U+A789. *ibidem*
 	* Double accent aigu : Supprimer la touche morte virtuelle en double frappe. compose-1.yml [7c66f9e](https://github.com/dispoclavier/nouvel-azerty/commit/7c66f9eb00175be161f15b57997652efaa9c2b02)
-	* Tilde : Redonder sur la perluète le diacritique souscrit. ibidem
+	* Tilde : Redonder sur la perluète le diacritique souscrit. *ibidem*
 	* Accent aigu :
 		* Supprimer la touche morte virtuelle en double frappe. compose-1.yml [90ca4fe](https://github.com/dispoclavier/nouvel-azerty/commit/90ca4fed7741528d890334352e807042e3e5798f)
 		* Déplacer sur la perluète le diacritique combinant supplémentaire. compose-1.yml [f4c1ef6](https://github.com/dispoclavier/nouvel-azerty/commit/f4c1ef6fc90d712606d9ed9b6cd6771b5def6ef0)
 	* Brève inversée : Redonder sur la perluète le diacritique souscrit. compose-1.yml [7c66f9e](https://github.com/dispoclavier/nouvel-azerty/commit/7c66f9eb00175be161f15b57997652efaa9c2b02)
-	* Brève : Redonder sur la perluète le diacritique souscrit. ibidem
+	* Brève : Redonder sur la perluète le diacritique souscrit. *ibidem*
 	* Accent circonflexe : Redonder sur la perluète le diacritique souscrit. compose-2.yml [0e3eee2](https://github.com/dispoclavier/nouvel-azerty/commit/0e3eee23ef25fa529643e8a8c64ec360e4777bc7)
-	* Hatchek : Redonder sur la perluète le diacritique souscrit. ibidem
+	* Hatchek : Redonder sur la perluète le diacritique souscrit. *ibidem*
 	* Accent grave :
 		* Supprimer les touches mortes virtuelles à partir de la triple frappe. compose-1.yml [bef37b4](https://github.com/dispoclavier/nouvel-azerty/commit/bef37b451007ca6ea93b4961eb8eebf7901ba7b7)
 		* Déplacer sur la perluète le diacritique combinant supplémentaire. compose-1.yml [f4c1ef6](https://github.com/dispoclavier/nouvel-azerty/commit/f4c1ef6fc90d712606d9ed9b6cd6771b5def6ef0)
