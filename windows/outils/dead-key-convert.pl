@@ -5,7 +5,7 @@
 # 2025-12-23T0450+0100
 # 2025-12-31T1259+0100
 # 2026-03-16T1433+0100
-# 2026-12-16T1803+0100
+# 2026-12-25T2046+0100
 # = last modified
 #
 # This “dead key converter” generates DEADTRANS macro calls for Windows and is
@@ -540,7 +540,7 @@ my @virtual_dead_characters = (
 	'<!circumflex><!tilde>➔1EAB',#<dead_circumflex><dead_tilde>
 	'<!currency><!abovering>➔2232',#<dead_currency><dead_abovering>
 	'<!currency><!cedilla>➔20B5',#<dead_currency><dead_cedilla>
-	'<!currency><!currency>➔09F2',#<dead_currency><dead_currency>
+	'<!currency><!currency>➔20AC',#<dead_currency><dead_currency>
 	'<!diaeresis><!abovering>➔00A8',#<dead_diaeresis><dead_abovering>
 	'<!diaeresis><!acute>➔1E2F',#<dead_diaeresis><dead_acute>
 	'<!diaeresis><!caron>➔01DA',#<dead_diaeresis><dead_caron>

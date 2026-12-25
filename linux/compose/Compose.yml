@@ -1,5 +1,5 @@
 # START_additions_XCompose_Dispoclavier (please do not edit this keyword - ne pas modifier ce mot-clé s.v.p.)
-#                       Date: 2026-12-23T2322+0100
+#                       Date: 2026-12-25T2132+0100
 #                    Version: See #=# Output of version number
 <UEFA0>                     : "version 7.1.0+30" # See #_# End of line comments
 #       Operating file name*: .XCompose or Compose
@@ -1012,31 +1012,31 @@
 #   convenience.
 #   See #_# End of line comments
 #
-#<UEFA1> : "Français France disposition de clavier semi-automatique – kbfrFRs " #
+#UEFA1> : "Français France disposition de clavier semi-automatique – kbfrFRs " #
 <UEFA1> : "AZERTY CDS retouché – kbfrFRs " #
-#<UEFA2> : "Breton et français disposition de clavier semi-automatique – kbbrFRs " #
+#UEFA2> : "Breton et français disposition de clavier semi-automatique – kbbrFRs " #
 <UEFA2> : "Breton AZERTY CDS – kbbrFRs " #
-#<UEFA3> : "Polynésie française disposition de clavier semi-automatique – kbfrPFs " #
+#UEFA3> : "Polynésie française disposition de clavier semi-automatique – kbfrPFs " #
 <UEFA3> : "Polynésie française AZERTY CDS – kbfrPFs " #
-#<UEFA4> : "Afrique francophone disposition de clavier semi-automatique – kbfrAFs " #
+#UEFA4> : "Afrique francophone disposition de clavier semi-automatique – kbfrAFs " #
 <UEFA4> : "Afrique francophone AZERTY CDS – kbfrAFs " #
-#<UEFA5> : "Français Belgique disposition de clavier semi-automatique – kbfrBEs " #
+#UEFA5> : "Français Belgique disposition de clavier semi-automatique – kbfrBEs " #
 <UEFA5> : "Français Belgique AZERTY CDS – kbfrBEs " #
-#<UEFA6> : "Canadien multilingue disposition de clavier semi-automatique – kbfrCAms " #
+#UEFA6> : "Canadien multilingue disposition de clavier semi-automatique – kbfrCAms " #
 <UEFA6> : "Canadien multilingue semi-automatique – kbfrCAms " #
-#<UEFA7> : "Français Canada disposition de clavier semi-automatique – kbfrCAs " #
+#UEFA7> : "Français Canada disposition de clavier semi-automatique – kbfrCAs " #
 <UEFA7> : "Français Canada semi-automatique – kbfrCAs " #
-#<UEFA8> : "Français Suisse disposition de clavier semi-automatique – kbfrCHs " #
+#UEFA8> : "Français Suisse disposition de clavier semi-automatique – kbfrCHs " #
 <UEFA8> : "Français Suisse semi-automatique – kbfrCHs " #
-#<UEFA9> : "Français France disposition de clavier semi-automatique redisposée – kbfrFRr " #
+#UEFA9> : "Français France disposition de clavier semi-automatique redisposée – kbfrFRr " #
 <UEFA9> : "AZERTY CDS redisposé – kbfrFRr " #
-#<UEFAA> : "Breton et français disposition de clavier semi-automatique redisposée – kbbrFRr " #
+#UEFAA> : "Breton et français disposition de clavier semi-automatique redisposée – kbbrFRr " #
 <UEFAA> : "Breton AZERTY CDS redisposé – kbbrFRr " #
-#<UEFAB> : "Polynésie française disposition de clavier semi-automatique redisposée – kbfrPFr " #
+#UEFAB> : "Polynésie française disposition de clavier semi-automatique redisposée – kbfrPFr " #
 <UEFAB> : "Polynésie française AZERTY CDS redisposé – kbfrPFr " #
-#<UEFAC> : "Afrique francophone disposition de clavier semi-automatique redisposée – kbfrAFr " #
+#UEFAC> : "Afrique francophone disposition de clavier semi-automatique redisposée – kbfrAFr " #
 <UEFAC> : "Afrique francophone AZERTY CDS redisposé – kbfrAFr " #
-#<UEFAD> : "Français disposition de clavier déboguée complétée semi-automatique – kbfrcds" #
+#UEFAD> : "Français disposition de clavier déboguée complétée semi-automatique – kbfrcds" #
 <UEFAD> : "AZERTY CDS – kbfrcds" #
 <UEFAE> : "" #
 <UEFAF> : "" #
@@ -1099,15 +1099,6 @@
 #   https://github.com/dispoclavier/azerty-cds/blob/main/linux/compose/compose-2.yml
 #   https://github.com/dispoclavier/azerty-cds/blob/main/linux/compose/compose-3.yml
 #
-#
-#_# Windows-specific output
-#
-#   Lines starting with "#@" provide Windows-specific alternative output, as
-#   this file is also the source code for the XCompose-to-C transpiler and for
-#   dead key and multikey HTML tables.
-#   See #=# Notes about documentation
-#   See windows/outils/dead-key-convert.pl
-#
 #   Digits and basic ASCII mathematical operators in cross-platform compatible
 #   sequences need to be duplicated with their XKB keypad equivalents.
 #   See #^# Alt code emulation
@@ -1131,6 +1122,94 @@
 #   On comment lines without a URL, column 80 is usually empty (except for
 #   commented-out sequences), as comments are not longer than 75 characters
 #   (plus the leading "#   ").
+#
+#
+#_# Windows-specific output
+#
+#   Lines starting with "#@" provide Windows-specific alternative output, as
+#   this file is also the source code for the XCompose-to-C transpiler and for
+#   dead key and multikey HTML tables.
+#   See #=# Notes about documentation
+#   See windows/outils/dead-key-convert.pl
+#
+#   High surrogates need to be supported separately on Windows, where a
+#   misdesigned DEADTRANS macro is unable to support surrogate pairs of SMP
+#   characters in one go, and end-users need to mitigate the operating system’s
+#   defect by entering every single surrogate on their own.
+#
+#   As a consequence, the transpiled dead key data supports only the low
+#   surrogates, whereas an input method for the required high surrogates is
+#   defined in the keyboard layout C sources.
+#   See windows/kbdeadtrans.c
+#
+#   These are mirrored here to be included in the conflictlessness check, but
+#   ‹U200B› conflicts by design and is therefore commented out.
+#   See #_# Conflictlessness check
+#
+#
+#dead_abovedot>                                                                            <U200B> : UD837 # High surrogate for Latin
+<dead_abovedot>                                                                            <U26AA> : UD837 #   idem for AZERTY CDS "⚪" (D09_3)
+#UEFD3>                                                                                    <U200B> : UD837 # High surrogate for Latin
+<UEFD3>                                                                                    <U01EB> : UD837 #   idem for AZERTY CDS "ǫ" (C09_4)
+#dead_abovering>                                                                           <U200B> : UD837 # High surrogate for Latin
+<dead_abovering>                                                                          <oslash> : UD837 #   idem for AZERTY CDS "ø" (B01_4)
+#dead_acute>                                                                               <U200B> : UD83D # High surrogate for ornamental quotation marks
+<dead_acute>                                                                              <otilde> : UD83D #   idem for AZERTY CDS "õ" (E02_3)
+#UEFD8>                                                                                    <U200B> : UD837 # High surrogate for Latin
+<UEFD8>                                                                                    <U01A1> : UD837 #   idem for AZERTY CDS "ơ" (C06_4)
+#dead_belowcomma>                                                                          <U200B> : UD837 # High surrogate for Latin
+<dead_belowcomma>                                                                       <ccedilla> : UD837 #   idem for AZERTY CDS "ç" (B07_4)
+<dead_belowcomma>                                                                          <U2236> : UD837 #   idem for AZERTY CDS "∶" (B09_4)
+#dead_belowdot>                                                                            <U200B> : UD837 # High surrogate for Latin
+<dead_belowdot>                                                                            <U2236> : UD837 #   idem for AZERTY CDS "∶" (B09_4)
+#dead_breve>                                                                               <U200B> : UD833 # High surrogate for Latin
+<dead_breve>                                                                               <U0213> : UD833 #   idem for AZERTY CDS "ȓ" (C03_4)
+#dead_caron>                                                                               <U200B> : UD837 # High surrogate for Latin
+<dead_caron>                                                                               <U2690> : UD837 #   idem for AZERTY CDS "⚐" (B05_4)
+#dead_cedilla>                                                                             <U200B> : UD837 # High surrogate for Latin
+<dead_cedilla>                                                                             <U0219> : UD837 #   idem for AZERTY CDS "ș" (B08_4)
+<dead_circumflex>                                                                          <U021F> : UD837 #   idem for AZERTY CDS "ȟ" (B04_4)
+# <dead_circumflex>                                                                        This dead key is used to hint that a live key outputs a zero-width space.
+# <dead_circumflex>                                                                        Chained with ‹dead_abovering›, this streamlines the circumflex below dead key.
+#dead_currency>                                                                            <U200B> : UD837 # High surrogate for Latin
+<dead_currency>                                                                            <U0250> : UD837 #   idem for AZERTY CDS "ɐ" (D02_4)
+<dead_currency>                                                                            <U1D19> : UD837 #   idem for AZERTY CDS "ᴙ" (D04_4)
+#dead_diaeresis>                                                                           <U200B> : UD83D # High surrogate for ornamental quotation marks
+<dead_diaeresis>                                                                        <sterling> : UD83D #   idem for AZERTY CDS "£" (D12_2)
+#dead_doubleacute>                                                                         <U200B> : UD83D # High surrogate for ornamental quotation marks
+<dead_doubleacute>                                                                        <eacute> : UD83D #   idem for AZERTY CDS "É" (E02_4)
+#UEFD7>                                                                                    <U200B> : UD83C # High surrogate for flag letters, squared letters
+<UEFD7>                                                                                    <U021F> : UD83C #   idem for AZERTY CDS "ȟ" (B04_4)
+#dead_grave>                                                                               <U200B> : UD837 # High surrogate for Latin
+<dead_grave>                                                                           <backslash> : UD837 #   idem for AZERTY CDS "\\" (E08_3)
+#dead_greek>                                                                               <U200B> : UD83C # High surrogate for flag letters, squared letters
+<dead_greek>                                                                           <paragraph> : UD83C #   idem for AZERTY CDS "¶" (D10_3)
+<dead_greek>                                                                               <U1E57> : UD83C #   idem for AZERTY CDS "ṗ" (D08_3)
+#UEFD0>                                                                                    <U200B> : UD835 # High surrogate for mathematical alphanumeric symbols
+<UEFD0>                                                                                 <currency> : UD835 #   idem for AZERTY CDS "¤" (D12_3)
+<UEFD0>                                                                                <paragraph> : UD835 #   idem for AZERTY CDS "¶" (D10_3)
+#dead_hook>                                                                                <U200B> : UD837 # High surrogate for Latin
+<dead_hook>                                                                                <U027D> : UD837 #   idem for AZERTY CDS "ɽ" (D10_4)
+#dead_horn>                                                                                <U200B> : UD837 # High surrogate for Latin
+<dead_horn>                                                                                <U024D> : UD837 #   idem for AZERTY CDS "ɍ" (C05_4)
+#dead_invertedbreve>                                                                       <U200B> : UD837 # High surrogate for Latin
+<dead_invertedbreve>                                                                       <U0115> : UD837 #   idem for AZERTY CDS "ĕ" (C04_4)
+#dead_macron>                                                                              <U200B> : UD837 # High surrogate for Latin
+#dead_ogonek>                                                                              <U200B> : UD837 # High surrogate for Latin
+<dead_ogonek>                                                                              <U1EBB> : UD837 #   idem for AZERTY CDS "ẻ" (C10_4)
+#UEFD4>                                                                                    <U200B> : UD837 # High surrogate for Latin
+<UEFD4>                                                                                    <U0188> : UD837 #   idem for AZERTY CDS "ƈ" (D09_4)
+#UEFD6>                                                                                    <U200B> : UD837 # High surrogate for Latin
+#dead_stroke>                                                                              <U200B> : UD83E # High surrogate for wide-headed arrows
+<dead_stroke>                                                                              <aring> : UD83E #   idem for AZERTY CDS "å" (B02_4)
+#UEFD2>                                                                                    <U200B> : UD837 # High surrogate for Latin
+#UEFD1>                                                                                    <U200B> : UD801 # High surrogate for modifier letters
+<UEFD1>                                                                                    <U2027> : UD801 #   idem for AZERTY CDS "‧" (D02_3)
+#dead_tilde>                                                                               <U200B> : UD837 # High surrogate for Latin
+#UEFD5>                                                                                    <U200B> : UD807 # High surrogate for U+11FB0 "𑾰" LISU LETTER YHA
+<UEFD5>                                                                                   <Eacute> : UD807 #   idem for AZERTY CDS "É" (E02_4)
+#Multi_key>                                                                                <U200B> : UD833 # High surrogate for historic math by multikey
+<Multi_key>                                                                                <U200C> : UD833 #   idem for AZERTY CDS "‌" (B01_3)
 #
 #
 #_# Conflictlessness check
@@ -28195,14 +28274,14 @@
 #   ‹dead_currency› double press
 #   Multikey: ¦$$
 #
-<dead_currency><dead_currency>                                                             <space> : "৲" U09F2 # BENGALI RUPEE MARK
-<Multi_key><dollar><dollar>                                                                <space> : "৲" U09F2 # BENGALI RUPEE MARK
-<dead_currency><dead_currency>                                                             <U200B> : "৲" U09F2 # BENGALI RUPEE MARK
-<Multi_key><dollar><dollar>                                                                <U200B> : "৲" U09F2 # BENGALI RUPEE MARK
-<dead_currency><dead_currency>                                                      <nobreakspace> : "৲" U09F2 # BENGALI RUPEE MARK
-<Multi_key><dollar><dollar>                                                         <nobreakspace> : "৲" U09F2 # BENGALI RUPEE MARK
-<dead_currency><dead_currency>                                                             <U202F> : "৲" U09F2 # BENGALI RUPEE MARK
-<Multi_key><dollar><dollar>                                                                <U202F> : "৲" U09F2 # BENGALI RUPEE MARK
+<dead_currency><dead_currency>                                                             <space> : "€" U20AC # EURO SIGN
+<Multi_key><dollar><dollar>                                                                <space> : "€" U20AC # EURO SIGN
+<dead_currency><dead_currency>                                                             <U200B> : "€" U20AC # EURO SIGN
+<Multi_key><dollar><dollar>                                                                <U200B> : "€" U20AC # EURO SIGN
+<dead_currency><dead_currency>                                                      <nobreakspace> : "€" U20AC # EURO SIGN
+<Multi_key><dollar><dollar>                                                         <nobreakspace> : "€" U20AC # EURO SIGN
+<dead_currency><dead_currency>                                                             <U202F> : "€" U20AC # EURO SIGN
+<Multi_key><dollar><dollar>                                                                <U202F> : "€" U20AC # EURO SIGN
 <dead_currency><dead_currency>                                                            <exclam> : "⹡" U2E61 # INVERTED WIGGLY EXCLAMATION MARK
 <Multi_key><dollar><dollar>                                                               <exclam> : "⹡" U2E61 # INVERTED WIGGLY EXCLAMATION MARK
 <dead_currency><dead_currency>                                                                 <B> : "₿" U20BF # BITCOIN SIGN
@@ -34068,9 +34147,9 @@
 #   placed on the adjacent keys B02_4 and B03_4 (where ‹dead_circumflex› has a
 #   permanent place across both ASCII mode and French mode).
 #
-#   (The ‹dead_circumflex›‹dead_caron› chord conflicts with "≶" U2276 and
-#   "≷" U2277, and the ‹dead_circumflex› *dead_flag ‹UEFD7› chord conflicts
-#   with "⇐" U21D0 and "⪙" U2A99.)
+#   (The ‹dead_circumflex›‹dead_caron› chord multikey equivalents conflict with
+#   "≶" U2276 and "≷" U2277, and the ‹dead_circumflex› *dead_flag ‹UEFD7›
+#   chord multikey equivalents conflict with "⇐" U21D0 and "⪙" U2A99.)
 #
 #
 <dead_circumflex><dead_circumflex><dead_circumflex>                                        <space> : "̭" U032D # COMBINING CIRCUMFLEX ACCENT BELOW
@@ -43320,7 +43399,6 @@
 <Multi_key><numbersign><5>                                                                     <q> : "ꜥ" UA725 # LATIN SMALL LETTER EGYPTOLOGICAL AIN
 <UEFD0><KP_5>                                                                                  <q> : "ꜥ" UA725 # LATIN SMALL LETTER EGYPTOLOGICAL AIN
 <Multi_key><numbersign><KP_5>                                                                  <q> : "ꜥ" UA725 # LATIN SMALL LETTER EGYPTOLOGICAL AIN
-#<UEFD0><5>                                                                                     <R> : "ꭅ" UAB45 # LATIN SMALL LETTER STIRRUP R
 <UEFD0><5>                                                                                     <R> : "꭬" UAB6C # LATIN CAPITAL LETTER SCRIPT R
 <Multi_key><numbersign><5>                                                                     <R> : "꭬" UAB6C # LATIN CAPITAL LETTER SCRIPT R
 <UEFD0><KP_5>                                                                                  <R> : "꭬" UAB6C # LATIN CAPITAL LETTER SCRIPT R

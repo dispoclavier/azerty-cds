@@ -11821,14 +11821,14 @@
 #   ‹dead_currency› double press
 #   Multikey: ¦$$
 #
-<dead_currency><dead_currency>                                                             <space> : "৲" U09F2 # BENGALI RUPEE MARK
-<Multi_key><dollar><dollar>                                                                <space> : "৲" U09F2 # BENGALI RUPEE MARK
-<dead_currency><dead_currency>                                                             <U200B> : "৲" U09F2 # BENGALI RUPEE MARK
-<Multi_key><dollar><dollar>                                                                <U200B> : "৲" U09F2 # BENGALI RUPEE MARK
-<dead_currency><dead_currency>                                                      <nobreakspace> : "৲" U09F2 # BENGALI RUPEE MARK
-<Multi_key><dollar><dollar>                                                         <nobreakspace> : "৲" U09F2 # BENGALI RUPEE MARK
-<dead_currency><dead_currency>                                                             <U202F> : "৲" U09F2 # BENGALI RUPEE MARK
-<Multi_key><dollar><dollar>                                                                <U202F> : "৲" U09F2 # BENGALI RUPEE MARK
+<dead_currency><dead_currency>                                                             <space> : "€" U20AC # EURO SIGN
+<Multi_key><dollar><dollar>                                                                <space> : "€" U20AC # EURO SIGN
+<dead_currency><dead_currency>                                                             <U200B> : "€" U20AC # EURO SIGN
+<Multi_key><dollar><dollar>                                                                <U200B> : "€" U20AC # EURO SIGN
+<dead_currency><dead_currency>                                                      <nobreakspace> : "€" U20AC # EURO SIGN
+<Multi_key><dollar><dollar>                                                         <nobreakspace> : "€" U20AC # EURO SIGN
+<dead_currency><dead_currency>                                                             <U202F> : "€" U20AC # EURO SIGN
+<Multi_key><dollar><dollar>                                                                <U202F> : "€" U20AC # EURO SIGN
 <dead_currency><dead_currency>                                                            <exclam> : "⹡" U2E61 # INVERTED WIGGLY EXCLAMATION MARK
 <Multi_key><dollar><dollar>                                                               <exclam> : "⹡" U2E61 # INVERTED WIGGLY EXCLAMATION MARK
 <dead_currency><dead_currency>                                                                 <B> : "₿" U20BF # BITCOIN SIGN

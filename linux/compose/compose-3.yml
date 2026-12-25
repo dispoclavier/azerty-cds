@@ -944,9 +944,9 @@
 #   placed on the adjacent keys B02_4 and B03_4 (where ‹dead_circumflex› has a
 #   permanent place across both ASCII mode and French mode).
 #
-#   (The ‹dead_circumflex›‹dead_caron› chord conflicts with "≶" U2276 and
-#   "≷" U2277, and the ‹dead_circumflex› *dead_flag ‹UEFD7› chord conflicts
-#   with "⇐" U21D0 and "⪙" U2A99.)
+#   (The ‹dead_circumflex›‹dead_caron› chord multikey equivalents conflict with
+#   "≶" U2276 and "≷" U2277, and the ‹dead_circumflex› *dead_flag ‹UEFD7›
+#   chord multikey equivalents conflict with "⇐" U21D0 and "⪙" U2A99.)
 #
 #
 <dead_circumflex><dead_circumflex><dead_circumflex>                                        <space> : "̭" U032D # COMBINING CIRCUMFLEX ACCENT BELOW
@@ -10196,7 +10196,6 @@
 <Multi_key><numbersign><5>                                                                     <q> : "ꜥ" UA725 # LATIN SMALL LETTER EGYPTOLOGICAL AIN
 <UEFD0><KP_5>                                                                                  <q> : "ꜥ" UA725 # LATIN SMALL LETTER EGYPTOLOGICAL AIN
 <Multi_key><numbersign><KP_5>                                                                  <q> : "ꜥ" UA725 # LATIN SMALL LETTER EGYPTOLOGICAL AIN
-#<UEFD0><5>                                                                                     <R> : "ꭅ" UAB45 # LATIN SMALL LETTER STIRRUP R
 <UEFD0><5>                                                                                     <R> : "꭬" UAB6C # LATIN CAPITAL LETTER SCRIPT R
 <Multi_key><numbersign><5>                                                                     <R> : "꭬" UAB6C # LATIN CAPITAL LETTER SCRIPT R
 <UEFD0><KP_5>                                                                                  <R> : "꭬" UAB6C # LATIN CAPITAL LETTER SCRIPT R

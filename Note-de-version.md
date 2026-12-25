@@ -1,10 +1,10 @@
-# 7.1.0-beta.17 (2026-12-19)
+# 7.1.0-beta.18 (2026-12-21)
 
 ## AZERTY CDS
 
 L’AZERTY zéro prise de tête change la vie, pas le clavier : il complète la panoplie tout en s’effaçant discrètement derrière le marquage des touches de l’AZERTY PC. Pour simplifier la dactylographie, pas le français.
 
-L’AZERTY CDS est en beta mais les pilotes sont pleinement fonctionnels (build 7.1.0+28), seule la documentation est en cours de complétion.
+L’AZERTY CDS est en beta mais les pilotes sont pleinement fonctionnels (build 7.1.0+30), seule la documentation est en cours de complétion.
 
 ### L’essentiel en cinq points
 

@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Update                                  7.1.0+30.2 Fri 2026-12-25T2207+0100
 * Update                                  7.1.0+29.2 Mon 2026-12-21T2007+0100
 * Remove "ř" by dead_circumflex           7.1.0+28.0 Thu 2026-12-17T1114+0100
 * Complete and correct sequences          7.1.0+27.0 Wed 2026-12-16T2018+0100
@@ -15,10 +16,10 @@
 * Update                                  7.1.0+23.2 Thu 2026-12-04T0333+0100
 * Update sorting                          7.1.0+23.0 Wed 2026-12-02T2309+0100
 * Update double diacritic base character  7.1.0+22.0 Sat 2026-11-28T1001+0100
-* Debug em dash visibilization            7.1.0+21.0 Fri 2026-11-27T2035+0100
-* Visibilize 4 dashes and minus sign      7.1.0+20.0 Fri 2026-11-27T1708+0100
-* Visibilize zero-width space             7.1.0+19.0 Fri 2026-11-27T0546+0100
-* Visibilize zero-width space             7.1.0+18.0 Thu 2026-11-26T1258+0100
+* Debug em dash hinting feature           7.1.0+21.0 Fri 2026-11-27T2035+0100
+* Hinting feature: 4 dashes & minus sign  7.1.0+20.0 Fri 2026-11-27T1708+0100
+* Hinting feature: zero-width space       7.1.0+19.0 Fri 2026-11-27T0546+0100
+* Hinting feature: zero-width space       7.1.0+18.0 Thu 2026-11-26T1258+0100
 * Update                                  7.1.0+17.0 Thu 2026-11-26T0241+0100
 * Update dead characters and delimiters   7.1.0+16.0 Tue 2026-11-24T2011+0100
 * Update dead characters super/subscript  7.1.0+15.0 Mon 2026-11-23T2048+0100
@@ -74,9 +75,9 @@
 * Add all dead key data as of 6.1.1 here   6.1.2.0.2 Thu 2025-10-30T0103+0100
 * Move dead key data as of 6.1.0.2 here    6.1.2.0.1 Thu 2025-10-30T0054+0100
 * Add partial kbdeadtrans-deadkeys.c       6.1.2.0.0 Wed 2025-10-29T2349+0100
+*______________________________________________________________________________
 *
 * This file is included in kbdeadtrans.c.
-*
 *
 * This is up-to-date and overrides the legacy dead key content.
 *
@@ -245,7 +246,7 @@
 /*<!circumflex><!tilde>                                            */ DEADTRANS( 0x00F5	,0x00EA	,0x1EAB	,0x0001), // Virtual dead key’s intermediate chain link
 /*<!currency><!abovering>                                          */ DEADTRANS( 0x00E5	,0x00A4	,0x2232	,0x0001), // Virtual dead key’s intermediate chain link
 /*<!currency><!cedilla>                                            */ DEADTRANS( 0x00E7	,0x00A4	,0x20B5	,0x0001), // Virtual dead key’s intermediate chain link
-/*<!currency><!currency>                                           */ DEADTRANS( 0x00A4	,0x00A4	,0x09F2	,0x0001), // Virtual dead key’s intermediate chain link
+/*<!currency><!currency>                                           */ DEADTRANS( 0x00A4	,0x00A4	,0x20AC	,0x0001), // Virtual dead key’s intermediate chain link
 /*<!diaeresis><!abovering>                                         */ DEADTRANS( 0x00E5	,0x00EB	,0x00A8	,0x0001), // Virtual dead key’s intermediate chain link
 /*<!diaeresis><!acute>                                             */ DEADTRANS( 0x00E1	,0x00EB	,0x1E2F	,0x0001), // Virtual dead key’s intermediate chain link
 /*<!diaeresis><!caron>                                             */ DEADTRANS( 0x021F	,0x00EB	,0x01DA	,0x0001), // Virtual dead key’s intermediate chain link
@@ -3399,34 +3400,34 @@
 /*<!currency><!abovering>                                          */ DEADTRANS( L'3'	,0x2232	,0x2230	,0x0000), // "3" ➔ "∰" U+2230 VOLUME INTEGRAL
 /*<!currency><!cedilla>                                            */ DEADTRANS( L'C'	,0x20B5	,0x20B5	,0x0000), // "C" ➔ "₵" U+20B5 CEDI SIGN
 /*<!currency><!cedilla>                                            */ DEADTRANS( L'c'	,0x20B5	,0x20B5	,0x0000), // "c" ➔ "₵" U+20B5 CEDI SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( 0x00A4	,0x09F2	,0x00A4	,0x0000), // "¤" ➔ "¤" U+00A4 CURRENCY SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'!'	,0x09F2	,0x2E61	,0x0000), // "!" ➔ "⹡" U+2E61 INVERTED WIGGLY EXCLAMATION MARK
-/*<!currency><!currency>                                           */ DEADTRANS( L'b'	,0x09F2	,0x09F2	,0x0000), // "b" ➔ "৲" U+09F2 BENGALI RUPEE MARK
-/*<!currency><!currency>                                           */ DEADTRANS( L'B'	,0x09F2	,0x20BF	,0x0000), // "B" ➔ "₿" U+20BF BITCOIN SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'C'	,0x09F2	,0x20A2	,0x0000), // "C" ➔ "₢" U+20A2 CRUZEIRO SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'c'	,0x09F2	,0x20B5	,0x0000), // "c" ➔ "₵" U+20B5 CEDI SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'd'	,0x09F2	,0x058F	,0x0000), // "d" ➔ "֏" U+058F ARMENIAN DRAM SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'D'	,0x09F2	,0x20C3	,0x0000), // "D" ➔ "⃃" U+20C3 UAE DIRHAM SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'I'	,0x09F2	,0x20B6	,0x0000), // "I" ➔ "₶" U+20B6 LIVRE TOURNOIS SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'i'	,0x09F2	,0x20B9	,0x0000), // "i" ➔ "₹" U+20B9 INDIAN RUPEE SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'L'	,0x09F2	,0x20BA	,0x0000), // "L" ➔ "₺" U+20BA TURKISH LIRA SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'l'	,0x09F2	,0x20BE	,0x0000), // "l" ➔ "₾" U+20BE LARI SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'm'	,0x09F2	,0x20BB	,0x0000), // "m" ➔ "₻" U+20BB NORDIC MARK SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'M'	,0x09F2	,0x20BC	,0x0000), // "M" ➔ "₼" U+20BC MANAT SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'O'	,0x09F2	,0x20C4	,0x0000), // "O" ➔ "⃄" U+20C4 OMANI RIAL SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'o'	,0x09F2	,0x20C4	,0x0000), // "o" ➔ "⃄" U+20C4 OMANI RIAL SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'P'	,0x09F2	,0x20B1	,0x0000), // "P" ➔ "₱" U+20B1 PESO SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'p'	,0x09F2	,0x20B1	,0x0000), // "p" ➔ "₱" U+20B1 PESO SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'r'	,0x09F2	,0x20BD	,0x0000), // "r" ➔ "₽" U+20BD RUBLE SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'R'	,0x09F2	,0x20C2	,0x0000), // "R" ➔ "⃂" U+20C2 RUFIYAA SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'S'	,0x09F2	,0x20B7	,0x0000), // "S" ➔ "₷" U+20B7 SPESMILO SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L's'	,0x09F2	,0x20C1	,0x0000), // "s" ➔ "⃁" U+20C1 SAUDI RIYAL SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L't'	,0x09F2	,0x0BF9	,0x0000), // "t" ➔ "௹" U+0BF9 TAMIL RUPEE SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( L'T'	,0x09F2	,0x20B8	,0x0000), // "T" ➔ "₸" U+20B8 TENGE SIGN
-/*<!currency><!currency>                                           */ DEADTRANS( 0x00A0	,0x09F2	,0x09F2	,0x0000), // " " ➔ "৲" U+09F2 BENGALI RUPEE MARK
-/*<!currency><!currency>                                           */ DEADTRANS( 0x202F	,0x09F2	,0x09F2	,0x0000), // " " ➔ "৲" U+09F2 BENGALI RUPEE MARK
-/*<!currency><!currency>                                           */ DEADTRANS( L' '	,0x09F2	,0x09F2	,0x0000), // " " ➔ "৲" U+09F2 BENGALI RUPEE MARK
-/*<!currency><!currency>                                           */ DEADTRANS( 0x200B	,0x09F2	,0x09F2	,0x0000), // "​" ➔ "৲" U+09F2 BENGALI RUPEE MARK
+/*<!currency><!currency>                                           */ DEADTRANS( 0x00A4	,0x20AC	,0x00A4	,0x0000), // "¤" ➔ "¤" U+00A4 CURRENCY SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'!'	,0x20AC	,0x2E61	,0x0000), // "!" ➔ "⹡" U+2E61 INVERTED WIGGLY EXCLAMATION MARK
+/*<!currency><!currency>                                           */ DEADTRANS( L'b'	,0x20AC	,0x09F2	,0x0000), // "b" ➔ "৲" U+09F2 BENGALI RUPEE MARK
+/*<!currency><!currency>                                           */ DEADTRANS( L'B'	,0x20AC	,0x20BF	,0x0000), // "B" ➔ "₿" U+20BF BITCOIN SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'C'	,0x20AC	,0x20A2	,0x0000), // "C" ➔ "₢" U+20A2 CRUZEIRO SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'c'	,0x20AC	,0x20B5	,0x0000), // "c" ➔ "₵" U+20B5 CEDI SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'd'	,0x20AC	,0x058F	,0x0000), // "d" ➔ "֏" U+058F ARMENIAN DRAM SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'D'	,0x20AC	,0x20C3	,0x0000), // "D" ➔ "⃃" U+20C3 UAE DIRHAM SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'I'	,0x20AC	,0x20B6	,0x0000), // "I" ➔ "₶" U+20B6 LIVRE TOURNOIS SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'i'	,0x20AC	,0x20B9	,0x0000), // "i" ➔ "₹" U+20B9 INDIAN RUPEE SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'L'	,0x20AC	,0x20BA	,0x0000), // "L" ➔ "₺" U+20BA TURKISH LIRA SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'l'	,0x20AC	,0x20BE	,0x0000), // "l" ➔ "₾" U+20BE LARI SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'm'	,0x20AC	,0x20BB	,0x0000), // "m" ➔ "₻" U+20BB NORDIC MARK SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'M'	,0x20AC	,0x20BC	,0x0000), // "M" ➔ "₼" U+20BC MANAT SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'O'	,0x20AC	,0x20C4	,0x0000), // "O" ➔ "⃄" U+20C4 OMANI RIAL SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'o'	,0x20AC	,0x20C4	,0x0000), // "o" ➔ "⃄" U+20C4 OMANI RIAL SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'P'	,0x20AC	,0x20B1	,0x0000), // "P" ➔ "₱" U+20B1 PESO SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'p'	,0x20AC	,0x20B1	,0x0000), // "p" ➔ "₱" U+20B1 PESO SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'r'	,0x20AC	,0x20BD	,0x0000), // "r" ➔ "₽" U+20BD RUBLE SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'R'	,0x20AC	,0x20C2	,0x0000), // "R" ➔ "⃂" U+20C2 RUFIYAA SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'S'	,0x20AC	,0x20B7	,0x0000), // "S" ➔ "₷" U+20B7 SPESMILO SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L's'	,0x20AC	,0x20C1	,0x0000), // "s" ➔ "⃁" U+20C1 SAUDI RIYAL SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L't'	,0x20AC	,0x0BF9	,0x0000), // "t" ➔ "௹" U+0BF9 TAMIL RUPEE SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L'T'	,0x20AC	,0x20B8	,0x0000), // "T" ➔ "₸" U+20B8 TENGE SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( 0x00A0	,0x20AC	,0x20AC	,0x0000), // " " ➔ "€" U+20AC EURO SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( 0x202F	,0x20AC	,0x20AC	,0x0000), // " " ➔ "€" U+20AC EURO SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( L' '	,0x20AC	,0x20AC	,0x0000), // " " ➔ "€" U+20AC EURO SIGN
+/*<!currency><!currency>                                           */ DEADTRANS( 0x200B	,0x20AC	,0x20AC	,0x0000), // "​" ➔ "€" U+20AC EURO SIGN
 /*<!currency>                                                      */ DEADTRANS( L'!'	,0x00A4	,0x2E60	,0x0000), // "!" ➔ "⹠" U+2E60 WIGGLY EXCLAMATION MARK
 /*<!currency>                                                      */ DEADTRANS( L'0'	,0x00A4	,0x2231	,0x0000), // "0" ➔ "∱" U+2231 CLOCKWISE INTEGRAL
 /*<!currency>                                                      */ DEADTRANS( L'1'	,0x00A4	,0x222B	,0x0000), // "1" ➔ "∫" U+222B INTEGRAL
@@ -10492,10 +10493,10 @@
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'g'	,0x25B3	,0xFE2A	,0x0000), // "g" ➔ "︪" U+FE2A COMBINING TILDE RIGHT HALF BELOW
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'H'	,0x25B3	,0x01C2	,0x0000), // "H" ➔ "ǂ" U+01C2 LATIN LETTER ALVEOLAR CLICK
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'h'	,0x25B3	,0x01C2	,0x0000), // "h" ➔ "ǂ" U+01C2 LATIN LETTER ALVEOLAR CLICK
+/*<!tilde><%braceright>                                            */ DEADTRANS( L'J'	,0x25B3	,0xFE24	,0x0000), // "J" ➔ "︤" U+FE24 COMBINING MACRON LEFT HALF
+/*<!tilde><%braceright>                                            */ DEADTRANS( L'j'	,0x25B3	,0xFE25	,0x0000), // "j" ➔ "︥" U+FE25 COMBINING MACRON RIGHT HALF
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'L'	,0x25B3	,0xFE27	,0x0000), // "L" ➔ "︧" U+FE27 COMBINING LIGATURE LEFT HALF BELOW
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'l'	,0x25B3	,0xFE28	,0x0000), // "l" ➔ "︨" U+FE28 COMBINING LIGATURE RIGHT HALF BELOW
-/*<!tilde><%braceright>                                            */ DEADTRANS( L'M'	,0x25B3	,0xFE24	,0x0000), // "M" ➔ "︤" U+FE24 COMBINING MACRON LEFT HALF
-/*<!tilde><%braceright>                                            */ DEADTRANS( L'm'	,0x25B3	,0xFE25	,0x0000), // "m" ➔ "︥" U+FE25 COMBINING MACRON RIGHT HALF
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'N'	,0x25B3	,0xFE2B	,0x0000), // "N" ➔ "︫" U+FE2B COMBINING MACRON LEFT HALF BELOW
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'n'	,0x25B3	,0xFE2C	,0x0000), // "n" ➔ "︬" U+FE2C COMBINING MACRON RIGHT HALF BELOW
 /*<!tilde><%braceright>                                            */ DEADTRANS( L'O'	,0x25B3	,0x0298	,0x0000), // "O" ➔ "ʘ" U+0298 LATIN LETTER BILABIAL CLICK
