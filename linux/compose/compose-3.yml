@@ -1908,15 +1908,13 @@
 #   See #^# Currency symbols
 #
 #
-#_# Auxiliary characters in FLAG
+#_# Word joiner in FLAG
 #
-#   Auxiliary characters are supported with dead keys in synergy as base
-#   characters. The multikey equivalents without full ASCII would not make
-#   sense, while with full ASCII, most multikey equivalents would conflict with
-#   mathematical symbols and are thus deactivated, as this facility is not
-#   worth screwing up the math.
-#   See #*# HOOK_ABOVE
-#   See #=# Multikey equivalents
+#   The word joiner "⁠" U2060 is supported with ‹dead_circumflex› as a base
+#   character.
+#
+#
+#_# Diacritic in FLAG
 #
 #   The straightforward diacritic "᫨" U1AE8 COMBINING EQUALS SIGN ABOVE is
 #   available since Unicode 17.0. As a spacing counterpart, there is
@@ -1941,8 +1939,6 @@
 <Multi_key><equal>                                                                     <backslash> : "🏴" U1F3F4 # WAVING BLACK FLAG
 <UEFD7>                                                                           <periodcentered> : "🏴" U1F3F4 # WAVING BLACK FLAG
 <Multi_key><equal>                                                                <periodcentered> : "🏴" U1F3F4 # WAVING BLACK FLAG
-<UEFD7>                                                                               <dead_caron> : "‌" U200C # ZERO WIDTH NON-JOINER, cursive non-joiner
-#   Multikey conflicts with "⇒" U21D2, "⪜" U2A9C.                                        <greater> : "‌" U200C # ZERO WIDTH NON-JOINER, cursive non-joiner
 <UEFD7>                                                                          <dead_circumflex> : "⁠" U2060 # WORD JOINER
 #   Multikey conflicts with "⪙" U2A99, "⪛" U2A9B, "⭀" U2B40.                                <less> : "⁠" U2060 # WORD JOINER
 <UEFD7>                                                                                        <0> : "⇕" U21D5 # UP DOWN DOUBLE ARROW

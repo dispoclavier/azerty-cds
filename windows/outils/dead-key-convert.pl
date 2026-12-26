@@ -5,7 +5,7 @@
 # 2025-12-23T0450+0100
 # 2025-12-31T1259+0100
 # 2026-03-16T1433+0100
-# 2026-12-25T2046+0100
+# 2026-12-26T2105+0100
 # = last modified
 #
 # This “dead key converter” generates DEADTRANS macro calls for Windows and is
@@ -17,7 +17,7 @@
 # By courtesy of Alvin Alexander.
 # https://alvinalexander.com/perl/perl-array-sort-sorting-string-case-insensitive/
 # See # Case insensitive sorting
-# See Compose.yml # # Notes for maintenance
+# See Compose.yml #=# Notes for maintenance
 #
 #
 # Dead characters
@@ -41,7 +41,7 @@
 #   comments are specified as optional.
 #   https://www.x.org/releases/X11R7.5/doc/man/man5/Compose.5.html
 #
-# See Compose.yml #   End of line comments
+# See Compose.yml #_# End of line comments
 #
 # Multicharacter output is not processed, due to the defective DEADTRANS macro
 # unable to output more than a single UTF-16 code unit. By contrast, single
@@ -61,22 +61,22 @@
 # intermediate chain. Missing dead key chains are reported in dead-keys.txt and
 # need to be added to @virtual_dead_characters somewhere below the comment line
 # "Intermediate dead key chains".
-# See Compose.yml # # Lenient dead key press
+# See Compose.yml #=# Lenient dead key press
 #
 # Not all chained dead keys are symmetric. As the symmetricity of chained dead
 # keys cannot be assumed and so, cannot be relied upon, dead key chains have a
 # distinctive dead character each one throughout except for the group dead key,
 # where the outcome is predictable and allows for a consistent user experience.
-# See Compose.yml # # Order of mixed dead keys
-# See Compose.yml # # MACRON&DIAERESIS
-# See Compose.yml # # DIAERESIS&MACRON
-# See Compose.yml # # SUPERSCRIPT&TURNED&BREVE
-# See Compose.yml # # SUPERSCRIPT&RETROFLEX_HOOK&BREVE
-# See Compose.yml # # SUPERSCRIPT&BREVE
-# See Compose.yml # # SUPERSCRIPT&BAR
-# See Compose.yml # # SUPERSCRIPT&SUBSCRIPT&BREVE
-# See Compose.yml # # SUBSCRIPT&BREVE
-# See Compose.yml # # SUBSCRIPT&BAR
+# See Compose.yml #=# Order of dead key content lists
+# See Compose.yml #-# MACRON&DIAERESIS
+# See Compose.yml #-# DIAERESIS&MACRON
+# See Compose.yml #-# SUPERSCRIPT&TURNED&BREVE
+# See Compose.yml #-# SUPERSCRIPT&RETROFLEX_HOOK&BREVE
+# See Compose.yml #-# SUPERSCRIPT&BREVE
+# See Compose.yml #-# SUPERSCRIPT&BAR
+# See Compose.yml #-# SUPERSCRIPT&SUBSCRIPT&BREVE
+# See Compose.yml #-# SUBSCRIPT&BREVE
+# See Compose.yml #-# SUBSCRIPT&BAR
 #
 #
 # Greek dead key support
@@ -87,7 +87,7 @@
 # Polytonic Greek was first skipped as off-topic, to alleviate development of
 # premium user experience on Windows. That saved 256 chained dead keys (as well
 # as 1,886 dead key sequences). But support was unlocked on 2025-10-28.
-# See Compose.yml # # End note about polytonic Greek
+# See Compose.yml #=# End note about polytonic Greek
 #
 #
 # Multikey
@@ -157,8 +157,8 @@ my $support_all_multikey_equivalents    = !1;
 # special formatting in the dead key tables, that Compose.yml is the source of.
 # These lines starting with "#@<" are parsed in Compose.yml alongside.
 # https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-5/#G1076
-# See Compose.yml # # Notes about documentation
-# See Compose.yml # # Notes for maintenance
+# See Compose.yml #=# Notes about documentation
+# See Compose.yml #=# Notes for maintenance
 #
 #
 # SMP characters
@@ -210,7 +210,7 @@ my $support_all_multikey_equivalents    = !1;
 # XKB keysyms are converted as needed, without directly using keysymdef.h, and
 # many custom keysyms are added. Furthermore, the Compose.yml file has been set
 # up from scratch without being based on any Compose file found in X11.
-# See Compose.yml Legal note
+# See Compose.yml Legal note:
 #
 # Printing the terminal output both to the console and to a file requires
 # duplicating the print statements.
@@ -346,7 +346,7 @@ sub dekeysym {
 	$keysym =~ s/%at/@/;
 	$keysym =~ s/%bracketleft/[/;
 	$keysym =~ s/%backslash/\\\\/;
-	$keysym =~ s/%baperiodcentered/00B7/;
+	$keysym =~ s/%baperiodcenter/00B7/;
 	$keysym =~ s/%bracketright/]/;
 	$keysym =~ s/%circum/^/;
 	$keysym =~ s/%underscore/_/;
@@ -1640,7 +1640,7 @@ while ( my $line = <INPUT> ) {
 			$line =~ s/<EuroSign>/<\%quotEuroSign>/g;
 			$line =~ s/<section>/<\%excsection>/g;
 			$line =~ s/<rightsinglequotemark>/<\%aprightsingquotmark>/g;
-			$line =~ s/<periodcentered>/<\%baperiodcentered>/g;
+			$line =~ s/<periodcentered>/<\%baperiodcenter>/g;
 			$line =~ s/<ascii(circum|tilde)>/<\%$1>/g;
 			$line =~ s/<numbersign>/<\%hash>/g;
 			$line =~ s/<(ampersand|apostrophe|asterisk|at|backslash|bar|braceleft|braceright|bracketleft|bracketright

@@ -1392,7 +1392,7 @@
 #   See #=# Superscript or subscript signs, symbol, punctuation
 #
 #
-#_# Space base characters in SUPERSCRIPT
+#_# Space base character output in SUPERSCRIPT
 #
 #   Consistently with user expectations, with keyboard layout standards and
 #   with ‹dead_currency›, the diacritic and spacing clone slots are populated
@@ -3985,7 +3985,7 @@
 #   as part of the lenience streamlining the user experience.
 #
 #
-#_# Space base characters in COMBINING_ABOVE
+#_# Space base character output in COMBINING_ABOVE
 #
 #   Consistently with ‹dead_currency› and with double press, the diacritic and
 #   spacing clone slots are populated with the iconic "⇑" U21D1.
@@ -8815,17 +8815,6 @@
 #   https://www.unicode.org/L2/L2002/02141-n2419-uralic-phonetic.pdf#page=5
 #
 #
-#_# Diacritics in SUBSCRIPT
-#
-#   This started supporting "⃨" U20E8 COMBINING TRIPLE UNDERDOT when it was
-#   moved in the wake of (temporarily) freeing up groups 1..3 of numbersign,
-#   with the rationale that combining below is lower than the baseline ellipsis
-#   (that is on live key except in ASCII mode), and that this character has
-#   other input methods, too.
-#   See #*# DOT_BELOW
-#   See #=# C01 numbersign
-#
-#
 #_# Math symbols in SUBSCRIPT
 #
 #   The subscript parentheses "₍" U208D, "₎" U208E are yielded intuitively by
@@ -8837,7 +8826,7 @@
 #   See #=# Superscript or subscript signs, symbol, punctuation
 #
 #
-#_# Space base characters in SUBSCRIPT
+#_# Space base character output in SUBSCRIPT
 #
 #   Consistently with ‹dead_currency›, the diacritic and spacing clone slots
 #   are populated with the iconic "↓" U2193 matching this dead key’s Windows
@@ -8866,8 +8855,6 @@
 #   Multikey conflicts with "ᴌ" U1D0C, "▽" U25BD, "▿" U25BF, "◢" U25E2, "◿" U25FF, […]     <slash> : "⁄" U2044 # FRACTION SLASH
 <UEFD2>                                                                                    <equal> : "₌" U208C # SUBSCRIPT EQUALS SIGN
 <Multi_key><underscore>                                                                    <equal> : "₌" U208C # SUBSCRIPT EQUALS SIGN
-<UEFD2>                                                                                 <ellipsis> : "⃨" U20E8 # COMBINING TRIPLE UNDERDOT
-<Multi_key><underscore>                                                                 <ellipsis> : "⃨" U20E8 # COMBINING TRIPLE UNDERDOT
 <UEFD2>                                                                                        <0> : "₀" U2080 # SUBSCRIPT ZERO
 <Multi_key><underscore>                                                                        <0> : "₀" U2080 # SUBSCRIPT ZERO
 <UEFD2>                                                                                     <KP_0> : "₀" U2080 # SUBSCRIPT ZERO
@@ -9399,6 +9386,18 @@
 #   See #^# COMBINING_ABOVE
 #
 #
+#_# Ellipsis in COMBINING_BELOW
+#
+#   The "⃨" U20E8 COMBINING TRIPLE UNDERDOT was supported in SUBSCRIPT in the
+#   wake of freeing up groups 1..3 of numbersign, but it moved here where it
+#   belongs since ‹ellipsis› in *dead_subscript ‹UEFD2› is required for the
+#   dead-key-based high surrogate input method.
+#   See #_# Lone high surrogates
+#
+#   "⃨" U20E8 is also in ‹dead_belowdot› double press.
+#   See #^# VERTICAL_LINE_BELOW
+#
+#
 #_# Vertical lines in COMBINING_BELOW
 #
 #   Single and double vertical lines below use apostrophe and quotedbl and
@@ -9503,7 +9502,7 @@
 #   https://www.unicode.org/L2/L2014/14169r-dialect-latin.pdf
 #
 #
-#_# Space base characters in COMBINING_BELOW
+#_# Space base character output in COMBINING_BELOW
 #
 #   Consistently with ‹dead_superscript› double press, the diacritic and
 #   spacing clone slots are populated with the iconic "⇓" U21D3.
@@ -9560,6 +9559,8 @@
 <Multi_key><underscore><underscore>                                                        <equal> : "‗" U2017 # DOUBLE LOW LINE
 <UEFD2><UEFD2>                                                                            <period> : "᪺" U1ABA # COMBINING STRONG CENTRALIZATION STROKE BELOW
 <Multi_key><underscore><underscore>                                                       <period> : "᪺" U1ABA # COMBINING STRONG CENTRALIZATION STROKE BELOW
+<UEFD2><UEFD2>                                                                          <ellipsis> : "⃨" U20E8 # COMBINING TRIPLE UNDERDOT
+<Multi_key><underscore><underscore>                                                     <ellipsis> : "⃨" U20E8 # COMBINING TRIPLE UNDERDOT
 <UEFD2><UEFD2>                                                                                 <1> : "᪽" U1ABD # COMBINING PARENTHESES BELOW
 <Multi_key><underscore><underscore>                                                            <1> : "᪽" U1ABD # COMBINING PARENTHESES BELOW
 <UEFD2><UEFD2>                                                                              <KP_1> : "᪽" U1ABD # COMBINING PARENTHESES BELOW
@@ -11947,7 +11948,6 @@
 #   By lack of a spacing clone of the inverted breve along the lines of what
 #   has been done for the breve, "꭛" UAB5B is used in this position.
 #   See "˘" U02D8 # BREVE
-#   See #-# BREVE&INVERTED_BREVE
 #
 #
 <dead_invertedbreve>                                                                       <space> : "̑" U0311 # COMBINING INVERTED BREVE
@@ -12198,8 +12198,10 @@
 <Multi_key><parenright>                                                                   <dollar> : "͝" U035D # COMBINING DOUBLE BREVE
 <dead_breve>                                                                            <asterisk> : "⁕" U2055 # FLOWER PUNCTUATION MARK
 <Multi_key><parenright>                                                                 <asterisk> : "⁕" U2055 # FLOWER PUNCTUATION MARK
+<dead_breve>                                                                           <parenleft> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
+#   Multikey conflicts with "≍" U224D, "≭" U226D.                                      <parenleft> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
 <dead_breve>                                                                              <period> : "̐" U0310 # COMBINING CANDRABINDU
-#   Multikey conflicts with this character’s support in #=# BREVE&DOT_ABOVE               <period> : "̐" U0310 # COMBINING CANDRABINDU
+#   Multikey conflicts with this character’s support in #-# BREVE&DOT_ABOVE               <period> : "̐" U0310 # COMBINING CANDRABINDU
 <dead_breve>                                                                                   <A> : "Ă" U0102 # LATIN CAPITAL LETTER A WITH BREVE
 <Multi_key><parenright>                                                                        <A> : "Ă" U0102 # LATIN CAPITAL LETTER A WITH BREVE
 <dead_breve>                                                                                   <a> : "ă" U0103 # LATIN SMALL LETTER A WITH BREVE
@@ -12321,31 +12323,6 @@
 <Multi_key><braceright><parenright><braceright>                                                <l> : "𝼓" U1DF13 # LATIN SMALL LETTER L WITH BELT AND PALATAL HOOK
 <UEFD4><UEFD4><dead_breve>                                                                     <l> : "𝼓" U1DF13 # LATIN SMALL LETTER L WITH BELT AND PALATAL HOOK
 <Multi_key><braceright><braceright><parenright>                                                <l> : "𝼓" U1DF13 # LATIN SMALL LETTER L WITH BELT AND PALATAL HOOK
-#
-#
-#-# BREVE&INVERTED_BREVE
-#
-#   As this dead key exists for "꭛" UAB5B only, it is streamlined by dropping
-#   the base characters, except for its multikey equivalents.
-#   See #=# Single-character dead keys
-#
-#dead_breve><dead_invertedbreve>                                                           <space> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-<dead_breve><dead_invertedbreve>                                                                   : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-#   Multikey conflicts with "≍" U224D.                                                     <space> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-<dead_invertedbreve><dead_breve>                                                                   : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-#   Multikey conflicts with "≬" U226C.                                                     <space> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-#dead_breve><dead_invertedbreve>                                                           <U200B> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-<Multi_key><parenright><parenleft>                                                         <U200B> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-#dead_invertedbreve><dead_breve>                                                           <U200B> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-<Multi_key><parenleft><parenright>                                                         <U200B> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-#dead_breve><dead_invertedbreve>                                                    <nobreakspace> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-#   Multikey conflicts with "≍" U224D.                                              <nobreakspace> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-#dead_invertedbreve><dead_breve>                                                    <nobreakspace> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-#   Multikey conflicts with "≬" U226C.                                              <nobreakspace> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-#dead_breve><dead_invertedbreve>                                                           <U202F> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-<Multi_key><parenright><parenleft>                                                         <U202F> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-#dead_invertedbreve><dead_breve>                                                           <U202F> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
-<Multi_key><parenleft><parenright>                                                         <U202F> : "꭛" UAB5B # MODIFIER BREVE WITH INVERTED BREVE
 #
 #
 #-# BREVE&HOOK_ABOVE
@@ -13136,13 +13113,13 @@
 #   Multikey: ¦---
 #
 #   This dead key is required to have an intuitive input method for "Ꝉ" UA748,
-#   "ꝉ" UA749, that adds to "Ƚ" U023D, "ƚ" U019A in #dead_bar single press, and
+#   "ꝉ" UA749, that adds to "Ƚ" U023D, "ƚ" U019A in *dead_bar single press, and
 #   "Ⱡ" U2C60, "ⱡ" U2C61 in *dead_bar double press.
 #
 #   This is also a straightforward pick to support the Spanish split letters
-#   new for Unicode 18.0 coming in a baseline set "𝽘" U1DF58, "𝽙" U1DF59 and a
+#   new for Unicode 18.0, coming in a baseline set "𝽘" U1DF58, "𝽙" U1DF59 and a
 #   superscript counterpart "𝿎" U1DFCE, "𝿏" U1DFCF. As a rationale, the split’s
-#   horizontality makes it look close to a bold negative bar.
+#   centered horizontal position makes it look close to a bold negative bar.
 #
 #   "—" U2014 EM DASH could be supported in this high bar dead key to get the
 #   closest possible to sideways-compatibility with en_US.UTF-8/Compose, given
@@ -15517,14 +15494,6 @@
 #   rightsinglequotemark as a shortcut.
 #   See #^# OGONEK_ABOVE
 #
-#   This supports the keycap diacritic  "⃣" U20E3 with *dead_abovehook UEFD3 as
-#   a base character, and a mnemonic based on the brackets pair. The multikey
-#   equivalent without full ASCII does not make sense, while with full ASCII,
-#   the multikey equivalent would conflict with mathematical symbols and is
-#   thus deactivated, as this facility is not worth screwing up the math.
-#   See #*# HOOK_ABOVE
-#   See #=# Multikey equivalents
-#
 #
 #_# Shortcuts in OGONEK
 #
@@ -15544,8 +15513,6 @@
 #   Multikey conflicts with "Ą́", "ą́", "Ę́", "ę́", "Į́", "į̇́", "Ų́", "ų́", […]      <apostrophe> : "᷎" U1DCE # COMBINING OGONEK ABOVE
 <dead_ogonek>                                                               <rightsinglequotemark> : "᷎" U1DCE # COMBINING OGONEK ABOVE
 <Multi_key><bracketleft>                                                    <rightsinglequotemark> : "᷎" U1DCE # COMBINING OGONEK ABOVE
-<dead_ogonek>                                                                              <UEFD3> : "⃣" U20E3 # COMBINING ENCLOSING KEYCAP
-#   Multikey conflicts with "□" U25A1, "▯" U25AF, "◻" U25FB, "◽" U25FD, "⟥" U27E5.  <bracketright> : "⃣" U20E3 # COMBINING ENCLOSING KEYCAP
 <dead_ogonek>                                                                                  <0> : "➉" U2789 # DINGBAT CIRCLED SANS-SERIF NUMBER TEN
 <Multi_key><bracketleft>                                                                       <0> : "➉" U2789 # DINGBAT CIRCLED SANS-SERIF NUMBER TEN
 <dead_ogonek>                                                                               <KP_0> : "➉" U2789 # DINGBAT CIRCLED SANS-SERIF NUMBER TEN
@@ -15734,14 +15701,6 @@
 #   semantic drawback.
 #   See #=# Hook, hook above, and retroflex hook
 #
-#   This supports the keycap diacritic  "⃣" U20E3 with dead_ogonek as a base
-#   character, and a mnemonic based on the brackets pair. The multikey
-#   equivalent without full ASCII does not make sense, while with full ASCII,
-#   the multikey equivalent would conflict with mathematical symbols and is
-#   thus deactivated, as this facility is not worth screwing up the math.
-#   See #*# OGONEK
-#   See #=# Multikey equivalents
-#
 #   Digits yield negative sans-serif circled number dingbats as a shortcut.
 #   See #-# CIRCLED_NEGATIVE_SANS
 #
@@ -15760,8 +15719,6 @@
 <Multi_key><bracketright>                                                           <nobreakspace> : "ʾ" U02BE # MODIFIER LETTER RIGHT HALF RING
 <UEFD3>                                                                                    <U202F> : "ʿ" U02BF # MODIFIER LETTER LEFT HALF RING
 <Multi_key><bracketright>                                                                  <U202F> : "ʿ" U02BF # MODIFIER LETTER LEFT HALF RING
-<UEFD3>                                                                              <dead_ogonek> : "⃣" U20E3 # COMBINING ENCLOSING KEYCAP
-#   Multikey conflicts with "□" U25A1, "▯" U25AF, "◻" U25FB, "◽" U25FD, "⟥" U27E5.   <bracketleft> : "⃣" U20E3 # COMBINING ENCLOSING KEYCAP
 <UEFD3>                                                                                        <0> : "➓" U2793 # DINGBAT NEGATIVE CIRCLED SANS-SERIF NUMBER TEN
 <Multi_key><bracketright>                                                                      <0> : "➓" U2793 # DINGBAT NEGATIVE CIRCLED SANS-SERIF NUMBER TEN
 <UEFD3>                                                                                     <KP_0> : "➓" U2793 # DINGBAT NEGATIVE CIRCLED SANS-SERIF NUMBER TEN

@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Add alternative base chars for hi-surr. 7.1.0+31.0 Sat 2026-12-26T1950+0100
 * Add alternative base chars for hi-surr. 7.1.0+30.2 Fri 2026-12-25T1828+0100
 * Re-add "R" for "ê" key emulation        7.1.0+28.0 Thu 2026-12-17T0519+0100
 * Remove unused "ê" key emulation strings 7.1.0+27.0 Wed 2026-12-16T0539+0100
@@ -108,6 +109,9 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 * alternative same-level and neighboring-key base characters are provided too.
 * See //   idem for AZERTY CDS
 *
+* For conflictlessness, this is mirrored in Compose.yml.
+* See Compose.yml #_# Lone high surrogates
+*
 * The number of required high surrogates amounts to eight:
 *
 *     D801, D807,
@@ -134,7 +138,7 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 /*<!dead_abovering>    */ DEADTRANS( 0x200B ,0x00E5 ,0xD837 ,0x0000 ), // High surrogate for Latin
 /*<!dead_abovering>    */ DEADTRANS( 0x00F8 ,0x00E5 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ø" (B01_4)
 /*<!dead_acute>        */ DEADTRANS( 0x200B ,0x00E1 ,0xD83D ,0x0000 ), // High surrogate for ornamental quotation marks
-/*<!dead_acute>        */ DEADTRANS( 0x00F5 ,0x00E1 ,0xD83D ,0x0000 ), //   idem for AZERTY CDS "õ" (E02_3)
+/*<!dead_acute>        */ DEADTRANS( 0x00B3 ,0x00E1 ,0xD83D ,0x0000 ), //   idem for AZERTY CDS "³" (E00_3)
 /*<!dead_bar>          */ DEADTRANS( 0x200B ,0x024D ,0xD837 ,0x0000 ), // High surrogate for Latin
 /*<!dead_bar>          */ DEADTRANS( 0x01A1 ,0x024D ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ơ" (C06_4)
 /*<!dead_belowcomma>   */ DEADTRANS( 0x200B ,0x0219 ,0xD837 ,0x0000 ), // High surrogate for Latin
@@ -142,10 +146,10 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 /*<!dead_belowcomma>   */ DEADTRANS( 0x2236 ,0x0219 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "∶" (B09_4)
 /*<!dead_belowdot>     */ DEADTRANS( 0x200B ,0x1E05 ,0xD837 ,0x0000 ), // High surrogate for Latin
 /*<!dead_belowdot>     */ DEADTRANS( 0x2236 ,0x1E05 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "∶" (B09_4)
-/*<!dead_breve>        */ DEADTRANS( 0x200B ,0x0115 ,0xD833 ,0x0000 ), // High surrogate for Latin
+/*<!dead_breve>        */ DEADTRANS( 0x200B ,0x0115 ,0xD833 ,0x0000 ), // High surrogate for historic mathematical symbols
 /*<!dead_breve>        */ DEADTRANS( 0x0213 ,0x0115 ,0xD833 ,0x0000 ), //   idem for AZERTY CDS "ȓ" (C03_4)
 /*<!dead_caron>        */ DEADTRANS( 0x200B ,0x021F ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_caron>        */ DEADTRANS( 0x2690 ,0x021F ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "⚐" (B05_4)
+/*<!dead_caron>        */ DEADTRANS( 0x00EA ,0x021F ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ê" (B03_4)
 /*<!dead_cedilla>      */ DEADTRANS( 0x200B ,0x00E7 ,0xD837 ,0x0000 ), // High surrogate for Latin
 /*<!dead_cedilla>      */ DEADTRANS( 0x0219 ,0x00E7 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ș" (B08_4)
 /*<!dead_circumflex>   */ DEADTRANS( 0x021F ,0x00EA ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ȟ" (B04_4)
@@ -160,6 +164,7 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 /*<!dead_doubleacute>  */ DEADTRANS( 0x00C9 ,0x0151 ,0xD83D ,0x0000 ), //   idem for AZERTY CDS "É" (E02_4)
 /*<!dead_flag>         */ DEADTRANS( 0x200B ,0x2690 ,0xD83C ,0x0000 ), // High surrogate for flag letters, squared letters
 /*<!dead_flag>         */ DEADTRANS( 0x021F ,0x2690 ,0xD83C ,0x0000 ), //   idem for AZERTY CDS "ȟ" (B04_4)
+/*<!dead_caron>        */ DEADTRANS( 0x2690 ,0x021F ,0xD83C ,0x0000 ), //   idem for AZERTY CDS "⚐" (B05_4)
 /*<!dead_grave>        */ DEADTRANS( 0x200B ,0x00F2 ,0xD837 ,0x0000 ), // High surrogate for Latin
 /*<!dead_grave>        */ DEADTRANS( 0x005C ,0x00F2 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "\\" (E08_3)
 /*<!dead_greek>        */ DEADTRANS( 0x200B ,0x26AA ,0xD83C ,0x0000 ), // High surrogate for flag letters, squared letters
@@ -169,27 +174,33 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 /*<!dead_group>        */ DEADTRANS( 0x00A4 ,0x2460 ,0xD835 ,0x0000 ), //   idem for AZERTY CDS "¤" (D12_3)
 /*<!dead_group>        */ DEADTRANS( 0x00B6 ,0x2460 ,0xD835 ,0x0000 ), //   idem for AZERTY CDS "¶" (D10_3)
 /*<!dead_hook>         */ DEADTRANS( 0x200B ,0x0188 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_hook>         */ DEADTRANS( 0x027D ,0x0188 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ɽ" (D10_4)
+/*<!dead_hook>         */ DEADTRANS( 0xFE0F ,0x0188 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "️" (D08_4)
 /*<!dead_horn>         */ DEADTRANS( 0x200B ,0x01A1 ,0xD837 ,0x0000 ), // High surrogate for Latin
 /*<!dead_horn>         */ DEADTRANS( 0x024D ,0x01A1 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ɍ" (C05_4)
-/*<!dead_invertedbreve>*/ DEADTRANS( 0x200B ,0x0213 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_invertedbreve>*/ DEADTRANS( 0x0115 ,0x0213 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ĕ" (C04_4)
+/*<!dead_invertedbreve>*/ DEADTRANS( 0x200B ,0x0213 ,0xD833 ,0x0000 ), // High surrogate for historic mathematical symbols
+/*<!dead_invertedbreve>*/ DEADTRANS( 0x0115 ,0x0213 ,0xD833 ,0x0000 ), //   idem for AZERTY CDS "ĕ" (C04_4)
 /*<!dead_macron>       */ DEADTRANS( 0x200B ,0x0101 ,0xD837 ,0x0000 ), // High surrogate for Latin
+/*<!dead_macron>       */ DEADTRANS( 0x01A1 ,0x0101 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ơ" (C06_4)
 /*<!dead_ogonek>       */ DEADTRANS( 0x200B ,0x01EB ,0xD837 ,0x0000 ), // High surrogate for Latin
 /*<!dead_ogonek>       */ DEADTRANS( 0x1EBB ,0x01EB ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ẻ" (C10_4)
 /*<!dead_retroflexhook>*/ DEADTRANS( 0x200B ,0x027D ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_retroflexhook>*/ DEADTRANS( 0x0188 ,0x027D ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ƈ" (D09_4)
+/*<!dead_retroflexhook>*/ DEADTRANS( 0xFE0F ,0x027D ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "️" (D08_4)
 /*<!dead_reversed>     */ DEADTRANS( 0x200B ,0x1D19 ,0xD837 ,0x0000 ), // High surrogate for Latin
+/*<!dead_reversed>     */ DEADTRANS( 0x00A4 ,0x1D19 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "¤" (D03_4)
+/*<!dead_reversed>     */ DEADTRANS( 0x2064 ,0x1D19 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "⁤" (D05_4)
 /*<!dead_stroke>       */ DEADTRANS( 0x200B ,0x00F8 ,0xD83E ,0x0000 ), // High surrogate for wide-headed arrows
 /*<!dead_stroke>       */ DEADTRANS( 0x00E5 ,0x00F8 ,0xD83E ,0x0000 ), //   idem for AZERTY CDS "å" (B02_4)
 /*<!dead_subscript>    */ DEADTRANS( 0x200B ,0x2193 ,0xD837 ,0x0000 ), // High surrogate for Latin
+/*<!dead_subscript>    */ DEADTRANS( 0x1E57 ,0x2193 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ṗ" (D08_3)
+/*<!dead_subscript>    */ DEADTRANS( 0x2026 ,0x2193 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "…" (D06_3)
 /*<!dead_superscript>  */ DEADTRANS( 0x200B ,0x2191 ,0xD801 ,0x0000 ), // High surrogate for modifier letters
 /*<!dead_superscript>  */ DEADTRANS( 0x2027 ,0x2191 ,0xD801 ,0x0000 ), //   idem for AZERTY CDS "‧" (D02_3)
 /*<!dead_tilde>        */ DEADTRANS( 0x200B ,0x00F5 ,0xD837 ,0x0000 ), // High surrogate for Latin
+/*<!dead_tilde>        */ DEADTRANS( 0x200B ,0x00F5 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "…" (D06_3)
 /*<!dead_turned>       */ DEADTRANS( 0x200B ,0x0250 ,0xD807 ,0x0000 ), // High surrogate for U+11FB0 "𑾰" LISU LETTER YHA
-/*<!dead_turned>       */ DEADTRANS( 0x00C9 ,0x0250 ,0xD807 ,0x0000 ), //   idem for AZERTY CDS "É" (E02_4)
-/*<!M>                 */ DEADTRANS( 0x200B ,0x00A6 ,0xD833 ,0x0000 ), // High surrogate for historic math by multikey
-/*<!M>                 */ DEADTRANS( 0x200C ,0x00A6 ,0xD833 ,0x0000 ), //   idem for AZERTY CDS "‌" (B01_3)
+/*<!dead_turned>       */ DEADTRANS( 0xFE0E ,0x0250 ,0xD807 ,0x0000 ), //   idem for AZERTY CDS "︎" (D01_4)
+/*<!M> (Multi_key)     */ DEADTRANS( 0x200B ,0x00A6 ,0xD833 ,0x0000 ), // High surrogate for historic mathematical symbols
+/*<!M> (Multi_key)     */ DEADTRANS( 0x200C ,0x00A6 ,0xD833 ,0x0000 ), //   idem for AZERTY CDS "‌" (B01_3)
 
 /*****************************************************************************\
 * Diacriticized letter key emulations

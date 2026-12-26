@@ -1,10 +1,10 @@
-# 7.1.0-beta.18 (2026-12-21)
+# 7.1.0-beta.19 (2026-12-27)
 
 ## AZERTY CDS
 
 L’AZERTY zéro prise de tête change la vie, pas le clavier : il complète la panoplie tout en s’effaçant discrètement derrière le marquage des touches de l’AZERTY PC. Pour simplifier la dactylographie, pas le français.
 
-L’AZERTY CDS est en beta mais les pilotes sont pleinement fonctionnels (build 7.1.0+30), seule la documentation est en cours de complétion.
+L’AZERTY CDS est en beta mais les pilotes sont pleinement fonctionnels (build 7.1.0+31), seule la documentation est en cours de complétion.
 
 ### L’essentiel en cinq points
 
@@ -101,13 +101,11 @@ CDS, c’est *complété, débogué, semi-automatique.* À part cela, la dispos
 
 Une [vue d’ensemble en 2 tableaux synoptiques](https://dispoclavier.com/doc/azerty-cds/) à base du classeur [azerty-cds.ods](https://github.com/dispoclavier/azerty-cds/tree/main/vues/dispositions) est complémentaire des [vues de disposition](https://github.com/dispoclavier/azerty-cds/blob/main/vues/readme.md) et du marquage des touches, 100 % respecté.
 
-Ces images ne sont pas incluses dans le paquet d’installateurs `kbfrcds_AZERTY-CDS_[version+build]_installation.zip` afin de ne pas l’alourdir, car avec les 5 113 séquences de composition et les 7 056 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
+Ces images ne sont pas incluses dans le paquet d’installateurs `kbfrcds_AZERTY-CDS_[version+build]_installation.zip` afin de ne pas l’alourdir, car avec les 5 113 séquences de composition et les 7 052 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
 
 À la place, les quatre images haute définition qui, même compressées, totalisent à elles seules un autre mégaoctet sont disponibles dans `AZERTY-CDS_images.zip`.
 
-Le jour où vous déciderez de découvrir les nouvelles fonctionnalités, vous vous rendrez compte que ça change la vie. De plus, tout cela est gratuit à vie, parce que d’autres – même l’État français, donc vous aussi – ont déjà payé.
-
-L’AZERTY CDS, rétrocompatible, a des variantes retouchées et une variante redisposée, encore plus faciles à utiliser. Certes au prix de quelques disruptions ; mais au moins, la virgule et toutes les lettres du français restent à leurs places, et les grandes ponctuations, sur leurs touches (⟦?,⟧, ⟦.;⟧, ⟦/:⟧, ⟦§!⟧), ou alors elles sont ajoutées à la place de "%" ("« "), "µ" (" »"), "£" (" ›"), et à la place de la touche morte tréma ("‹ "), qui prend la place de "(", qui va sur AltGr + D comme *début,* à côté de ")" sur AltGr + F comme *fin,* laissant sa place sur ⟦°)]⟧ à l’arobase, ainsi encore plus facile à saisir que sur le Mac, et aussi facile que la perluète sur l’AZERTY PC traditionnel et l’AZERTY CDS.
+L’AZERTY CDS, rétrocompatible, existe aussi sous forme de variantes retouchées ou redisposées, encore plus faciles à utiliser. Certes au prix de quelques disruptions comme la touche AltFr pour les ponctuations isolées et pour un pavé numérique graphique ; mais la virgule et toutes les lettres du français restent à leurs places, et les grandes ponctuations, sur leurs touches (⟦?,⟧, ⟦.;⟧, ⟦/:⟧, ⟦§!⟧), ou alors elles sont ajoutées à la place de "%" ("« "), "µ" (" »"), "£" (" ›"), et à la place de la touche morte tréma ("‹ "), qui prend la place de "(", qui va sur AltGr + D comme *début,* à côté de ")" sur AltGr + F comme *fin,* laissant sa place sur ⟦°)]⟧ à l’arobase, ainsi encore plus facile à saisir que sur le Mac, et aussi facile que la perluète sur l’AZERTY PC traditionnel et l’AZERTY CDS.
 
 ### Comment installer l’AZERTY CDS ?
 

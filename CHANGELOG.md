@@ -18,6 +18,35 @@ Prise en charge par touches mortes pour Linux et macOS, des émojis additionnels
 
 Mise à jour pour macOS des dispositions développées pour Windows, portées sous macOS puis sous Linux, rétroportées sous Windows et complétées pour Windows et pour Linux
 
+## 7.1.0-beta.19 (2026-12-27)
+
+* Transformations :
+	* Tilde :
+		* Tilde-et-accolade :
+			* Mettre à jour des caractères de base :
+				* "︤" U+FE24 : de "M" à "J". compose-2.yml [c9cf07f](https://github.com/dispoclavier/azerty-cds/commit/c9cf07fb9a7b3716bc59a9ba3133fb6b3407c949)
+				* "︥" U+FE25 : de "m" à "j". *ibidem*
+	* Indice-ou-petite-capitale :
+		* Supprimer "⃨" U+20E8, qui va dans souscrit.
+		* Souscrit :
+			* Mouvoir ici "⃨" U+20E8, qui était dans indice.
+	* Symbole monétaire :
+		* Symbole monétaire étendu :
+			* Changer le caractère mort de "৲" U+09F2 en "€" U+20AC. dead-key-convert.pl [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89)
+			* Changer la sortie par espace de "¤" U+00A4 en "€" U+20AC pour la distinguer et l’harmoniser avec le caractère mort. compose-2.yml [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89)
+	* Brève :
+		* Mouvoir ici "꭛" U+AB5B, qui est aussi dans brève inversée.
+		* Brève et brève inversée :
+			* Mouvoir "꭛" U+AB5B dans brève.
+			* Supprimer la touche morte.
+	* Ogonek :
+		* Supprimer "⃞" U+20E3, qui est en double frappe de cornu par "]".
+	* Crochet en chef :
+		* Supprimer "⃞" U+20E3, qui est en double frappe de cornu par "]".
+	* Drapeau : Supprimer l’antiliant, qui est sur touche vive.
+	* Sous Windows : Multiplier les caractères morts des demi-codets hauts. kbdeadtrans,c, compose-1.yml [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89)
+* Build : 7.1.0+31
+
 ## 7.1.0-beta.18 (2026-12-21)
 
 * Composition :
@@ -40,7 +69,7 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 	* Corriger les séquences de "꜠" U+A720, "꜡" U+A721. *ibidem*
 * Transformations :
 	* Accent circonflexe :
-		* Redonder "Ɖ" U+0189 par ‹B›, "ɖ" U+0256 par ‹b›, "Ð" U+00D0 par ‹D›, "ð" U+00F0 par ‹d› à la place de "᪰" U+1AB0, qui va par ":" à la place de "…" U+2026, qui est dans tréma par "." ; "Ƒ" U+0191 par ‹F›, "ƒ" U+0192 par ‹f› à la place de "ſ" U+017F, qui est dans tréma par "z" ; "Ɑ" U+2C6D par ‹K›, "ɑ" U+0251 par ‹k›, "Ɛ" U+0190 par ‹X›, "ɛ" U+025B par ‹x›, pour faciliter la saisie de lettres du groupe 1. compose-3.yml [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
+		* Redonder "Ɖ" U+0189 par "B", "ɖ" U+0256 par "b", "Ð" U+00D0 par "D", "ð" U+00F0 par "d" à la place de "᪰" U+1AB0, qui va par ":" à la place de "…" U+2026, qui est dans tréma par "." ; "Ƒ" U+0191 par "F", "ƒ" U+0192 par "f" à la place de "ſ" U+017F, qui est dans tréma par "z" ; "Ɑ" U+2C6D par "K", "ɑ" U+0251 par "k", "Ɛ" U+0190 par "X", "ɛ" U+025B par "x", pour faciliter la saisie de lettres du groupe 1. compose-3.yml [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
 		* Redonder "Ř" U+0158, "ř" U+0159. *ibidem*
 * Build : 7.1.0+27 [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
 
@@ -188,7 +217,9 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 		* Changer le caractère mort de "_" en "↓" U+2193.
 		* Souscrit :
 			* Changer le caractère mort de "‗" U+2017 en "⇓" U+21D3. compose-2 [7cfba74](https://github.com/dispoclavier/azerty-cds/commit/7cfba74c1c560dbe11a5cf169eba8cc5afcff81e)
-			* Mouvoir "̳" U+0333 par "&", "‗" U+2017 par "_". compose-2 [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4)
+			* Changer des caractères de base :
+				* "̳" U+0333 : d’espace en "&". compose-2 [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4)
+				* "‗" U+2017 : d’espace insécable en "_". *ibidem*
 	* Accent circonflexe :
 		* Visibilisation :
 			* Déboguer "·" U+00B7, "‧" U+2027, "⋅" U+22C5. compose-3.yml [11f95e7](https://github.com/dispoclavier/azerty-cds/commit/11f95e755b211d43661cda58cd7176df1c46dd86)
@@ -401,6 +432,10 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 		* Réfléchi et crochet palatal : Ajouter "𝼺" U+1DF3A. compose-2.yml [38d1e63](https://github.com/dispoclavier/azerty-cds/commit/38d1e630ac6eeaa7d888a02d30b1aa48dda22dc6)
 	* Tilde :
 		* Supprimer "—" U+2014 comme caractère de base de "͠" U+0360, qui est par "$". compose-2.yml [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
+		* Tilde-et-accolade :
+			* Mettre à jour des caractères de base :
+				* "︤" U+FE24 : de "M" à "J". compose-2.yml [c9cf07f](https://github.com/dispoclavier/azerty-cds/commit/c9cf07fb9a7b3716bc59a9ba3133fb6b3407c949)
+				* "︥" U+FE25 : de "m" à "j". *ibidem*
 	* Indice-ou-petite-capitale :
 		* Changer le caractère mort de "_" en "↓" U+2193. compose-2 [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4)
 		* Redonder "⁄" U+2044. compose-2.yml [b96a178](https://github.com/dispoclavier/azerty-cds/commit/b96a178ca9f4e57ce3a8199815f3a2a8930e3206)
@@ -411,9 +446,13 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 		* Indice-ou-petite-capitale et crochet palatal : Ajouter "𝼰" U+1DF30. compose-2.yml [faf42af](https://github.com/dispoclavier/azerty-cds/commit/faf42afc24d1e89772b026fe55b94ccb27d7330f), [faf42af](https://github.com/dispoclavier/azerty-cds/commit/faf42afc24d1e89772b026fe55b94ccb27d7330f)
 		* Indice-ou-petite-capitale et rayé : Ajouter "𝽃" U+1DF43. compose-2.yml [38d1e63](https://github.com/dispoclavier/azerty-cds/commit/38d1e630ac6eeaa7d888a02d30b1aa48dda22dc6)
 		* Indice-ou-petite-capitale et macron : Ajouter "ꭆ" U+AB46, qui était dans indice-ou-petite-capitale et crosse. compose-2.yml [dd95946](https://github.com/dispoclavier/azerty-cds/commit/dd95946c3292615e56863b0bf482df1a959d0b5e)
+		* Supprimer "⃨" U+20E8, qui va dans souscrit.
 		* Souscrit :
 			* Changer le caractère mort de "‗" U+2017 en "⇓" U+21D3. compose-2 [7cfba74](https://github.com/dispoclavier/azerty-cds/commit/7cfba74c1c560dbe11a5cf169eba8cc5afcff81e)
-			* Mouvoir "̳" U+0333 par "&", "‗" U+2017 par "=". compose-2 [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4), [42d1f5f](https://github.com/dispoclavier/azerty-cds/commit/42d1f5f0695739058b0a4f67b8e46acc48198ec2)
+			* Changer des caractères de base :
+				* "̳" U+0333 : d’espace en "&". compose-2 [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4)
+				* "‗" U+2017 : d’espace insécable en "_". *ibidem*
+			* Mouvoir ici "⃨" U+20E8, qui était dans indice.
 	* Point en chef :
 		* Groupe 8 : Ajouter "𝚤" U+1D6A4, "𝚥" U+1D6A5. compose-2.yml [4bafcb8](https://github.com/dispoclavier/azerty-cds/commit/4bafcb85dda96a66aee32d34d4fe873f2214425e)
 		* Point en chef et accent aigu : Ajouter "᫟" U+1ADF à la place de "᷁" U+1DC1, qui va par "%". compose-2.yml [5a35ff6](https://github.com/dispoclavier/azerty-cds/commit/5a35ff6105e9c00847d2f36547fe84c8aed09e82)
@@ -446,13 +485,15 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 			* Supprimer "ʄ" U+0284, qui est dans crosse. *ibidem*
 		* Paraphe : Ajouter "𝼷" U+1DF37. compose-2.yml [38d1e63](https://github.com/dispoclavier/azerty-cds/commit/38d1e630ac6eeaa7d888a02d30b1aa48dda22dc6)
 	* Tilde-et-accolade :
-		* Mettre à jour le caractère de base de "︤" U+FE24 de ‹M› vers ‹J›.
-		* Mettre à jour le caractère de base de "︥" U+FE25 de ‹m› vers ‹j›.
+		* Mettre à jour des caractères de base :
+			* "︤" U+FE24 : de "M" à "J". compose-2.yml [c9cf07f](https://github.com/dispoclavier/azerty-cds/commit/c9cf07fb9a7b3716bc59a9ba3133fb6b3407c949)
+			* "︥" U+FE25 : de "m" à "j". *ibidem*
 	* Symbole monétaire :
 		* Ajouter "⹠" U+2E60 par "!". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 		* Symbole monétaire étendu :
-			* Changer la sortie par espace de "¤" U+00A4 en "৲" U+09F2 pour la distinguer et l’harmoniser avec le caractère mort. *ibidem*
-			* Ajouter "⹡" U+2E61 par "!". *ibidem*
+			* Changer le caractère mort de "৲" U+09F2 en "€" U+20AC. dead-key-convert.pl [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89)
+			* Changer la sortie par espace de "¤" U+00A4 en "€" U+20AC pour la distinguer et l’harmoniser avec le caractère mort. compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a), [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89)
+			* Ajouter "⹡" U+2E61 par "!". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 			* Mouvoir "⃁" U+20C1 par "s" à la place de "₷" U+20B7, qui va par "S" à la place laissée par "⃁" U+20C1. compose-2.yml [4bafcb8](https://github.com/dispoclavier/azerty-cds/commit/4bafcb85dda96a66aee32d34d4fe873f2214425e)
 			* Ajouter "⃂" U+20C2 par "R" à la place de "₹" U+20B9, qui va par "i" à la place de "₶" U+20B6, qui est par "I". *ibidem*
 			* Ajouter "⃃" U+20C3 par "D" à la place de "֏" U+058F, qui est par "d". *ibidem*
@@ -464,6 +505,10 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Brève :
 		* Ajouter groupe 1 pour ajouter "𝽚" U+1DF5A par "a". compose-2.yml [0f05e25](https://github.com/dispoclavier/azerty-cds/commit/0f05e25a64c4ce720762eb9517a92cea69e4474f)
 		* Supprimer "—" U+2014 comme caractère de base de "͝" U+035D, qui est par "$". compose-2.yml [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
+		* Mouvoir ici "꭛" U+AB5B, qui est aussi dans brève inversée.
+		* Brève et brève inversée :
+			* Mouvoir "꭛" U+AB5B dans brève.
+			* Supprimer la touche morte.
 		* Brève souscrite :
 			* Supprimer "—" U+2014 comme caractère de base de "͜" U+035C, qui est par "$". *ibidem*
 	* Rayé :
@@ -480,13 +525,18 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 		* Raie haute :
 			* Redonder "†" U+2020. compose-2.yml [5aede36](https://github.com/dispoclavier/azerty-cds/commit/5aede36579ef870a404988c80359e12ffec87ebb), [e1a60a1](https://github.com/dispoclavier/azerty-cds/commit/e1a60a1a8890e680af097e3ca7f4a988f04a4a85)
 			* Ajouter "𝽘" U+1DF58, "𝽙" U+1DF59. compose-2.yml [38d1e63](https://github.com/dispoclavier/azerty-cds/commit/38d1e630ac6eeaa7d888a02d30b1aa48dda22dc6)
-	* Cornu : Ajouter "𝽼" U+1DF7C, "𝽽" U+1DF7D. compose-2.yml [9dc2c0e](https://github.com/dispoclavier/azerty-cds/commit/9dc2c0ee382dda6c9e61d65bc5fd58fc71265bf5)
+	* Cornu :
+		* Ajouter "𝽼" U+1DF7C, "𝽽" U+1DF7D. compose-2.yml [9dc2c0e](https://github.com/dispoclavier/azerty-cds/commit/9dc2c0ee382dda6c9e61d65bc5fd58fc71265bf5)
 	* Macron :
 		* Ajouter "꟢" U+A7E2 à la place de "ꭆ" U+AB46, qui va dans indice-ou-petite-capitale et macron. compose-2.yml [dd95946](https://github.com/dispoclavier/azerty-cds/commit/dd95946c3292615e56863b0bf482df1a959d0b5e)
 		* Ajouter "𝽱" U+1DF71, "𝾀" U+1DF80, "𝾁" U+1DF81 (dans les groupes 2 et 3). compose-2.yml [9dc2c0e](https://github.com/dispoclavier/azerty-cds/commit/9dc2c0ee382dda6c9e61d65bc5fd58fc71265bf5)
 		* Supprimer "—" U+2014 comme caractère de base de "͞" U+035E, qui est par "$". compose-2.yml [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
 		* Macron souscrit :
 			* Supprimer "—" U+2014 comme caractère de base de "͟" U+035F, qui est par "$". *ibidem*
+	* Ogonek :
+		* Supprimer "⃞" U+20E3, qui est en double frappe de cornu par "]".
+	* Crochet en chef :
+		* Supprimer "⃞" U+20E3, qui est en double frappe de cornu par "]".
 	* Barré :
 		* Ajouter "／" U+FF0F par "5". compose-2.yml [8b28bc6](https://github.com/dispoclavier/azerty-cds/commit/8b28bc6f90eab5954f5068bb47f60fd57fc7daff)
 		* Ajouter "𝽡" U+1DF61 (dans le groupe 1). compose-2.yml [49de9f2](https://github.com/dispoclavier/azerty-cds/commit/49de9f2a699de0ec7fe1890acecfec507c98865e)
@@ -496,10 +546,10 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 		* Ajouter "⹢" U+2E62 par "(" à la place de "͑" U+0351, qui va par "'". compose-2.yml [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 		* Ajouter "⹣" U+2E63 par ")" à la place de "͗" U+0357, qui va par "`". *ibidem*
 	* Accent circonflexe :
-		* Redonder "Ɖ" U+0189 par ‹B›, "ɖ" U+0256 par ‹b›, "Ð" U+00D0 par ‹D›, "ð" U+00F0 par ‹d› à la place de "᪰" U+1AB0, qui va par ":" à la place de "…" U+2026, qui est dans tréma par "." ; "Ƒ" U+0191 par ‹F›, "ƒ" U+0192 par ‹f› à la place de "ſ" U+017F, qui est dans tréma par "z" ; "Ɑ" U+2C6D par ‹K›, "ɑ" U+0251 par ‹k›, "Ɛ" U+0190 par ‹X›, "ɛ" U+025B par ‹x›, pour faciliter la saisie de lettres du groupe 1. compose-3.yml [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
+		* Redonder "Ɖ" U+0189 par "B", "ɖ" U+0256 par "b", "Ð" U+00D0 par "D", "ð" U+00F0 par "d" à la place de "᪰" U+1AB0, qui va par ":" à la place de "…" U+2026, qui est dans tréma par "." ; "Ƒ" U+0191 par "F", "ƒ" U+0192 par "f" à la place de "ſ" U+017F, qui est dans tréma par "z" ; "Ɑ" U+2C6D par "K", "ɑ" U+0251 par "k", "Ɛ" U+0190 par "X", "ɛ" U+025B par "x", pour faciliter la saisie de lettres du groupe 1. compose-3.yml [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
 		* Assurer la prise en charge du digramme breton "êr". compose-3.yml [bcc0afa](https://github.com/dispoclavier/azerty-cds/commit/bcc0afa4ddb955c88da77c021afe3b34fdca133c)
 		* Supprimer "—" U+2014 comme caractère de base de "᷍" U+1DCD, qui est par "$". compose-3.yml [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
-		* Visibilisation :
+		* Affichage pour caractères invisibles :
 			* Déboguer "·" U+00B7, "‧" U+2027, "⋅" U+22C5. compose-3.yml [11f95e7](https://github.com/dispoclavier/azerty-cds/commit/11f95e755b211d43661cda58cd7176df1c46dd86)
 			* Corriger les chaînes de sortie pour "·" U+00B7, "‧" U+2027, "⋅" U+22C5, "️" U+FE0F. compose-3.yml [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4)
 			* Ajouter le sélecteur de variante texte "︎" U+EF0E. *ibidem*
@@ -533,6 +583,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 			* Redonder "ʔ" U+0294 par "?". *ibidem*
 			* Redonder "″" U+2033 par "²" U+00B2. compose-3 [5da376c](https://github.com/dispoclavier/azerty-cds/commit/5da376c1ff61c17bf051388871c19f4972c9f720)
 		* Hatchek et accent aigu : Ajouter "᫬" U+1AEC. compose-3.yml [5a35ff6](https://github.com/dispoclavier/azerty-cds/commit/5a35ff6105e9c00847d2f36547fe84c8aed09e82)
+	* Drapeau : Supprimer l’antiliant, qui est sur touche vive.
 	* Accent grave :
 		* Double accent grave : Ajouter "᫮" U+1AEE par "_". *ibidem*
 	* Cédille :
@@ -541,6 +592,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Virgule souscrite :
 		* Virgule en chef : Ajouter "᫰" U+1AF0 par "\"". compose-3.yml [5a35ff6](https://github.com/dispoclavier/azerty-cds/commit/5a35ff6105e9c00847d2f36547fe84c8aed09e82)
 	* Tréma : Corriger le caractère de base de "᫜" U+1ADC de "^" en "`". *ibidem*
+	* Sous Windows : Multiplier les caractères morts des demi-codets hauts. kbdeadtrans.c, compose-1.yml [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89)
 * Installation :
 	* Sous Windows :
 		* Corriger les métadonnées dans les pilotes de disposition. kbbrFRs1.RC, kbbrFRs2.RC, kbfrAFs1.RC, kbfrAFs2.RC, kbfrdcs1.RC, kbfrdcs2.RC, kbfrFRr1.RC, kbfrFRr2.RC, kbfrFRs1.RC, kbfrFRs2.RC, kbfrPFs1.RC, kbfrPFs2.RC [c722026](https://github.com/dispoclavier/azerty-cds/commit/c7220265c0a9197d7b372bc5dfd04c496ca6c454)
@@ -578,11 +630,13 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Renommer ‹ generate-math-table.pl › en ‹ generate-html-tables.pl › [5516128](https://github.com/dispoclavier/azerty-cds/commit/551612836d5b6a2059822f45849b35536b77796f), [cd6a96e](https://github.com/dispoclavier/azerty-cds/commit/cd6a96e09d1b9488036f167e489647a0097692fd)
 	* Déboguer les tailles de fichier pour l’affichage sur GitHub. compose-2.yml, compose-3.yml [fb0a349](https://github.com/dispoclavier/azerty-cds/commit/fb0a34937cd9c038c089b0b786c547b87d6234e3), generate-deadkey-tables.pl [8fd4f48](https://github.com/dispoclavier/azerty-cds/commit/8fd4f48e1029aae695ba34e278de587dc9c83feb)
 	* Corriger les en-têtes des fichiers Compose.yml, compose-1.yml, compose-2.yml, compose-3.yml [1a5de26](https://github.com/dispoclavier/azerty-cds/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
-	* Corriger les annotations (en cours). compose-1.yml [5da376c](https://github.com/dispoclavier/azerty-cds/commit/5da376c1ff61c17bf051388871c19f4972c9f720), [34203c1](https://github.com/dispoclavier/azerty-cds/commit/34203c11c038a471cac45f34e62c8fa09cffce31), compose-1.yml, compose-2.yml, compose-3.yml [d5b94a9](https://github.com/dispoclavier/azerty-cds/commit/d5b94a959ffb440292c117a2d0b6873ebb6f150c), [58b6117](https://github.com/dispoclavier/azerty-cds/commit/58b611775a5c5e06f2c21070d7ce2b18b2d337c9), [11bbecc](https://github.com/dispoclavier/azerty-cds/commit/11bbecc501371c2d13a087658bf67fbb1ca0e2a1), [0ee7ae9](https://github.com/dispoclavier/azerty-cds/commit/0ee7ae99482f553fa53eaf58803e9367a299faea), [96a1bab](https://github.com/dispoclavier/azerty-cds/commit/96a1babe803bde794e8e978d7c942567ab589224)
+	* Corriger les annotations (en cours). compose-1.yml [5da376c](https://github.com/dispoclavier/azerty-cds/commit/5da376c1ff61c17bf051388871c19f4972c9f720), [34203c1](https://github.com/dispoclavier/azerty-cds/commit/34203c11c038a471cac45f34e62c8fa09cffce31), compose-1.yml, compose-2.yml, compose-3.yml [d5b94a9](https://github.com/dispoclavier/azerty-cds/commit/d5b94a959ffb440292c117a2d0b6873ebb6f150c), [58b6117](https://github.com/dispoclavier/azerty-cds/commit/58b611775a5c5e06f2c21070d7ce2b18b2d337c9), [11bbecc](https://github.com/dispoclavier/azerty-cds/commit/11bbecc501371c2d13a087658bf67fbb1ca0e2a1), [0ee7ae9](https://github.com/dispoclavier/azerty-cds/commit/0ee7ae99482f553fa53eaf58803e9367a299faea), [96a1bab](https://github.com/dispoclavier/azerty-cds/commit/96a1babe803bde794e8e978d7c942567ab589224), [c9cf07f](https://github.com/dispoclavier/azerty-cds/commit/c9cf07fb9a7b3716bc59a9ba3133fb6b3407c949), [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89), [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89)
 	* Corriger et mettre à jour des annotations. compose-2.yml [121266d](https://github.com/dispoclavier/azerty-cds/commit/121266d39bcdb174c479f36737a97b2a69af1fd4), [e82e1c5](https://github.com/dispoclavier/azerty-cds/commit/e82e1c58708b2ff6c6b406b9b33f51da9071cf80), compose-3.yml [c722026](https://github.com/dispoclavier/azerty-cds/commit/c7220265c0a9197d7b372bc5dfd04c496ca6c454), [eb35d00](https://github.com/dispoclavier/azerty-cds/commit/eb35d00b1119c9c82cc3f14ca906f81d3580116d), compose-1.yml, compose-2.yml, compose-3.yml [54bc0b9](https://github.com/dispoclavier/azerty-cds/commit/54bc0b967dcdb71bc65b59ee060795c1a0758884), [11f95e7](https://github.com/dispoclavier/azerty-cds/commit/11f95e755b211d43661cda58cd7176df1c46dd86), [204af1b](https://github.com/dispoclavier/azerty-cds/commit/204af1be45c5e0fb3afe300549a9c0e95a08fd00), [8b28bc6](https://github.com/dispoclavier/azerty-cds/commit/8b28bc6f90eab5954f5068bb47f60fd57fc7daff), [959f22c](https://github.com/dispoclavier/azerty-cds/commit/959f22c2ba5e88c1aaa314ab1151841eb5a87227), [c3b1b1f](https://github.com/dispoclavier/azerty-cds/commit/c3b1b1f20fe1d9d142883ece53328171c8789aca), [9ec559c](https://github.com/dispoclavier/azerty-cds/commit/9ec559ca852e85c0793446f4fc8369f487bc80f4), [42d1f5f](https://github.com/dispoclavier/azerty-cds/commit/42d1f5f0695739058b0a4f67b8e46acc48198ec2), [5dbe0b3](https://github.com/dispoclavier/azerty-cds/commit/5dbe0b3f564267c2ec9154a706f31711c0e8c062), [d7b0730](https://github.com/dispoclavier/azerty-cds/commit/d7b0730c8d6005686b649c806d155ebe03b82b7c)
 	* Déboguer, corriger et mettre à jour la note du contenu des touches mortes. linux/compose/readme.md [ee883c0](https://github.com/dispoclavier/azerty-cds/commit/ee883c04381848b3ff1cd3b31aa68fa8a63517f1), [7161591](https://github.com/dispoclavier/azerty-cds/commit/71615916e684caa94cb668b18b05316c0adbbdcb)
-	* Corriger des erreurs que Gemini a trouvées dans le journal des modifications. CHANGELOG.md [72d4b6e](https://github.com/dispoclavier/azerty-cds/commit/72d4b6ee2885855d9bb09b358660322239c36149)
-	* Corriger le journal des modifications. CHANGELOG.md [1f7e36d](https://github.com/dispoclavier/azerty-cds/commit/1f7e36dd0102d8939aa11c348b956208deabd94a), [bad275d](https://github.com/dispoclavier/azerty-cds/commit/bad275df45f67c5f0297155875b0b375267140f2), [4bf7fef](https://github.com/dispoclavier/azerty-cds/commit/4bf7fefce5f2fbb49cf22ffbaddbc370bb88e303), [c47594a](https://github.com/dispoclavier/azerty-cds/commit/c47594a3707da805768ba6703f698eb9ce887d08), [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09), [b68af77](https://github.com/dispoclavier/azerty-cds/commit/b68af77525cefb1b3b53e6ed879d253dfb964669)
+	* Journal des modifications :
+		* Corriger. CHANGELOG.md [1f7e36d](https://github.com/dispoclavier/azerty-cds/commit/1f7e36dd0102d8939aa11c348b956208deabd94a), [bad275d](https://github.com/dispoclavier/azerty-cds/commit/bad275df45f67c5f0297155875b0b375267140f2), [4bf7fef](https://github.com/dispoclavier/azerty-cds/commit/4bf7fefce5f2fbb49cf22ffbaddbc370bb88e303), [c47594a](https://github.com/dispoclavier/azerty-cds/commit/c47594a3707da805768ba6703f698eb9ce887d08), [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09), [b68af77](https://github.com/dispoclavier/azerty-cds/commit/b68af77525cefb1b3b53e6ed879d253dfb964669), [3c72691](https://github.com/dispoclavier/azerty-cds/commit/3c72691ec86e6fd4bf51bfb73f702ed5a3cff8c8)
+		* Corriger des erreurs que Gemini a trouvées. CHANGELOG.md [72d4b6e](https://github.com/dispoclavier/azerty-cds/commit/72d4b6ee2885855d9bb09b358660322239c36149)
+		* Mettre en italique les renvois *ibidem*. CHANGELOG.md [3c72691](https://github.com/dispoclavier/azerty-cds/commit/3c72691ec86e6fd4bf51bfb73f702ed5a3cff8c8)
 * Builds :
 	* 7.1.0+0 [716a58e](https://github.com/dispoclavier/azerty-cds/commit/716a58e5bfe7c57918c3466b5516d0e4cc4f6770)
 	* 7.1.0+1 [268fc12](https://github.com/dispoclavier/azerty-cds/commit/268fc12894b080fb7e8012bf8f1800843a148b11)
@@ -609,11 +663,13 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* 7.1.0+22 [e70aacd](https://github.com/dispoclavier/azerty-cds/commit/e70aacd34788be30b0ee03442a818db6dd35ba09)
 	* 7.1.0+23 [33606a6](https://github.com/dispoclavier/azerty-cds/commit/33606a68356d688007d18f16c3435c6ebe89454a)
 	* 7.1.0+24 [cc5e062](https://github.com/dispoclavier/azerty-cds/commit/cc5e0627db9c11b306e22c8f6bbe908bbc56a0e1)
-	* 7.1.0+25 [5da376c](https://github.com/dispoclavier/azerty-cds/commit/5da376c1ff61c17bf051388871c19f4972c9f720)
+	* 7.1.0+25 [5da376c](https://github.com/dispoclavier/azerty-CDS/commit/5da376c1ff61c17bf051388871c19f4972c9f720)
 	* 7.1.0+26 [bf2adcf](https://github.com/dispoclavier/azerty-cds/commit/bf2adcf9396e3e51f6d7a1147c4807b5ba364608)
-	* 7.1.0+27 [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
+	* 7.1.0+27 [ac3a6a3](https://github.com/dispoclavier/azerty-cds/COMMIT/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
 	* 7.1.0+28 [bcc0afa](https://github.com/dispoclavier/azerty-cds/commit/bcc0afa4ddb955c88da77c021afe3b34fdca133c)
 	* 7.1.0+29 [96a1bab](https://github.com/dispoclavier/azerty-cds/commit/96a1babe803bde794e8e978d7c942567ab589224)
+	* 7.1.0+30 [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89)
+	* 7.1.0+31
 
 ## 7.0.1 (projet)
 
@@ -931,7 +987,7 @@ Correction et simplification du contenu des touches mortes
 Généralisation de raccourcis à touche morte développés sous Windows
 
 * Disposition : AltGr + Échap : Mettre à jour les descripteurs des dispositions de clavier redisposées. compose-1.yml [7af2bd2](https://github.com/dispoclavier/nouvel-azerty/commit/7af2bd29e29e1de1632f99ee40accc923b783cf5)
-*	Transformations :
+* Transformations :
 	* Corriger la mise en forme. compose-2.yml [123f206](https://github.com/dispoclavier/nouvel-azerty/commit/123f20638ccb0ee08dd91779680235d5bf2f2ab8), [958bfa2](https://github.com/dispoclavier/nouvel-azerty/commit/958bfa2b0f937fffefd0555b181cb9c848e79954), [bc92f7f](https://github.com/dispoclavier/nouvel-azerty/commit/bc92f7f55cc0fdb6a33d9a2ff803fc0615553a32), [658a778](https://github.com/dispoclavier/nouvel-azerty/commit/658a77887fed8ce47fe7ef6c6d2c07c3e5909374), [9460077](https://github.com/dispoclavier/nouvel-azerty/commit/94600774a05e019429c5f409324757d24bf3b46f)
 	* Groupes des symboles : Redonder "√" U+221A, "∛" U+221B, "∜" U+221C, "♻" U+267B, "☢" U+2622, "♼" U+267C, "♽" U+267D, "⛯" U+26EF, "♋" U+264B, "⌫" U+232B, "®" U+00AE, "∖" U+2216 par "·" U+00B7. compose-3.yml [7af2bd2](https://github.com/dispoclavier/nouvel-azerty/commit/7af2bd29e29e1de1632f99ee40accc923b783cf5)
 	* Réfléchi : Redonder "ʕ" U+0295 par "q", "Q" à la place de "꟎" U+A7CE, "꟏" U+A7CF, qui vont dans le groupe 1, et le supprimer par "G". compose-2.yml [044c99d](https://github.com/dispoclavier/nouvel-azerty/commit/044c99d30858177f380a0ffd55e584a69ed4b796)
@@ -985,7 +1041,7 @@ Ajout de séquences de touches mortes spécifiques sous Windows
 Correction et simplification du contenu des touches mortes
 
 * Composition : Sous Windows : Déboguer la séquence « ¦Mul » pour "¦" U+00A6. kbdeadtrans-multikey.c [4df04ef](https://github.com/dispoclavier/nouvel-azerty/commit/4df04ef8f38fc7c5254836d6636c3af90b10e836)
-*	Transformations :
+* Transformations :
 	* Indice-ou-petite-capitale :
 		* Indice-ou-petite-capitale et groupe 1 :
 			* Corriger "ᴐ" U+1D10 en redondant par "C". compose-2.yml [2ebf9a0](https://github.com/dispoclavier/nouvel-azerty/commit/2ebf9a0b972ccd1e22d944a6cbf1f402ec8defb3)
@@ -1022,7 +1078,7 @@ Harmonisation du contenu des touches mortes
 		* Mode français : Redonder le point-virgule sur B08 à la place du point d’exclamation. *ibidem*
 		* Mode ASCII : Inverser le point d’exclamation, qui va sur B10, et le point-virgule, qui va sur B08. *ibidem*
 * Composition : Prendre en charge la séquence « ¦Mul » pour "¦" U+00A6. compose-1.yml [b11199b](https://github.com/dispoclavier/nouvel-azerty/commit/b11199b64f45e6c510ae658f14bac41efe8cfaf0)
-*	Transformations :
+* Transformations :
 	* Groupes des symboles :
 		* Mettre "¡" U+00A1 à la place de "ː" U+02D0, qui prend la place laissée par "¡" U+00A1. compose-3.yml [b11199b](https://github.com/dispoclavier/nouvel-azerty/commit/b11199b64f45e6c510ae658f14bac41efe8cfaf0), [a413760](https://github.com/dispoclavier/nouvel-azerty/commit/a4137604e292d1c18c88af6d970be4ca4006165c)
 		* Mettre "‼" U+203C à la place de "ˑ" U+02D1, qui prend la place laissée par "‼" U+203C. *ibidem*

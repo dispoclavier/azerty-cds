@@ -102,7 +102,7 @@
 		},
 		"sortPeriodCentered": {
 			"find": "<periodcentered",
-			"replace": "<%baperiodcentered"
+			"replace": "<%baperiodcenter"
 		},
 		"prefixAsciiAndAliases": {
 			"find": "<(ampersand|apostrophe|asciicircum|asciitilde|asterisk|at|backslash|bar|braceleft|braceright|bracketleft|bracketright|colon|comma|dollar|equal|exclam|grave|greater|less|minus|numbersign|parenleft|parenright|percent|period|plus|question|quotedbl|semicolon|slash|underscore)>",

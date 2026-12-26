@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Update                                  7.1.0+31.0 Sat 2026-12-26T2145+0100
 * Update                                  7.1.0+30.2 Fri 2026-12-25T2207+0100
 * Update                                  7.1.0+29.2 Mon 2026-12-21T2007+0100
 * Remove "ř" by dead_circumflex           7.1.0+28.0 Thu 2026-12-17T1114+0100
@@ -1359,7 +1360,6 @@
 /*<!abovehook><!horn>                                              */ DEADTRANS( L'o'	,0x1EDF	,0x1EDF	,0x0000), // "o" ➔ "ở" U+1EDF LATIN SMALL LETTER O WITH HORN AND HOOK ABOVE
 /*<!abovehook><!horn>                                              */ DEADTRANS( L'U'	,0x1EDF	,0x1EEC	,0x0000), // "U" ➔ "Ử" U+1EEC LATIN CAPITAL LETTER U WITH HORN AND HOOK ABOVE
 /*<!abovehook><!horn>                                              */ DEADTRANS( L'u'	,0x1EDF	,0x1EED	,0x0000), // "u" ➔ "ử" U+1EED LATIN SMALL LETTER U WITH HORN AND HOOK ABOVE
-/*<!abovehook>                                                     */ DEADTRANS( 0x01EB	,0x1EBB	,0x20E3	,0x0000), // "ǫ" ➔ "⃣" U+20E3 COMBINING ENCLOSING KEYCAP
 /*<!abovehook>                                                     */ DEADTRANS( L'0'	,0x1EBB	,0x2793	,0x0000), // "0" ➔ "➓" U+2793 DINGBAT NEGATIVE CIRCLED SANS-SERIF NUMBER TEN
 /*<!abovehook>                                                     */ DEADTRANS( L'1'	,0x1EBB	,0x278A	,0x0000), // "1" ➔ "➊" U+278A DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT ONE
 /*<!abovehook>                                                     */ DEADTRANS( L'2'	,0x1EBB	,0x278B	,0x0000), // "2" ➔ "➋" U+278B DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT TWO
@@ -2736,7 +2736,6 @@
 /*<!breve><!greek>                                                 */ DEADTRANS( 0x00A0	,0x1FBF	,0x1FBF	,0x0000), // " " ➔ "᾿" U+1FBF GREEK PSILI
 /*<!breve><!greek>                                                 */ DEADTRANS( 0x202F	,0x1FBF	,0x1FBF	,0x0000), // " " ➔ "᾿" U+1FBF GREEK PSILI
 /*<!breve><!group>                                                 */ DEADTRANS( L'a'	,0xA795	,0xDF5A	,0x0000), // High surrogate: D837; "a" ➔ "𝽚" U+1DF5A LATIN SMALL LETTER HALF A
-/*<!breve>                                                         */ DEADTRANS( 0x0213	,0x0115	,0xAB5B	,0x0000), // "ȓ" ➔ "꭛" U+AB5B MODIFIER BREVE WITH INVERTED BREVE
 /*<!breve>                                                         */ DEADTRANS( 0x0101	,0x0115	,0x1DCB	,0x0000), // "ā" ➔ "᷋" U+1DCB COMBINING BREVE-MACRON
 /*<!breve><!retroflexhook><!breve><!retroflexhook>                 */ DEADTRANS( L'l'	,0x026E	,0xDF13	,0x0000), // High surrogate: D837; "l" ➔ "𝼓" U+1DF13 LATIN SMALL LETTER L WITH BELT AND PALATAL HOOK
 /*<!breve><!retroflexhook><!breve>                                 */ DEADTRANS( 0x2191	,0x026B	,0xDF9D	,0x0000), // High surrogate: D801; "↑" ➔ "𐞝" U+1079D MODIFIER LETTER SMALL L WITH RETROFLEX HOOK AND BELT
@@ -2763,6 +2762,7 @@
 /*<!breve><!turned>                                                */ DEADTRANS( L'y'	,0x028D	,0xDF06	,0x0000), // High surrogate: D837; "y" ➔ "𝼆" U+1DF06 LATIN SMALL LETTER TURNED Y WITH BELT
 /*<!breve>                                                         */ DEADTRANS( L'*'	,0x0115	,0x2055	,0x0000), // "*" ➔ "⁕" U+2055 FLOWER PUNCTUATION MARK
 /*<!breve>                                                         */ DEADTRANS( L'$'	,0x0115	,0x035D	,0x0000), // "$" ➔ "͝" U+035D COMBINING DOUBLE BREVE
+/*<!breve>                                                         */ DEADTRANS( L'('	,0x0115	,0xAB5B	,0x0000), // "(" ➔ "꭛" U+AB5B MODIFIER BREVE WITH INVERTED BREVE
 /*<!breve>                                                         */ DEADTRANS( L'.'	,0x0115	,0x0310	,0x0000), // "." ➔ "̐" U+0310 COMBINING CANDRABINDU
 /*<!breve>                                                         */ DEADTRANS( L'A'	,0x0115	,0x0102	,0x0000), // "A" ➔ "Ă" U+0102 LATIN CAPITAL LETTER A WITH BREVE
 /*<!breve>                                                         */ DEADTRANS( L'a'	,0x0115	,0x0103	,0x0000), // "a" ➔ "ă" U+0103 LATIN SMALL LETTER A WITH BREVE
@@ -3917,7 +3917,6 @@
 /*<!doubleacute>                                                   */ DEADTRANS( 0x202F	,0x0151	,0x02DD	,0x0000), // " " ➔ "˝" U+02DD DOUBLE ACUTE ACCENT
 /*<!doubleacute>                                                   */ DEADTRANS( L' '	,0x0151	,0x030B	,0x0000), // " " ➔ "̋" U+030B COMBINING DOUBLE ACUTE ACCENT
 /*<!doubleacute>                                                   */ DEADTRANS( 0x200B	,0x0151	,0x030B	,0x0000), // "​" ➔ "̋" U+030B COMBINING DOUBLE ACUTE ACCENT
-/*<!flag>                                                          */ DEADTRANS( 0x021F	,0x2690	,0x200C	,0x0000), // "ȟ" ➔ "‌" U+200C ZERO WIDTH NON-JOINER, cursive non-joiner
 /*<!flag>                                                          */ DEADTRANS( 0x00EA	,0x2690	,0x2060	,0x0000), // "ê" ➔ "⁠" U+2060 WORD JOINER
 /*<!flag><!flag><!flag>                                            */ DEADTRANS( 0x2690	,0x003D	,0x2690	,0x0000), // "⚐" ➔ "⚐" U+2690 WHITE FLAG
 /*<!flag><!flag><!flag>                                            */ DEADTRANS( L'A'	,0x003D	,0xDDE6	,0x0000), // High surrogate: D83C; "A" ➔ "🇦" U+1F1E6 REGIONAL INDICATOR SYMBOL LETTER A
@@ -8299,7 +8298,6 @@
 /*<!invertedbreve><!belowdot><!greek>                              */ DEADTRANS( L'H'	,0x1F41	,0x1F99	,0x0000), // "H" ➔ "ᾙ" U+1F99 GREEK CAPITAL LETTER ETA WITH DASIA AND PROSGEGRAMMENI
 /*<!invertedbreve><!belowdot><!greek>                              */ DEADTRANS( L'v'	,0x1F41	,0x1FA1	,0x0000), // "v" ➔ "ᾡ" U+1FA1 GREEK SMALL LETTER OMEGA WITH DASIA AND YPOGEGRAMMENI
 /*<!invertedbreve><!belowdot><!greek>                              */ DEADTRANS( L'V'	,0x1F41	,0x1FA9	,0x0000), // "V" ➔ "ᾩ" U+1FA9 GREEK CAPITAL LETTER OMEGA WITH DASIA AND PROSGEGRAMMENI
-/*<!invertedbreve>                                                 */ DEADTRANS( 0x0115	,0x0213	,0xAB5B	,0x0000), // "ĕ" ➔ "꭛" U+AB5B MODIFIER BREVE WITH INVERTED BREVE
 /*<!invertedbreve><!circumflex><!belowdot><!greek>                 */ DEADTRANS( L'a'	,0x1F59	,0x1F87	,0x0000), // "a" ➔ "ᾇ" U+1F87 GREEK SMALL LETTER ALPHA WITH DASIA AND PERISPOMENI AND YPOGEGRAMMENI
 /*<!invertedbreve><!circumflex><!belowdot><!greek>                 */ DEADTRANS( L'A'	,0x1F59	,0x1F8F	,0x0000), // "A" ➔ "ᾏ" U+1F8F GREEK CAPITAL LETTER ALPHA WITH DASIA AND PERISPOMENI AND PROSGEGRAMMENI
 /*<!invertedbreve><!circumflex><!belowdot><!greek>                 */ DEADTRANS( L'h'	,0x1F59	,0x1F97	,0x0000), // "h" ➔ "ᾗ" U+1F97 GREEK SMALL LETTER ETA WITH DASIA AND PERISPOMENI AND YPOGEGRAMMENI
@@ -8784,7 +8782,6 @@
 /*<!macron>                                                        */ DEADTRANS( 0x202F	,0x0101	,0x02C9	,0x0000), // " " ➔ "ˉ" U+02C9 MODIFIER LETTER MACRON
 /*<!macron>                                                        */ DEADTRANS( L' '	,0x0101	,0x0304	,0x0000), // " " ➔ "̄" U+0304 COMBINING MACRON
 /*<!macron>                                                        */ DEADTRANS( 0x200B	,0x0101	,0x0304	,0x0000), // "​" ➔ "̄" U+0304 COMBINING MACRON
-/*<!ogonek>                                                        */ DEADTRANS( 0x1EBB	,0x01EB	,0x20E3	,0x0000), // "ẻ" ➔ "⃣" U+20E3 COMBINING ENCLOSING KEYCAP
 /*<!ogonek><!macron>                                               */ DEADTRANS( L'O'	,0x01ED	,0x01EC	,0x0000), // "O" ➔ "Ǭ" U+01EC LATIN CAPITAL LETTER O WITH OGONEK AND MACRON
 /*<!ogonek><!macron>                                               */ DEADTRANS( L'o'	,0x01ED	,0x01ED	,0x0000), // "o" ➔ "ǭ" U+01ED LATIN SMALL LETTER O WITH OGONEK AND MACRON
 /*<!ogonek><!ogonek>                                               */ DEADTRANS( 0x01EB	,0xA71A	,0x01EB	,0x0000), // "ǫ" ➔ "ǫ" U+01EB LATIN SMALL LETTER O WITH OGONEK
@@ -9627,6 +9624,7 @@
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'a'	,0x2017	,0x0349	,0x0000), // "a" ➔ "͉" U+0349 COMBINING LEFT ANGLE BELOW
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'D'	,0x2017	,0x031C	,0x0000), // "D" ➔ "̜" U+031C COMBINING LEFT HALF RING BELOW
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'd'	,0x2017	,0x031C	,0x0000), // "d" ➔ "̜" U+031C COMBINING LEFT HALF RING BELOW
+/*<!subscript><!subscript>                                         */ DEADTRANS( 0x2026	,0x2017	,0x20E8	,0x0000), // "…" ➔ "⃨" U+20E8 COMBINING TRIPLE UNDERDOT
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'F'	,0x2017	,0x0339	,0x0000), // "F" ➔ "̹" U+0339 COMBINING RIGHT HALF RING BELOW
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'f'	,0x2017	,0x0339	,0x0000), // "f" ➔ "̹" U+0339 COMBINING RIGHT HALF RING BELOW
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'I'	,0x2017	,0x1DD0	,0x0000), // "I" ➔ "᷐" U+1DD0 COMBINING IS BELOW
@@ -9720,7 +9718,6 @@
 /*<!subscript>                                                     */ DEADTRANS( L'd'	,0x2193	,0x2204	,0x0000), // "d" ➔ "∄" U+2204 THERE DOES NOT EXIST
 /*<!subscript>                                                     */ DEADTRANS( L'E'	,0x2193	,0x1D07	,0x0000), // "E" ➔ "ᴇ" U+1D07 LATIN LETTER SMALL CAPITAL E
 /*<!subscript>                                                     */ DEADTRANS( L'e'	,0x2193	,0x2091	,0x0000), // "e" ➔ "ₑ" U+2091 LATIN SUBSCRIPT SMALL LETTER E
-/*<!subscript>                                                     */ DEADTRANS( 0x2026	,0x2193	,0x20E8	,0x0000), // "…" ➔ "⃨" U+20E8 COMBINING TRIPLE UNDERDOT
 /*<!subscript>                                                     */ DEADTRANS( L'f'	,0x2193	,0x2204	,0x0000), // "f" ➔ "∄" U+2204 THERE DOES NOT EXIST
 /*<!subscript>                                                     */ DEADTRANS( L'F'	,0x2193	,0xA730	,0x0000), // "F" ➔ "ꜰ" U+A730 LATIN LETTER SMALL CAPITAL F
 /*<!subscript>                                                     */ DEADTRANS( L'G'	,0x2193	,0x0262	,0x0000), // "G" ➔ "ɢ" U+0262 LATIN LETTER SMALL CAPITAL G
