@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Update                                  7.1.0+31.2 Mon 2026-12-28T2247+0100
 * Update                                  7.1.0+31.0 Sat 2026-12-26T2145+0100
 * Update                                  7.1.0+30.2 Fri 2026-12-25T2207+0100
 * Update                                  7.1.0+29.2 Mon 2026-12-21T2007+0100
@@ -8171,31 +8172,13 @@
 /*<!horn>                                                          */ DEADTRANS( L'7'	,0x01A1	,0x2196	,0x0000), // "7" ➔ "↖" U+2196 NORTH WEST ARROW emoji
 /*<!horn>                                                          */ DEADTRANS( L'8'	,0x01A1	,0x2191	,0x0000), // "8" ➔ "↑" U+2191 UPWARDS ARROW
 /*<!horn>                                                          */ DEADTRANS( L'9'	,0x01A1	,0x2197	,0x0000), // "9" ➔ "↗" U+2197 NORTH EAST ARROW emoji
-/*<!horn>                                                          */ DEADTRANS( L'A'	,0x01A1	,0x02D6	,0x0000), // "A" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'a'	,0x01A1	,0x02D6	,0x0000), // "a" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'B'	,0x01A1	,0x02D6	,0x0000), // "B" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'b'	,0x01A1	,0x02D6	,0x0000), // "b" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'C'	,0x01A1	,0x02D6	,0x0000), // "C" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'c'	,0x01A1	,0x02D6	,0x0000), // "c" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'D'	,0x01A1	,0x02D6	,0x0000), // "D" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'd'	,0x01A1	,0x02D6	,0x0000), // "d" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
 /*<!horn>                                                          */ DEADTRANS( L'e'	,0x01A1	,0x2C78	,0x0000), // "e" ➔ "ⱸ" U+2C78 LATIN SMALL LETTER E WITH NOTCH
-/*<!horn>                                                          */ DEADTRANS( L'F'	,0x01A1	,0x02D6	,0x0000), // "F" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'f'	,0x01A1	,0x02D6	,0x0000), // "f" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'G'	,0x01A1	,0x02D6	,0x0000), // "G" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'g'	,0x01A1	,0x02D6	,0x0000), // "g" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
 /*<!horn>                                                          */ DEADTRANS( L'H'	,0x01A1	,0x2C67	,0x0000), // "H" ➔ "Ⱨ" U+2C67 LATIN CAPITAL LETTER H WITH DESCENDER
 /*<!horn>                                                          */ DEADTRANS( L'h'	,0x01A1	,0x2C68	,0x0000), // "h" ➔ "ⱨ" U+2C68 LATIN SMALL LETTER H WITH DESCENDER
-/*<!horn>                                                          */ DEADTRANS( L'I'	,0x01A1	,0x02D6	,0x0000), // "I" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'i'	,0x01A1	,0x02D6	,0x0000), // "i" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'J'	,0x01A1	,0x02D6	,0x0000), // "J" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'j'	,0x01A1	,0x02D6	,0x0000), // "j" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
 /*<!horn>                                                          */ DEADTRANS( L'K'	,0x01A1	,0x2C69	,0x0000), // "K" ➔ "Ⱪ" U+2C69 LATIN CAPITAL LETTER K WITH DESCENDER
 /*<!horn>                                                          */ DEADTRANS( L'k'	,0x01A1	,0x2C6A	,0x0000), // "k" ➔ "ⱪ" U+2C6A LATIN SMALL LETTER K WITH DESCENDER
 /*<!horn>                                                          */ DEADTRANS( L'L'	,0x01A1	,0x02D6	,0x0000), // "L" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
 /*<!horn>                                                          */ DEADTRANS( L'l'	,0x01A1	,0x02D6	,0x0000), // "l" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'M'	,0x01A1	,0x02D6	,0x0000), // "M" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'm'	,0x01A1	,0x02D6	,0x0000), // "m" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
 /*<!horn>                                                          */ DEADTRANS( L'N'	,0x01A1	,0xA790	,0x0000), // "N" ➔ "Ꞑ" U+A790 LATIN CAPITAL LETTER N WITH DESCENDER
 /*<!horn>                                                          */ DEADTRANS( L'n'	,0x01A1	,0xA791	,0x0000), // "n" ➔ "ꞑ" U+A791 LATIN SMALL LETTER N WITH DESCENDER
 /*<!horn>                                                          */ DEADTRANS( L'O'	,0x01A1	,0x01A0	,0x0000), // "O" ➔ "Ơ" U+01A0 LATIN CAPITAL LETTER O WITH HORN
@@ -8204,24 +8187,12 @@
 /*<!horn>                                                          */ DEADTRANS( L'p'	,0x01A1	,0x204D	,0x0000), // "p" ➔ "⁍" U+204D BLACK RIGHTWARDS BULLET
 /*<!horn>                                                          */ DEADTRANS( L'Q'	,0x01A1	,0x00B6	,0x0000), // "Q" ➔ "¶" U+00B6 PILCROW SIGN
 /*<!horn>                                                          */ DEADTRANS( L'q'	,0x01A1	,0x204C	,0x0000), // "q" ➔ "⁌" U+204C BLACK LEFTWARDS BULLET
-/*<!horn>                                                          */ DEADTRANS( L'R'	,0x01A1	,0x02D6	,0x0000), // "R" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'r'	,0x01A1	,0x02D6	,0x0000), // "r" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'S'	,0x01A1	,0x02D6	,0x0000), // "S" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L's'	,0x01A1	,0x02D6	,0x0000), // "s" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'T'	,0x01A1	,0x02D6	,0x0000), // "T" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L't'	,0x01A1	,0x02D6	,0x0000), // "t" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
 /*<!horn>                                                          */ DEADTRANS( L'U'	,0x01A1	,0x01AF	,0x0000), // "U" ➔ "Ư" U+01AF LATIN CAPITAL LETTER U WITH HORN
 /*<!horn>                                                          */ DEADTRANS( L'u'	,0x01A1	,0x01B0	,0x0000), // "u" ➔ "ư" U+01B0 LATIN SMALL LETTER U WITH HORN
 /*<!horn>                                                          */ DEADTRANS( 0x00D9	,0x01A1	,0x1EEA	,0x0000), // "Ù" ➔ "Ừ" U+1EEA LATIN CAPITAL LETTER U WITH HORN AND GRAVE
 /*<!horn>                                                          */ DEADTRANS( 0x00F9	,0x01A1	,0x1EEB	,0x0000), // "ù" ➔ "ừ" U+1EEB LATIN SMALL LETTER U WITH HORN AND GRAVE
-/*<!horn>                                                          */ DEADTRANS( L'V'	,0x01A1	,0x02D6	,0x0000), // "V" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'v'	,0x01A1	,0x02D6	,0x0000), // "v" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'W'	,0x01A1	,0x02D6	,0x0000), // "W" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'w'	,0x01A1	,0x02D6	,0x0000), // "w" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
 /*<!horn>                                                          */ DEADTRANS( L'X'	,0x01A1	,0xAB55	,0x0000), // "X" ➔ "ꭕ" U+AB55 LATIN SMALL LETTER CHI WITH LOW LEFT SERIF
 /*<!horn>                                                          */ DEADTRANS( L'x'	,0x01A1	,0xAB59	,0x0000), // "x" ➔ "ꭙ" U+AB59 LATIN SMALL LETTER X WITH LONG LEFT LEG WITH SERIF
-/*<!horn>                                                          */ DEADTRANS( L'Y'	,0x01A1	,0x02D6	,0x0000), // "Y" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
-/*<!horn>                                                          */ DEADTRANS( L'y'	,0x01A1	,0x02D6	,0x0000), // "y" ➔ "˖" U+02D6 MODIFIER LETTER PLUS SIGN
 /*<!horn>                                                          */ DEADTRANS( L'Z'	,0x01A1	,0x2C6B	,0x0000), // "Z" ➔ "Ⱬ" U+2C6B LATIN CAPITAL LETTER Z WITH DESCENDER
 /*<!horn>                                                          */ DEADTRANS( L'z'	,0x01A1	,0x2C6C	,0x0000), // "z" ➔ "ⱬ" U+2C6C LATIN SMALL LETTER Z WITH DESCENDER
 /*<!horn>                                                          */ DEADTRANS( 0x00A0	,0x01A1	,0xA71A	,0x0000), // " " ➔ "ꜚ" U+A71A MODIFIER LETTER LOWER RIGHT CORNER ANGLE

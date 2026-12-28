@@ -3841,7 +3841,7 @@
 #_# Diacriticized letters in COMBINING_ABOVE
 #
 #   The combining "c" above with cedilla "ᷗ" U1DD7 is supported by its live key
-#   on AZERTY, with case insensitivity. For consistency, a virtual dead key is
+#   on AZERTY, withcase-insensitivity. For consistency, a virtual dead key is
 #   also provided.
 #   See #-# COMBINING_ABOVE&CEDILLA
 #
@@ -3852,7 +3852,7 @@
 #   See #-# COMBINING_ABOVE&DIAERESIS
 #
 #   Additionally, live keys with diaeresis are also supported as base
-#   characters, with case insensitivity, and with language insensitivity using
+#   characters, withcase-insensitivity, and with language insensitivity using
 #   French aliases with proximity mnemonics on AZERTY, or with an alphabetic
 #   mnemonic:
 #
@@ -6035,7 +6035,7 @@
 #_# Glottal stop in REVERSED
 #
 #   The reversed glottal stop "ʕ" U0295 has "q" as a base character, with shape
-#   mnemonics and case insensitivity.
+#   mnemonics andcase-insensitivity.
 #
 #
 #_# Math symbols in REVERSED
@@ -7210,7 +7210,7 @@
 #   Ligature mark halves below, in turn, are mapped to ‹L› and ‹l› with an
 #   alphabetic mnemonic, and those above are mapped to ‹P› and ‹p› in the row
 #   above. Uppercase carries the semantics of left halves, based on its
-#   titlecase use, and lowercase carries the semantics of right halves:
+#   title-case use, and lowercase carries the semantics of right halves:
 #
 #                               Left                  Right
 #
@@ -12691,13 +12691,13 @@
 <UEFD8>                                                                                        <o> : "ɵ" U0275 # LATIN SMALL LETTER BARRED O
 #   Multikey conflicts with "≖" U2256, "⊸" U22B8.                                              <o> : "ɵ" U0275 # LATIN SMALL LETTER BARRED O
 <UEFD8>                                                                                        <P> : "Ᵽ" U2C63 # LATIN CAPITAL LETTER P WITH STROKE
-<Multi_key><minus>                                                                             <P> : "Ᵽ" U2C63 # LATIN CAPITAL LETTER P WITH STROKE
+#   Multikey conflicts with "👎" U1F44E.                                                       <P> : "Ᵽ" U2C63 # LATIN CAPITAL LETTER P WITH STROKE
 <UEFD8>                                                                                        <p> : "ᵽ" U1D7D # LATIN SMALL LETTER P WITH STROKE
-<Multi_key><minus>                                                                             <p> : "ᵽ" U1D7D # LATIN SMALL LETTER P WITH STROKE
+#   Multikey conflicts with "👎" U1F44E.                                                       <p> : "ᵽ" U1D7D # LATIN SMALL LETTER P WITH STROKE
 <UEFD8>                                                                                        <Q> : "ƾ" U01BE # LATIN LETTER INVERTED GLOTTAL STOP WITH STROKE
-<Multi_key><minus>                                                                             <Q> : "ƾ" U01BE # LATIN LETTER INVERTED GLOTTAL STOP WITH STROKE
+#   Multikey conflicts with "🖓" U1F593.                                                       <Q> : "ƾ" U01BE # LATIN LETTER INVERTED GLOTTAL STOP WITH STROKE
 <UEFD8>                                                                                        <q> : "ʡ" U02A1 # LATIN LETTER GLOTTAL STOP WITH STROKE
-<Multi_key><minus>                                                                             <q> : "ʡ" U02A1 # LATIN LETTER GLOTTAL STOP WITH STROKE
+#   Multikey conflicts with "🖓" U1F593.                                                       <q> : "ʡ" U02A1 # LATIN LETTER GLOTTAL STOP WITH STROKE
 <UEFD8>                                                                                        <R> : "Ɍ" U024C # LATIN CAPITAL LETTER R WITH STROKE
 <Multi_key><minus>                                                                             <R> : "Ɍ" U024C # LATIN CAPITAL LETTER R WITH STROKE
 <UEFD8>                                                                                        <r> : "ɍ" U024D # LATIN SMALL LETTER R WITH STROKE
@@ -13280,10 +13280,8 @@
 #   See #=# Chinantec tone marks
 #
 #   Another mnemonic spacing modifier letter, "˖" U02D6 MODIFIER LETTER PLUS
-#   SIGN, based on the horn’s multikey equivalent, is supported by other base
-#   letters: not case-insensitive P, as this is used for pilcrow signs and
-#   bullets, but all other fully available base letters for a streamlined user
-#   experience.
+#   SIGN, is supported by case-insensitive ‹L›, based on the horn’s multikey
+#   equivalent.
 #
 #
 <dead_horn>                                                                                <space> : "̛" U031B # COMBINING HORN
@@ -13344,44 +13342,12 @@
 #   Multikey conflicts with Alt + numpad emulation.                                            <9> : "↗" U2197 # NORTH EAST ARROW emoji
 <dead_horn>                                                                                 <KP_9> : "↗" U2197 # NORTH EAST ARROW emoji
 #   Multikey conflicts with Alt + numpad emulation.                                         <KP_9> : "↗" U2197 # NORTH EAST ARROW emoji
-<dead_horn>                                                                                    <A> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <A> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <a> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <a> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <B> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <B> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <b> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <b> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <C> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <C> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <c> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <c> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <D> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <D> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <d> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <d> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
 <dead_horn>                                                                                    <e> : "ⱸ" U2C78 # LATIN SMALL LETTER E WITH NOTCH
 <Multi_key><plus>                                                                              <e> : "ⱸ" U2C78 # LATIN SMALL LETTER E WITH NOTCH
-<dead_horn>                                                                                    <F> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <F> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <f> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <f> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <G> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <G> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <g> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <g> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
 <dead_horn>                                                                                    <H> : "Ⱨ" U2C67 # LATIN CAPITAL LETTER H WITH DESCENDER
 <Multi_key><plus>                                                                              <H> : "Ⱨ" U2C67 # LATIN CAPITAL LETTER H WITH DESCENDER
 <dead_horn>                                                                                    <h> : "ⱨ" U2C68 # LATIN SMALL LETTER H WITH DESCENDER
 <Multi_key><plus>                                                                              <h> : "ⱨ" U2C68 # LATIN SMALL LETTER H WITH DESCENDER
-<dead_horn>                                                                                    <I> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <I> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <i> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <i> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <J> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <J> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <j> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <j> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
 <dead_horn>                                                                                    <K> : "Ⱪ" U2C69 # LATIN CAPITAL LETTER K WITH DESCENDER
 <Multi_key><plus>                                                                              <K> : "Ⱪ" U2C69 # LATIN CAPITAL LETTER K WITH DESCENDER
 <dead_horn>                                                                                    <k> : "ⱪ" U2C6A # LATIN SMALL LETTER K WITH DESCENDER
@@ -13390,10 +13356,6 @@
 <Multi_key><plus>                                                                              <L> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
 <dead_horn>                                                                                    <l> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
 <Multi_key><plus>                                                                              <l> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <M> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <M> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <m> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <m> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
 <dead_horn>                                                                                    <N> : "Ꞑ" UA790 # LATIN CAPITAL LETTER N WITH DESCENDER
 <Multi_key><plus>                                                                              <N> : "Ꞑ" UA790 # LATIN CAPITAL LETTER N WITH DESCENDER
 <dead_horn>                                                                                    <n> : "ꞑ" UA791 # LATIN SMALL LETTER N WITH DESCENDER
@@ -13410,38 +13372,14 @@
 <Multi_key><plus>                                                                              <Q> : "¶" U00B6 # PILCROW SIGN
 <dead_horn>                                                                                    <q> : "⁌" U204C # BLACK LEFTWARDS BULLET
 <Multi_key><plus>                                                                              <q> : "⁌" U204C # BLACK LEFTWARDS BULLET
-<dead_horn>                                                                                    <R> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <R> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <r> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <r> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <S> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <S> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <s> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <s> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <T> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <T> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <t> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <t> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
 <dead_horn>                                                                                    <U> : "Ư" U01AF # LATIN CAPITAL LETTER U WITH HORN
 <Multi_key><plus>                                                                              <U> : "Ư" U01AF # LATIN CAPITAL LETTER U WITH HORN
 <dead_horn>                                                                                    <u> : "ư" U01B0 # LATIN SMALL LETTER U WITH HORN
 <Multi_key><plus>                                                                              <u> : "ư" U01B0 # LATIN SMALL LETTER U WITH HORN
-<dead_horn>                                                                                    <V> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <V> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <v> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <v> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <W> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <W> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <w> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <w> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
 <dead_horn>                                                                                    <X> : "ꭕ" UAB55 # LATIN SMALL LETTER CHI WITH LOW LEFT SERIF
 <Multi_key><plus>                                                                              <X> : "ꭕ" UAB55 # LATIN SMALL LETTER CHI WITH LOW LEFT SERIF
 <dead_horn>                                                                                    <x> : "ꭙ" UAB59 # LATIN SMALL LETTER X WITH LONG LEFT LEG WITH SERIF
 <Multi_key><plus>                                                                              <x> : "ꭙ" UAB59 # LATIN SMALL LETTER X WITH LONG LEFT LEG WITH SERIF
-<dead_horn>                                                                                    <Y> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <Y> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<dead_horn>                                                                                    <y> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
-<Multi_key><plus>                                                                              <y> : "˖" U02D6 # MODIFIER LETTER PLUS SIGN
 <dead_horn>                                                                                    <Z> : "Ⱬ" U2C6B # LATIN CAPITAL LETTER Z WITH DESCENDER
 <Multi_key><plus>                                                                              <Z> : "Ⱬ" U2C6B # LATIN CAPITAL LETTER Z WITH DESCENDER
 <dead_horn>                                                                                    <z> : "ⱬ" U2C6C # LATIN SMALL LETTER Z WITH DESCENDER

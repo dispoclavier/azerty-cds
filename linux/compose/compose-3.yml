@@ -1790,7 +1790,7 @@
 #
 #   As for alphabetic dead key content, by lack of precomposed letters with a
 #   háček below, the full set of low arrowheads is mapped to mnemonic,
-#   case insensitive base letters, rather than to the conflicting ‹less› and
+#  case-insensitive base letters, rather than to the conflicting ‹less› and
 #   ‹greater›: ‹A› for "˰" U02F0; ‹C›, ‹G›, ‹L›, ‹W› for "˱" U02F1; ‹D›, ‹M›,
 #   ‹P›, ‹R› for "˲" U02F2; ‹V› for "˯" U02EF; consistently with what is done
 #   for high arrowheads in *dead_bar ‹UEFD8› triple press.
@@ -2186,7 +2186,7 @@
 #   See #=# Subdivision flags
 #
 #   For intuitiveness, an alphabetic alternative is also provided. Yet "GB"
-#   is used for the country flag, and country flag input is case insensitive.
+#   is used for the country flag, and country flag input iscase-insensitive.
 #   As a workaround, the unused "UK" is prefixed instead, and sequences based
 #   on "gbeng", "gbsct", "gbwls" are streamlined to "UKE", "UKS", "UKW".
 #
@@ -5141,9 +5141,9 @@
 #@# Group dead key introduction
 #
 #   The group dead key is a special dead key designed to remap every single key
-#   position. E.g. group 1 of "Ɔ", "ɔ", "Ñ", "ñ", SOFT HYPHEN and NON-BREAKING
-#   HYPHEN outputs "―" U2015 HORIZONTAL BAR, a feature designed for African and
-#   Breton variants and as a fallback.
+#   position, such as group 1 of "Ɔ", "ɔ", "Ñ", "ñ", SOFT HYPHEN and
+#   NON-BREAKING HYPHEN outputs "―" U2015 HORIZONTAL BAR, a feature designed
+#   for African and Breton variants (and also as a fallback).
 #   See #=# HORIZONTAL BAR for Breton and African variants
 #   See #=# Fallback input methods for HORIZONTAL BAR
 #
@@ -5389,7 +5389,7 @@
 #
 #   For ease of access, the "²" and "³" superscripts are also in groups 1, 2
 #   and 3 of eacute and Eacute, placed on key E02 of the AZERTY, where group 1
-#   provides easy access, while groups 2 and 3 are both case insensitive and
+#   provides easy access, while groups 2 and 3 are bothcase-insensitive and
 #   mnemonic.
 #
 <UEFD0>                                                                                   <eacute> : "²" U00B2 # SUPERSCRIPT TWO
@@ -6394,13 +6394,13 @@
 #
 #   "ª" U00AA FEMININE ORDINAL INDICATOR is a legacy character, superseded by
 #   the use of preformatted superscript small letters. This new, regular scheme
-#   supports also French, and plural forms, additionally to singular forms, and
-#   to Italian, Portuguese, Spanish. As a result, the legacy scheme turns out
-#   to be a partial solution designed for limited character sets. Sticking with
-#   it in the Unicode era, using live key positions and premium dead key slots,
-#   would be utterly inadequate. Instead, legacy ordinal indicators are placed
-#   here in symbol group 12 consistently with "a" and "o" and are additionally
-#   supported by multikey.
+#   also supports French, and plural forms in addition to singular forms, and
+#   to Italian, Portuguese, and Spanish. As a result, the legacy scheme turns
+#   out to be a partial solution designed for limited character sets. Sticking
+#   with it in the Unicode era, using live key positions and premium dead key
+#   slots, would be utterly inadequate. Instead, traditional ordinal indicators
+#   are placed here in symbol group 12 consistently with "a" and "o" and are
+#   additionally supported by multikey.
 #   See #^# Traditional ordinal indicators
 #   See #=# D09 braceleft
 #
@@ -7099,13 +7099,13 @@
 #
 #   "º" U00BA MASCULINE ORDINAL INDICATOR is a legacy character, superseded by
 #   the use of preformatted superscript small letters. This new, regular scheme
-#   supports also French, and plural forms, additionally to singular forms, and
-#   to Italian, Portuguese, Spanish. As a result, the legacy scheme turns out
-#   to be a partial solution designed for limited character sets. Sticking with
-#   it in the Unicode era, using live key positions and premium dead key slots,
-#   would be utterly inadequate. Instead, legacy ordinal indicators are placed
-#   here in symbol group 12 consistently with "a" and "o" and are additionally
-#   supported by multikey.
+#   also supports French, and plural forms in addition to singular forms, and
+#   to Italian, Portuguese, and Spanish. As a result, the legacy scheme turns
+#   out to be a partial solution designed for limited character sets. Sticking
+#   with it in the Unicode era, using live key positions and premium dead key
+#   slots, would be utterly inadequate. Instead, traditional ordinal indicators
+#   are placed here in symbol group 12 consistently with "a" and "o" and are
+#   additionally supported by multikey.
 #   See #^# Traditional ordinal indicators
 #   See #=# D01 asciicircum
 #
@@ -12706,7 +12706,7 @@
 #
 #   This font styls is called script, calligraphy, calligraphic interchangeably
 #   and is prone to variations due to font design. The W3C even notes that
-#   “[t]he font used should offer at least the upper case letters in two
+#   “[t]he font used should offer at least the uppercase letters in two
 #   styles. Roundhand (also known as Script, \mathscr in LaTeX) and Chancery
 #   (also known as Calligraphic, \mathcal in LaTeX). The default may be in
 #   either form. Variation selector U+FE00 may be used to force

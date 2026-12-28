@@ -1,17 +1,15 @@
-# 7.1.0-beta.19 (2026-12-27)
+# 7.1.0-beta.19 (2026-12-29)
 
 ## AZERTY CDS
 
 L’AZERTY zéro prise de tête change la vie, pas le clavier : il complète la panoplie tout en s’effaçant discrètement derrière le marquage des touches de l’AZERTY PC. Pour simplifier la dactylographie, pas le français.
 
-L’AZERTY CDS est en beta mais les pilotes sont pleinement fonctionnels (build 7.1.0+31), seule la documentation est en cours de complétion.
-
 ### L’essentiel en cinq points
 
-1. L’**oe entrelacé** est dans la double frappe de la touche morte accent circonflexe, par "o" ou "O".
+1. L’**oe entrelacé** est en double frappe de la touche morte accent circonflexe, par "o" ou "O".
 2. Quatre **majuscules diacritées** sont en Maj + AltGr sur les touches de leurs minuscules.
 3. Pour le **tout-en-capitales diacrité,** cinq capitales diacritées sont en Maj sur ces touches.
-4. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et "l", "m", "n", "p", "q", "r", "t" et "v".
+4. **Touche "ê" virtuelle :** taper "e" est facultatif entre la touche morte accent circonflexe et les huit consonnes "l", "m", "n", "p", "q", "r", "t" et "v".
 5. **Aide-mémoires visuels :** En plus des deux [vues de disposition](https://dispoclavier.com/cds/#vue-azerty-cds), un [tableau synoptique](https://dispoclavier.com/doc/azerty-cds/) est à votre disposition.
 
 ### Pourquoi l’AZERTY CDS ?
@@ -101,11 +99,11 @@ CDS, c’est *complété, débogué, semi-automatique.* À part cela, la dispos
 
 Une [vue d’ensemble en 2 tableaux synoptiques](https://dispoclavier.com/doc/azerty-cds/) à base du classeur [azerty-cds.ods](https://github.com/dispoclavier/azerty-cds/tree/main/vues/dispositions) est complémentaire des [vues de disposition](https://github.com/dispoclavier/azerty-cds/blob/main/vues/readme.md) et du marquage des touches, 100 % respecté.
 
-Ces images ne sont pas incluses dans le paquet d’installateurs `kbfrcds_AZERTY-CDS_[version+build]_installation.zip` afin de ne pas l’alourdir, car avec les 5 113 séquences de composition et les 7 052 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
+Ces images ne sont pas incluses dans le paquet d’installateurs `kbfrcds_AZERTY-CDS_[version+build]_installation.zip` afin de ne pas l’alourdir, car avec les 5 121 séquences de composition et les 7 022 séquences à touches mortes (plus 2 629 séquences en 4 temps avec demi-codet haut), les 4 drivers (dont 2 pour le commun des ordinateurs) pèsent déjà 1 Mo.
 
 À la place, les quatre images haute définition qui, même compressées, totalisent à elles seules un autre mégaoctet sont disponibles dans `AZERTY-CDS_images.zip`.
 
-L’AZERTY CDS, rétrocompatible, existe aussi sous forme de variantes retouchées ou redisposées, encore plus faciles à utiliser. Certes au prix de quelques disruptions comme la touche AltFr pour les ponctuations isolées et pour un pavé numérique graphique ; mais la virgule et toutes les lettres du français restent à leurs places, et les grandes ponctuations, sur leurs touches (⟦?,⟧, ⟦.;⟧, ⟦/:⟧, ⟦§!⟧), ou alors elles sont ajoutées à la place de "%" ("« "), "µ" (" »"), "£" (" ›"), et à la place de la touche morte tréma ("‹ "), qui prend la place de "(", qui va sur AltGr + D comme *début,* à côté de ")" sur AltGr + F comme *fin,* laissant sa place sur ⟦°)]⟧ à l’arobase, ainsi encore plus facile à saisir que sur le Mac, et aussi facile que la perluète sur l’AZERTY PC traditionnel et l’AZERTY CDS.
+L’AZERTY CDS, rétrocompatible, existe aussi sous forme de variantes retouchées ou redisposées, encore plus faciles à utiliser. Certes au prix de quelques disruptions comme la touche AltFr pour les ponctuations isolées et pour un pavé numérique graphique ; mais la virgule et toutes les lettres du français restent à leurs places, et les grandes ponctuations, sur leurs touches (⟦?,⟧, ⟦.;⟧, ⟦/:⟧, ⟦§!⟧), ou alors elles sont ajoutées à la place de "%" ("« "), "µ" (" »"), "£" (" ›"), et à la place de la touche morte tréma ("‹ "), qui prend la place de "(", qui va sur AltGr + D comme *début,* à côté de ")" sur AltGr + F comme *fin,* laissant sa place sur ⟦°)]⟧ à l’arobase, ainsi encore plus facile à saisir que sur le Mac, et aussi facile que la perluète sur l’AZERTY PC traditionnel et sur l’AZERTY CDS.
 
 ### Comment installer l’AZERTY CDS ?
 

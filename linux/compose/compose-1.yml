@@ -129,9 +129,9 @@
 #                               until v2.0 when it ultimately became practical and respectful
 #                               thanks to God helping and advising about the layout details.
 #                               The superscripts were at the wrong level, and modifiers for
-#                               titlecase polygraphs "Cʼh" and "Nᵒ " were unintuitive, due to
-#                               not seeking advice from God until ultimately v3.0 came up. A
-#                               wrong modifier (AltFr instead of Shift) used for spaced-out
+#                               title-case polygraphs "Cʼh" and "Nᵒ " were unintuitive, due
+#                               to not seeking advice from God until ultimately v3.0 came up.
+#                               A wrong modifier (AltFr instead of Shift) used for spaced-out
 #                               punctuation, with a semblance of logic but without usability,
 #                               was due to never asking God which modifier is the correct one
 #                               for spaced-out punctuation, until v4.0. And duplicate comma,
@@ -373,7 +373,7 @@
 #
 #   As Breton uses "c" only as part of the polygraphs "cʼh" and "ch", keyboard
 #   layouts for Breton may feature these as all-in-one strings in lowercase,
-#   titlecase (Shift) and uppercase (Caps Lock).
+#   title case (Shift) and uppercase (Caps Lock).
 #
 #   The Brezhoneg keyboard layout from An drouizig has its key D01 featuring
 #   the Breton trigraph.
@@ -710,9 +710,9 @@
 #
 #=# Abbreviation "Numéro" with trailing space
 #
-#   On Linux, the "Numéro" abbreviation is provided in lowercase and titlecase,
-#   which use only the regular superscript lowercase "ᵒ" U1D52 MODIFIER LETTER
-#   SMALL O, not in all-caps requiring "ᴼ" U1D3C MODIFIER LETTER CAPITAL O.
+#   On Linux, the "Numéro" abbreviation is provided in lowercase and title
+#   case, which use only the regular superscript lowercase "ᵒ" U1D52 MODIFIER
+#   LETTER SMALL O, not in all-caps using "ᴼ" U1D3C MODIFIER LETTER CAPITAL O.
 #   That is due to XKB restricting to 8 the number of keysyms per key and per
 #   group, of which 6 are required for other purposes (letter, ASCII, dead key,
 #   superscript, level-5 numpad). On macOS, however, a caps-lock-sensitive
@@ -1359,7 +1359,7 @@
 #   is consistent with "№" U2116 NUMERO SIGN in the next section.
 #   See #^# Abbreviations, Units and Legal Symbols
 #
-#   In many fonts, the legacy ordinal indicators have glyphs featuring a line
+#   In many fonts, the traditional ordinal indicators have glyphs featuring a line
 #   below, which is not preferred in French and makes "º" U00BA unfit for use
 #   in the abbreviation of "numéro".
 #   See #=# Abbreviation "Numéro" with trailing space
@@ -1407,15 +1407,14 @@
 #   « ¦SO » sequences are used for mathematical symbols, reverse sequences are
 #   used for circled letters, other casing pairs are used for German eszett and
 #   for the section sign: "§" U00A7 by « ¦sS », as opposed to "ß" U00DF by
-#   « ¦ss » or « ¦sz », and "ẞ" U1E9E by « ¦SS » or « ¦Ss ».
+#   « ¦ss » or « ¦sz », and "ẞ" U1E9E by « ¦Ss », « ¦Sz » or « ¦SZ ».
 #
-#   Title case and camel case sequences are also supported; en_US.UTF-8/Compose
-#   supports mixed-case sequences as well. E.g. for the Numero sign "№" U2116,
-#   it has ‹Multi_key›‹N›‹o› and ‹Multi_key›‹N›‹O›; adding the other two makes
-#   for lenient Caps Lock. A trailing underscore, however, is added
-#   consistently with the glyph and with the legacy ordinal indicators
-#   "ª" U00AA, "º" U00BA, so as to prevent a conflict with "⊽" U22BD by
-#   « ¦NOR ».
+#   Title-case and camel-case sequences are also supported; en_US.UTF-8/Compose
+#   supports mixed-case sequences as well, for example « ¦No » and « ¦NO » for
+#   the Numero sign "№" U2116; adding « ¦nO » and « ¦no » makes for lenient
+#   Caps Lock. A trailing underscore, however, is added consistently with the
+#   glyph and with the traditional ordinal indicators "ª" U00AA, "º" U00BA, so
+#   as to prevent a conflict with "⊽" U22BD by « ¦NOR ».
 #   See #^# Traditional ordinal indicators
 #
 #   Precomposed ("℃" U2103, "℉" U2109, "Å" U212B) and dedicated ("K" U212A)
@@ -1963,7 +1962,7 @@
 #   See #+# GROUP_1
 #   See #_# Shortcuts for a subset of group 1
 #
-#   Titlecase sequences are supported following en_US.UTF-8/Compose, but not
+#   Title-case sequences are supported following en_US.UTF-8/Compose, but not
 #   all reverse sequences are supported, as many of them would not make much
 #   sense and are prone to conflicts.
 #   See "ʒ" U0292
@@ -2155,8 +2154,8 @@
 <Multi_key><o><parenright>                                                                         : "ᴗ" U1D17 # LATIN SMALL LETTER BOTTOM HALF O
 <Multi_key><o><i>                                                                                  : "𝽞" U1DF5E # LATIN SMALL LETTER OI DIGRAPH
 #
-#   "Ꝏ" UA74E LATIN CAPITAL LETTER OO is not supported with a titlecase alias,
-#   because « ¦Oo » is used for "⊚" U229A CIRCLED RING OPERATOR.
+#   "Ꝏ" UA74E LATIN CAPITAL LETTER OO is not supported with a title-case
+#   alias, because « ¦Oo » is used for "⊚" U229A CIRCLED RING OPERATOR.
 #
 <Multi_key><O><O>                                                                                  : "Ꝏ" UA74E # LATIN CAPITAL LETTER OO
 <Multi_key><o><o>                                                                                  : "ꝏ" UA74F # LATIN SMALL LETTER OO
@@ -3440,9 +3439,10 @@
 #   See #=# Mathematical Operators of block U2200
 #
 #   These sequences are case-insensitive in that they can be typed either in
-#   lowercase or in uppercase, but neither in titlecase nor in mixed case.
+#   lowercase or in uppercase. However, neither title case nor mixed case are
+#   supported.
 #
-#   En filled circular bullet, enfilledcircbullet
+#   En filled circular bullet, ‹enfilledcircbullet›
 <Multi_key><e><n><f><c>                                                                            : "•" U2022 # BULLET
 <Multi_key><E><N><F><C>                                                                            : "•" U2022 # BULLET
 #   Puce pleine circulaire demi-cadratine
@@ -3452,35 +3452,35 @@
 <Multi_key><p><p><r><o>                                                                            : "•" U2022 # BULLET
 <Multi_key><P><P><R><O>                                                                            : "•" U2022 # BULLET
 #
-#   Filled rightwards triangular bullet, filledrighttribullet, not U25B6 BLACK RIGHT-POINTING TRIANGLE
+#   Filled rightwards triangular bullet, ‹filledrighttribullet›, not U25B6 BLACK RIGHT-POINTING TRIANGLE
 <Multi_key><f><r><t>                                                                               : "‣" U2023 # TRIANGULAR BULLET
 <Multi_key><F><R><T>                                                                               : "‣" U2023 # TRIANGULAR BULLET
 #   Puce pleine triangulaire vers la droite
 <Multi_key><p><p><t><d>                                                                            : "‣" U2023 # TRIANGULAR BULLET
 <Multi_key><P><P><T><D>                                                                            : "‣" U2023 # TRIANGULAR BULLET
 #
-#   Filled rectangular bullet, filledrectbullet, not U25AC BLACK RECTANGLE
+#   Filled rectangular bullet, ‹filledrectbullet›, not U25AC BLACK RECTANGLE
 <Multi_key><f><r><b>                                                                               : "∎" U220E # END OF PROOF
 <Multi_key><F><R><B>                                                                               : "∎" U220E # END OF PROOF
 #   Puce pleine rectangulaire
 <Multi_key><p><p><r><e>                                                                            : "∎" U220E # END OF PROOF
 <Multi_key><P><P><R><E>                                                                            : "∎" U220E # END OF PROOF
 #
-#   En filled square bullet, enfilledsqbullet
+#   En filled square bullet, ‹enfilledsqbullet›
 <Multi_key><e><n><f><s>                                                                            : "▪" U25AA # BLACK SMALL SQUARE
 <Multi_key><E><N><F><S>                                                                            : "▪" U25AA # BLACK SMALL SQUARE
 #   Puce pleine carrée
 <Multi_key><p><p><c><a>                                                                            : "▪" U25AA # BLACK SMALL SQUARE
 <Multi_key><P><P><C><A>                                                                            : "▪" U25AA # BLACK SMALL SQUARE
 #
-#   En open square bullet, enopensquarebullet
+#   En open square bullet, ‹enopensquarebullet›
 <Multi_key><e><n><o><s>                                                                            : "▫" U25AB # WHITE SMALL SQUARE
 <Multi_key><E><N><O><S>                                                                            : "▫" U25AB # WHITE SMALL SQUARE
 #   Puce ajourée carrée
 <Multi_key><p><a><c><a>                                                                            : "▫" U25AB # WHITE SMALL SQUARE
 <Multi_key><P><A><C><A>                                                                            : "▫" U25AB # WHITE SMALL SQUARE
 #
-#   Em filled rectangular bullet, emfilledrect, not U25AE BLACK VERTICAL RECTANGLE
+#   Em filled rectangular bullet, ‹emfilledrect›, not U25AE BLACK VERTICAL RECTANGLE
 <Multi_key><e><m><f><r>                                                                            : "▬" U25AC # BLACK RECTANGLE
 <Multi_key><E><M><F><R>                                                                            : "▬" U25AC # BLACK RECTANGLE
 #   Puce pleine rectangulaire cadratine
@@ -3494,56 +3494,56 @@
 <Multi_key><p><a><r><c>                                                                            : "▭" U25AD # WHITE RECTANGLE
 <Multi_key><P><A><R><C>                                                                            : "▭" U25AD # WHITE RECTANGLE
 #
-#   En filled rectangular bullet, *enfilledrectbullet, openrectbullet, not U25AD WHITE RECTANGLE
+#   En filled rectangular bullet, *enfilledrectbullet, ‹openrectbullet›, not U25AD WHITE RECTANGLE
 <Multi_key><e><n><f><r>                                                                            : "▮" U25AE # BLACK VERTICAL RECTANGLE
 <Multi_key><E><N><F><R>                                                                            : "▮" U25AE # BLACK VERTICAL RECTANGLE
 #   Puce pleine rectangulaire demi-cadratine
 <Multi_key><p><p><r><d>                                                                            : "▮" U25AE # BLACK VERTICAL RECTANGLE
 <Multi_key><P><P><R><D>                                                                            : "▮" U25AE # BLACK VERTICAL RECTANGLE
 #
-#   Filled triangular upwards bullet, filledtribulletup, not U25B2 BLACK UP-POINTING TRIANGLE
+#   Filled triangular upwards bullet, ‹filledtribulletup›, not U25B2 BLACK UP-POINTING TRIANGLE
 <Multi_key><f><t><u>                                                                               : "▴" U25B4 # BLACK UP-POINTING SMALL TRIANGLE
 <Multi_key><F><T><U>                                                                               : "▴" U25B4 # BLACK UP-POINTING SMALL TRIANGLE
 #   Puce pleine triangulaire vers le haut
 <Multi_key><p><p><t><h>                                                                            : "▴" U25B4 # BLACK UP-POINTING SMALL TRIANGLE
 <Multi_key><P><P><T><H>                                                                            : "▴" U25B4 # BLACK UP-POINTING SMALL TRIANGLE
 #
-#   Open triangular upwards bullet, opentribulletup, not U25B3 WHITE UP-POINTING TRIANGLE
+#   Open triangular upwards bullet, ‹opentribulletup›, not U25B3 WHITE UP-POINTING TRIANGLE
 <Multi_key><o><t><u>                                                                               : "▵" U25B5 # WHITE UP-POINTING SMALL TRIANGLE
 <Multi_key><O><T><U>                                                                               : "▵" U25B5 # WHITE UP-POINTING SMALL TRIANGLE
 #   Puce ajourée triangulaire vers le haut
 <Multi_key><p><a><t><h>                                                                            : "▵" U25B5 # WHITE UP-POINTING SMALL TRIANGLE
 <Multi_key><P><A><T><H>                                                                            : "▵" U25B5 # WHITE UP-POINTING SMALL TRIANGLE
 #
-#   Filled triangular downwards bullet, filledtribulletdown, not U25BC BLACK DOWN-POINTING TRIANGLE
+#   Filled triangular downwards bullet, ‹filledtribulletdown›, not U25BC BLACK DOWN-POINTING TRIANGLE
 <Multi_key><f><t><d>                                                                               : "▾" U25BE # BLACK DOWN-POINTING SMALL TRIANGLE
 <Multi_key><F><T><D>                                                                               : "▾" U25BE # BLACK DOWN-POINTING SMALL TRIANGLE
 #   Puce pleine triangulaire vers le bas
 <Multi_key><p><p><t><b>                                                                            : "▾" U25BE # BLACK DOWN-POINTING SMALL TRIANGLE
 <Multi_key><P><P><T><B>                                                                            : "▾" U25BE # BLACK DOWN-POINTING SMALL TRIANGLE
 #
-#   Open triangular downwards bullet, opentribulletdown, not U25BD WHITE DOWN-POINTING TRIANGLE
+#   Open triangular downwards bullet, ‹opentribulletdown›, not U25BD WHITE DOWN-POINTING TRIANGLE
 <Multi_key><o><t><d>                                                                               : "▿" U25BF # WHITE DOWN-POINTING SMALL TRIANGLE
 <Multi_key><O><T><D>                                                                               : "▿" U25BF # WHITE DOWN-POINTING SMALL TRIANGLE
 #   Puce ajourée triangulaire vers le bas
 <Multi_key><p><a><t><b>                                                                            : "▿" U25BF # WHITE DOWN-POINTING SMALL TRIANGLE
 <Multi_key><P><A><T><B>                                                                            : "▿" U25BF # WHITE DOWN-POINTING SMALL TRIANGLE
 #
-#   Filled leftwards triangular bullet, filledlefttribullet, not U25C0 BLACK LEFT-POINTING TRIANGLE
+#   Filled leftwards triangular bullet, ‹filledlefttribullet›, not U25C0 BLACK LEFT-POINTING TRIANGLE
 <Multi_key><f><l><t>                                                                               : "◂" U25C2 # BLACK LEFT-POINTING SMALL TRIANGLE
 <Multi_key><F><L><T>                                                                               : "◂" U25C2 # BLACK LEFT-POINTING SMALL TRIANGLE
 #   Puce pleine triangulaire vers la gauche
 <Multi_key><p><p><t><g>                                                                            : "◂" U25C2 # BLACK LEFT-POINTING SMALL TRIANGLE
 <Multi_key><P><P><T><G>                                                                            : "◂" U25C2 # BLACK LEFT-POINTING SMALL TRIANGLE
 #
-#   Em filled circle, emfilledcircle
+#   Em filled circle, ‹emfilledcircle›
 <Multi_key><e><m><f><c>                                                                            : "●" U25CF # BLACK CIRCLE
 <Multi_key><E><M><F><C>                                                                            : "●" U25CF # BLACK CIRCLE
 #   Puce pleine circulaire cadratine
 <Multi_key><p><p><c><c>                                                                            : "●" U25CF # BLACK CIRCLE
 <Multi_key><P><P><C><C>                                                                            : "●" U25CF # BLACK CIRCLE
 #
-#   En open circular bullet, enopencircbullet
+#   En open circular bullet, ‹enopencircbullet›
 <Multi_key><e><n><o><c>                                                                            : "◦" U25E6 # WHITE BULLET
 <Multi_key><E><N><O><C>                                                                            : "◦" U25E6 # WHITE BULLET
 #   Puce ajourée circulaire demi-cadratine
@@ -3553,7 +3553,7 @@
 <Multi_key><p><a><r><o>                                                                            : "◦" U25E6 # WHITE BULLET
 <Multi_key><P><A><R><O>                                                                            : "◦" U25E6 # WHITE BULLET
 #
-#   Open star, openstar; lowercase needs to avoid a conflict with osuperior "ᴖ" U1D16
+#   Open star, ‹openstar›; lowercase needs to avoid a conflict with osuperior "ᴖ" U1D16
 <Multi_key><o><s><t>                                                                               : "☆" U2606 # WHITE STAR
 <Multi_key><O><S>                                                                                  : "☆" U2606 # WHITE STAR
 #   Étoile ajourée
@@ -4381,7 +4381,7 @@
 #
 #^# Emoji by multikey
 #
-#=# Sun emoji
+#=# Sun
 #
 #   Due to its importance, the sun emoji is also supported by two unambiguous
 #   and case-insensitive English and French, Italian, Portuguese and Spanish
@@ -4396,7 +4396,7 @@
 <Multi_key><S><O><L>                                                                               : "☀" U2600 # BLACK SUN WITH RAYS emoji
 #
 #
-#=# Snowflake emoji
+#=# Snowflake
 #
 #   Due to its hijacked semantics, the snowflake emoji is not supported in
 #   group 7 of "`", but in an extra group of "`", with a consistent alphabetic
@@ -4415,7 +4415,7 @@
 <Multi_key><N><E><I>                                                                               : "❄" U2744 # SNOWFLAKE emoji
 #
 #
-#=# Skull and crossbones emoji
+#=# Skull and crossbones
 #
 #   This emoji is supported only for its semantics related to toxic substances,
 #   and its case-insensitive, multilingual multikey sequence is consistent with
@@ -4427,7 +4427,7 @@
 <Multi_key><T><O><X>                                                                               : "☠" U2620 # SKULL AND CROSSBONES emoji
 #
 #
-#=# Square emoji
+#=# Squares
 #
 #   The only cross-platform supportable black or white square emoji come in
 #   four sizes and are also supported in the symbol groups.
@@ -4452,7 +4452,7 @@
 <Multi_key><KP_4>                                                                     <underscore> : "⬜" U2B1C # WHITE LARGE SQUARE emoji
 #
 #
-#=# Smiley emoji
+#=# Smileys
 #
 #   Additionally to support in group 3 of the parentheses, these are supported
 #   by their traditional ASCII representation.
@@ -4463,7 +4463,7 @@
 <Multi_key><colon><parenright>                                                                     : "☺" U263A # WHITE SMILING FACE emoji with skin tone support, 25th-ranking
 #
 #
-#=# Heart emoji
+#=# Hearts
 #
 #   Due to its design, the traditional heart multikey sequence is expected to
 #   output "❤" U2764 HEAVY BLACK HEART, France’s (red) most-used heart emoji.
@@ -4575,6 +4575,48 @@
 <Multi_key><KP_8><less>                                                                        <a> : "✄" U2704 # WHITE SCISSORS, outline scissors
 <Multi_key><8><less>                                                                           <A> : "✄" U2704 # WHITE SCISSORS, outline scissors
 <Multi_key><KP_8><less>                                                                        <A> : "✄" U2704 # WHITE SCISSORS, outline scissors
+#
+#
+#=# Thumbs
+#
+#   Thumbs up or down emoji come in two sets of varying directionality, so that
+#   the matching pick solely depends on font support and glyph shape.
+#
+#   As these have been encoded outside the Basic Multilingual Plane, entering
+#   them by dead keys is cumbersome on Windows, as it requires prepending the
+#   high surrogate D83D manually instead of getting it built-in as usual.
+#
+#   Rather than anatomy, handedness and viewpoint (holder versus observer),
+#   these glyphs follow iconicity and may be rotated and mirrored.
+#
+#   The letters in the multikey sequences are based on Segoe UI’s glyphs, which
+#   may not be consistent with the same font family’s emoji style presentation.
+#
+#   This table shows the match between text style glyphs (locked in by an
+#   appended variation selector) and multikey sequence constituents.
+#
+#       U1F44D: « ¦+d » ➔ 👍︎
+#       U1F44E: « ¦-p » ➔ 👎︎
+#       U1F592: « ¦+b » ➔ 🖒︎
+#       U1F593: « ¦-q » ➔ 🖓︎
+#
+#   The mnemonics are both semantic and graphic, with ‹plus› and ‹minus› for
+#   sequence uniqueness and for the thumb direction, and the letters ‹b›, ‹d›,
+#   ‹p›, and ‹q› for the pointing direction of both the thumb and the fist,
+#   with each letter’s ascender or descender for the thumb, and its bowl for
+#   the fist.
+#
+#   These letters are case-insensitive for simplified input, while the
+#   mnemonics rely on lowercase.
+#
+<Multi_key><plus><d>                                                                               : "👍" U1F44D # THUMBS UP SIGN
+<Multi_key><plus><D>                                                                               : "👍" U1F44D # THUMBS UP SIGN
+<Multi_key><minus><p>                                                                              : "👎" U1F44E # THUMBS DOWN SIGN
+<Multi_key><minus><P>                                                                              : "👎" U1F44E # THUMBS DOWN SIGN
+<Multi_key><plus><b>                                                                               : "🖒" U1F592 # REVERSED THUMBS UP SIGN
+<Multi_key><plus><B>                                                                               : "🖒" U1F592 # REVERSED THUMBS UP SIGN
+<Multi_key><minus><q>                                                                              : "🖓" U1F593 # REVERSED THUMBS DOWN SIGN
+<Multi_key><minus><Q>                                                                              : "🖓" U1F593 # REVERSED THUMBS DOWN SIGN
 #
 #
 #^# Technical symbols
@@ -4854,7 +4896,7 @@
 #   used, this is supported as an alternative means to input "¦" U00A6.
 #   See #^# MULTIKEY_DK_ID
 #
-#   Another option is case-insensitive « ¦mul ». Titlecase is also supported,
+#   Another option is case-insensitive « ¦mul ». Title case is also supported,
 #   with respect to the XKB keysym ‹Multi_key›.
 #
 <Multi_key><m><u><l>                                                                               : "¦" U00A6 # BROKEN BAR repurposed as multikey symbol
@@ -6276,8 +6318,8 @@
 #   of the symbols that need to be supported as math symbols.
 #   https://www.unicode.org/Public/15.0.0/ucd/DerivedCoreProperties.txt
 #
-#   E.g. "⭅" U2B45 and "⭆" U2B46 are not labeled as "Math", yet both are found
-#   in TeX math packages and are thus expected to be supported by input methods
+#   "⭅" U2B45 and "⭆" U2B46 are not labeled as "Math", yet both are found in
+#   TeX math packages and are thus expected to be supported by input methods
 #   consistently.
 #   https://tug.ctan.org/fonts/xcharter-math/unimath-xcharter.pdf#page=75
 #
@@ -6554,7 +6596,7 @@
 #   uppercase, as for "⋀" U22C0 versus "∧" U2227.
 #
 #   Where graphic mnemonics are based on lowercase glyphs, as for "∩" U2229 and
-#   "⊃" U2283, case insensitivity only makes sense if a letter follows a digit
+#   "⊃" U2283,case-insensitivity only makes sense if a letter follows a digit
 #   or conversely, as for "⋐" U22D0.."⋓" U22D3, where uppercase is supported
 #   along with lowercase for the sake of hybrid Caps Lock used on French legacy
 #   AZERTY keyboard layouts.
@@ -6820,14 +6862,14 @@
 #   the availability of alphabetic sequences for the not sign, this is given
 #   the tedious double-leading-space graphic sequences.
 #
-#   All-capitals alphabetic sequences are used for the double-struck not signs
-#   "⫬" U2AEC and "⫭" U2AED below, rather than titlecase, due to conflicts with
+#   All-capitals alphabetic sequences are used for the double-stroke not signs
+#   "⫬" U2AEC and "⫭" U2AED, rather than title case, due to conflicts with
 #   "⫱" U2AF1 and "№" U2116.
 #
-#   The not sign is also in group 4 of grave on the N key.
+#   The not sign is also in group 4 of ‹grave› on the "N" key.
 #   See #=# B06 grave
 #
-#   The non-math REVERSED NOT SIGN"⌐" U2310 and TURNED NOT SIGN "⌙" U2319 are
+#   The non-math "⌐" U2310 REVERSED NOT SIGN and "⌙" U2319 TURNED NOT SIGN are
 #   supported outside the math section.
 #   See #*# REVERSED
 #   See #.# TURNED&GROUP_1
@@ -11382,7 +11424,7 @@
 #Multi_key><d><i><a><m><egrave><t><r><e>                                                           : "⌀" U2300 # DIAMETER SIGN French
 #Multi_key><d><i><a><m><e><t><r><e>                                                                : "⌀" U2300 # DIAMETER SIGN simplified French
 <Multi_key><d><i><a>                                                                               : "⌀" U2300 # DIAMETER SIGN
-#   Unstreamlined maximum length sequence for test purposes
+#   Unstreamlined maximum-length sequence for test purposes
 <Multi_key><E><n><v><e><l><o><p><e>                                                                : "✉" U2709 # ENVELOPE TeX control has title case
 <Multi_key><e><n><v>                                                                               : "✉" U2709 # ENVELOPE
 #Multi_key><L><p><a><r><e><n><g><t>                                                                : "⦕" U2995 # DOUBLE LEFT ARC GREATER-THAN BRACKET TeX and HTML under max 9 keysym constraint

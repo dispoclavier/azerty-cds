@@ -18,8 +18,10 @@ Prise en charge par touches mortes pour Linux et macOS, des émojis additionnels
 
 Mise à jour pour macOS des dispositions développées pour Windows, portées sous macOS puis sous Linux, rétroportées sous Windows et complétées pour Windows et pour Linux
 
-## 7.1.0-beta.19 (2026-12-27)
+## 7.1.0-beta.19 (2026-12-29)
 
+* Composition :
+	* Ajouter "👍" U+1F44D, "👎" U+1F44E, "🖒" U+1F592, "🖓" U+1F593.
 * Transformations :
 	* Tilde :
 		* Tilde-et-accolade :
@@ -39,13 +41,15 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 		* Brève et brève inversée :
 			* Mouvoir "꭛" U+AB5B dans brève. *ibidem*
 			* Supprimer la touche morte. *ibidem*
+	* Cornu :
+		* Supprimer toutes les méthodes d’entrée de "˖" U+02D6 sauf par "l" et "L".
 	* Ogonek :
 		* Supprimer "⃞" U+20E3, qui est en double frappe de cornu par "]". compose-2.yml [7e02f62](https://github.com/dispoclavier/azerty-cds/commit/7e02f62c7845225f680f18130c12e5d3d5cb5266)
 	* Crochet en chef :
 		* Supprimer "⃞" U+20E3, qui est en double frappe de cornu par "]". *ibidem*
 	* Drapeau : Supprimer l’antiliant, qui est sur touche vive. compose-3.yml [7e02f62](https://github.com/dispoclavier/azerty-cds/commit/7e02f62c7845225f680f18130c12e5d3d5cb5266)
 	* Sous Windows : Multiplier les caractères morts des demi-codets hauts. kbdeadtrans,c, compose-1.yml [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89), [7e02f62](https://github.com/dispoclavier/azerty-cds/commit/7e02f62c7845225f680f18130c12e5d3d5cb5266)
-* Build : 7.1.0+31 [7e02f62](https://github.com/dispoclavier/azerty-cds/commit/7e02f62c7845225f680f18130c12e5d3d5cb5266)
+* Build : 7.1.0+31 
 
 ## 7.1.0-beta.18 (2026-12-21)
 
@@ -375,6 +379,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Simplifier les séquences de "ↂ" U+2182, "ↅ" U+2185, "ↆ" U+2186, "ↈ" U+2188. compose-1.yml [ac3a6a3](https://github.com/dispoclavier/azerty-cds/commit/ac3a6a3c380cd0e8f0c29f10b47ac9d98323c260)
 	* Corriger les séquences de "꜠" U+A720, "꜡" U+A721. *ibidem*
 	* Corriger les séquences de "­" U+00AD, "⤌" U+290C, "⤍" U+290D, "⤎" U+290E, "⤏" U+290F, "⤐" U+2910. compose-1.yml [96a1bab](https://github.com/dispoclavier/azerty-cds/commit/96a1babe803bde794e8e978d7c942567ab589224)
+	* Ajouter "👍" U+1F44D, "👎" U+1F44E, "🖒" U+1F592, "🖓" U+1F593.
 * Transformations :
 	* Groupes des lettres :
 		* Redonder "℟" U+211F dans le groupe 1 de "v" à la place de "℣" U+2123, qui est dans le groupe 1 de "V". compose-3.yml [8e82cf0](https://github.com/dispoclavier/azerty-cds/commit/8e82cf0599e4d9ea370f275899ede237a6eed33c)
@@ -527,6 +532,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 			* Ajouter "𝽘" U+1DF58, "𝽙" U+1DF59. compose-2.yml [38d1e63](https://github.com/dispoclavier/azerty-cds/commit/38d1e630ac6eeaa7d888a02d30b1aa48dda22dc6)
 	* Cornu :
 		* Ajouter "𝽼" U+1DF7C, "𝽽" U+1DF7D. compose-2.yml [9dc2c0e](https://github.com/dispoclavier/azerty-cds/commit/9dc2c0ee382dda6c9e61d65bc5fd58fc71265bf5)
+		* Supprimer toutes les méthodes d’entrée de "˖" U+02D6 sauf par "l" et "L".
 	* Macron :
 		* Ajouter "꟢" U+A7E2 à la place de "ꭆ" U+AB46, qui va dans indice-ou-petite-capitale et macron. compose-2.yml [dd95946](https://github.com/dispoclavier/azerty-cds/commit/dd95946c3292615e56863b0bf482df1a959d0b5e)
 		* Ajouter "𝽱" U+1DF71, "𝾀" U+1DF80, "𝾁" U+1DF81 (dans les groupes 2 et 3). compose-2.yml [9dc2c0e](https://github.com/dispoclavier/azerty-cds/commit/9dc2c0ee382dda6c9e61d65bc5fd58fc71265bf5)
@@ -669,7 +675,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* 7.1.0+28 [bcc0afa](https://github.com/dispoclavier/azerty-cds/commit/bcc0afa4ddb955c88da77c021afe3b34fdca133c)
 	* 7.1.0+29 [96a1bab](https://github.com/dispoclavier/azerty-cds/commit/96a1babe803bde794e8e978d7c942567ab589224)
 	* 7.1.0+30 [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89)
-	* 7.1.0+31 [7e02f62](https://github.com/dispoclavier/azerty-cds/commit/7e02f62c7845225f680f18130c12e5d3d5cb5266)
+	* 7.1.0+31 
 
 ## 7.0.1 (projet)
 
