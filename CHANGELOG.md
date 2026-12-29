@@ -48,7 +48,10 @@ Mise à jour pour macOS des dispositions développées pour Windows, portées so
 	* Crochet en chef :
 		* Supprimer "⃞" U+20E3, qui est en double frappe de cornu par "]". *ibidem*
 	* Drapeau : Supprimer l’antiliant, qui est sur touche vive. compose-3.yml [7e02f62](https://github.com/dispoclavier/azerty-cds/commit/7e02f62c7845225f680f18130c12e5d3d5cb5266)
-	* Sous Windows : Multiplier les caractères morts des demi-codets hauts. kbdeadtrans,c, compose-1.yml [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89), [7e02f62](https://github.com/dispoclavier/azerty-cds/commit/7e02f62c7845225f680f18130c12e5d3d5cb5266)
+	* Sous Windows :
+		* Demi-codets hauts :
+			* Multiplier les caractères morts. kbdeadtrans.c, compose-1.yml [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89), [7e02f62](https://github.com/dispoclavier/azerty-cds/commit/7e02f62c7845225f680f18130c12e5d3d5cb5266)
+			* Corriger kbdeadtrans.c, compose-1.yml [cd76cc5](https://github.com/dispoclavier/azerty-cds/commit/cd76cc52d2289084482a34f886e5664c9088e820)
 * Build : 7.1.0+31 [7e02f62](https://github.com/dispoclavier/azerty-cds/commit/7e02f62c7845225f680f18130c12e5d3d5cb5266)
 
 ## 7.1.0-beta.18 (2026-12-21)
@@ -598,7 +601,10 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Virgule souscrite :
 		* Virgule en chef : Ajouter "᫰" U+1AF0 par "\"". compose-3.yml [5a35ff6](https://github.com/dispoclavier/azerty-cds/commit/5a35ff6105e9c00847d2f36547fe84c8aed09e82)
 	* Tréma : Corriger le caractère de base de "᫜" U+1ADC de "^" en "`". *ibidem*
-	* Sous Windows : Multiplier les caractères morts des demi-codets hauts. kbdeadtrans.c, compose-1.yml [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89), [7e02f62](https://github.com/dispoclavier/azerty-cds/commit/7e02f62c7845225f680f18130c12e5d3d5cb5266)
+	* Sous Windows :
+		* Demi-codets hauts :
+			* Multiplier les caractères morts. kbdeadtrans.c, compose-1.yml [9c4ec65](https://github.com/dispoclavier/azerty-cds/commit/9c4ec65ea600f5eb6d6a82c7ab24ea8c11df8d89), [7e02f62](https://github.com/dispoclavier/azerty-cds/commit/7e02f62c7845225f680f18130c12e5d3d5cb5266)
+			* Corriger kbdeadtrans.c, compose-1.yml [cd76cc5](https://github.com/dispoclavier/azerty-cds/commit/cd76cc52d2289084482a34f886e5664c9088e820)
 * Installation :
 	* Sous Windows :
 		* Corriger les métadonnées dans les pilotes de disposition. kbbrFRs1.RC, kbbrFRs2.RC, kbfrAFs1.RC, kbfrAFs2.RC, kbfrdcs1.RC, kbfrdcs2.RC, kbfrFRr1.RC, kbfrFRr2.RC, kbfrFRs1.RC, kbfrFRs2.RC, kbfrPFs1.RC, kbfrPFs2.RC [c722026](https://github.com/dispoclavier/azerty-cds/commit/c7220265c0a9197d7b372bc5dfd04c496ca6c454)
