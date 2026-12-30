@@ -1,5 +1,5 @@
 # START_additions_XCompose_Dispoclavier (please do not edit this keyword - ne pas modifier ce mot-clé s.v.p.)
-#                       Date: 2026-12-29T1320+0100
+#                       Date: 2026-12-30T2316+0100
 #                    Version: See #=# Output of version number
 <UEFA0>                     : "version 7.1.0+31" # See #_# End of line comments
 #       Operating file name*: .XCompose or Compose
@@ -1164,7 +1164,9 @@
 #
 #_# D801
 #
-#   dead_superscript (modifier letters like superscript small q)
+#   Usage: modifier letters like superscript small q
+#
+#   *dead_superscript ‹UEFD1›
 #
 #UEFD1>                                                                                    <U200B> : UD801 # High surrogate for modifier letters
 <UEFD1>                                                                                    <U2027> : UD801 #   idem for AZERTY CDS "‧" (D02_3)
@@ -1172,7 +1174,9 @@
 #
 #_# D807
 #
-#   dead_turned (U+11FB0 "𑾰" LISU LETTER YHA)
+#   Usage: U+11FB0 "𑾰" LISU LETTER YHA
+#
+#   *dead_turned ‹UEFD5›
 #
 #UEFD5>                                                                                    <U200B> : UD807 # High surrogate for U+11FB0 "𑾰" LISU LETTER YHA
 <UEFD5>                                                                                    <UFE0E> : UD807 #   idem for AZERTY CDS "︎" (D01_4)
@@ -1180,7 +1184,9 @@
 #
 #_# D833
 #
-#   dead_breve, Multi_key (historic mathematical symbols)
+#   Usage: historic mathematical symbols
+#
+#   ‹dead_breve›, ‹dead_invertedbreve›
 #
 #dead_breve>                                                                               <U200B> : UD833 # High surrogate for Latin
 <dead_breve>                                                                  <dead_invertedbreve> : UD833 #   idem for AZERTY CDS "ȓ" (C03_4)
@@ -1192,7 +1198,9 @@
 #
 #_# D835
 #
-#   dead_group (mathematical alphanumeric symbols)
+#   Usage: mathematical alphanumeric symbols
+#
+#   *dead_group ‹UEFD0›
 #
 #UEFD0>                                                                                    <U200B> : UD835 # High surrogate for mathematical alphanumeric symbols
 <UEFD0>                                                                            <dead_currency> : UD835 #   idem for AZERTY CDS "¤" (D12_3)
@@ -1201,7 +1209,9 @@
 #
 #_# D837
 #
-#   dead_bar, dead_breve, dead_hook, dead_retroflexhook, +15 (Latin)
+#   Usage: Latin letters
+#
+#   ‹dead_abovedot›, *dead_abovehook ‹UEFD3›, ‹dead_abovering›, *dead_bar ‹UEFD8›, ‹dead_belowcomma›, ‹dead_belowdot›, ‹dead_caron›, ‹dead_cedilla›, ‹dead_circumflex›, ‹dead_currency›, ‹dead_grave›, ‹dead_hook›, ‹dead_horn›, ‹dead_macron›, ‹dead_ogonek›, *dead_retroflexhook ‹UEFD4›, *dead_reversed ‹UEFD6›, *dead_subscript ‹UEFD2›, ‹dead_tilde›
 #
 #dead_abovedot>                                                                            <U200B> : UD837 # High surrogate for Latin
 <dead_abovedot>                                                                       <dead_greek> : UD837 #   idem for AZERTY CDS "⚪" (D09_3)
@@ -1221,8 +1231,8 @@
 #dead_cedilla>                                                                             <U200B> : UD837 # High surrogate for Latin
 <dead_cedilla>                                                                   <dead_belowcomma> : UD837 #   idem for AZERTY CDS "ș" (B08_4)
 <dead_circumflex>                                                                     <dead_caron> : UD837 #   idem for AZERTY CDS "ȟ" (B04_4)
-# <dead_circumflex>            This dead key is used to hint that a live key outputs a zero-width space.
-# <dead_circumflex>            Chained with ‹dead_abovering›, this streamlines the circumflex accent below dead key.
+#   ‹dead_circumflex› is used to hint that a live key outputs a zero-width space.
+#   Chained with ‹dead_abovering›, ‹dead_circumflex› streamlines the circumflex accent below dead key.
 #dead_currency>                                                                            <U200B> : UD837 # High surrogate for Latin
 <dead_currency>                                                                            <UEFD5> : UD837 #   idem for AZERTY CDS "ɐ" (D02_4)
 <dead_currency>                                                                            <UEFD6> : UD837 #   idem for AZERTY CDS "ᴙ" (D04_4)
@@ -1250,7 +1260,9 @@
 #
 #_# D83C
 #
-#   dead_flag, dead_greek (flag letters, squared letters)
+#   Usage: flag letters, squared letters
+#
+#   ‹dead_caron›, *dead_flag, ‹dead_greek›
 #
 #UEFD7>                                                                                    <U200B> : UD83C # High surrogate for flag letters, squared letters
 <UEFD7>                                                                               <dead_caron> : UD83C #   idem for AZERTY CDS "ȟ" (B04_4)
@@ -1262,7 +1274,9 @@
 #
 #_# D83D
 #
-#   dead_acute, dead_diaeresis, dead_doubleacute (ornamental quotation marks)
+#   Usage: emoji, ornamental quotation marks
+#
+#   ‹dead_acute›, ‹dead_diaeresis›, ‹dead_doubleacute›
 #
 #dead_acute>                                                                               <U200B> : UD83D # High surrogate for ornamental quotation marks
 <dead_acute>                                                                       <threesuperior> : UD83D #   idem for AZERTY CDS "³" (E00_3)
@@ -1274,7 +1288,11 @@
 #
 #_# D83E
 #
-#   dead_stroke, dead_group 11 and 12 as built-in (wide-headed arrows)
+#   Usage: wide-headed arrows
+#
+#   ‹dead_stroke›
+#
+#   This has also built-in support in group 11 and in group 12.
 #
 #dead_stroke>                                                                              <U200B> : UD83E # High surrogate for wide-headed arrows
 <dead_stroke>                                                                     <dead_abovering> : UD83E #   idem for AZERTY CDS "å" (B02_4)
@@ -4626,20 +4644,18 @@
 #
 #=# Thumbs
 #
-#   Thumbs up or down emoji come in two sets of varying directionality, so that
-#   the matching pick solely depends on font support and glyph shape.
+#   Thumbs up or down emoji have been encoded twice:
 #
-#   As these have been encoded outside the Basic Multilingual Plane, entering
-#   them by dead keys is cumbersome on Windows, as it requires prepending the
-#   high surrogate D83D manually instead of getting it built-in as usual.
+#       * Unicode 6.0 (2010): "👍" U1F44D, "👎" U1F44E
+#       * Unicode 7.0 (2014): "🖒" U1F592, "🖓" U1F593
 #
 #   Rather than anatomy, handedness and viewpoint (holder versus observer),
-#   these glyphs follow iconicity and may be rotated and mirrored.
+#   these glyphs follow iconicity and may be rotated or mirrored, or both.
 #
 #   The letters in the multikey sequences are based on Segoe UI’s glyphs, which
-#   may not be consistent with the same font family’s emoji style presentation.
+#   may not be consistent with the same font family’s emoji-style presentation.
 #
-#   This table shows the match between text style glyphs (locked in by an
+#   This table shows the match between text-style glyphs (locked in by an
 #   appended variation selector) and multikey sequence constituents.
 #
 #       U1F44D: « ¦+d » ➔ 👍︎
@@ -4656,6 +4672,11 @@
 #   These letters are case-insensitive for simplified input, while the
 #   mnemonics rely on lowercase.
 #
+#   As these characters are outside the Basic Multilingual Plane, entering them
+#   by dead-key-based multikey is cumbersome on Windows where it comes to
+#   manually prepending the high surrogate UD83D first (supported here for the
+#   time being, by the mnemonic « ¦21 » sequence).
+#
 <Multi_key><plus><d>                                                                               : "👍" U1F44D # THUMBS UP SIGN
 <Multi_key><plus><D>                                                                               : "👍" U1F44D # THUMBS UP SIGN
 <Multi_key><minus><p>                                                                              : "👎" U1F44E # THUMBS DOWN SIGN
@@ -4664,6 +4685,8 @@
 <Multi_key><plus><B>                                                                               : "🖒" U1F592 # REVERSED THUMBS UP SIGN
 <Multi_key><minus><q>                                                                              : "🖓" U1F593 # REVERSED THUMBS DOWN SIGN
 <Multi_key><minus><Q>                                                                              : "🖓" U1F593 # REVERSED THUMBS DOWN SIGN
+#Multi_key><2><1><D>                                                                               : UD83D # High surrogate by multikey
+<Multi_key><2><1>                                                                                  : UD83D # High surrogate by multikey
 #
 #
 #^# Technical symbols

@@ -54,13 +54,15 @@
 *
 * This file is included in kbcommon-2.c.
 *
-* This file includes the files containing the transpiled dead key data to stay
-* below the file size limit of github.com.
+* This file includes the files containing the transpiled dead key data.
 * See #include "kbdeadtrans-deadkeys.c"
 * See #include "kbdeadtrans-multikey.c"
 *
 * By courtesy of respondents to:
 * https://stackoverflow.com/questions/11334371/cant-we-include-c-file
+*
+* This file contains the end-of-table terminator.
+* See * Sentinel
 *______________________________________________________________________________
 *
 * ## About the dead key data
@@ -179,8 +181,8 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 /*<!dead_cedilla>      */ DEADTRANS( 0x200B ,0x00E7 ,0xD837 ,0x0000 ), // High surrogate for Latin
 /*<!dead_cedilla>      */ DEADTRANS( 0x0219 ,0x00E7 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ș" (B08_4)
 /*<!dead_circumflex>   */ DEADTRANS( 0x021F ,0x00EA ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ȟ" (B04_4)
-/*<!dead_circumflex>   */ // This dead key is used to hint that a live key outputs a zero-width space.
-/*<!dead_circumflex>   */ // This dead key chained with "å" (B02_4) streamlines the circumflex accent below dead key
+/*<!dead_circumflex>   */// This dead key is used to hint that a live key outputs a zero-width space.
+/*<!dead_circumflex>   */// This dead key chained with "å" (B02_4) streamlines the circumflex accent below dead key
 /*<!dead_currency>     */ DEADTRANS( 0x200B ,0x00A4 ,0xD837 ,0x0000 ), // High surrogate for Latin
 /*<!dead_currency>     */ DEADTRANS( 0x0250 ,0x00A4 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ɐ" (D02_4)
 /*<!dead_currency>     */ DEADTRANS( 0x1D19 ,0x00A4 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ᴙ" (D04_4)
@@ -387,27 +389,32 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 * This is partly overridden by the transpilations included above.
 *
 * Many of the never overridden DEADTRANS calls are yet to be ported to the
-* dead key source Compose.yml, because these are valuable complements with
-* respect to the enhanced user experience design goal, and were skipped to
-* streamline and speed up the initial support on Linux.
+* dead key source Compose.yml, because these are valuable complements for an
+* enhanced user experience, and were skipped to streamline and speed up the
+* initial support on Linux.
 *
 * Some shortcuts are not ported because they have been redesigned, and the
 * current option is better, such as "a" with tilde in the acute accent dead key
-* by "é" mnemonically near "a", instead of former "à", that is now used for "o"
-* with tilde, because it is close to the "o" key.
+* by "é" mnemonically near "a", instead of the former "à", which is now used
+* for "o" with tilde, because it is close to the "o" key.
 *
-* Many others cannot be ported, such as a shortcut for "n" with tilde in
-* the acute accent dead key with "b" as a base character due to its use in
-* Breton, as they are particular to Windows, while regular support includes
-* composed letters, "b́" for instance.
+* Many others cannot be ported, such as a shortcut for "n" with tilde used in
+* Breton, in the acute accent dead key with "b" as a base character, as they
+* are particular to Windows, while regular support includes composed letters,
+* "b́" for instance.
 *
 * These Windows-specific shortcuts, however, are required to compensate users
-* for the defective dead key implementation that disregards official Unicode
-* recommendations as of supporting composed letters by dead keys, and worse,
-* the UTF-16 encoding model of the Supplemental Multilingual Plane on Windows.
+* for the restrictive dead key implementation that disregards official Unicode
+* recommendations about supporting composed letters by dead keys.
+* https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/#G1076
+* See Compose.yml #=# Combining diacritics
+* See Compose.yml #=# Composed letters for languages in Togo
+* See Compose.yml #_# Windows-specific output
 *
 * Progress is not always linear, but "//@" marks the point down to where
 * all DEADTRANS calls have been reviewed.
+*
+* CAUTION: WHEN BATCH-DELETING THIS CODE, BE CAREFUL TO LEAVE THE SENTINEL.
 *
 \*****************************************************************************/
 
@@ -6899,6 +6906,16 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 /*TURNED             */	DEADTRANS(	L'g'	,0xA77F	,0xA77F	,0x0000	), // LATIN SMALL LETTER TURNED INSULAR G
 /*TURNED             */	DEADTRANS(	0x00A9	,0x0250	,0xAB51	,0x0000	), // LATIN SMALL LETTER TURNED UI
 /*TURNED             */	DEADTRANS(	0x00B5	,0x0250	,0x0252	,0x0001	), // LATIN SMALL LETTER TURNED ALPHA
+
+/*****************************************************************************\
+* Sentinel
+*
+* When transpiling from KLC to C, KbdUTool outputs the end-of-table terminator
+* as two comma-separated zeros, which are equivalent to:
+*
+*     DEADTRANS( 0, 0, 0, 0 )
+*
+\*****************************************************************************/
 
     0, 0
 };

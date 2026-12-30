@@ -5,7 +5,7 @@
 # 2025-12-23T0450+0100
 # 2025-12-31T1259+0100
 # 2026-03-16T1433+0100
-# 2026-12-26T2105+0100
+# 2026-12-30T1714+0100
 # = last modified
 #
 # This “dead key converter” generates DEADTRANS macro calls for Windows and is
@@ -428,7 +428,7 @@ my @virtual_dead_characters = (
 	'<!abovering><!group><!group>➔222F',#<dead_abovering><UEFD0><UEFD0>
 	'<!abovering><!group><!group><!group>➔2230',#<dead_abovering><UEFD0><UEFD0><UEFD0>
 	'<!abovering><!group><!group><!group><!group>➔AB44',#<dead_abovering><UEFD0><UEFD0><UEFD0><UEFD0>
-	'<!abovering><!group><1>➔AB4f',#<dead_abovering><UEFD0><1>
+	'<!abovering><!group><1>➔AB4F',#<dead_abovering><UEFD0><1>
 	'<!abovering><!group><2>➔AB47',#<dead_abovering><UEFD0><2>
 	'<!abovering><!group><3>➔2230',#<dead_abovering><UEFD0><3>
 	'<!abovering><!group><4>➔AB44',#<dead_abovering><UEFD0><4>
@@ -1757,12 +1757,12 @@ foreach my $line ( @dead_key_out ) {
 			$input = dekeysym( $input );
 
 			# Get input character for annotation
+			$delim = '"';
 			if ( $input =~ /[0-9A-F]{4}/ ) {
 				$input_string = chr( hex( $input ) );
 			} else {
 				$input_string = $input;
 				$input_string =~ s/\\?(.)/$1/;
-				$delim        = '"';
 				if ( $input_string =~ /^"$/ ) {
 					$delim = "'";
 				}
@@ -1825,12 +1825,12 @@ foreach my $line ( @multikey_out ) {
 			$input = dekeysym( $input );
 
 			# Get input character for annotation
+			$delim = '"';
 			if ( $input =~ /[0-9A-F]{4}/ ) {
 				$input_string = chr( hex( $input ) );
 			} else {
 				$input_string = $input;
 				$input_string =~ s/\\?(.)/$1/;
-				$delim        = '"';
 				if ( $input_string =~ /^"$/ ) {
 					$delim = "'";
 				}
