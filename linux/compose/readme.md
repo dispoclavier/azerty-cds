@@ -4,11 +4,12 @@ Le fichier `Compose.yml` contient les chaînes de caractères pour touches vives
 
 Ce fichier n’est pas au format YAML. L’extension `.yml` sert à la coloration syntaxique, et sous Windows elle facilite l’ouverture.
 
-Le contenu de `Compose.yml` est dupliqué dans les trois fichiers `compose-1.yml`, `compose-2.yml` et `compose-3.yml`. Ces partiels ne dépassent pas 2 Mo afin de bénéficier des fonctionnalités de `github.com`.
+Le contenu de `Compose.yml` est dupliqué dans les quatre fichiers `compose-1.yml`, `compose-2.yml`, `compose-3.yml` et `compose-4.yml`. Ces partiels ne dépassent pas 2 Mo afin de bénéficier des fonctionnalités de `github.com`.
 
-* `compose-1.yml` : séquences de composition dédiées, grec sauf touche morte grec-ou-cerclé
-* `compose-2.yml` : touches mortes jusqu’à rond en chef sauf touche morte groupe
-* `compose-3.yml` : touches mortes à partir d’accent circonflexe et touche morte groupe
+* `compose-1.yml` : séquences de composition dédiées
+* `compose-2.yml` : touches mortes jusqu’à grec-ou-cerclé sauf touche morte groupe
+* `compose-3.yml` : touches mortes à partir d’indice-ou-petite-capitale sauf touche morte groupe
+* `compose-4.yml` : touche morte groupe
 
 ## Versionnage
 
@@ -32,6 +33,6 @@ L’historique des versions v1.0.0 à 1.6.0 a été restauré de [c6c939f](https
 
 ## Documentation
 
-Les touches mortes sont documentées sur la page [Touches mortes](https://dispoclavier.com/cds/touches-mortes/) et ses 30 sous-pages, une par touche morte, et sur celle des [séquences de composition](https://dispoclavier.com/cds/composition/), avec une sous-page pour les [symboles mathématiques](https://dispoclavier.com/cds/composition/symboles-mathematiques/).
+Les touches mortes sont documentées sur la page [Touches mortes](https://dispoclavier.com/cds/touches-mortes/) et ses 30 sous-pages, une par touche morte, et sur celle des [séquences de composition](https://dispoclavier.com/cds/composition/) et sa sous-page pour les [symboles mathématiques](https://dispoclavier.com/cds/composition/symboles-mathematiques/).
 
 Les tableaux d’entrée/sortie affichés sur ces pages sont générés à partir du fichier `Compose.yml` par le [script](https://github.com/dispoclavier/azerty-cds/blob/main/linux/outils/) `generate-html-tables.pl`.
