@@ -7999,7 +7999,7 @@
 #   "ɖ" U0256 by ‹b›, "Ð" U00D0 by ‹D›, "ð" U00F0 by ‹d›, "Ƒ" U0191 by ‹F›,
 #   "ƒ" U0192 by ‹f›, "Ɑ" U2C6D by ‹K›, "ɑ" U0251 by ‹k›. On Windows, "Ɛ" U0190
 #   by ‹X› and "ɛ" U025B by ‹x› replace the "êch" trigraph supported on Linux
-#   and macOS.
+#   and macOS.ɛêvɔɛ
 #   See #=# Lenient dead key press
 #   See #_# Emulating an "ê" key by CIRCUMFLEX
 #
@@ -12991,5 +12991,5 @@
 #   Multikey conflicts with "¡" U00A1.                                                             : "ḅ" U1E05 # LATIN SMALL LETTER B WITH DOT BELOW
 #
 #
-#   See part 3 in compose-3.yml.
+#   See part 4 in compose-4.yml
 #

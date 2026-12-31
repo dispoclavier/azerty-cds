@@ -5,7 +5,7 @@
 # 2025-12-23T0450+0100
 # 2025-12-31T1259+0100
 # 2026-03-16T1433+0100
-# 2026-12-30T1714+0100
+# 2026-12-31T1641+0100
 # = last modified
 #
 # This “dead key converter” generates DEADTRANS macro calls for Windows and is
@@ -266,7 +266,7 @@ print( "Processing content from $input_path to $deadkey_path and $multikey_path.
 print CONSOLE ( "Processing content from $input_path to $deadkey_path and $multikey_path.\n" );
 
 my $parse_on          = !0;
-my $parse_equivalents = !1;
+my $parse_multikey    = !0;
 my @dead_key_out      = ();
 my @unsupported       = ();
 my @high_surrogates   = ();
@@ -355,6 +355,7 @@ sub dekeysym {
 	$keysym =~ s/%bar/|/;
 	$keysym =~ s/%braceright/}/;
 	$keysym =~ s/%tilde/~/;
+	$keysym =~ s/sterling/00A3/;
 	$keysym =~ s/paragraph/00A7/;
 	$keysym =~ s/guillemotleft/00AB/;
 	$keysym =~ s/guillemotright/00BB/;
@@ -1586,17 +1587,11 @@ print( "Parsing $input_path in progress ---\n" );
 print CONSOLE ( "Parsing $input_path in progress ---\n" );
 
 while ( my $line = <INPUT> ) {
-	if ( $line =~ /START_GREEK/ ) {
-
-		# To include polytonic Greek, comment this out:
-		# $parse_on = !1;
+	if ( $line =~ /END_MATH/ ) {
 
 		# Multikey equivalents are skipped so as to stay below
 		# the Windows layout driver file size threshold.
-		$parse_equivalents = !0;
-	}
-	if ( $line =~ /START_LATIN_BY_DEAD_KEYS/ ) {
-		$parse_on = !0;
+		$parse_multikey = !1;
 	}
 
 	if ( $parse_on ) {
@@ -1656,14 +1651,14 @@ while ( my $line = <INPUT> ) {
 
 			# Store dead keys and multikey in 2 arrays
 			if ( $line =~ /^(#@)?<!M>/ ) {
-				if ( $parse_equivalents eq !0 ) {
+				if ( $parse_multikey eq !0 ) {
+					push( @multikey_out, $line );
+				} else {
 					if ( $line =~ /^(#@)?<!M><[^>]+><[^>]+>[^<]/ && $support_simple_multikey_equivalents eq !0 ) {
 						push( @multikey_out, $line );
 					} elsif ( $support_all_multikey_equivalents eq !0 ) {
 						push( @multikey_out, $line );
 					}
-				} else {
-					push( @multikey_out, $line );
 				}
 
 				# Add to catalog

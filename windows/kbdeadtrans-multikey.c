@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Debug transpiler EOL comments           7.1.0+31.7 Thu 2026-12-31T1703+0100
 * Update                                  7.1.0+31.2 Mon 2026-12-28T2251+0100
 * Update                                  7.1.0+29.2 Mon 2026-12-21T2007+0100
 * Simplify and correct sequences          7.1.0+27.0 Wed 2026-12-16T2013+0100
@@ -4821,7 +4822,7 @@
 /*<!M><6><%aprightsingquotmark>                                    */ DEADTRANS( 0x2019	,0xEA37	,0x2018	,0x0000), // "’" ➔ "‘" U+2018 LEFT SINGLE QUOTATION MARK
 /*<!M><6><%asterisk>                                               */ DEADTRANS( L'*'	,0xEA37	,0x264D	,0x0000), // "*" ➔ "♍" U+264D VIRGO emoji
 /*<!M><6><%quotedbl>                                               */ DEADTRANS( L'"'	,0xEA37	,0x201C	,0x0000), // '"' ➔ "“" U+201C LEFT DOUBLE QUOTATION MARK
-/*<!M><6><%quotEuroSign>                                           */ DEADTRANS( 0x20AC	,0xEA37	,0x201C	,0x0000), // '€' ➔ "“" U+201C LEFT DOUBLE QUOTATION MARK
+/*<!M><6><%quotEuroSign>                                           */ DEADTRANS( 0x20AC	,0xEA37	,0x201C	,0x0000), // "€" ➔ "“" U+201C LEFT DOUBLE QUOTATION MARK
 /*<!M><7>                                                          */ DEADTRANS( L'7'	,0x00A6	,0xEA38	,0x0001), // Intermediate multikey chain link
 /*<!M><7><%asterisk>                                               */ DEADTRANS( L'*'	,0xEA38	,0x264E	,0x0000), // "*" ➔ "♎" U+264E LIBRA emoji
 /*<!M><7><%circum>                                                 */ DEADTRANS( L'^'	,0xEA38	,0xEA39	,0x0001), // Intermediate multikey chain link
@@ -4895,7 +4896,7 @@
 /*<!M><9><%parenright>                                             */ DEADTRANS( L')'	,0xEA3D	,0x02FA	,0x0000), // ")" ➔ "˺" U+02FA MODIFIER LETTER END HIGH TONE
 /*<!M><9><%percent>                                                */ DEADTRANS( L'%'	,0xEA3D	,0xA720	,0x0000), // "%" ➔ "꜠" U+A720 MODIFIER LETTER STRESS AND HIGH TONE
 /*<!M><9><%quotedbl>                                               */ DEADTRANS( L'"'	,0xEA3D	,0x201D	,0x0000), // '"' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK
-/*<!M><9><%quotEuroSign>                                           */ DEADTRANS( 0x20AC	,0xEA3D	,0x201D	,0x0000), // '€' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK
+/*<!M><9><%quotEuroSign>                                           */ DEADTRANS( 0x20AC	,0xEA3D	,0x201D	,0x0000), // "€" ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK
 /*<!M><9><%underscore>                                             */ DEADTRANS( L'_'	,0xEA3D	,0x201E	,0x0000), // "_" ➔ "„" U+201E DOUBLE LOW-9 QUOTATION MARK
 /*<!M><9><C>                                                       */ DEADTRANS( L'C'	,0xEA3D	,0xA76E	,0x0000), // "C" ➔ "Ꝯ" U+A76E LATIN CAPITAL LETTER CON
 /*<!M><9><c>                                                       */ DEADTRANS( L'c'	,0xEA3D	,0xA76F	,0x0000), // "c" ➔ "ꝯ" U+A76F LATIN SMALL LETTER CON

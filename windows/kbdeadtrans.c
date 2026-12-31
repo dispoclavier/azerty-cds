@@ -8,7 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
-* Add alternative base chars for hi-surr. 7.1.0+31.0 Sat 2026-12-26T1950+0100
+* Dispatch alternative base characters    7.1.0+31.7 Thu 2026-12-31T2248+0100
 * Add alternative base chars for hi-surr. 7.1.0+30.2 Fri 2026-12-25T1828+0100
 * Re-add "R" for "ê" key emulation        7.1.0+28.0 Thu 2026-12-17T0519+0100
 * Remove unused "ê" key emulation strings 7.1.0+27.0 Wed 2026-12-16T0539+0100
@@ -102,130 +102,119 @@ static ALLOC_SECTION_LDATA DEADKEY aDeadKey[] = {
 /*****************************************************************************\
 * High surrogates
 *
-* As on Windows, the dead key output is restricted to the low surrogates, an
-* input method for the high surrogates is provided separately here, on top of
-* the dead keys so as to repurpose U+200B ZERO WIDTH SPACE as a base character,
-* at level 4 of the space bar in French mode, at the same level as most dead
-* keys except on backwards-compatible layouts.
+* For Windows, the dead key output is transpiled to the low surrogates, and the
+* high surrogates require a separate input method, provided here as an override
+* of the dead key content definitions tailored to both Linux and Windows.
+* See linux/compose/Compose.yml
 *
-* As a backwards-compatible layout, AZERTY CDS does not feature U+200B on the
-* space bar. By contrast, several dead keys’ fixed position is at level 3. That
-* requires a number of alternative same-level and neighboring-key base
-* characters.
-* See //   idem for AZERTY CDS
+* For this Windows-specific high surrogate input method, the invisible space
+* character U200B ZERO WIDTH SPACE is repurposed as a base character, because
+* in French mode, it is at the same level 4 of the space bar as most dead keys.
 *
-* For conflictlessness, this is mirrored in Compose.yml.
-* See Compose.yml #=# Lone high surrogates
+* That, however, is impossible on backwards-compatible layouts like AZERTY CDS,
+* which does not feature U200B on the space bar. But it does feature several
+* dead keys at level 3, requiring a number of alternative same-level and
+* neighboring-key base characters.
 *
-* So far, the number of the required high surrogates amounts to eight:
+* For maintainability and conflictlessness, these are defined in Compose.yml.
+* See Compose.yml #@# High surrogates
 *
-*     D801 for modifier letters like superscript small q
-*     D807 for U+11FB0 "𑾰" LISU LETTER YHA
+* So far, the number of the required high surrogates amounts to eight, with the
+* case-insensitive circumflex accent dead key base character in front:
+*
+*   x D801 for modifier letters like superscript small q
+*     D807 for U11FB0 "𑾰" LISU LETTER YHA
 *     D833 for historic mathematical symbols
-*     D835 for mathematical alphanumeric symbols
-*     D837 for Latin
+*   k D835 for mathematical alphanumeric symbols
+*   d D837 for Latin
 *     D83C for flag letters, squared letters
-*     D83D for ornamental quotation marks
-*     D83E for wide-headed arrows
+*   b D83D for ornamental quotation marks
+*   f D83E for wide-headed arrows
 *
-* These 8 high surrogates are dispatched among dead keys:
+* Each one covers 1024 code points:
 *
-*     D801 dead_superscript
-*     D807 dead_turned
-*     D833 dead_breve, dead_invertedbreve, Multi_key
-*     D835 dead_group
-*     D837 dead_bar, dead_breve, dead_hook, dead_retroflexhook, +15
-*     D83C dead_flag, dead_greek
-*     D83D dead_acute, dead_diaeresis, dead_doubleacute
-*     D83E dead_stroke, dead_group 11 and 12 as built-in
+*   x D801: Range: U10400..U107FF - snapshot count:  353
+*     D807: Range: U11C00..U11FFF - snapshot count:    1
+*     D833: Range: U1CC00..U1CFFF - snapshot count:   47
+*   k D835: Range: U1D400..U1D7FF - snapshot count: 1277
+*   d D837: Range: U1DC00..U1DFFF - snapshot count:  702
+*     D83C: Range: U1F000..U1F3FF - snapshot count:  194
+*   b D83D: Range: U1F400..U1F7FF - snapshot count:  220
+*   f D83E: Range: U1F800..U1FBFF - snapshot count:   41
+*
+* These 8 high surrogates are dispatched among dead keys, and five among the
+* most frequent ones are flagged with their base letter in the lists and are
+* additionally supported in ‹dead_circumflex› by ‹b›, ‹d›, ‹f›, ‹k›, and ‹x›.
+*
+*   x D801 *dead_superscript ‹UEFD1›
+*     D807 *dead_turned ‹UEFD5›
+*     D833 ‹dead_breve›, ‹dead_invertedbreve›, ‹Multi_key›
+*   k D835 *dead_group ‹UEFD0›
+*   d D837 *dead_bar ‹UEFD8›, ‹dead_breve›, ‹dead_hook›, *dead_retroflexhook ‹UEFD4›, +15
+*     D83C *dead_flag ‹UEFD7›, ‹dead_greek›
+*   b D83D ‹dead_acute›, ‹dead_diaeresis›, ‹dead_doubleacute›
+*   f D83E ‹dead_stroke›, *dead_group 11 and 12 as built-in
 *
 \*****************************************************************************/
 
-// D801 dead_superscript (modifier letters like superscript small q)
+// <!dead_circumflex> input method for UD801, UD835, UD837, UD83D, UD83E (not UD807, UD833, UD83C)
+/*<!dead_circumflex>   */ DEADTRANS( 0x0078 ,0x00EA ,0xD801 ,0x0000 ), // High surrogate for modifier letters
+/*<!dead_circumflex>   */ DEADTRANS( 0x0058 ,0x00EA ,0xD801 ,0x0000 ), // High surrogate for modifier letters
+/*<!dead_circumflex>   */ DEADTRANS( 0x006B ,0x00EA ,0xD835 ,0x0000 ), // High surrogate for mathematical alphanumeric symbols
+/*<!dead_circumflex>   */ DEADTRANS( 0x004B ,0x00EA ,0xD835 ,0x0000 ), // High surrogate for mathematical alphanumeric symbols
+/*<!dead_circumflex>   */ DEADTRANS( 0x0064 ,0x00EA ,0xD837 ,0x0000 ), // High surrogate for Latin
+/*<!dead_circumflex>   */ DEADTRANS( 0x0044 ,0x00EA ,0xD837 ,0x0000 ), // High surrogate for Latin
+/*<!dead_circumflex>   */ DEADTRANS( 0x0062 ,0x00EA ,0xD83D ,0x0000 ), // High surrogate for ornamental quotation marks
+/*<!dead_circumflex>   */ DEADTRANS( 0x0042 ,0x00EA ,0xD83D ,0x0000 ), // High surrogate for ornamental quotation marks
+/*<!dead_circumflex>   */ DEADTRANS( 0x0066 ,0x00EA ,0xD83E ,0x0000 ), // High surrogate for wide-headed arrows
+/*<!dead_circumflex>   */ DEADTRANS( 0x0046 ,0x00EA ,0xD83E ,0x0000 ), // High surrogate for wide-headed arrows
+
+// D801 ‹dead_superscript› (modifier letters like superscript small q)
 /*<!dead_superscript>  */ DEADTRANS( 0x200B ,0x2191 ,0xD801 ,0x0000 ), // High surrogate for modifier letters
-/*<!dead_superscript>  */ DEADTRANS( 0x2027 ,0x2191 ,0xD801 ,0x0000 ), //   idem for AZERTY CDS "‧" (D02_3)
 
-// D807 dead_turned (U+11FB0 "𑾰" LISU LETTER YHA)
+// D807 *dead_turned ‹UEFD6› (U+11FB0 "𑾰" LISU LETTER YHA)
 /*<!dead_turned>       */ DEADTRANS( 0x200B ,0x0250 ,0xD807 ,0x0000 ), // High surrogate for U+11FB0 "𑾰" LISU LETTER YHA
-/*<!dead_turned>       */ DEADTRANS( 0xFE0E ,0x0250 ,0xD807 ,0x0000 ), //   idem for AZERTY CDS "︎" (D01_4)
 
-// D833 dead_breve, Multi_key (historic mathematical symbols)
+// D833 ‹dead_breve›, ‹Multi_key› (historic mathematical symbols)
 /*<!dead_breve>        */ DEADTRANS( 0x200B ,0x0115 ,0xD833 ,0x0000 ), // High surrogate for historic mathematical symbols
-/*<!dead_breve>        */ DEADTRANS( 0x0213 ,0x0115 ,0xD833 ,0x0000 ), //   idem for AZERTY CDS "ȓ" (C03_4)
 /*<!dead_invertedbreve>*/ DEADTRANS( 0x200B ,0x0213 ,0xD833 ,0x0000 ), // High surrogate for historic mathematical symbols
-/*<!dead_invertedbreve>*/ DEADTRANS( 0x0115 ,0x0213 ,0xD833 ,0x0000 ), //   idem for AZERTY CDS "ĕ" (C04_4)
-/*<!M> (Multi_key)     */ DEADTRANS( 0x200B ,0x00A6 ,0xD833 ,0x0000 ), // High surrogate for historic mathematical symbols
-/*<!M> (Multi_key)     */ DEADTRANS( 0x200C ,0x00A6 ,0xD833 ,0x0000 ), //   idem for AZERTY CDS "‌" (B01_3)
+/*<!M> (‹Multi_key›)     */ DEADTRANS( 0x200B ,0x00A6 ,0xD833 ,0x0000 ), // High surrogate for historic mathematical symbols
 
-// D835 dead_group (mathematical alphanumeric symbols)
+// D835 *dead_group ‹UEFD0› (mathematical alphanumeric symbols)
 /*<!dead_group>        */ DEADTRANS( 0x200B ,0x2460 ,0xD835 ,0x0000 ), // High surrogate for mathematical alphanumeric symbols
-/*<!dead_group>        */ DEADTRANS( 0x00A4 ,0x2460 ,0xD835 ,0x0000 ), //   idem for AZERTY CDS "¤" (D12_3)
-/*<!dead_group>        */ DEADTRANS( 0x00B6 ,0x2460 ,0xD835 ,0x0000 ), //   idem for AZERTY CDS "¶" (D10_3)
 
-// D837 dead_bar, dead_breve, dead_hook, dead_retroflexhook, +15 (Latin)
+// D837 *dead_bar ‹UEFD8›, ‹dead_breve›, ‹dead_hook›, *dead_retroflexhook ‹UEFD4›, +15 (Latin)
 /*<!dead_abovedot>     */ DEADTRANS( 0x200B ,0x1E57 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_abovedot>     */ DEADTRANS( 0x26AA ,0x1E57 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "⚪" (D09_3)
 /*<!dead_abovehook>    */ DEADTRANS( 0x200B ,0x1EBB ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_abovehook>    */ DEADTRANS( 0x01EB ,0x1EBB ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ǫ" (C09_4)
 /*<!dead_abovering>    */ DEADTRANS( 0x200B ,0x00E5 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_abovering>    */ DEADTRANS( 0x00F8 ,0x00E5 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ø" (B01_4)
 /*<!dead_bar>          */ DEADTRANS( 0x200B ,0x024D ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_bar>          */ DEADTRANS( 0x01A1 ,0x024D ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ơ" (C06_4)
 /*<!dead_belowcomma>   */ DEADTRANS( 0x200B ,0x0219 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_belowcomma>   */ DEADTRANS( 0x00E7 ,0x0219 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ç" (B07_4)
-/*<!dead_belowcomma>   */ DEADTRANS( 0x2236 ,0x0219 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "∶" (B09_4)
 /*<!dead_belowdot>     */ DEADTRANS( 0x200B ,0x1E05 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_belowdot>     */ DEADTRANS( 0x2236 ,0x1E05 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "∶" (B09_4)
 /*<!dead_caron>        */ DEADTRANS( 0x200B ,0x021F ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_caron>        */ DEADTRANS( 0x00EA ,0x021F ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ê" (B03_4)
 /*<!dead_cedilla>      */ DEADTRANS( 0x200B ,0x00E7 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_cedilla>      */ DEADTRANS( 0x0219 ,0x00E7 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ș" (B08_4)
-/*<!dead_circumflex>   */ DEADTRANS( 0x021F ,0x00EA ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ȟ" (B04_4)
 /*<!dead_circumflex>   */// This dead key is used to hint that a live key outputs a zero-width space.
-/*<!dead_circumflex>   */// This dead key chained with "å" (B02_4) streamlines the circumflex accent below dead key
 /*<!dead_currency>     */ DEADTRANS( 0x200B ,0x00A4 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_currency>     */ DEADTRANS( 0x0250 ,0x00A4 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ɐ" (D02_4)
-/*<!dead_currency>     */ DEADTRANS( 0x1D19 ,0x00A4 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ᴙ" (D04_4)
 /*<!dead_grave>        */ DEADTRANS( 0x200B ,0x00F2 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_grave>        */ DEADTRANS( 0x005C ,0x00F2 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "\\" (E08_3)
 /*<!dead_hook>         */ DEADTRANS( 0x200B ,0x0188 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_hook>         */ DEADTRANS( 0xFE0F ,0x0188 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "️" (D08_4)
 /*<!dead_horn>         */ DEADTRANS( 0x200B ,0x01A1 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_horn>         */ DEADTRANS( 0x024D ,0x01A1 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ɍ" (C05_4)
 /*<!dead_macron>       */ DEADTRANS( 0x200B ,0x0101 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_macron>       */ DEADTRANS( 0x01A1 ,0x0101 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ơ" (C06_4)
 /*<!dead_ogonek>       */ DEADTRANS( 0x200B ,0x01EB ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_ogonek>       */ DEADTRANS( 0x1EBB ,0x01EB ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ẻ" (C10_4)
 /*<!dead_retroflexhook>*/ DEADTRANS( 0x200B ,0x027D ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_retroflexhook>*/ DEADTRANS( 0xFE0F ,0x027D ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "️" (D08_4)
 /*<!dead_reversed>     */ DEADTRANS( 0x200B ,0x1D19 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_reversed>     */ DEADTRANS( 0x00A4 ,0x1D19 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "¤" (D03_4)
-/*<!dead_reversed>     */ DEADTRANS( 0x2064 ,0x1D19 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "⁤" (D05_4)
 /*<!dead_subscript>    */ DEADTRANS( 0x200B ,0x2193 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_subscript>    */ DEADTRANS( 0x1E57 ,0x2193 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "ṗ" (D08_3)
-/*<!dead_subscript>    */ DEADTRANS( 0x2026 ,0x2193 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "…" (D06_3)
 /*<!dead_tilde>        */ DEADTRANS( 0x200B ,0x00F5 ,0xD837 ,0x0000 ), // High surrogate for Latin
-/*<!dead_tilde>        */ DEADTRANS( 0x200B ,0x00F5 ,0xD837 ,0x0000 ), //   idem for AZERTY CDS "…" (D06_3)
 
-// D83C dead_flag, dead_greek (flag letters, squared letters)
+// D83C *dead_flag ‹UEFD7›, ‹dead_greek› (flag letters, squared letters)
 /*<!dead_flag>         */ DEADTRANS( 0x200B ,0x2690 ,0xD83C ,0x0000 ), // High surrogate for flag letters, squared letters
-/*<!dead_flag>         */ DEADTRANS( 0x021F ,0x2690 ,0xD83C ,0x0000 ), //   idem for AZERTY CDS "ȟ" (B04_4)
-/*<!dead_caron>        */ DEADTRANS( 0x2690 ,0x021F ,0xD83C ,0x0000 ), //   idem for AZERTY CDS "⚐" (B05_4)
 /*<!dead_greek>        */ DEADTRANS( 0x200B ,0x26AA ,0xD83C ,0x0000 ), // High surrogate for flag letters, squared letters
-/*<!dead_greek>        */ DEADTRANS( 0x00B6 ,0x26AA ,0xD83C ,0x0000 ), //   idem for AZERTY CDS "¶" (D10_3)
-/*<!dead_greek>        */ DEADTRANS( 0x1E57 ,0x26AA ,0xD83C ,0x0000 ), //   idem for AZERTY CDS "ṗ" (D08_3)
 
-// D83D dead_acute, dead_diaeresis, dead_doubleacute (ornamental quotation marks)
+// D83D ‹dead_acute›, ‹dead_diaeresis›, ‹dead_doubleacute› (ornamental quotation marks)
 /*<!dead_acute>        */ DEADTRANS( 0x200B ,0x00E1 ,0xD83D ,0x0000 ), // High surrogate for ornamental quotation marks
-/*<!dead_acute>        */ DEADTRANS( 0x00B3 ,0x00E1 ,0xD83D ,0x0000 ), //   idem for AZERTY CDS "³" (E00_3)
 /*<!dead_diaeresis>    */ DEADTRANS( 0x200B ,0x00EB ,0xD83D ,0x0000 ), // High surrogate for ornamental quotation marks
-/*<!dead_diaeresis>    */ DEADTRANS( 0x00A3 ,0x00EB ,0xD83D ,0x0000 ), //   idem for AZERTY CDS "£" (D12_2)
 /*<!dead_doubleacute>  */ DEADTRANS( 0x200B ,0x0151 ,0xD83D ,0x0000 ), // High surrogate for ornamental quotation marks
-/*<!dead_doubleacute>  */ DEADTRANS( 0x00C9 ,0x0151 ,0xD83D ,0x0000 ), //   idem for AZERTY CDS "É" (E02_4)
 
-// D83E dead_stroke, dead_group 11 and 12 as built-in (wide-headed arrows)
+// D83E ‹dead_stroke›, *dead_group 11 and 12 as built-in (wide-headed arrows)
 /*<!dead_stroke>       */ DEADTRANS( 0x200B ,0x00F8 ,0xD83E ,0x0000 ), // High surrogate for wide-headed arrows
-/*<!dead_stroke>       */ DEADTRANS( 0x00E5 ,0x00F8 ,0xD83E ,0x0000 ), //   idem for AZERTY CDS "å" (B02_4)
 
 
 /*****************************************************************************\

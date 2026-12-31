@@ -616,7 +616,7 @@ Contient les modifications ci-dessous sauf celles ci-dessus
 	* Mouvoir le transpilateur de linux/outils/ à windows/outils/. dead-key-convert.pl [d6924ec](https://github.com/dispoclavier/azerty-cds/commit/d6924ecc352f0f935ea22d57afd3c63a45dcabeb)
 	* Déboguer le transpilateur. dead-key-convert.pl [9f245c6](https://github.com/dispoclavier/azerty-cds/commit/9f245c6cf933865afc50f450e99201daa7b46218), [0dc2d32](https://github.com/dispoclavier/azerty-cds/commit/0dc2d3214afd7c30a0a059926351260a6522646b), [7cfba74](https://github.com/dispoclavier/azerty-cds/commit/7cfba74c1c560dbe11a5cf169eba8cc5afcff81e), [8267e8d](https://github.com/dispoclavier/azerty-cds/commit/8267e8d5365262cdfacfa5e131b6445657446f9e), [db741f7](https://github.com/dispoclavier/azerty-cds/commit/db741f74a0b975100e1eb1b68399a30042bfd15d)
 	* Déboguer le tri du contenu des touches mortes. outils/settings.json, windows/outils/dead-key-convert.pl [1a5de26](https://github.com/dispoclavier/azerty-cds/commit/1a5de263aaf0ddb7a178a50c74bbc366d44abcce)
-	* Passer le contenu des touches mortes de 3 à 4 partiels.
+	* Passer le contenu des touches mortes de 3 à 4 partiels. Compose.yml, compose-1.yml, compose-2.yml, compose-3.yml, compose-4.yml [7abfea4](https://github.com/dispoclavier/azerty-cds/commit/7abfea49e5deb72c6129633a72031ddb710c5a14)
 * Documentation :
 	* Corriger le descripteur de "​" U+200B en "ESPACE INVISIBLE". ressource/Udescripteurs.txt [11f95e7](https://github.com/dispoclavier/azerty-cds/commit/11f95e755b211d43661cda58cd7176df1c46dd86)
 	* Mettre à jour la note de prise en charge d’Unicode. compose-2.yml [cc5e062](https://github.com/dispoclavier/azerty-cds/commit/cc5e0627db9c11b306e22c8f6bbe908bbc56a0e1)

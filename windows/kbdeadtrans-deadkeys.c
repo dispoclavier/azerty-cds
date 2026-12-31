@@ -8,6 +8,7 @@
 * 2014..2026 Marcel Schneider dev[arobase]dispoclavier.com (pro parte)
 *
 * History:
+* Debug transpiler EOL comments           7.1.0+31.7 Thu 2026-12-31T1702+0100
 * Update                                  7.1.0+31.2 Mon 2026-12-28T2247+0100
 * Update                                  7.1.0+31.0 Sat 2026-12-26T2145+0100
 * Update                                  7.1.0+30.2 Fri 2026-12-25T2207+0100
@@ -136,7 +137,7 @@
 /*<!abovering><!group><!group>                                     */ DEADTRANS( 0x2460	,0xAB4C	,0x222F	,0x0001), // Virtual dead key’s intermediate chain link
 /*<!abovering><!group><!group><!group>                             */ DEADTRANS( 0x2460	,0x222F	,0x2230	,0x0001), // Virtual dead key’s intermediate chain link
 /*<!abovering><!group><!group><!group><!group>                     */ DEADTRANS( 0x2460	,0x2230	,0xAB44	,0x0001), // Virtual dead key’s intermediate chain link
-/*<!abovering><!group><1>                                          */ DEADTRANS( L'1'	,0xAB4C	,0xAB4f	,0x0001), // Virtual dead key’s intermediate chain link
+/*<!abovering><!group><1>                                          */ DEADTRANS( L'1'	,0xAB4C	,0xAB4F	,0x0001), // Virtual dead key’s intermediate chain link
 /*<!abovering><!group><2>                                          */ DEADTRANS( L'2'	,0xAB4C	,0xAB47	,0x0001), // Virtual dead key’s intermediate chain link
 /*<!abovering><!group><3>                                          */ DEADTRANS( L'3'	,0xAB4C	,0x2230	,0x0001), // Virtual dead key’s intermediate chain link
 /*<!abovering><!group><4>                                          */ DEADTRANS( L'4'	,0xAB4C	,0xAB44	,0x0001), // Virtual dead key’s intermediate chain link
@@ -1208,9 +1209,9 @@
 /*<!abovedot><!abovedot><!macron>                                  */ DEADTRANS( L' '	,0x1D38	,0x1AD4	,0x0000), // " " ➔ "᫔" U+1AD4 COMBINING VERTICAL-LINE-MACRON
 /*<!abovedot><!abovedot><!macron>                                  */ DEADTRANS( 0x200B	,0x1D38	,0x1AD4	,0x0000), // "​" ➔ "᫔" U+1AD4 COMBINING VERTICAL-LINE-MACRON
 /*<!abovedot><!abovedot>                                           */ DEADTRANS( L'"'	,0x02C8	,0x030E	,0x0000), // '"' ➔ "̎" U+030E COMBINING DOUBLE VERTICAL LINE ABOVE: Marshallese
-/*<!abovedot><!abovedot>                                           */ DEADTRANS( 0x20AC	,0x02C8	,0x030E	,0x0000), // '€' ➔ "̎" U+030E COMBINING DOUBLE VERTICAL LINE ABOVE: Marshallese
-/*<!abovedot><!abovedot>                                           */ DEADTRANS( 0x00A0	,0x02C8	,0x02C8	,0x0000), // ' ' ➔ "ˈ" U+02C8 MODIFIER LETTER VERTICAL LINE
-/*<!abovedot><!abovedot>                                           */ DEADTRANS( 0x202F	,0x02C8	,0x02C8	,0x0000), // ' ' ➔ "ˈ" U+02C8 MODIFIER LETTER VERTICAL LINE
+/*<!abovedot><!abovedot>                                           */ DEADTRANS( 0x20AC	,0x02C8	,0x030E	,0x0000), // "€" ➔ "̎" U+030E COMBINING DOUBLE VERTICAL LINE ABOVE: Marshallese
+/*<!abovedot><!abovedot>                                           */ DEADTRANS( 0x00A0	,0x02C8	,0x02C8	,0x0000), // " " ➔ "ˈ" U+02C8 MODIFIER LETTER VERTICAL LINE
+/*<!abovedot><!abovedot>                                           */ DEADTRANS( 0x202F	,0x02C8	,0x02C8	,0x0000), // " " ➔ "ˈ" U+02C8 MODIFIER LETTER VERTICAL LINE
 /*<!abovedot><!abovedot>                                           */ DEADTRANS( L' '	,0x02C8	,0x030D	,0x0000), // " " ➔ "̍" U+030D COMBINING VERTICAL LINE ABOVE: Marshallese
 /*<!abovedot><!abovedot>                                           */ DEADTRANS( 0x200B	,0x02C8	,0x030D	,0x0000), // "​" ➔ "̍" U+030D COMBINING VERTICAL LINE ABOVE: Marshallese
 /*<!abovedot><!acute><!grave>                                      */ DEADTRANS( L' '	,0x1D3B	,0x1AD6	,0x0000), // " " ➔ "᫖" U+1AD6 COMBINING VERTICAL-LINE-ACUTE-GRAVE
@@ -1236,6 +1237,7 @@
 /*<!abovedot><!grave>                                              */ DEADTRANS( L'%'	,0xA718	,0x1DC0	,0x0000), // "%" ➔ "᷀" U+1DC0 COMBINING DOTTED GRAVE ACCENT
 /*<!abovedot><!grave>                                              */ DEADTRANS( L' '	,0xA718	,0x1ADE	,0x0000), // " " ➔ "᫞" U+1ADE COMBINING GRAVE-DOT
 /*<!abovedot><!grave>                                              */ DEADTRANS( 0x200B	,0xA718	,0x1ADE	,0x0000), // "​" ➔ "᫞" U+1ADE COMBINING GRAVE-DOT
+/*<!abovedot>                                                      */ DEADTRANS( 0x26AA	,0x1E57	,0xD837	,0x0000), // "⚪" ➔ "*" U+D837 idem for AZERTY CDS "⚪" (D09_3)
 /*<!abovedot><!group><!group><!group>                              */ DEADTRANS( L'~'	,0x2A6D	,0x2A6D	,0x0000), // "~" ➔ "⩭" U+2A6D CONGRUENT WITH DOT ABOVE
 /*<!abovedot><!group><!group><!group>                              */ DEADTRANS( L's'	,0x2A6D	,0x1E9B	,0x0000), // "s" ➔ "ẛ" U+1E9B LATIN SMALL LETTER LONG S WITH DOT ABOVE
 /*<!abovedot><!group><!group>                                      */ DEADTRANS( L'>'	,0x2A81	,0x2A82	,0x0000), // ">" ➔ "⪂" U+2A82 GREATER-THAN OR SLANTED EQUAL TO WITH DOT ABOVE
@@ -1271,7 +1273,7 @@
 /*<!abovedot>                                                      */ DEADTRANS( L'+'	,0x1E57	,0x2214	,0x0000), // "+" ➔ "∔" U+2214 DOT PLUS
 /*<!abovedot>                                                      */ DEADTRANS( L'?'	,0x1E57	,0x2A52	,0x0000), // "?" ➔ "⩒" U+2A52 LOGICAL OR WITH DOT ABOVE
 /*<!abovedot>                                                      */ DEADTRANS( L'"'	,0x1E57	,0x22F5	,0x0000), // '"' ➔ "⋵" U+22F5 ELEMENT OF WITH DOT ABOVE
-/*<!abovedot>                                                      */ DEADTRANS( 0x20AC	,0x1E57	,0x22F5	,0x0000), // '€' ➔ "⋵" U+22F5 ELEMENT OF WITH DOT ABOVE
+/*<!abovedot>                                                      */ DEADTRANS( 0x20AC	,0x1E57	,0x22F5	,0x0000), // "€" ➔ "⋵" U+22F5 ELEMENT OF WITH DOT ABOVE
 /*<!abovedot>                                                      */ DEADTRANS( L'/'	,0x1E57	,0xA718	,0x0000), // "/" ➔ "ꜘ" U+A718 MODIFIER LETTER DOT SLASH
 /*<!abovedot>                                                      */ DEADTRANS( L'~'	,0x1E57	,0x2A6A	,0x0000), // "~" ➔ "⩪" U+2A6A TILDE OPERATOR WITH DOT ABOVE
 /*<!abovedot>                                                      */ DEADTRANS( L'_'	,0x1E57	,0xA719	,0x0000), // "_" ➔ "ꜙ" U+A719 MODIFIER LETTER DOT HORIZONTAL BAR
@@ -1361,6 +1363,7 @@
 /*<!abovehook><!horn>                                              */ DEADTRANS( L'o'	,0x1EDF	,0x1EDF	,0x0000), // "o" ➔ "ở" U+1EDF LATIN SMALL LETTER O WITH HORN AND HOOK ABOVE
 /*<!abovehook><!horn>                                              */ DEADTRANS( L'U'	,0x1EDF	,0x1EEC	,0x0000), // "U" ➔ "Ử" U+1EEC LATIN CAPITAL LETTER U WITH HORN AND HOOK ABOVE
 /*<!abovehook><!horn>                                              */ DEADTRANS( L'u'	,0x1EDF	,0x1EED	,0x0000), // "u" ➔ "ử" U+1EED LATIN SMALL LETTER U WITH HORN AND HOOK ABOVE
+/*<!abovehook>                                                     */ DEADTRANS( 0x01EB	,0x1EBB	,0xD837	,0x0000), // "ǫ" ➔ "*" U+D837 idem for AZERTY CDS "ǫ" (C09_4)
 /*<!abovehook>                                                     */ DEADTRANS( L'0'	,0x1EBB	,0x2793	,0x0000), // "0" ➔ "➓" U+2793 DINGBAT NEGATIVE CIRCLED SANS-SERIF NUMBER TEN
 /*<!abovehook>                                                     */ DEADTRANS( L'1'	,0x1EBB	,0x278A	,0x0000), // "1" ➔ "➊" U+278A DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT ONE
 /*<!abovehook>                                                     */ DEADTRANS( L'2'	,0x1EBB	,0x278B	,0x0000), // "2" ➔ "➋" U+278B DINGBAT NEGATIVE CIRCLED SANS-SERIF DIGIT TWO
@@ -1390,7 +1393,7 @@
 /*<!abovering><!abovering>                                         */ DEADTRANS( 0x00E5	,0x1E01	,0x00E5	,0x0000), // "å" ➔ "å" U+00E5 LATIN SMALL LETTER A WITH RING ABOVE
 /*<!abovering><!abovering>                                         */ DEADTRANS( L'|'	,0x1E01	,0x2AF0	,0x0000), // "|" ➔ "⫰" U+2AF0 VERTICAL LINE WITH CIRCLE BELOW
 /*<!abovering><!abovering>                                         */ DEADTRANS( L'"'	,0x1E01	,0x035A	,0x0000), // '"' ➔ "͚" U+035A COMBINING DOUBLE RING BELOW
-/*<!abovering><!abovering>                                         */ DEADTRANS( 0x20AC	,0x1E01	,0x035A	,0x0000), // '€' ➔ "͚" U+035A COMBINING DOUBLE RING BELOW
+/*<!abovering><!abovering>                                         */ DEADTRANS( 0x20AC	,0x1E01	,0x035A	,0x0000), // "€" ➔ "͚" U+035A COMBINING DOUBLE RING BELOW
 /*<!abovering><!abovering>                                         */ DEADTRANS( L'A'	,0x1E01	,0x1E00	,0x0000), // "A" ➔ "Ḁ" U+1E00 LATIN CAPITAL LETTER A WITH RING BELOW
 /*<!abovering><!abovering>                                         */ DEADTRANS( L'a'	,0x1E01	,0x1E01	,0x0000), // "a" ➔ "ḁ" U+1E01 LATIN SMALL LETTER A WITH RING BELOW
 /*<!abovering><!abovering>                                         */ DEADTRANS( L'T'	,0x1E01	,0x2AF1	,0x0000), // "T" ➔ "⫱" U+2AF1 DOWN TACK WITH CIRCLE BELOW
@@ -1403,7 +1406,7 @@
 /*<!abovering><!acute>                                             */ DEADTRANS( L'A'	,0x01FB	,0x01FA	,0x0000), // "A" ➔ "Ǻ" U+01FA LATIN CAPITAL LETTER A WITH RING ABOVE AND ACUTE
 /*<!abovering><!acute>                                             */ DEADTRANS( L'a'	,0x01FB	,0x01FB	,0x0000), // "a" ➔ "ǻ" U+01FB LATIN SMALL LETTER A WITH RING ABOVE AND ACUTE
 /*<!abovering><!circumflex>                                        */ DEADTRANS( L'"'	,0x1E18	,0x02FF	,0x0000), // '"' ➔ "˿" U+02FF MODIFIER LETTER LOW LEFT ARROW
-/*<!abovering><!circumflex>                                        */ DEADTRANS( 0x20AC	,0x1E18	,0x02FF	,0x0000), // '€' ➔ "˿" U+02FF MODIFIER LETTER LOW LEFT ARROW
+/*<!abovering><!circumflex>                                        */ DEADTRANS( 0x20AC	,0x1E18	,0x02FF	,0x0000), // "€" ➔ "˿" U+02FF MODIFIER LETTER LOW LEFT ARROW
 /*<!abovering><!circumflex>                                        */ DEADTRANS( L'D'	,0x1E18	,0x1E12	,0x0000), // "D" ➔ "Ḓ" U+1E12 LATIN CAPITAL LETTER D WITH CIRCUMFLEX BELOW
 /*<!abovering><!circumflex>                                        */ DEADTRANS( L'd'	,0x1E18	,0x1E13	,0x0000), // "d" ➔ "ḓ" U+1E13 LATIN SMALL LETTER D WITH CIRCUMFLEX BELOW
 /*<!abovering><!circumflex>                                        */ DEADTRANS( L'E'	,0x1E18	,0x1E18	,0x0000), // "E" ➔ "Ḙ" U+1E18 LATIN CAPITAL LETTER E WITH CIRCUMFLEX BELOW
@@ -1436,8 +1439,8 @@
 /*<!abovering><!group>                                             */ DEADTRANS( L'{'	,0xAB4C	,0x222E	,0x0000), // "{" ➔ "∮" U+222E CONTOUR INTEGRAL
 /*<!abovering><!group><0>                                          */ DEADTRANS( L'r'	,0xA777	,0xAB4C	,0x0000), // "r" ➔ "ꭌ" U+AB4C LATIN SMALL LETTER SCRIPT R WITH RING
 /*<!abovering><!group><0>                                          */ DEADTRANS( L'R'	,0xA777	,0xAB6D	,0x0000), // "R" ➔ "꭭" U+AB6D LATIN CAPITAL LETTER SCRIPT R WITH RING
-/*<!abovering><!group><1>                                          */ DEADTRANS( L'r'	,0xAB4f	,0xAB4C	,0x0000), // "r" ➔ "ꭌ" U+AB4C LATIN SMALL LETTER SCRIPT R WITH RING
-/*<!abovering><!group><1>                                          */ DEADTRANS( L'R'	,0xAB4f	,0xAB6D	,0x0000), // "R" ➔ "꭭" U+AB6D LATIN CAPITAL LETTER SCRIPT R WITH RING
+/*<!abovering><!group><1>                                          */ DEADTRANS( L'r'	,0xAB4F	,0xAB4C	,0x0000), // "r" ➔ "ꭌ" U+AB4C LATIN SMALL LETTER SCRIPT R WITH RING
+/*<!abovering><!group><1>                                          */ DEADTRANS( L'R'	,0xAB4F	,0xAB6D	,0x0000), // "R" ➔ "꭭" U+AB6D LATIN CAPITAL LETTER SCRIPT R WITH RING
 /*<!abovering><!group><2>                                          */ DEADTRANS( L'r'	,0xAB47	,0xAB4C	,0x0000), // "r" ➔ "ꭌ" U+AB4C LATIN SMALL LETTER SCRIPT R WITH RING
 /*<!abovering><!group><2>                                          */ DEADTRANS( L'R'	,0xAB47	,0xAB6D	,0x0000), // "R" ➔ "꭭" U+AB6D LATIN CAPITAL LETTER SCRIPT R WITH RING
 /*<!abovering><!group><3>                                          */ DEADTRANS( L'{'	,0x2230	,0x2230	,0x0000), // "{" ➔ "∰" U+2230 VOLUME INTEGRAL
@@ -1451,6 +1454,7 @@
 /*<!abovering><!group>                                             */ DEADTRANS( L'a'	,0xAB4C	,0x212B	,0x0000), // "a" ➔ "Å" U+212B ANGSTROM SIGN
 /*<!abovering><!group>                                             */ DEADTRANS( L'r'	,0xAB4C	,0xAB4C	,0x0000), // "r" ➔ "ꭌ" U+AB4C LATIN SMALL LETTER SCRIPT R WITH RING
 /*<!abovering><!group>                                             */ DEADTRANS( L'R'	,0xAB4C	,0xAB6D	,0x0000), // "R" ➔ "꭭" U+AB6D LATIN CAPITAL LETTER SCRIPT R WITH RING
+/*<!abovering>                                                     */ DEADTRANS( 0x00F8	,0x00E5	,0xD837	,0x0000), // "ø" ➔ "*" U+D837 idem for AZERTY CDS "ø" (B01_4)
 /*<!abovering>                                                     */ DEADTRANS( L'\''	,0x00E5	,0x0351	,0x0000), // "'" ➔ "͑" U+0351 COMBINING LEFT HALF RING ABOVE
 /*<!abovering>                                                     */ DEADTRANS( L'|'	,0x00E5	,0x2AEF	,0x0000), // "|" ➔ "⫯" U+2AEF VERTICAL LINE WITH CIRCLE ABOVE
 /*<!abovering>                                                     */ DEADTRANS( L'{'	,0x00E5	,0x29B2	,0x0000), // "{" ➔ "⦲" U+29B2 EMPTY SET WITH SMALL CIRCLE ABOVE
@@ -1509,7 +1513,7 @@
 /*<!acute><!acute>                                                 */ DEADTRANS( L'\''	,0x0171	,0x02BC	,0x0000), // "'" ➔ "ʼ" U+02BC MODIFIER LETTER APOSTROPHE
 /*<!acute><!acute>                                                 */ DEADTRANS( 0x2019	,0x0171	,0x02BC	,0x0000), // "’" ➔ "ʼ" U+02BC MODIFIER LETTER APOSTROPHE
 /*<!acute><!acute>                                                 */ DEADTRANS( L'"'	,0x0171	,0x02EE	,0x0000), // '"' ➔ "ˮ" U+02EE MODIFIER LETTER DOUBLE APOSTROPHE
-/*<!acute><!acute>                                                 */ DEADTRANS( 0x20AC	,0x0171	,0x02EE	,0x0000), // '€' ➔ "ˮ" U+02EE MODIFIER LETTER DOUBLE APOSTROPHE
+/*<!acute><!acute>                                                 */ DEADTRANS( 0x20AC	,0x0171	,0x02EE	,0x0000), // "€" ➔ "ˮ" U+02EE MODIFIER LETTER DOUBLE APOSTROPHE
 /*<!acute><!acute>                                                 */ DEADTRANS( L'1'	,0x0171	,0x02B9	,0x0000), // "1" ➔ "ʹ" U+02B9 MODIFIER LETTER PRIME
 /*<!acute><!acute>                                                 */ DEADTRANS( L'2'	,0x0171	,0x02BA	,0x0000), // "2" ➔ "ʺ" U+02BA MODIFIER LETTER DOUBLE PRIME
 /*<!acute><!acute>                                                 */ DEADTRANS( L'O'	,0x0171	,0x0150	,0x0000), // "O" ➔ "Ő" U+0150 LATIN CAPITAL LETTER O WITH DOUBLE ACUTE
@@ -1677,11 +1681,11 @@
 /*<!acute><!greek>                                                 */ DEADTRANS( L' '	,0x1FFD	,0x0301	,0x0000), // " " ➔ "́" U+0301 COMBINING ACUTE ACCENT
 /*<!acute><!greek>                                                 */ DEADTRANS( 0x200B	,0x1FFD	,0x0301	,0x0000), // "​" ➔ "́" U+0301 COMBINING ACUTE ACCENT
 /*<!acute><!group><!group>                                         */ DEADTRANS( L'"'	,0x275E	,0xDE77	,0x0000), // High surrogate: D83D; '"' ➔ "🙷" U+1F677 SANS-SERIF HEAVY DOUBLE COMMA QUOTATION MARK ORNAMENT
-/*<!acute><!group><!group>                                         */ DEADTRANS( 0x20AC	,0x275E	,0xDE77	,0x0000), // High surrogate: D83D; '€' ➔ "🙷" U+1F677 SANS-SERIF HEAVY DOUBLE COMMA QUOTATION MARK ORNAMENT
+/*<!acute><!group><!group>                                         */ DEADTRANS( 0x20AC	,0x275E	,0xDE77	,0x0000), // High surrogate: D83D; "€" ➔ "🙷" U+1F677 SANS-SERIF HEAVY DOUBLE COMMA QUOTATION MARK ORNAMENT
 /*<!acute><!group>                                                 */ DEADTRANS( L'\''	,0x01FD	,0x275C	,0x0000), // "'" ➔ "❜" U+275C HEAVY SINGLE COMMA QUOTATION MARK ORNAMENT
 /*<!acute><!group>                                                 */ DEADTRANS( 0x2019	,0x01FD	,0x275C	,0x0000), // "’" ➔ "❜" U+275C HEAVY SINGLE COMMA QUOTATION MARK ORNAMENT
 /*<!acute><!group>                                                 */ DEADTRANS( L'"'	,0x01FD	,0x275E	,0x0000), // '"' ➔ "❞" U+275E HEAVY DOUBLE COMMA QUOTATION MARK ORNAMENT
-/*<!acute><!group>                                                 */ DEADTRANS( 0x20AC	,0x01FD	,0x275E	,0x0000), // '€' ➔ "❞" U+275E HEAVY DOUBLE COMMA QUOTATION MARK ORNAMENT
+/*<!acute><!group>                                                 */ DEADTRANS( 0x20AC	,0x01FD	,0x275E	,0x0000), // "€" ➔ "❞" U+275E HEAVY DOUBLE COMMA QUOTATION MARK ORNAMENT
 /*<!acute><!group>                                                 */ DEADTRANS( L'A'	,0x01FD	,0x01FC	,0x0000), // "A" ➔ "Ǽ" U+01FC LATIN CAPITAL LETTER AE WITH ACUTE
 /*<!acute><!group>                                                 */ DEADTRANS( L'a'	,0x01FD	,0x01FD	,0x0000), // "a" ➔ "ǽ" U+01FD LATIN SMALL LETTER AE WITH ACUTE
 /*<!acute><!horn>                                                  */ DEADTRANS( L'O'	,0x1EDA	,0x1EDA	,0x0000), // "O" ➔ "Ớ" U+1EDA LATIN CAPITAL LETTER O WITH HORN AND ACUTE
@@ -1749,7 +1753,7 @@
 /*<!acute>                                                         */ DEADTRANS( L'+'	,0x00E1	,0x00B1	,0x0000), // "+" ➔ "±" U+00B1 PLUS-MINUS SIGN
 /*<!acute>                                                         */ DEADTRANS( L'?'	,0x00E1	,0x2021	,0x0000), // "?" ➔ "‡" U+2021 DOUBLE DAGGER
 /*<!acute>                                                         */ DEADTRANS( L'"'	,0x00E1	,0x201D	,0x0000), // '"' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
-/*<!acute>                                                         */ DEADTRANS( 0x20AC	,0x00E1	,0x201D	,0x0000), // '€' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
+/*<!acute>                                                         */ DEADTRANS( 0x20AC	,0x00E1	,0x201D	,0x0000), // "€" ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
 /*<!acute>                                                         */ DEADTRANS( L'/'	,0x00E1	,0x27E6	,0x0000), // "/" ➔ "⟦" U+27E6 MATHEMATICAL LEFT WHITE SQUARE BRACKET
 /*<!acute>                                                         */ DEADTRANS( L'_'	,0x00E1	,0x02CF	,0x0000), // "_" ➔ "ˏ" U+02CF MODIFIER LETTER LOW ACUTE ACCENT
 /*<!acute>                                                         */ DEADTRANS( L'1'	,0x00E1	,0x2032	,0x0000), // "1" ➔ "′" U+2032 PRIME
@@ -1805,6 +1809,7 @@
 /*<!acute>                                                         */ DEADTRANS( L's'	,0x00E1	,0x015B	,0x0000), // "s" ➔ "ś" U+015B LATIN SMALL LETTER S WITH ACUTE
 /*<!acute>                                                         */ DEADTRANS( L'T'	,0x00E1	,0x1E6C	,0x0000), // "T" ➔ "Ṭ" U+1E6C LATIN CAPITAL LETTER T WITH DOT BELOW
 /*<!acute>                                                         */ DEADTRANS( L't'	,0x00E1	,0x1E6D	,0x0000), // "t" ➔ "ṭ" U+1E6D LATIN SMALL LETTER T WITH DOT BELOW
+/*<!acute>                                                         */ DEADTRANS( 0x00B3	,0x00E1	,0xD83D	,0x0000), // "³" ➔ "*" U+D83D idem for AZERTY CDS "³" (E00_3)
 /*<!acute>                                                         */ DEADTRANS( L'U'	,0x00E1	,0x00DA	,0x0000), // "U" ➔ "Ú" U+00DA LATIN CAPITAL LETTER U WITH ACUTE
 /*<!acute>                                                         */ DEADTRANS( L'u'	,0x00E1	,0x00FA	,0x0000), // "u" ➔ "ú" U+00FA LATIN SMALL LETTER U WITH ACUTE
 /*<!acute>                                                         */ DEADTRANS( 0x00D9	,0x00E1	,0x0294	,0x0000), // "Ù" ➔ "ʔ" U+0294 LATIN LETTER GLOTTAL STOP
@@ -1940,6 +1945,7 @@
 /*<!bar><!hook>                                                    */ DEADTRANS( L'm'	,0x1D8B	,0xDF4C	,0x0000), // High surrogate: D837; "m" ➔ "𝽌" U+1DF4C LATIN SMALL LETTER BARRED M WITH HOOK
 /*<!bar><!hook>                                                    */ DEADTRANS( L's'	,0x1D8B	,0xDF0C	,0x0000), // High surrogate: D837; "s" ➔ "𝼌" U+1DF0C LATIN SMALL LETTER ESH WITH DOUBLE BAR AND CURL
 /*<!bar><!hook>                                                    */ DEADTRANS( L'w'	,0x1D8B	,0xDF0C	,0x0000), // High surrogate: D837; "w" ➔ "𝼌" U+1DF0C LATIN SMALL LETTER ESH WITH DOUBLE BAR AND CURL
+/*<!bar>                                                           */ DEADTRANS( 0x01A1	,0x024D	,0xD837	,0x0000), // "ơ" ➔ "*" U+D837 idem for AZERTY CDS "ơ" (C06_4)
 /*<!bar><!retroflexhook><!retroflexhook>                           */ DEADTRANS( L'g'	,0xA733	,0xDF45	,0x0000), // High surrogate: D837; "g" ➔ "𝽅" U+1DF45 LATIN SMALL LETTER G WITH STROKE AND PALATAL HOOK
 /*<!bar><!retroflexhook><!retroflexhook>                           */ DEADTRANS( L'h'	,0xA733	,0xDF32	,0x0000), // High surrogate: D837; "h" ➔ "𝼲" U+1DF32 LATIN SMALL LETTER H WITH STROKE AND PALATAL HOOK
 /*<!bar><!retroflexhook>                                           */ DEADTRANS( L'g'	,0x0268	,0xDF45	,0x0000), // High surrogate: D837; "g" ➔ "𝽅" U+1DF45 LATIN SMALL LETTER G WITH STROKE AND PALATAL HOOK
@@ -2070,7 +2076,7 @@
 /*<!belowcomma><!belowcomma>                                       */ DEADTRANS( L','	,0x02BC	,0x0315	,0x0000), // "," ➔ "̕" U+0315 COMBINING COMMA ABOVE RIGHT
 /*<!belowcomma><!belowcomma>                                       */ DEADTRANS( L'-'	,0x02BC	,0x2A29	,0x0000), // "-" ➔ "⨩" U+2A29 MINUS SIGN WITH COMMA ABOVE
 /*<!belowcomma><!belowcomma>                                       */ DEADTRANS( L'"'	,0x02BC	,0x1AF0	,0x0000), // '"' ➔ "᫰" U+1AF0 COMBINING DOUBLE COMMA ABOVE
-/*<!belowcomma><!belowcomma>                                       */ DEADTRANS( 0x20AC	,0x02BC	,0x1AF0	,0x0000), // '€' ➔ "᫰" U+1AF0 COMBINING DOUBLE COMMA ABOVE
+/*<!belowcomma><!belowcomma>                                       */ DEADTRANS( 0x20AC	,0x02BC	,0x1AF0	,0x0000), // "€" ➔ "᫰" U+1AF0 COMBINING DOUBLE COMMA ABOVE
 /*<!belowcomma><!belowcomma>                                       */ DEADTRANS( L'A'	,0x02BC	,0xA7BA	,0x0000), // "A" ➔ "Ꞻ" U+A7BA LATIN CAPITAL LETTER GLOTTAL A
 /*<!belowcomma><!belowcomma>                                       */ DEADTRANS( L'a'	,0x02BC	,0xA7BB	,0x0000), // "a" ➔ "ꞻ" U+A7BB LATIN SMALL LETTER GLOTTAL A
 /*<!belowcomma><!belowcomma>                                       */ DEADTRANS( L'I'	,0x02BC	,0xA7BC	,0x0000), // "I" ➔ "Ꞽ" U+A7BC LATIN CAPITAL LETTER GLOTTAL I
@@ -2081,6 +2087,7 @@
 /*<!belowcomma><!belowcomma>                                       */ DEADTRANS( 0x202F	,0x02BC	,0x02BC	,0x0000), // " " ➔ "ʼ" U+02BC MODIFIER LETTER APOSTROPHE
 /*<!belowcomma><!belowcomma>                                       */ DEADTRANS( L' '	,0x02BC	,0x0313	,0x0000), // " " ➔ "̓" U+0313 COMBINING COMMA ABOVE
 /*<!belowcomma><!belowcomma>                                       */ DEADTRANS( 0x200B	,0x02BC	,0x0313	,0x0000), // "​" ➔ "̓" U+0313 COMBINING COMMA ABOVE
+/*<!belowcomma>                                                    */ DEADTRANS( 0x00E7	,0x0219	,0xD837	,0x0000), // "ç" ➔ "*" U+D837 idem for AZERTY CDS "ç" (B07_4)
 /*<!belowcomma><!group><!group><!group><!group>                    */ DEADTRANS( L'K'	,0xA72C	,0xA72E	,0x0000), // "K" ➔ "Ꜯ" U+A72E LATIN CAPITAL LETTER CUATRILLO WITH COMMA
 /*<!belowcomma><!group><!group><!group><!group>                    */ DEADTRANS( L'k'	,0xA72C	,0xA72F	,0x0000), // "k" ➔ "ꜯ" U+A72F LATIN SMALL LETTER CUATRILLO WITH COMMA
 /*<!belowcomma><!group><!group><!group>                            */ DEADTRANS( L'K'	,0xA72D	,0xA72E	,0x0000), // "K" ➔ "Ꜯ" U+A72E LATIN CAPITAL LETTER CUATRILLO WITH COMMA
@@ -2129,6 +2136,7 @@
 /*<!belowcomma>                                                    */ DEADTRANS( L's'	,0x0219	,0x0219	,0x0000), // "s" ➔ "ș" U+0219 LATIN SMALL LETTER S WITH COMMA BELOW
 /*<!belowcomma>                                                    */ DEADTRANS( L'T'	,0x0219	,0x021A	,0x0000), // "T" ➔ "Ț" U+021A LATIN CAPITAL LETTER T WITH COMMA BELOW
 /*<!belowcomma>                                                    */ DEADTRANS( L't'	,0x0219	,0x021B	,0x0000), // "t" ➔ "ț" U+021B LATIN SMALL LETTER T WITH COMMA BELOW
+/*<!belowcomma>                                                    */ DEADTRANS( 0x2236	,0x0219	,0xD837	,0x0000), // "∶" ➔ "*" U+D837 idem for AZERTY CDS "∶" (B09_4)
 /*<!belowcomma>                                                    */ DEADTRANS( L'U'	,0x0219	,0xA7BE	,0x0000), // "U" ➔ "Ꞿ" U+A7BE LATIN CAPITAL LETTER GLOTTAL U
 /*<!belowcomma>                                                    */ DEADTRANS( L'u'	,0x0219	,0xA7BF	,0x0000), // "u" ➔ "ꞿ" U+A7BF LATIN SMALL LETTER GLOTTAL U
 /*<!belowcomma>                                                    */ DEADTRANS( 0x00A0	,0x0219	,0x2E34	,0x0000), // " " ➔ "⸴" U+2E34 RAISED COMMA
@@ -2171,9 +2179,9 @@
 /*<!belowdot><!belowdot>                                           */ DEADTRANS( L','	,0x02CC	,0x0329	,0x0000), // "," ➔ "̩" U+0329 COMBINING VERTICAL LINE BELOW: Yoruba, German dialectology
 /*<!belowdot><!belowdot>                                           */ DEADTRANS( L'.'	,0x02CC	,0x20E8	,0x0000), // "." ➔ "⃨" U+20E8 COMBINING TRIPLE UNDERDOT
 /*<!belowdot><!belowdot>                                           */ DEADTRANS( L'"'	,0x02CC	,0x030E	,0x0000), // '"' ➔ "̎" U+030E COMBINING DOUBLE VERTICAL LINE ABOVE: Marshallese
-/*<!belowdot><!belowdot>                                           */ DEADTRANS( 0x20AC	,0x02CC	,0x030E	,0x0000), // '€' ➔ "̎" U+030E COMBINING DOUBLE VERTICAL LINE ABOVE: Marshallese
-/*<!belowdot><!belowdot>                                           */ DEADTRANS( 0x00A0	,0x02CC	,0x02CC	,0x0000), // ' ' ➔ "ˌ" U+02CC MODIFIER LETTER LOW VERTICAL LINE
-/*<!belowdot><!belowdot>                                           */ DEADTRANS( 0x202F	,0x02CC	,0x02CC	,0x0000), // ' ' ➔ "ˌ" U+02CC MODIFIER LETTER LOW VERTICAL LINE
+/*<!belowdot><!belowdot>                                           */ DEADTRANS( 0x20AC	,0x02CC	,0x030E	,0x0000), // "€" ➔ "̎" U+030E COMBINING DOUBLE VERTICAL LINE ABOVE: Marshallese
+/*<!belowdot><!belowdot>                                           */ DEADTRANS( 0x00A0	,0x02CC	,0x02CC	,0x0000), // " " ➔ "ˌ" U+02CC MODIFIER LETTER LOW VERTICAL LINE
+/*<!belowdot><!belowdot>                                           */ DEADTRANS( 0x202F	,0x02CC	,0x02CC	,0x0000), // " " ➔ "ˌ" U+02CC MODIFIER LETTER LOW VERTICAL LINE
 /*<!belowdot><!belowdot>                                           */ DEADTRANS( L' '	,0x02CC	,0x0329	,0x0000), // " " ➔ "̩" U+0329 COMBINING VERTICAL LINE BELOW: Yoruba, German dialectology
 /*<!belowdot><!belowdot>                                           */ DEADTRANS( 0x200B	,0x02CC	,0x0329	,0x0000), // "​" ➔ "̩" U+0329 COMBINING VERTICAL LINE BELOW: Yoruba, German dialectology
 /*<!belowdot><!breve><!acute><!greek>                              */ DEADTRANS( L'a'	,0x1F06	,0x1F84	,0x0000), // "a" ➔ "ᾄ" U+1F84 GREEK SMALL LETTER ALPHA WITH PSILI AND OXIA AND YPOGEGRAMMENI
@@ -2475,6 +2483,7 @@
 /*<!belowdot>                                                      */ DEADTRANS( L's'	,0x1E05	,0x1E63	,0x0000), // "s" ➔ "ṣ" U+1E63 LATIN SMALL LETTER S WITH DOT BELOW
 /*<!belowdot>                                                      */ DEADTRANS( L'T'	,0x1E05	,0x1E6C	,0x0000), // "T" ➔ "Ṭ" U+1E6C LATIN CAPITAL LETTER T WITH DOT BELOW
 /*<!belowdot>                                                      */ DEADTRANS( L't'	,0x1E05	,0x1E6D	,0x0000), // "t" ➔ "ṭ" U+1E6D LATIN SMALL LETTER T WITH DOT BELOW
+/*<!belowdot>                                                      */ DEADTRANS( 0x2236	,0x1E05	,0xD837	,0x0000), // "∶" ➔ "*" U+D837 idem for AZERTY CDS "∶" (B09_4)
 /*<!belowdot>                                                      */ DEADTRANS( L'U'	,0x1E05	,0x1EE4	,0x0000), // "U" ➔ "Ụ" U+1EE4 LATIN CAPITAL LETTER U WITH DOT BELOW
 /*<!belowdot>                                                      */ DEADTRANS( L'u'	,0x1E05	,0x1EE5	,0x0000), // "u" ➔ "ụ" U+1EE5 LATIN SMALL LETTER U WITH DOT BELOW
 /*<!belowdot>                                                      */ DEADTRANS( L'V'	,0x1E05	,0x1E7E	,0x0000), // "V" ➔ "Ṿ" U+1E7E LATIN CAPITAL LETTER V WITH DOT BELOW
@@ -2737,6 +2746,7 @@
 /*<!breve><!greek>                                                 */ DEADTRANS( 0x00A0	,0x1FBF	,0x1FBF	,0x0000), // " " ➔ "᾿" U+1FBF GREEK PSILI
 /*<!breve><!greek>                                                 */ DEADTRANS( 0x202F	,0x1FBF	,0x1FBF	,0x0000), // " " ➔ "᾿" U+1FBF GREEK PSILI
 /*<!breve><!group>                                                 */ DEADTRANS( L'a'	,0xA795	,0xDF5A	,0x0000), // High surrogate: D837; "a" ➔ "𝽚" U+1DF5A LATIN SMALL LETTER HALF A
+/*<!breve>                                                         */ DEADTRANS( 0x0213	,0x0115	,0xD833	,0x0000), // "ȓ" ➔ "*" U+D833 idem for AZERTY CDS "ȓ" (C03_4)
 /*<!breve>                                                         */ DEADTRANS( 0x0101	,0x0115	,0x1DCB	,0x0000), // "ā" ➔ "᷋" U+1DCB COMBINING BREVE-MACRON
 /*<!breve><!retroflexhook><!breve><!retroflexhook>                 */ DEADTRANS( L'l'	,0x026E	,0xDF13	,0x0000), // High surrogate: D837; "l" ➔ "𝼓" U+1DF13 LATIN SMALL LETTER L WITH BELT AND PALATAL HOOK
 /*<!breve><!retroflexhook><!breve>                                 */ DEADTRANS( 0x2191	,0x026B	,0xDF9D	,0x0000), // High surrogate: D801; "↑" ➔ "𐞝" U+1079D MODIFIER LETTER SMALL L WITH RETROFLEX HOOK AND BELT
@@ -2822,8 +2832,10 @@
 /*<!caron><!caron>                                                 */ DEADTRANS( 0x202F	,0x02EC	,0x02EC	,0x0000), // " " ➔ "ˬ" U+02EC MODIFIER LETTER VOICING
 /*<!caron><!caron>                                                 */ DEADTRANS( L' '	,0x02EC	,0x032C	,0x0000), // " " ➔ "̬" U+032C COMBINING CARON BELOW
 /*<!caron><!caron>                                                 */ DEADTRANS( 0x200B	,0x02EC	,0x032C	,0x0000), // "​" ➔ "̬" U+032C COMBINING CARON BELOW
+/*<!caron>                                                         */ DEADTRANS( 0x00EA	,0x021F	,0xD837	,0x0000), // "ê" ➔ "*" U+D837 idem for AZERTY CDS "ê" (B03_4)
 /*<!caron><!diaeresis>                                             */ DEADTRANS( L'U'	,0x01D9	,0x01D9	,0x0000), // "U" ➔ "Ǚ" U+01D9 LATIN CAPITAL LETTER U WITH DIAERESIS AND CARON
 /*<!caron><!diaeresis>                                             */ DEADTRANS( L'u'	,0x01D9	,0x01DA	,0x0000), // "u" ➔ "ǚ" U+01DA LATIN SMALL LETTER U WITH DIAERESIS AND CARON
+/*<!caron>                                                         */ DEADTRANS( 0x2690	,0x021F	,0xD83C	,0x0000), // "⚐" ➔ "*" U+D83C idem for AZERTY CDS "⚐" (B05_4)
 /*<!caron><!greek>                                                 */ DEADTRANS( L'a'	,0x1FB8	,0x1FB0	,0x0000), // "a" ➔ "ᾰ" U+1FB0 GREEK SMALL LETTER ALPHA WITH VRACHY
 /*<!caron><!greek>                                                 */ DEADTRANS( L'A'	,0x1FB8	,0x1FB8	,0x0000), // "A" ➔ "Ᾰ" U+1FB8 GREEK CAPITAL LETTER ALPHA WITH VRACHY
 /*<!caron><!greek>                                                 */ DEADTRANS( L'i'	,0x1FB8	,0x1FD0	,0x0000), // "i" ➔ "ῐ" U+1FD0 GREEK SMALL LETTER IOTA WITH VRACHY
@@ -2848,7 +2860,7 @@
 /*<!caron>                                                         */ DEADTRANS( L'.'	,0x021F	,0x0294	,0x0000), // "." ➔ "ʔ" U+0294 LATIN LETTER GLOTTAL STOP
 /*<!caron>                                                         */ DEADTRANS( L'+'	,0x021F	,0x208A	,0x0000), // "+" ➔ "₊" U+208A SUBSCRIPT PLUS SIGN
 /*<!caron>                                                         */ DEADTRANS( L'"'	,0x021F	,0x201D	,0x0000), // '"' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
-/*<!caron>                                                         */ DEADTRANS( 0x20AC	,0x021F	,0x201D	,0x0000), // '€' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
+/*<!caron>                                                         */ DEADTRANS( 0x20AC	,0x021F	,0x201D	,0x0000), // "€" ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
 /*<!caron>                                                         */ DEADTRANS( L'0'	,0x021F	,0x2080	,0x0000), // "0" ➔ "₀" U+2080 SUBSCRIPT ZERO
 /*<!caron>                                                         */ DEADTRANS( L'1'	,0x021F	,0x2081	,0x0000), // "1" ➔ "₁" U+2081 SUBSCRIPT ONE
 /*<!caron>                                                         */ DEADTRANS( L'2'	,0x021F	,0x2082	,0x0000), // "2" ➔ "₂" U+2082 SUBSCRIPT TWO
@@ -2913,6 +2925,7 @@
 /*<!caron>                                                         */ DEADTRANS( 0x200B	,0x021F	,0x030C	,0x0000), // "​" ➔ "̌" U+030C COMBINING CARON
 /*<!cedilla><!acute>                                               */ DEADTRANS( L'C'	,0x1E08	,0x1E08	,0x0000), // "C" ➔ "Ḉ" U+1E08 LATIN CAPITAL LETTER C WITH CEDILLA AND ACUTE
 /*<!cedilla><!acute>                                               */ DEADTRANS( L'c'	,0x1E08	,0x1E09	,0x0000), // "c" ➔ "ḉ" U+1E09 LATIN SMALL LETTER C WITH CEDILLA AND ACUTE
+/*<!cedilla>                                                       */ DEADTRANS( 0x0219	,0x00E7	,0xD837	,0x0000), // "ș" ➔ "*" U+D837 idem for AZERTY CDS "ș" (B08_4)
 /*<!cedilla><!breve>                                               */ DEADTRANS( L'E'	,0x1E1C	,0x1E1C	,0x0000), // "E" ➔ "Ḝ" U+1E1C LATIN CAPITAL LETTER E WITH CEDILLA AND BREVE
 /*<!cedilla><!breve>                                               */ DEADTRANS( L'e'	,0x1E1C	,0x1E1D	,0x0000), // "e" ➔ "ḝ" U+1E1D LATIN SMALL LETTER E WITH CEDILLA AND BREVE
 /*<!cedilla><!cedilla>                                             */ DEADTRANS( 0x00E7	,0x02BB	,0x00E7	,0x0000), // "ç" ➔ "ç" U+00E7 LATIN SMALL LETTER C WITH CEDILLA
@@ -2964,7 +2977,7 @@
 /*<!circumflex><!abovehook>                                        */ DEADTRANS( L'O'	,0x1EA8	,0x1ED4	,0x0000), // "O" ➔ "Ổ" U+1ED4 LATIN CAPITAL LETTER O WITH CIRCUMFLEX AND HOOK ABOVE
 /*<!circumflex><!abovehook>                                        */ DEADTRANS( L'o'	,0x1EA8	,0x1ED5	,0x0000), // "o" ➔ "ổ" U+1ED5 LATIN SMALL LETTER O WITH CIRCUMFLEX AND HOOK ABOVE
 /*<!circumflex><!abovering>                                        */ DEADTRANS( L'"'	,0x1E18	,0x02FF	,0x0000), // '"' ➔ "˿" U+02FF MODIFIER LETTER LOW LEFT ARROW
-/*<!circumflex><!abovering>                                        */ DEADTRANS( 0x20AC	,0x1E18	,0x02FF	,0x0000), // '€' ➔ "˿" U+02FF MODIFIER LETTER LOW LEFT ARROW
+/*<!circumflex><!abovering>                                        */ DEADTRANS( 0x20AC	,0x1E18	,0x02FF	,0x0000), // "€" ➔ "˿" U+02FF MODIFIER LETTER LOW LEFT ARROW
 /*<!circumflex><!abovering>                                        */ DEADTRANS( L'D'	,0x1E18	,0x1E12	,0x0000), // "D" ➔ "Ḓ" U+1E12 LATIN CAPITAL LETTER D WITH CIRCUMFLEX BELOW
 /*<!circumflex><!abovering>                                        */ DEADTRANS( L'd'	,0x1E18	,0x1E13	,0x0000), // "d" ➔ "ḓ" U+1E13 LATIN SMALL LETTER D WITH CIRCUMFLEX BELOW
 /*<!circumflex><!abovering>                                        */ DEADTRANS( L'E'	,0x1E18	,0x1E18	,0x0000), // "E" ➔ "Ḙ" U+1E18 LATIN CAPITAL LETTER E WITH CIRCUMFLEX BELOW
@@ -3043,9 +3056,10 @@
 /*<!circumflex><!breve><!greek>                                    */ DEADTRANS( L'y'	,0x1FFC	,0x1F56	,0x0000), // "y" ➔ "ὖ" U+1F56 GREEK SMALL LETTER UPSILON WITH PSILI AND PERISPOMENI
 /*<!circumflex><!breve><!greek>                                    */ DEADTRANS( 0x00A0	,0x1FFC	,0x1FCF	,0x0000), // " " ➔ "῏" U+1FCF GREEK PSILI AND PERISPOMENI
 /*<!circumflex><!breve><!greek>                                    */ DEADTRANS( 0x202F	,0x1FFC	,0x1FCF	,0x0000), // " " ➔ "῏" U+1FCF GREEK PSILI AND PERISPOMENI
+/*<!circumflex>                                                    */ DEADTRANS( 0x021F	,0x00EA	,0xD837	,0x0000), // "ȟ" ➔ "*" U+D837 idem for AZERTY CDS "ȟ" (B04_4)
 /*<!circumflex><!circumflex><!circumflex>                          */ DEADTRANS( 0x00EA	,0x1E19	,0x00EA	,0x0000), // "ê" ➔ "ê" U+00EA LATIN SMALL LETTER E WITH CIRCUMFLEX
 /*<!circumflex><!circumflex><!circumflex>                          */ DEADTRANS( L'"'	,0x1E19	,0x02FF	,0x0000), // '"' ➔ "˿" U+02FF MODIFIER LETTER LOW LEFT ARROW
-/*<!circumflex><!circumflex><!circumflex>                          */ DEADTRANS( 0x20AC	,0x1E19	,0x02FF	,0x0000), // '€' ➔ "˿" U+02FF MODIFIER LETTER LOW LEFT ARROW
+/*<!circumflex><!circumflex><!circumflex>                          */ DEADTRANS( 0x20AC	,0x1E19	,0x02FF	,0x0000), // "€" ➔ "˿" U+02FF MODIFIER LETTER LOW LEFT ARROW
 /*<!circumflex><!circumflex><!circumflex>                          */ DEADTRANS( L'D'	,0x1E19	,0x1E12	,0x0000), // "D" ➔ "Ḓ" U+1E12 LATIN CAPITAL LETTER D WITH CIRCUMFLEX BELOW
 /*<!circumflex><!circumflex><!circumflex>                          */ DEADTRANS( L'd'	,0x1E19	,0x1E13	,0x0000), // "d" ➔ "ḓ" U+1E13 LATIN SMALL LETTER D WITH CIRCUMFLEX BELOW
 /*<!circumflex><!circumflex><!circumflex>                          */ DEADTRANS( L'E'	,0x1E19	,0x1E18	,0x0000), // "E" ➔ "Ḙ" U+1E18 LATIN CAPITAL LETTER E WITH CIRCUMFLEX BELOW
@@ -3086,7 +3100,7 @@
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'+'	,0x01CD	,0x208A	,0x0000), // "+" ➔ "₊" U+208A SUBSCRIPT PLUS SIGN
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'?'	,0x01CD	,0x00BF	,0x0000), // "?" ➔ "¿" U+00BF INVERTED QUESTION MARK
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'"'	,0x01CD	,0x201D	,0x0000), // '"' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
-/*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x20AC	,0x01CD	,0x201D	,0x0000), // '€' ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
+/*<!circumflex><!circumflex>                                       */ DEADTRANS( 0x20AC	,0x01CD	,0x201D	,0x0000), // "€" ➔ "”" U+201D RIGHT DOUBLE QUOTATION MARK, double comma quotation mark
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L';'	,0x01CD	,0x02D0	,0x0000), // ";" ➔ "ː" U+02D0 MODIFIER LETTER TRIANGULAR COLON
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'/'	,0x01CD	,0x2718	,0x0000), // "/" ➔ "✘" U+2718 HEAVY BALLOT X
 /*<!circumflex><!circumflex>                                       */ DEADTRANS( L'_'	,0x01CD	,0x29F8	,0x0000), // "_" ➔ "⧸" U+29F8 BIG SOLIDUS math
@@ -3249,13 +3263,13 @@
 /*<!circumflex><!group><!group><!group>                            */ DEADTRANS( L','	,0x2667	,0x2667	,0x0000), // "," ➔ "♧" U+2667 WHITE CLUB SUIT
 /*<!circumflex><!group><!group>                                    */ DEADTRANS( L','	,0x2661	,0x2661	,0x0000), // "," ➔ "♡" U+2661 WHITE HEART SUIT
 /*<!circumflex><!group><!group>                                    */ DEADTRANS( L'"'	,0x2661	,0xDE76	,0x0000), // High surrogate: D83D; '"' ➔ "🙶" U+1F676 SANS-SERIF HEAVY DOUBLE TURNED COMMA QUOTATION MARK ORNAMENT
-/*<!circumflex><!group><!group>                                    */ DEADTRANS( 0x20AC	,0x2661	,0xDE76	,0x0000), // High surrogate: D83D; '€' ➔ "🙶" U+1F676 SANS-SERIF HEAVY DOUBLE TURNED COMMA QUOTATION MARK ORNAMENT
+/*<!circumflex><!group><!group>                                    */ DEADTRANS( 0x20AC	,0x2661	,0xDE76	,0x0000), // High surrogate: D83D; "€" ➔ "🙶" U+1F676 SANS-SERIF HEAVY DOUBLE TURNED COMMA QUOTATION MARK ORNAMENT
 /*<!circumflex><!group><!group>                                    */ DEADTRANS( L'~'	,0x2661	,0x2A6F	,0x0000), // "~" ➔ "⩯" U+2A6F ALMOST EQUAL TO WITH CIRCUMFLEX ACCENT
 /*<!circumflex><!group>                                            */ DEADTRANS( L'\''	,0x2A6F	,0x275B	,0x0000), // "'" ➔ "❛" U+275B HEAVY SINGLE TURNED COMMA QUOTATION MARK ORNAMENT
 /*<!circumflex><!group>                                            */ DEADTRANS( 0x2019	,0x2A6F	,0x275B	,0x0000), // "’" ➔ "❛" U+275B HEAVY SINGLE TURNED COMMA QUOTATION MARK ORNAMENT
 /*<!circumflex><!group>                                            */ DEADTRANS( L'|'	,0x2A6F	,0x2E36	,0x0000), // "|" ➔ "⸶" U+2E36 DAGGER WITH LEFT GUARD
 /*<!circumflex><!group>                                            */ DEADTRANS( L'"'	,0x2A6F	,0x275D	,0x0000), // '"' ➔ "❝" U+275D HEAVY DOUBLE TURNED COMMA QUOTATION MARK ORNAMENT
-/*<!circumflex><!group>                                            */ DEADTRANS( 0x20AC	,0x2A6F	,0x275D	,0x0000), // '€' ➔ "❝" U+275D HEAVY DOUBLE TURNED COMMA QUOTATION MARK ORNAMENT
+/*<!circumflex><!group>                                            */ DEADTRANS( 0x20AC	,0x2A6F	,0x275D	,0x0000), // "€" ➔ "❝" U+275D HEAVY DOUBLE TURNED COMMA QUOTATION MARK ORNAMENT
 /*<!circumflex><!group>                                            */ DEADTRANS( L'~'	,0x2A6F	,0x2A6F	,0x0000), // "~" ➔ "⩯" U+2A6F ALMOST EQUAL TO WITH CIRCUMFLEX ACCENT
 /*<!circumflex><!group><3>                                         */ DEADTRANS( L','	,0x2667	,0x2667	,0x0000), // "," ➔ "♧" U+2667 WHITE CLUB SUIT
 /*<!circumflex><!group><4>                                         */ DEADTRANS( L','	,0x2662	,0x2662	,0x0000), // "," ➔ "♢" U+2662 WHITE DIAMOND SUIT
@@ -3315,7 +3329,7 @@
 /*<!circumflex>                                                    */ DEADTRANS( L'+'	,0x00EA	,0x2A23	,0x0000), // "+" ➔ "⨣" U+2A23 PLUS SIGN WITH CIRCUMFLEX ACCENT ABOVE
 /*<!circumflex>                                                    */ DEADTRANS( L'?'	,0x00EA	,0x203D	,0x0000), // "?" ➔ "‽" U+203D INTERROBANG
 /*<!circumflex>                                                    */ DEADTRANS( L'"'	,0x00EA	,0x201C	,0x0000), // '"' ➔ "“" U+201C LEFT DOUBLE QUOTATION MARK, double turned comma quotation mark
-/*<!circumflex>                                                    */ DEADTRANS( 0x20AC	,0x00EA	,0x201C	,0x0000), // '€' ➔ "“" U+201C LEFT DOUBLE QUOTATION MARK, double turned comma quotation mark
+/*<!circumflex>                                                    */ DEADTRANS( 0x20AC	,0x00EA	,0x201C	,0x0000), // "€" ➔ "“" U+201C LEFT DOUBLE QUOTATION MARK, double turned comma quotation mark
 /*<!circumflex>                                                    */ DEADTRANS( L';'	,0x00EA	,0x2027	,0x0000), // ";" ➔ "‧" U+2027 HYPHENATION POINT
 /*<!circumflex>                                                    */ DEADTRANS( L'/'	,0x00EA	,0x2044	,0x0000), // "/" ➔ "⁄" U+2044 FRACTION SLASH
 /*<!circumflex>                                                    */ DEADTRANS( L'~'	,0x00EA	,0x2A6F	,0x0000), // "~" ➔ "⩯" U+2A6F ALMOST EQUAL TO WITH CIRCUMFLEX ACCENT
@@ -3429,6 +3443,8 @@
 /*<!currency><!currency>                                           */ DEADTRANS( 0x202F	,0x20AC	,0x20AC	,0x0000), // " " ➔ "€" U+20AC EURO SIGN
 /*<!currency><!currency>                                           */ DEADTRANS( L' '	,0x20AC	,0x20AC	,0x0000), // " " ➔ "€" U+20AC EURO SIGN
 /*<!currency><!currency>                                           */ DEADTRANS( 0x200B	,0x20AC	,0x20AC	,0x0000), // "​" ➔ "€" U+20AC EURO SIGN
+/*<!currency>                                                      */ DEADTRANS( 0x1D19	,0x00A4	,0xD837	,0x0000), // "ᴙ" ➔ "*" U+D837 idem for AZERTY CDS "ᴙ" (D04_4)
+/*<!currency>                                                      */ DEADTRANS( 0x0250	,0x00A4	,0xD837	,0x0000), // "ɐ" ➔ "*" U+D837 idem for AZERTY CDS "ɐ" (D02_4)
 /*<!currency>                                                      */ DEADTRANS( L'!'	,0x00A4	,0x2E60	,0x0000), // "!" ➔ "⹠" U+2E60 WIGGLY EXCLAMATION MARK
 /*<!currency>                                                      */ DEADTRANS( L'0'	,0x00A4	,0x2231	,0x0000), // "0" ➔ "∱" U+2231 CLOCKWISE INTEGRAL
 /*<!currency>                                                      */ DEADTRANS( L'1'	,0x00A4	,0x222B	,0x0000), // "1" ➔ "∫" U+222B INTEGRAL
@@ -3641,7 +3657,7 @@
 /*<!diaeresis><!grave><!greek>                                     */ DEADTRANS( 0x00A0	,0x1FD2	,0x1FED	,0x0000), // " " ➔ "῭" U+1FED GREEK DIALYTIKA AND VARIA
 /*<!diaeresis><!grave><!greek>                                     */ DEADTRANS( 0x202F	,0x1FD2	,0x1FED	,0x0000), // " " ➔ "῭" U+1FED GREEK DIALYTIKA AND VARIA
 /*<!diaeresis><!grave>                                             */ DEADTRANS( L'"'	,0x01DC	,0x2E42	,0x0000), // '"' ➔ "⹂" U+2E42 DOUBLE LOW-REVERSED-9 QUOTATION MARK
-/*<!diaeresis><!grave>                                             */ DEADTRANS( 0x20AC	,0x01DC	,0x2E42	,0x0000), // '€' ➔ "⹂" U+2E42 DOUBLE LOW-REVERSED-9 QUOTATION MARK
+/*<!diaeresis><!grave>                                             */ DEADTRANS( 0x20AC	,0x01DC	,0x2E42	,0x0000), // "€" ➔ "⹂" U+2E42 DOUBLE LOW-REVERSED-9 QUOTATION MARK
 /*<!diaeresis><!grave>                                             */ DEADTRANS( L'U'	,0x01DC	,0x01DB	,0x0000), // "U" ➔ "Ǜ" U+01DB LATIN CAPITAL LETTER U WITH DIAERESIS AND GRAVE
 /*<!diaeresis><!grave>                                             */ DEADTRANS( L'u'	,0x01DC	,0x01DC	,0x0000), // "u" ➔ "ǜ" U+01DC LATIN SMALL LETTER U WITH DIAERESIS AND GRAVE
 /*<!diaeresis><!greek><!acute>                                     */ DEADTRANS( L'i'	,0x1FEC	,0x1FD3	,0x0000), // "i" ➔ "ΐ" U+1FD3 GREEK SMALL LETTER IOTA WITH DIALYTIKA AND OXIA
@@ -3671,11 +3687,11 @@
 /*<!diaeresis><!greek>                                             */ DEADTRANS( L' '	,0x03AA	,0x0308	,0x0000), // " " ➔ "̈" U+0308 COMBINING DIAERESIS
 /*<!diaeresis><!greek>                                             */ DEADTRANS( 0x200B	,0x03AA	,0x0308	,0x0000), // "​" ➔ "̈" U+0308 COMBINING DIAERESIS
 /*<!diaeresis><!group><!group>                                     */ DEADTRANS( L'"'	,0x2760	,0xDE78	,0x0000), // High surrogate: D83D; '"' ➔ "🙸" U+1F678 SANS-SERIF HEAVY LOW DOUBLE COMMA QUOTATION MARK ORNAMENT
-/*<!diaeresis><!group><!group>                                     */ DEADTRANS( 0x20AC	,0x2760	,0xDE78	,0x0000), // High surrogate: D83D; '€' ➔ "🙸" U+1F678 SANS-SERIF HEAVY LOW DOUBLE COMMA QUOTATION MARK ORNAMENT
+/*<!diaeresis><!group><!group>                                     */ DEADTRANS( 0x20AC	,0x2760	,0xDE78	,0x0000), // High surrogate: D83D; "€" ➔ "🙸" U+1F678 SANS-SERIF HEAVY LOW DOUBLE COMMA QUOTATION MARK ORNAMENT
 /*<!diaeresis><!group>                                             */ DEADTRANS( L'\''	,0x275F	,0x275F	,0x0000), // "'" ➔ "❟" U+275F HEAVY LOW SINGLE COMMA QUOTATION MARK ORNAMENT
 /*<!diaeresis><!group>                                             */ DEADTRANS( 0x2019	,0x275F	,0x275F	,0x0000), // "’" ➔ "❟" U+275F HEAVY LOW SINGLE COMMA QUOTATION MARK ORNAMENT
 /*<!diaeresis><!group>                                             */ DEADTRANS( L'"'	,0x275F	,0x2760	,0x0000), // '"' ➔ "❠" U+2760 HEAVY LOW DOUBLE COMMA QUOTATION MARK ORNAMENT
-/*<!diaeresis><!group>                                             */ DEADTRANS( 0x20AC	,0x275F	,0x2760	,0x0000), // '€' ➔ "❠" U+2760 HEAVY LOW DOUBLE COMMA QUOTATION MARK ORNAMENT
+/*<!diaeresis><!group>                                             */ DEADTRANS( 0x20AC	,0x275F	,0x2760	,0x0000), // "€" ➔ "❠" U+2760 HEAVY LOW DOUBLE COMMA QUOTATION MARK ORNAMENT
 /*<!diaeresis><!macron>                                            */ DEADTRANS( L'A'	,0x01D6	,0x01DE	,0x0000), // "A" ➔ "Ǟ" U+01DE LATIN CAPITAL LETTER A WITH DIAERESIS AND MACRON
 /*<!diaeresis><!macron>                                            */ DEADTRANS( L'a'	,0x01D6	,0x01DF	,0x0000), // "a" ➔ "ǟ" U+01DF LATIN SMALL LETTER A WITH DIAERESIS AND MACRON
 /*<!diaeresis><!macron>                                            */ DEADTRANS( L'O'	,0x01D6	,0x022A	,0x0000), // "O" ➔ "Ȫ" U+022A LATIN CAPITAL LETTER O WITH DIAERESIS AND MACRON
@@ -3710,7 +3726,7 @@
 /*<!diaeresis>                                                     */ DEADTRANS( L'.'	,0x00EB	,0x2026	,0x0000), // "." ➔ "…" U+2026 HORIZONTAL ELLIPSIS
 /*<!diaeresis>                                                     */ DEADTRANS( L'+'	,0x00EB	,0x207A	,0x0000), // "+" ➔ "⁺" U+207A SUPERSCRIPT PLUS SIGN
 /*<!diaeresis>                                                     */ DEADTRANS( L'"'	,0x00EB	,0x201E	,0x0000), // '"' ➔ "„" U+201E DOUBLE LOW-9 QUOTATION MARK, low double comma quotation mark
-/*<!diaeresis>                                                     */ DEADTRANS( 0x20AC	,0x00EB	,0x201E	,0x0000), // '€' ➔ "„" U+201E DOUBLE LOW-9 QUOTATION MARK, low double comma quotation mark
+/*<!diaeresis>                                                     */ DEADTRANS( 0x20AC	,0x00EB	,0x201E	,0x0000), // "€" ➔ "„" U+201E DOUBLE LOW-9 QUOTATION MARK, low double comma quotation mark
 /*<!diaeresis>                                                     */ DEADTRANS( L'/'	,0x00EB	,0x2016	,0x0000), // "/" ➔ "‖" U+2016 DOUBLE VERTICAL LINE
 /*<!diaeresis>                                                     */ DEADTRANS( L'0'	,0x00EB	,0x2070	,0x0000), // "0" ➔ "⁰" U+2070 SUPERSCRIPT ZERO
 /*<!diaeresis>                                                     */ DEADTRANS( L'1'	,0x00EB	,0x00B9	,0x0000), // "1" ➔ "¹" U+00B9 SUPERSCRIPT ONE
@@ -3742,6 +3758,7 @@
 /*<!diaeresis>                                                     */ DEADTRANS( L'o'	,0x00EB	,0x00F6	,0x0000), // "o" ➔ "ö" U+00F6 LATIN SMALL LETTER O WITH DIAERESIS
 /*<!diaeresis>                                                     */ DEADTRANS( L's'	,0x00EB	,0x00DF	,0x0000), // "s" ➔ "ß" U+00DF LATIN SMALL LETTER SHARP S
 /*<!diaeresis>                                                     */ DEADTRANS( L'S'	,0x00EB	,0x1E9E	,0x0000), // "S" ➔ "ẞ" U+1E9E LATIN CAPITAL LETTER SHARP S
+/*<!diaeresis>                                                     */ DEADTRANS( 0x00A3	,0x00EB	,0xD83D	,0x0000), // "£" ➔ "*" U+D83D idem for AZERTY CDS "£" (D12_2)
 /*<!diaeresis>                                                     */ DEADTRANS( L't'	,0x00EB	,0x1E97	,0x0000), // "t" ➔ "ẗ" U+1E97 LATIN SMALL LETTER T WITH DIAERESIS
 /*<!diaeresis>                                                     */ DEADTRANS( L'T'	,0x00EB	,0x2021	,0x0000), // "T" ➔ "‡" U+2021 DOUBLE DAGGER
 /*<!diaeresis>                                                     */ DEADTRANS( L'U'	,0x00EB	,0x00DC	,0x0000), // "U" ➔ "Ü" U+00DC LATIN CAPITAL LETTER U WITH DIAERESIS
@@ -3829,7 +3846,7 @@
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'+'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "+" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'?'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "?" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'"'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; '"' ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
-/*<!doubleacute><!reversed>                                        */ DEADTRANS( 0x20AC	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; '€' ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
+/*<!doubleacute><!reversed>                                        */ DEADTRANS( 0x20AC	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "€" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L';'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; ";" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'/'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "/" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!doubleacute><!reversed>                                        */ DEADTRANS( L'~'	,0x263B	,0xDD1C	,0x0000), // High surrogate: D83D; "~" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
@@ -3910,6 +3927,7 @@
 /*<!doubleacute>                                                   */ DEADTRANS( L'7'	,0x0151	,0x24FB	,0x0000), // "7" ➔ "⓻" U+24FB DOUBLE CIRCLED DIGIT SEVEN
 /*<!doubleacute>                                                   */ DEADTRANS( L'8'	,0x0151	,0x24FC	,0x0000), // "8" ➔ "⓼" U+24FC DOUBLE CIRCLED DIGIT EIGHT
 /*<!doubleacute>                                                   */ DEADTRANS( L'9'	,0x0151	,0x24FD	,0x0000), // "9" ➔ "⓽" U+24FD DOUBLE CIRCLED DIGIT NINE
+/*<!doubleacute>                                                   */ DEADTRANS( 0x00C9	,0x0151	,0xD83D	,0x0000), // "É" ➔ "*" U+D83D idem for AZERTY CDS "É" (E02_4)
 /*<!doubleacute>                                                   */ DEADTRANS( L'O'	,0x0151	,0x0150	,0x0000), // "O" ➔ "Ő" U+0150 LATIN CAPITAL LETTER O WITH DOUBLE ACUTE
 /*<!doubleacute>                                                   */ DEADTRANS( L'o'	,0x0151	,0x0151	,0x0000), // "o" ➔ "ő" U+0151 LATIN SMALL LETTER O WITH DOUBLE ACUTE
 /*<!doubleacute>                                                   */ DEADTRANS( L'U'	,0x0151	,0x0170	,0x0000), // "U" ➔ "Ű" U+0170 LATIN CAPITAL LETTER U WITH DOUBLE ACUTE
@@ -3918,6 +3936,7 @@
 /*<!doubleacute>                                                   */ DEADTRANS( 0x202F	,0x0151	,0x02DD	,0x0000), // " " ➔ "˝" U+02DD DOUBLE ACUTE ACCENT
 /*<!doubleacute>                                                   */ DEADTRANS( L' '	,0x0151	,0x030B	,0x0000), // " " ➔ "̋" U+030B COMBINING DOUBLE ACUTE ACCENT
 /*<!doubleacute>                                                   */ DEADTRANS( 0x200B	,0x0151	,0x030B	,0x0000), // "​" ➔ "̋" U+030B COMBINING DOUBLE ACUTE ACCENT
+/*<!flag>                                                          */ DEADTRANS( 0x021F	,0x2690	,0xD83C	,0x0000), // "ȟ" ➔ "*" U+D83C idem for AZERTY CDS "ȟ" (B04_4)
 /*<!flag>                                                          */ DEADTRANS( 0x00EA	,0x2690	,0x2060	,0x0000), // "ê" ➔ "⁠" U+2060 WORD JOINER
 /*<!flag><!flag><!flag>                                            */ DEADTRANS( 0x2690	,0x003D	,0x2690	,0x0000), // "⚐" ➔ "⚐" U+2690 WHITE FLAG
 /*<!flag><!flag><!flag>                                            */ DEADTRANS( L'A'	,0x003D	,0xDDE6	,0x0000), // High surrogate: D83C; "A" ➔ "🇦" U+1F1E6 REGIONAL INDICATOR SYMBOL LETTER A
@@ -4084,13 +4103,13 @@
 /*<!grave><!diaeresis><!greek>                                     */ DEADTRANS( 0x00A0	,0x1FDB	,0x1FED	,0x0000), // " " ➔ "῭" U+1FED GREEK DIALYTIKA AND VARIA
 /*<!grave><!diaeresis><!greek>                                     */ DEADTRANS( 0x202F	,0x1FDB	,0x1FED	,0x0000), // " " ➔ "῭" U+1FED GREEK DIALYTIKA AND VARIA
 /*<!grave><!diaeresis>                                             */ DEADTRANS( L'"'	,0x01DB	,0x2E42	,0x0000), // '"' ➔ "⹂" U+2E42 DOUBLE LOW-REVERSED-9 QUOTATION MARK
-/*<!grave><!diaeresis>                                             */ DEADTRANS( 0x20AC	,0x01DB	,0x2E42	,0x0000), // '€' ➔ "⹂" U+2E42 DOUBLE LOW-REVERSED-9 QUOTATION MARK
+/*<!grave><!diaeresis>                                             */ DEADTRANS( 0x20AC	,0x01DB	,0x2E42	,0x0000), // "€" ➔ "⹂" U+2E42 DOUBLE LOW-REVERSED-9 QUOTATION MARK
 /*<!grave><!diaeresis>                                             */ DEADTRANS( L'U'	,0x01DB	,0x01DB	,0x0000), // "U" ➔ "Ǜ" U+01DB LATIN CAPITAL LETTER U WITH DIAERESIS AND GRAVE
 /*<!grave><!diaeresis>                                             */ DEADTRANS( L'u'	,0x01DB	,0x01DC	,0x0000), // "u" ➔ "ǜ" U+01DC LATIN SMALL LETTER U WITH DIAERESIS AND GRAVE
 /*<!grave><!grave>                                                 */ DEADTRANS( 0x00F2	,0x0201	,0x00F2	,0x0000), // "ò" ➔ "ò" U+00F2 LATIN SMALL LETTER O WITH GRAVE
 /*<!grave><!grave>                                                 */ DEADTRANS( L'='	,0x0201	,0x02F5	,0x0000), // "=" ➔ "˵" U+02F5 MODIFIER LETTER MIDDLE DOUBLE GRAVE ACCENT
 /*<!grave><!grave>                                                 */ DEADTRANS( L'"'	,0x0201	,0x2E42	,0x0000), // '"' ➔ "⹂" U+2E42 DOUBLE LOW-REVERSED-9 QUOTATION MARK
-/*<!grave><!grave>                                                 */ DEADTRANS( 0x20AC	,0x0201	,0x2E42	,0x0000), // '€' ➔ "⹂" U+2E42 DOUBLE LOW-REVERSED-9 QUOTATION MARK
+/*<!grave><!grave>                                                 */ DEADTRANS( 0x20AC	,0x0201	,0x2E42	,0x0000), // "€" ➔ "⹂" U+2E42 DOUBLE LOW-REVERSED-9 QUOTATION MARK
 /*<!grave><!grave>                                                 */ DEADTRANS( L'_'	,0x0201	,0x1AEE	,0x0000), // "_" ➔ "᫮" U+1AEE COMBINING DOUBLE GRAVE ACCENT BELOW
 /*<!grave><!grave>                                                 */ DEADTRANS( L'A'	,0x0201	,0x0200	,0x0000), // "A" ➔ "Ȁ" U+0200 LATIN CAPITAL LETTER A WITH DOUBLE GRAVE
 /*<!grave><!grave>                                                 */ DEADTRANS( L'a'	,0x0201	,0x0201	,0x0000), // "a" ➔ "ȁ" U+0201 LATIN SMALL LETTER A WITH DOUBLE GRAVE
@@ -4231,12 +4250,13 @@
 /*<!grave>                                                         */ DEADTRANS( L'\''	,0x00F2	,0x201B	,0x0000), // "'" ➔ "‛" U+201B SINGLE HIGH-REVERSED-9 QUOTATION MARK, single reversed comma quotation mark
 /*<!grave>                                                         */ DEADTRANS( 0x2019	,0x00F2	,0x201B	,0x0000), // "’" ➔ "‛" U+201B SINGLE HIGH-REVERSED-9 QUOTATION MARK, single reversed comma quotation mark
 /*<!grave>                                                         */ DEADTRANS( L'*'	,0x00F2	,0x02DF	,0x0000), // "*" ➔ "˟" U+02DF MODIFIER LETTER CROSS ACCENT, Swedish grave accent
+/*<!grave>                                                         */ DEADTRANS( L'\\'	,0x00F2	,0xD837	,0x0000), // "\" ➔ "*" U+D837 idem for AZERTY CDS "\\" (E08_3)
 /*<!grave>                                                         */ DEADTRANS( L'['	,0x00F2	,0x2751	,0x0000), // "[" ➔ "❑" U+2751 LOWER RIGHT SHADOWED WHITE SQUARE
 /*<!grave>                                                         */ DEADTRANS( L']'	,0x00F2	,0x274F	,0x0000), // "]" ➔ "❏" U+274F LOWER RIGHT DROP-SHADOWED WHITE SQUARE
 /*<!grave>                                                         */ DEADTRANS( L'='	,0x00F2	,0x02F4	,0x0000), // "=" ➔ "˴" U+02F4 MODIFIER LETTER MIDDLE GRAVE ACCENT
 /*<!grave>                                                         */ DEADTRANS( L'.'	,0x00F2	,0x1DC0	,0x0000), // "." ➔ "᷀" U+1DC0 COMBINING DOTTED GRAVE ACCENT
 /*<!grave>                                                         */ DEADTRANS( L'"'	,0x00F2	,0x201F	,0x0000), // '"' ➔ "‟" U+201F DOUBLE HIGH-REVERSED-9 QUOTATION MARK, double reversed comma quotation mark
-/*<!grave>                                                         */ DEADTRANS( 0x20AC	,0x00F2	,0x201F	,0x0000), // '€' ➔ "‟" U+201F DOUBLE HIGH-REVERSED-9 QUOTATION MARK, double reversed comma quotation mark
+/*<!grave>                                                         */ DEADTRANS( 0x20AC	,0x00F2	,0x201F	,0x0000), // "€" ➔ "‟" U+201F DOUBLE HIGH-REVERSED-9 QUOTATION MARK, double reversed comma quotation mark
 /*<!grave>                                                         */ DEADTRANS( L'_'	,0x00F2	,0x02CE	,0x0000), // "_" ➔ "ˎ" U+02CE MODIFIER LETTER LOW GRAVE ACCENT
 /*<!grave>                                                         */ DEADTRANS( L'1'	,0x00F2	,0x2035	,0x0000), // "1" ➔ "‵" U+2035 REVERSED PRIME
 /*<!grave>                                                         */ DEADTRANS( L'2'	,0x00F2	,0x2036	,0x0000), // "2" ➔ "‶" U+2036 REVERSED DOUBLE PRIME
@@ -4263,6 +4283,7 @@
 /*<!grave>                                                         */ DEADTRANS( 0x202F	,0x00F2	,0x02CB	,0x0000), // " " ➔ "ˋ" U+02CB MODIFIER LETTER GRAVE ACCENT
 /*<!grave>                                                         */ DEADTRANS( L' '	,0x00F2	,0x0300	,0x0000), // " " ➔ "̀" U+0300 COMBINING GRAVE ACCENT
 /*<!grave>                                                         */ DEADTRANS( 0x200B	,0x00F2	,0x0300	,0x0000), // "​" ➔ "̀" U+0300 COMBINING GRAVE ACCENT
+/*<!greek>                                                         */ DEADTRANS( 0x1E57	,0x26AA	,0xD83C	,0x0000), // "ṗ" ➔ "*" U+D83C idem for AZERTY CDS "ṗ" (D08_3)
 /*<!greek><!abovehook>                                             */ DEADTRANS( 0x00A0	,0x1FDA	,0x1FBD	,0x0000), // " " ➔ "᾽" U+1FBD GREEK KORONIS
 /*<!greek><!abovehook>                                             */ DEADTRANS( 0x202F	,0x1FDA	,0x1FBD	,0x0000), // " " ➔ "᾽" U+1FBD GREEK KORONIS
 /*<!greek><!abovehook>                                             */ DEADTRANS( L' '	,0x1FDA	,0x0343	,0x0000), // " " ➔ "̓" U+0343 COMBINING GREEK KORONIS
@@ -5238,6 +5259,7 @@
 /*<!greek>                                                         */ DEADTRANS( L'o'	,0x26AA	,0x03BF	,0x0000), // "o" ➔ "ο" U+03BF GREEK SMALL LETTER OMICRON
 /*<!greek>                                                         */ DEADTRANS( L'P'	,0x26AA	,0x03A0	,0x0000), // "P" ➔ "Π" U+03A0 GREEK CAPITAL LETTER PI
 /*<!greek>                                                         */ DEADTRANS( L'p'	,0x26AA	,0x03C0	,0x0000), // "p" ➔ "π" U+03C0 GREEK SMALL LETTER PI
+/*<!greek>                                                         */ DEADTRANS( 0x00A7	,0x26AA	,0xD83C	,0x0000), // "§" ➔ "*" U+D83C idem for AZERTY CDS "¶" (D10_3)
 /*<!greek>                                                         */ DEADTRANS( L'Q'	,0x26AA	,0x03F4	,0x0000), // "Q" ➔ "ϴ" U+03F4 GREEK CAPITAL THETA SYMBOL
 /*<!greek>                                                         */ DEADTRANS( L'q'	,0x26AA	,0x03D1	,0x0000), // "q" ➔ "ϑ" U+03D1 GREEK THETA SYMBOL
 /*<!greek>                                                         */ DEADTRANS( L'R'	,0x26AA	,0x03A1	,0x0000), // "R" ➔ "Ρ" U+03A1 GREEK CAPITAL LETTER RHO
@@ -5264,6 +5286,7 @@
 /*<!greek>                                                         */ DEADTRANS( 0x200B	,0x26AA	,0x0345	,0x0000), // "​" ➔ "ͅ" U+0345 COMBINING GREEK YPOGEGRAMMENI
 /*<!group>                                                         */ DEADTRANS( 0x00E1	,0x2460	,0x0024	,0x0000), // "á" ➔ "$" U+0024 DOLLAR SIGN
 /*<!group>                                                         */ DEADTRANS( 0x00EA	,0x2460	,0x005E	,0x0000), // "ê" ➔ "^" U+005E CIRCUMFLEX ACCENT
+/*<!group>                                                         */ DEADTRANS( 0x00A4	,0x2460	,0xD835	,0x0000), // "¤" ➔ "*" U+D835 idem for AZERTY CDS "¤" (D12_3)
 /*<!group>                                                         */ DEADTRANS( 0x00EB	,0x2460	,0x003D	,0x0000), // "ë" ➔ "=" U+003D EQUALS SIGN
 /*<!group>                                                         */ DEADTRANS( 0x00F2	,0x2460	,0x00A4	,0x0000), // "ò" ➔ "¤" U+00A4 CURRENCY SIGN
 /*<!group>                                                         */ DEADTRANS( 0x26AA	,0x2460	,0x25CC	,0x0000), // "⚪" ➔ "◌" U+25CC DOTTED CIRCLE, generic base character for combining diacritics
@@ -5301,7 +5324,7 @@
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'+'	,0x2463	,0x228E	,0x0000), // "+" ➔ "⊎" U+228E MULTISET UNION math
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'?'	,0x2463	,0x2753	,0x0000), // "?" ➔ "❓" U+2753 BLACK QUESTION MARK ORNAMENT emoji
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'"'	,0x2463	,0x2203	,0x0000), // '"' ➔ "∃" U+2203 THERE EXISTS math
-/*<!group><!group><!group><!group>                                 */ DEADTRANS( 0x20AC	,0x2463	,0x2203	,0x0000), // '€' ➔ "∃" U+2203 THERE EXISTS math
+/*<!group><!group><!group><!group>                                 */ DEADTRANS( 0x20AC	,0x2463	,0x2203	,0x0000), // "€" ➔ "∃" U+2203 THERE EXISTS math
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L';'	,0x2463	,0x205B	,0x0000), // ";" ➔ "⁛" U+205B FOUR DOT MARK, highlighter mark
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'/'	,0x2463	,0x25AB	,0x0000), // "/" ➔ "▫" U+25AB WHITE SMALL SQUARE emoji
 /*<!group><!group><!group><!group>                                 */ DEADTRANS( L'~'	,0x2463	,0x26FA	,0x0000), // "~" ➔ "⛺" U+26FA TENT emoji
@@ -5400,7 +5423,7 @@
 /*<!group><!group><!group>                                         */ DEADTRANS( L'+'	,0x2462	,0x271A	,0x0000), // "+" ➔ "✚" U+271A HEAVY GREEK CROSS
 /*<!group><!group><!group>                                         */ DEADTRANS( L'?'	,0x2462	,0x2754	,0x0000), // "?" ➔ "❔" U+2754 WHITE QUESTION MARK ORNAMENT emoji
 /*<!group><!group><!group>                                         */ DEADTRANS( L'"'	,0x2462	,0x220B	,0x0000), // '"' ➔ "∋" U+220B CONTAINS AS MEMBER math
-/*<!group><!group><!group>                                         */ DEADTRANS( 0x20AC	,0x2462	,0x220B	,0x0000), // '€' ➔ "∋" U+220B CONTAINS AS MEMBER math
+/*<!group><!group><!group>                                         */ DEADTRANS( 0x20AC	,0x2462	,0x220B	,0x0000), // "€" ➔ "∋" U+220B CONTAINS AS MEMBER math
 /*<!group><!group><!group>                                         */ DEADTRANS( L';'	,0x2462	,0x22EF	,0x0000), // ";" ➔ "⋯" U+22EF MIDLINE HORIZONTAL ELLIPSIS math
 /*<!group><!group><!group>                                         */ DEADTRANS( L'/'	,0x2462	,0x00F7	,0x0000), // "/" ➔ "÷" U+00F7 DIVISION SIGN math
 /*<!group><!group><!group>                                         */ DEADTRANS( L'~'	,0x2462	,0x2245	,0x0000), // "~" ➔ "≅" U+2245 APPROXIMATELY EQUAL TO math
@@ -5502,7 +5525,7 @@
 /*<!group><!group>                                                 */ DEADTRANS( L'+'	,0x2461	,0x2795	,0x0000), // "+" ➔ "➕" U+2795 HEAVY PLUS SIGN emoji
 /*<!group><!group>                                                 */ DEADTRANS( L'?'	,0x2461	,0x2047	,0x0000), // "?" ➔ "⁇" U+2047 DOUBLE QUESTION MARK
 /*<!group><!group>                                                 */ DEADTRANS( L'"'	,0x2461	,0x2208	,0x0000), // '"' ➔ "∈" U+2208 ELEMENT OF math
-/*<!group><!group>                                                 */ DEADTRANS( 0x20AC	,0x2461	,0x2208	,0x0000), // '€' ➔ "∈" U+2208 ELEMENT OF math
+/*<!group><!group>                                                 */ DEADTRANS( 0x20AC	,0x2461	,0x2208	,0x0000), // "€" ➔ "∈" U+2208 ELEMENT OF math
 /*<!group><!group>                                                 */ DEADTRANS( L';'	,0x2461	,0x02D1	,0x0000), // ";" ➔ "ˑ" U+02D1 MODIFIER LETTER HALF TRIANGULAR COLON
 /*<!group><!group>                                                 */ DEADTRANS( L'/'	,0x2461	,0x2797	,0x0000), // "/" ➔ "➗" U+2797 HEAVY DIVISION SIGN emoji
 /*<!group><!group>                                                 */ DEADTRANS( L'~'	,0x2461	,0x2248	,0x0000), // "~" ➔ "≈" U+2248 ALMOST EQUAL TO math
@@ -5609,7 +5632,7 @@
 /*<!group>                                                         */ DEADTRANS( L'+'	,0x2460	,0x00B1	,0x0000), // "+" ➔ "±" U+00B1 PLUS-MINUS SIGN math
 /*<!group>                                                         */ DEADTRANS( L'?'	,0x2460	,0x00BF	,0x0000), // "?" ➔ "¿" U+00BF INVERTED QUESTION MARK
 /*<!group>                                                         */ DEADTRANS( L'"'	,0x2460	,0x2605	,0x0000), // '"' ➔ "★" U+2605 BLACK STAR math
-/*<!group>                                                         */ DEADTRANS( 0x20AC	,0x2460	,0x2605	,0x0000), // '€' ➔ "★" U+2605 BLACK STAR math
+/*<!group>                                                         */ DEADTRANS( 0x20AC	,0x2460	,0x2605	,0x0000), // "€" ➔ "★" U+2605 BLACK STAR math
 /*<!group>                                                         */ DEADTRANS( L';'	,0x2460	,0x02D0	,0x0000), // ";" ➔ "ː" U+02D0 MODIFIER LETTER TRIANGULAR COLON
 /*<!group>                                                         */ DEADTRANS( L'/'	,0x2460	,0x2718	,0x0000), // "/" ➔ "✘" U+2718 HEAVY BALLOT X
 /*<!group>                                                         */ DEADTRANS( L'~'	,0x2460	,0x2243	,0x0000), // "~" ➔ "≃" U+2243 ASYMPTOTICALLY EQUAL TO math
@@ -5862,7 +5885,7 @@
 /*<!group><0>                                                      */ DEADTRANS( L'+'	,0x2469	,0x205C	,0x0000), // "+" ➔ "⁜" U+205C DOTTED CROSS, highlighter mark
 /*<!group><0>                                                      */ DEADTRANS( L'?'	,0x2469	,0x2645	,0x0000), // "?" ➔ "♅" U+2645 URANUS
 /*<!group><0>                                                      */ DEADTRANS( L'"'	,0x2469	,0x2326	,0x0000), // '"' ➔ "⌦" U+2326 ERASE TO THE RIGHT
-/*<!group><0>                                                      */ DEADTRANS( 0x20AC	,0x2469	,0x2326	,0x0000), // '€' ➔ "⌦" U+2326 ERASE TO THE RIGHT
+/*<!group><0>                                                      */ DEADTRANS( 0x20AC	,0x2469	,0x2326	,0x0000), // "€" ➔ "⌦" U+2326 ERASE TO THE RIGHT
 /*<!group><0>                                                      */ DEADTRANS( L';'	,0x2469	,0x2E2A	,0x0000), // ";" ➔ "⸪" U+2E2A TWO DOTS OVER ONE DOT PUNCTUATION
 /*<!group><0>                                                      */ DEADTRANS( L'/'	,0x2469	,0x3030	,0x0000), // "/" ➔ "〰" U+3030 WAVY DASH emoji
 /*<!group><0>                                                      */ DEADTRANS( L'~'	,0x2469	,0x26FE	,0x0000), // "~" ➔ "⛾" U+26FE CUP ON BLACK SQUARE
@@ -5963,7 +5986,7 @@
 /*<!group><1>                                                      */ DEADTRANS( L'+'	,0x246A	,0x2719	,0x0000), // "+" ➔ "✙" U+2719 OUTLINED GREEK CROSS
 /*<!group><1>                                                      */ DEADTRANS( L'?'	,0x246A	,0x2646	,0x0000), // "?" ➔ "♆" U+2646 NEPTUNE
 /*<!group><1>                                                      */ DEADTRANS( L'"'	,0x246A	,0x23CF	,0x0000), // '"' ➔ "⏏" U+23CF EJECT SYMBOL emoji
-/*<!group><1>                                                      */ DEADTRANS( 0x20AC	,0x246A	,0x23CF	,0x0000), // '€' ➔ "⏏" U+23CF EJECT SYMBOL emoji
+/*<!group><1>                                                      */ DEADTRANS( 0x20AC	,0x246A	,0x23CF	,0x0000), // "€" ➔ "⏏" U+23CF EJECT SYMBOL emoji
 /*<!group><1>                                                      */ DEADTRANS( L';'	,0x246A	,0x2E19	,0x0000), // ";" ➔ "⸙" U+2E19 PALM BRANCH
 /*<!group><1>                                                      */ DEADTRANS( L'/'	,0x246A	,0x27B0	,0x0000), // "/" ➔ "➰" U+27B0 CURLY LOOP emoji
 /*<!group><1>                                                      */ DEADTRANS( L'~'	,0x246A	,0x2122	,0x0000), // "~" ➔ "™" U+2122 TRADE MARK SIGN emoji
@@ -6057,7 +6080,7 @@
 /*<!group><2>                                                      */ DEADTRANS( L'+'	,0x246B	,0xFB29	,0x0000), // "+" ➔ "﬩" U+FB29 HEBREW LETTER ALTERNATIVE PLUS SIGN math
 /*<!group><2>                                                      */ DEADTRANS( L'?'	,0x246B	,0x2647	,0x0000), // "?" ➔ "♇" U+2647 PLUTO
 /*<!group><2>                                                      */ DEADTRANS( L'"'	,0x246B	,0x3003	,0x0000), // '"' ➔ "〃" U+3003 DITTO MARK
-/*<!group><2>                                                      */ DEADTRANS( 0x20AC	,0x246B	,0x3003	,0x0000), // '€' ➔ "〃" U+3003 DITTO MARK
+/*<!group><2>                                                      */ DEADTRANS( 0x20AC	,0x246B	,0x3003	,0x0000), // "€" ➔ "〃" U+3003 DITTO MARK
 /*<!group><2>                                                      */ DEADTRANS( L';'	,0x246B	,0x2318	,0x0000), // ";" ➔ "⌘" U+2318 PLACE OF INTEREST SIGN
 /*<!group><2>                                                      */ DEADTRANS( L'/'	,0x246B	,0x27BF	,0x0000), // "/" ➔ "➿" U+27BF DOUBLE CURLY LOOP emoji
 /*<!group><2>                                                      */ DEADTRANS( L'~'	,0x246B	,0x2618	,0x0000), // "~" ➔ "☘" U+2618 SHAMROCK emoji
@@ -6158,7 +6181,7 @@
 /*<!group><3>                                                      */ DEADTRANS( L'+'	,0x2462	,0x271A	,0x0000), // "+" ➔ "✚" U+271A HEAVY GREEK CROSS
 /*<!group><3>                                                      */ DEADTRANS( L'?'	,0x2462	,0x2754	,0x0000), // "?" ➔ "❔" U+2754 WHITE QUESTION MARK ORNAMENT emoji
 /*<!group><3>                                                      */ DEADTRANS( L'"'	,0x2462	,0x220B	,0x0000), // '"' ➔ "∋" U+220B CONTAINS AS MEMBER math
-/*<!group><3>                                                      */ DEADTRANS( 0x20AC	,0x2462	,0x220B	,0x0000), // '€' ➔ "∋" U+220B CONTAINS AS MEMBER math
+/*<!group><3>                                                      */ DEADTRANS( 0x20AC	,0x2462	,0x220B	,0x0000), // "€" ➔ "∋" U+220B CONTAINS AS MEMBER math
 /*<!group><3>                                                      */ DEADTRANS( L';'	,0x2462	,0x22EF	,0x0000), // ";" ➔ "⋯" U+22EF MIDLINE HORIZONTAL ELLIPSIS math
 /*<!group><3>                                                      */ DEADTRANS( L'/'	,0x2462	,0x00F7	,0x0000), // "/" ➔ "÷" U+00F7 DIVISION SIGN math
 /*<!group><3>                                                      */ DEADTRANS( L'~'	,0x2462	,0x2245	,0x0000), // "~" ➔ "≅" U+2245 APPROXIMATELY EQUAL TO math
@@ -6261,7 +6284,7 @@
 /*<!group><4>                                                      */ DEADTRANS( L'+'	,0x2463	,0x228E	,0x0000), // "+" ➔ "⊎" U+228E MULTISET UNION math
 /*<!group><4>                                                      */ DEADTRANS( L'?'	,0x2463	,0x2753	,0x0000), // "?" ➔ "❓" U+2753 BLACK QUESTION MARK ORNAMENT emoji
 /*<!group><4>                                                      */ DEADTRANS( L'"'	,0x2463	,0x2203	,0x0000), // '"' ➔ "∃" U+2203 THERE EXISTS math
-/*<!group><4>                                                      */ DEADTRANS( 0x20AC	,0x2463	,0x2203	,0x0000), // '€' ➔ "∃" U+2203 THERE EXISTS math
+/*<!group><4>                                                      */ DEADTRANS( 0x20AC	,0x2463	,0x2203	,0x0000), // "€" ➔ "∃" U+2203 THERE EXISTS math
 /*<!group><4>                                                      */ DEADTRANS( L';'	,0x2463	,0x205B	,0x0000), // ";" ➔ "⁛" U+205B FOUR DOT MARK, highlighter mark
 /*<!group><4>                                                      */ DEADTRANS( L'/'	,0x2463	,0x25AB	,0x0000), // "/" ➔ "▫" U+25AB WHITE SMALL SQUARE emoji
 /*<!group><4>                                                      */ DEADTRANS( L'~'	,0x2463	,0x26FA	,0x0000), // "~" ➔ "⛺" U+26FA TENT emoji
@@ -6361,7 +6384,7 @@
 /*<!group><5>                                                      */ DEADTRANS( L'+'	,0x2464	,0x2624	,0x0000), // "+" ➔ "☤" U+2624 CADUCEUS
 /*<!group><5>                                                      */ DEADTRANS( L'?'	,0x2464	,0x2048	,0x0000), // "?" ➔ "⁈" U+2048 QUESTION EXCLAMATION MARK
 /*<!group><5>                                                      */ DEADTRANS( L'"'	,0x2464	,0x2695	,0x0000), // '"' ➔ "⚕" U+2695 STAFF OF AESCULAPIUS emoji, medical symbol
-/*<!group><5>                                                      */ DEADTRANS( 0x20AC	,0x2464	,0x2695	,0x0000), // '€' ➔ "⚕" U+2695 STAFF OF AESCULAPIUS emoji, medical symbol
+/*<!group><5>                                                      */ DEADTRANS( 0x20AC	,0x2464	,0x2695	,0x0000), // "€" ➔ "⚕" U+2695 STAFF OF AESCULAPIUS emoji, medical symbol
 /*<!group><5>                                                      */ DEADTRANS( L';'	,0x2464	,0x23F3	,0x0000), // ";" ➔ "⏳" U+23F3 HOURGLASS WITH FLOWING SAND emoji, hourglass not done
 /*<!group><5>                                                      */ DEADTRANS( L'/'	,0x2464	,0x25FD	,0x0000), // "/" ➔ "◽" U+25FD WHITE MEDIUM SMALL SQUARE emoji
 /*<!group><5>                                                      */ DEADTRANS( L'~'	,0x2464	,0x2625	,0x0000), // "~" ➔ "☥" U+2625 ANKH
@@ -6873,7 +6896,7 @@
 /*<!group><6>                                                      */ DEADTRANS( L'+'	,0x2465	,0x261D	,0x0000), // "+" ➔ "☝" U+261D WHITE UP POINTING INDEX emoji with skin tone support
 /*<!group><6>                                                      */ DEADTRANS( L'?'	,0x2465	,0x263F	,0x0000), // "?" ➔ "☿" U+263F MERCURY
 /*<!group><6>                                                      */ DEADTRANS( L'"'	,0x2465	,0x270D	,0x0000), // '"' ➔ "✍" U+270D WRITING HAND emoji
-/*<!group><6>                                                      */ DEADTRANS( 0x20AC	,0x2465	,0x270D	,0x0000), // '€' ➔ "✍" U+270D WRITING HAND emoji
+/*<!group><6>                                                      */ DEADTRANS( 0x20AC	,0x2465	,0x270D	,0x0000), // "€" ➔ "✍" U+270D WRITING HAND emoji
 /*<!group><6>                                                      */ DEADTRANS( L';'	,0x2465	,0x231B	,0x0000), // ";" ➔ "⌛" U+231B HOURGLASS emoji, hourglass done
 /*<!group><6>                                                      */ DEADTRANS( L'/'	,0x2465	,0x25FB	,0x0000), // "/" ➔ "◻" U+25FB WHITE MEDIUM SQUARE emoji
 /*<!group><6>                                                      */ DEADTRANS( L'~'	,0x2465	,0x260E	,0x0000), // "~" ➔ "☎" U+260E BLACK TELEPHONE emoji
@@ -7076,7 +7099,7 @@
 /*<!group><7>                                                      */ DEADTRANS( L'+'	,0x2466	,0x26EB	,0x0000), // "+" ➔ "⛫" U+26EB CASTLE
 /*<!group><7>                                                      */ DEADTRANS( L'?'	,0x2466	,0x2641	,0x0000), // "?" ➔ "♁" U+2641 EARTH
 /*<!group><7>                                                      */ DEADTRANS( L'"'	,0x2466	,0x2709	,0x0000), // '"' ➔ "✉" U+2709 ENVELOPE emoji math
-/*<!group><7>                                                      */ DEADTRANS( 0x20AC	,0x2466	,0x2709	,0x0000), // '€' ➔ "✉" U+2709 ENVELOPE emoji math
+/*<!group><7>                                                      */ DEADTRANS( 0x20AC	,0x2466	,0x2709	,0x0000), // "€" ➔ "✉" U+2709 ENVELOPE emoji math
 /*<!group><7>                                                      */ DEADTRANS( L';'	,0x2466	,0x29D7	,0x0000), // ";" ➔ "⧗" U+29D7 BLACK HOURGLASS
 /*<!group><7>                                                      */ DEADTRANS( L'/'	,0x2466	,0x2B1C	,0x0000), // "/" ➔ "⬜" U+2B1C WHITE LARGE SQUARE emoji
 /*<!group><7>                                                      */ DEADTRANS( L'~'	,0x2466	,0x260F	,0x0000), // "~" ➔ "☏" U+260F WHITE TELEPHONE
@@ -7393,7 +7416,7 @@
 /*<!group><8>                                                      */ DEADTRANS( L'+'	,0x2467	,0x26EC	,0x0000), // "+" ➔ "⛬" U+26EC HISTORIC SITE
 /*<!group><8>                                                      */ DEADTRANS( L'?'	,0x2467	,0x2643	,0x0000), // "?" ➔ "♃" U+2643 JUPITER
 /*<!group><8>                                                      */ DEADTRANS( L'"'	,0x2467	,0x26EA	,0x0000), // '"' ➔ "⛪" U+26EA CHURCH emoji
-/*<!group><8>                                                      */ DEADTRANS( 0x20AC	,0x2467	,0x26EA	,0x0000), // '€' ➔ "⛪" U+26EA CHURCH emoji
+/*<!group><8>                                                      */ DEADTRANS( 0x20AC	,0x2467	,0x26EA	,0x0000), // "€" ➔ "⛪" U+26EA CHURCH emoji
 /*<!group><8>                                                      */ DEADTRANS( L';'	,0x2467	,0x29D6	,0x0000), // ";" ➔ "⧖" U+29D6 WHITE HOURGLASS
 /*<!group><8>                                                      */ DEADTRANS( L'/'	,0x2467	,0x26C6	,0x0000), // "/" ➔ "⛆" U+26C6 RAIN
 /*<!group><8>                                                      */ DEADTRANS( L'~'	,0x2467	,0x2699	,0x0000), // "~" ➔ "⚙" U+2699 GEAR emoji
@@ -7607,7 +7630,7 @@
 /*<!group><9>                                                      */ DEADTRANS( L'+'	,0x2468	,0x279F	,0x0000), // "+" ➔ "➟" U+279F DASHED TRIANGLE-HEADED RIGHTWARDS ARROW
 /*<!group><9>                                                      */ DEADTRANS( L'?'	,0x2468	,0x2644	,0x0000), // "?" ➔ "♄" U+2644 SATURN
 /*<!group><9>                                                      */ DEADTRANS( L'"'	,0x2468	,0x264A	,0x0000), // '"' ➔ "♊" U+264A GEMINI emoji
-/*<!group><9>                                                      */ DEADTRANS( 0x20AC	,0x2468	,0x264A	,0x0000), // '€' ➔ "♊" U+264A GEMINI emoji
+/*<!group><9>                                                      */ DEADTRANS( 0x20AC	,0x2468	,0x264A	,0x0000), // "€" ➔ "♊" U+264A GEMINI emoji
 /*<!group><9>                                                      */ DEADTRANS( L';'	,0x2468	,0x2E2B	,0x0000), // ";" ➔ "⸫" U+2E2B ONE DOT OVER TWO DOTS PUNCTUATION
 /*<!group><9>                                                      */ DEADTRANS( L'/'	,0x2468	,0x26CE	,0x0000), // "/" ➔ "⛎" U+26CE OPHIUCHUS emoji
 /*<!group><9>                                                      */ DEADTRANS( L'~'	,0x2468	,0x264C	,0x0000), // "~" ➔ "♌" U+264C LEO emoji
@@ -7729,6 +7752,7 @@
 /*<!group>                                                         */ DEADTRANS( 0x0186	,0x2460	,0x2015	,0x0000), // "Ɔ" ➔ "―" U+2015 HORIZONTAL BAR
 /*<!group>                                                         */ DEADTRANS( L'P'	,0x2460	,0x00B7	,0x0000), // "P" ➔ "·" U+00B7 MIDDLE DOT
 /*<!group>                                                         */ DEADTRANS( L'p'	,0x2460	,0x00B7	,0x0000), // "p" ➔ "·" U+00B7 MIDDLE DOT
+/*<!group>                                                         */ DEADTRANS( 0x00A7	,0x2460	,0xD835	,0x0000), // "§" ➔ "*" U+D835 idem for AZERTY CDS "¶" (D10_3)
 /*<!group>                                                         */ DEADTRANS( L'Q'	,0x2460	,0x0241	,0x0000), // "Q" ➔ "Ɂ" U+0241 LATIN CAPITAL LETTER GLOTTAL STOP
 /*<!group>                                                         */ DEADTRANS( L'q'	,0x2460	,0x0242	,0x0000), // "q" ➔ "ɂ" U+0242 LATIN SMALL LETTER GLOTTAL STOP
 /*<!group>                                                         */ DEADTRANS( L'r'	,0x2460	,0x025A	,0x0000), // "r" ➔ "ɚ" U+025A LATIN SMALL LETTER SCHWA WITH HOOK
@@ -8049,7 +8073,7 @@
 /*<!hook><!turned>                                                 */ DEADTRANS( L'r'	,0x01BE	,0x027B	,0x0000), // "r" ➔ "ɻ" U+027B LATIN SMALL LETTER TURNED R WITH HOOK
 /*<!hook><!turned>                                                 */ DEADTRANS( L't'	,0x01BE	,0xDF0D	,0x0000), // High surrogate: D837; "t" ➔ "𝼍" U+1DF0D LATIN SMALL LETTER TURNED T WITH CURL
 /*<!hook>                                                          */ DEADTRANS( L'"'	,0x0188	,0x3003	,0x0000), // '"' ➔ "〃" U+3003 DITTO MARK
-/*<!hook>                                                          */ DEADTRANS( 0x20AC	,0x0188	,0x3003	,0x0000), // '€' ➔ "〃" U+3003 DITTO MARK
+/*<!hook>                                                          */ DEADTRANS( 0x20AC	,0x0188	,0x3003	,0x0000), // "€" ➔ "〃" U+3003 DITTO MARK
 /*<!hook>                                                          */ DEADTRANS( L'1'	,0x0188	,0x02E9	,0x0000), // "1" ➔ "˩" U+02E9 MODIFIER LETTER EXTRA-LOW TONE BAR
 /*<!hook>                                                          */ DEADTRANS( L'2'	,0x0188	,0x02E8	,0x0000), // "2" ➔ "˨" U+02E8 MODIFIER LETTER LOW TONE BAR
 /*<!hook>                                                          */ DEADTRANS( L'3'	,0x0188	,0x02E7	,0x0000), // "3" ➔ "˧" U+02E7 MODIFIER LETTER MID TONE BAR
@@ -8087,6 +8111,7 @@
 /*<!hook>                                                          */ DEADTRANS( L'T'	,0x0188	,0x01AC	,0x0000), // "T" ➔ "Ƭ" U+01AC LATIN CAPITAL LETTER T WITH HOOK
 /*<!hook>                                                          */ DEADTRANS( L't'	,0x0188	,0x01AD	,0x0000), // "t" ➔ "ƭ" U+01AD LATIN SMALL LETTER T WITH HOOK
 /*<!hook>                                                          */ DEADTRANS( L'u'	,0x0188	,0xAB52	,0x0000), // "u" ➔ "ꭒ" U+AB52 LATIN SMALL LETTER U WITH LEFT HOOK
+/*<!hook>                                                          */ DEADTRANS( 0xFE0F	,0x0188	,0xD837	,0x0000), // "️" ➔ "*" U+D837 idem for AZERTY CDS "️" (D08_4)
 /*<!hook>                                                          */ DEADTRANS( L'V'	,0x0188	,0x01B2	,0x0000), // "V" ➔ "Ʋ" U+01B2 LATIN CAPITAL LETTER V WITH HOOK
 /*<!hook>                                                          */ DEADTRANS( L'v'	,0x0188	,0x028B	,0x0000), // "v" ➔ "ʋ" U+028B LATIN SMALL LETTER V WITH HOOK
 /*<!hook>                                                          */ DEADTRANS( L'W'	,0x0188	,0x2C72	,0x0000), // "W" ➔ "Ⱳ" U+2C72 LATIN CAPITAL LETTER W WITH HOOK
@@ -8107,6 +8132,7 @@
 /*<!horn><!acute>                                                  */ DEADTRANS( L'o'	,0x1EDB	,0x1EDB	,0x0000), // "o" ➔ "ớ" U+1EDB LATIN SMALL LETTER O WITH HORN AND ACUTE
 /*<!horn><!acute>                                                  */ DEADTRANS( L'U'	,0x1EDB	,0x1EE8	,0x0000), // "U" ➔ "Ứ" U+1EE8 LATIN CAPITAL LETTER U WITH HORN AND ACUTE
 /*<!horn><!acute>                                                  */ DEADTRANS( L'u'	,0x1EDB	,0x1EE9	,0x0000), // "u" ➔ "ứ" U+1EE9 LATIN SMALL LETTER U WITH HORN AND ACUTE
+/*<!horn>                                                          */ DEADTRANS( 0x024D	,0x01A1	,0xD837	,0x0000), // "ɍ" ➔ "*" U+D837 idem for AZERTY CDS "ɍ" (C05_4)
 /*<!horn><!belowdot>                                               */ DEADTRANS( L'O'	,0x1EE3	,0x1EE2	,0x0000), // "O" ➔ "Ợ" U+1EE2 LATIN CAPITAL LETTER O WITH HORN AND DOT BELOW
 /*<!horn><!belowdot>                                               */ DEADTRANS( L'o'	,0x1EE3	,0x1EE3	,0x0000), // "o" ➔ "ợ" U+1EE3 LATIN SMALL LETTER O WITH HORN AND DOT BELOW
 /*<!horn><!belowdot>                                               */ DEADTRANS( L'U'	,0x1EE3	,0x1EF0	,0x0000), // "U" ➔ "Ự" U+1EF0 LATIN CAPITAL LETTER U WITH HORN AND DOT BELOW
@@ -8136,7 +8162,7 @@
 /*<!horn><!horn>                                                   */ DEADTRANS( L'('	,0x29FA	,0x1ABE	,0x0000), // "(" ➔ "᪾" U+1ABE COMBINING PARENTHESES OVERLAY
 /*<!horn><!horn>                                                   */ DEADTRANS( L')'	,0x29FA	,0x20E2	,0x0000), // ")" ➔ "⃢" U+20E2 COMBINING ENCLOSING SCREEN
 /*<!horn><!horn>                                                   */ DEADTRANS( L'"'	,0x29FA	,0x20E6	,0x0000), // '"' ➔ "⃦" U+20E6 COMBINING DOUBLE VERTICAL STROKE OVERLAY
-/*<!horn><!horn>                                                   */ DEADTRANS( 0x20AC	,0x29FA	,0x20E6	,0x0000), // '€' ➔ "⃦" U+20E6 COMBINING DOUBLE VERTICAL STROKE OVERLAY
+/*<!horn><!horn>                                                   */ DEADTRANS( 0x20AC	,0x29FA	,0x20E6	,0x0000), // "€" ➔ "⃦" U+20E6 COMBINING DOUBLE VERTICAL STROKE OVERLAY
 /*<!horn><!horn>                                                   */ DEADTRANS( L'/'	,0x29FA	,0x0338	,0x0000), // "/" ➔ "̸" U+0338 COMBINING LONG SOLIDUS OVERLAY
 /*<!horn><!horn>                                                   */ DEADTRANS( L'~'	,0x29FA	,0x0334	,0x0000), // "~" ➔ "̴" U+0334 COMBINING TILDE OVERLAY
 /*<!horn><!horn>                                                   */ DEADTRANS( L'_'	,0x29FA	,0x0336	,0x0000), // "_" ➔ "̶" U+0336 COMBINING LONG STROKE OVERLAY
@@ -8161,7 +8187,7 @@
 /*<!horn>                                                          */ DEADTRANS( L'>'	,0x01A1	,0x2945	,0x0000), // ">" ➔ "⥅" U+2945 RIGHTWARDS ARROW WITH PLUS BELOW
 /*<!horn>                                                          */ DEADTRANS( L'<'	,0x01A1	,0x2946	,0x0000), // "<" ➔ "⥆" U+2946 LEFTWARDS ARROW WITH PLUS BELOW
 /*<!horn>                                                          */ DEADTRANS( L'"'	,0x01A1	,0x1AC9	,0x0000), // '"' ➔ "᫉" U+1AC9 COMBINING DOUBLE PLUS SIGN ABOVE
-/*<!horn>                                                          */ DEADTRANS( 0x20AC	,0x01A1	,0x1AC9	,0x0000), // '€' ➔ "᫉" U+1AC9 COMBINING DOUBLE PLUS SIGN ABOVE
+/*<!horn>                                                          */ DEADTRANS( 0x20AC	,0x01A1	,0x1AC9	,0x0000), // "€" ➔ "᫉" U+1AC9 COMBINING DOUBLE PLUS SIGN ABOVE
 /*<!horn>                                                          */ DEADTRANS( L'0'	,0x01A1	,0x2195	,0x0000), // "0" ➔ "↕" U+2195 UP DOWN ARROW emoji
 /*<!horn>                                                          */ DEADTRANS( L'1'	,0x01A1	,0x2199	,0x0000), // "1" ➔ "↙" U+2199 SOUTH WEST ARROW emoji
 /*<!horn>                                                          */ DEADTRANS( L'2'	,0x01A1	,0x2193	,0x0000), // "2" ➔ "↓" U+2193 DOWNWARDS ARROW
@@ -8269,6 +8295,7 @@
 /*<!invertedbreve><!belowdot><!greek>                              */ DEADTRANS( L'H'	,0x1F41	,0x1F99	,0x0000), // "H" ➔ "ᾙ" U+1F99 GREEK CAPITAL LETTER ETA WITH DASIA AND PROSGEGRAMMENI
 /*<!invertedbreve><!belowdot><!greek>                              */ DEADTRANS( L'v'	,0x1F41	,0x1FA1	,0x0000), // "v" ➔ "ᾡ" U+1FA1 GREEK SMALL LETTER OMEGA WITH DASIA AND YPOGEGRAMMENI
 /*<!invertedbreve><!belowdot><!greek>                              */ DEADTRANS( L'V'	,0x1F41	,0x1FA9	,0x0000), // "V" ➔ "ᾩ" U+1FA9 GREEK CAPITAL LETTER OMEGA WITH DASIA AND PROSGEGRAMMENI
+/*<!invertedbreve>                                                 */ DEADTRANS( 0x0115	,0x0213	,0xD833	,0x0000), // "ĕ" ➔ "*" U+D833 idem for AZERTY CDS "ĕ" (C04_4)
 /*<!invertedbreve><!circumflex><!belowdot><!greek>                 */ DEADTRANS( L'a'	,0x1F59	,0x1F87	,0x0000), // "a" ➔ "ᾇ" U+1F87 GREEK SMALL LETTER ALPHA WITH DASIA AND PERISPOMENI AND YPOGEGRAMMENI
 /*<!invertedbreve><!circumflex><!belowdot><!greek>                 */ DEADTRANS( L'A'	,0x1F59	,0x1F8F	,0x0000), // "A" ➔ "ᾏ" U+1F8F GREEK CAPITAL LETTER ALPHA WITH DASIA AND PERISPOMENI AND PROSGEGRAMMENI
 /*<!invertedbreve><!circumflex><!belowdot><!greek>                 */ DEADTRANS( L'h'	,0x1F59	,0x1F97	,0x0000), // "h" ➔ "ᾗ" U+1F97 GREEK SMALL LETTER ETA WITH DASIA AND PERISPOMENI AND YPOGEGRAMMENI
@@ -8576,6 +8603,7 @@
 /*<!macron><!group>                                                */ DEADTRANS( L'N'	,0x01E3	,0x0220	,0x0000), // "N" ➔ "Ƞ" U+0220 LATIN CAPITAL LETTER N WITH LONG RIGHT LEG
 /*<!macron><!group>                                                */ DEADTRANS( L'X'	,0x01E3	,0xAB55	,0x0000), // "X" ➔ "ꭕ" U+AB55 LATIN SMALL LETTER CHI WITH LOW LEFT SERIF
 /*<!macron><!group>                                                */ DEADTRANS( L'x'	,0x01E3	,0xAB59	,0x0000), // "x" ➔ "ꭙ" U+AB59 LATIN SMALL LETTER X WITH LONG LEFT LEG WITH SERIF
+/*<!macron>                                                        */ DEADTRANS( 0x01A1	,0x0101	,0xD837	,0x0000), // "ơ" ➔ "*" U+D837 idem for AZERTY CDS "ơ" (C06_4)
 /*<!macron><!macron><!macron>                                      */ DEADTRANS( 0x0101	,0x2A60	,0x0101	,0x0000), // "ā" ➔ "ā" U+0101 LATIN SMALL LETTER A WITH MACRON
 /*<!macron><!macron><!macron>                                      */ DEADTRANS( L'`'	,0x2A60	,0x2A60	,0x0000), // "`" ➔ "⩠" U+2A60 LOGICAL AND WITH DOUBLE UNDERBAR
 /*<!macron><!macron><!macron>                                      */ DEADTRANS( L'?'	,0x2A60	,0x2A63	,0x0000), // "?" ➔ "⩣" U+2A63 LOGICAL OR WITH DOUBLE UNDERBAR
@@ -8596,7 +8624,7 @@
 /*<!macron><!macron>                                               */ DEADTRANS( L'+'	,0x1E07	,0x00B1	,0x0000), // "+" ➔ "±" U+00B1 PLUS-MINUS SIGN
 /*<!macron><!macron>                                               */ DEADTRANS( L'?'	,0x1E07	,0x2A63	,0x0000), // "?" ➔ "⩣" U+2A63 LOGICAL OR WITH DOUBLE UNDERBAR
 /*<!macron><!macron>                                               */ DEADTRANS( L'"'	,0x1E07	,0x035F	,0x0000), // '"' ➔ "͟" U+035F COMBINING DOUBLE MACRON BELOW
-/*<!macron><!macron>                                               */ DEADTRANS( 0x20AC	,0x1E07	,0x035F	,0x0000), // '€' ➔ "͟" U+035F COMBINING DOUBLE MACRON BELOW
+/*<!macron><!macron>                                               */ DEADTRANS( 0x20AC	,0x1E07	,0x035F	,0x0000), // "€" ➔ "͟" U+035F COMBINING DOUBLE MACRON BELOW
 /*<!macron><!macron>                                               */ DEADTRANS( L';'	,0x1E07	,0x2A31	,0x0000), // ";" ➔ "⨱" U+2A31 MULTIPLICATION SIGN WITH UNDERBAR
 /*<!macron><!macron>                                               */ DEADTRANS( L'/'	,0x1E07	,0x29A4	,0x0000), // "/" ➔ "⦤" U+29A4 ANGLE WITH UNDERBAR
 /*<!macron><!macron>                                               */ DEADTRANS( L'A'	,0x1E07	,0xFE2B	,0x0000), // "A" ➔ "︫" U+FE2B COMBINING MACRON LEFT HALF BELOW
@@ -8753,6 +8781,7 @@
 /*<!macron>                                                        */ DEADTRANS( 0x202F	,0x0101	,0x02C9	,0x0000), // " " ➔ "ˉ" U+02C9 MODIFIER LETTER MACRON
 /*<!macron>                                                        */ DEADTRANS( L' '	,0x0101	,0x0304	,0x0000), // " " ➔ "̄" U+0304 COMBINING MACRON
 /*<!macron>                                                        */ DEADTRANS( 0x200B	,0x0101	,0x0304	,0x0000), // "​" ➔ "̄" U+0304 COMBINING MACRON
+/*<!ogonek>                                                        */ DEADTRANS( 0x1EBB	,0x01EB	,0xD837	,0x0000), // "ẻ" ➔ "*" U+D837 idem for AZERTY CDS "ẻ" (C10_4)
 /*<!ogonek><!macron>                                               */ DEADTRANS( L'O'	,0x01ED	,0x01EC	,0x0000), // "O" ➔ "Ǭ" U+01EC LATIN CAPITAL LETTER O WITH OGONEK AND MACRON
 /*<!ogonek><!macron>                                               */ DEADTRANS( L'o'	,0x01ED	,0x01ED	,0x0000), // "o" ➔ "ǭ" U+01ED LATIN SMALL LETTER O WITH OGONEK AND MACRON
 /*<!ogonek><!ogonek>                                               */ DEADTRANS( 0x01EB	,0xA71A	,0x01EB	,0x0000), // "ǫ" ➔ "ǫ" U+01EB LATIN SMALL LETTER O WITH OGONEK
@@ -9076,6 +9105,7 @@
 /*<!retroflexhook>                                                 */ DEADTRANS( L'T'	,0x027D	,0x01AE	,0x0000), // "T" ➔ "Ʈ" U+01AE LATIN CAPITAL LETTER T WITH RETROFLEX HOOK
 /*<!retroflexhook>                                                 */ DEADTRANS( L't'	,0x027D	,0x0288	,0x0000), // "t" ➔ "ʈ" U+0288 LATIN SMALL LETTER T WITH RETROFLEX HOOK
 /*<!retroflexhook>                                                 */ DEADTRANS( L'u'	,0x027D	,0x1D99	,0x0000), // "u" ➔ "ᶙ" U+1D99 LATIN SMALL LETTER U WITH RETROFLEX HOOK
+/*<!retroflexhook>                                                 */ DEADTRANS( 0xFE0F	,0x027D	,0xD837	,0x0000), // "️" ➔ "*" U+D837 idem for AZERTY CDS "️" (D08_4)
 /*<!retroflexhook>                                                 */ DEADTRANS( L'v'	,0x027D	,0x2C71	,0x0000), // "v" ➔ "ⱱ" U+2C71 LATIN SMALL LETTER V WITH RIGHT HOOK
 /*<!retroflexhook>                                                 */ DEADTRANS( L'z'	,0x027D	,0x0290	,0x0000), // "z" ➔ "ʐ" U+0290 LATIN SMALL LETTER Z WITH RETROFLEX HOOK
 /*<!retroflexhook>                                                 */ DEADTRANS( 0x00A0	,0x027D	,0x02FE	,0x0000), // " " ➔ "˾" U+02FE MODIFIER LETTER OPEN SHELF
@@ -9084,6 +9114,7 @@
 /*<!retroflexhook>                                                 */ DEADTRANS( 0x200B	,0x027D	,0x0322	,0x0000), // "​" ➔ "̢" U+0322 COMBINING RETROFLEX HOOK BELOW
 /*<!reversed><!bar>                                                */ DEADTRANS( 0x2191	,0x02A2	,0xDFB4	,0x0000), // High surrogate: D801; "↑" ➔ "𐞴" U+107B4 MODIFIER LETTER REVERSED GLOTTAL STOP WITH STROKE
 /*<!reversed><!bar>                                                */ DEADTRANS( L'q'	,0x02A2	,0x02A2	,0x0000), // "q" ➔ "ʢ" U+02A2 LATIN LETTER REVERSED GLOTTAL STOP WITH STROKE
+/*<!reversed>                                                      */ DEADTRANS( 0x00A4	,0x1D19	,0xD837	,0x0000), // "¤" ➔ "*" U+D837 idem for AZERTY CDS "¤" (D03_4)
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( 0x26AA	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "⚪" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'&'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "&" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'\''	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "'" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
@@ -9116,7 +9147,7 @@
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'+'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "+" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'?'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "?" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'"'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; '"' ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
-/*<!reversed><!doubleacute>                                        */ DEADTRANS( 0x20AC	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; '€' ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
+/*<!reversed><!doubleacute>                                        */ DEADTRANS( 0x20AC	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "€" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L';'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; ";" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'/'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "/" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
 /*<!reversed><!doubleacute>                                        */ DEADTRANS( L'~'	,0x263A	,0xDD1C	,0x0000), // High surrogate: D83D; "~" ➔ "🔜" U+1F51C SOON WITH RIGHTWARDS ARROW ABOVE emoji
@@ -9285,7 +9316,7 @@
 /*<!reversed>                                                      */ DEADTRANS( L'>'	,0x1D19	,0x2B88	,0x0000), // ">" ➔ "⮈" U+2B88 LEFTWARDS BLACK CIRCLED WHITE ARROW
 /*<!reversed>                                                      */ DEADTRANS( L'?'	,0x1D19	,0x2E2E	,0x0000), // "?" ➔ "⸮" U+2E2E REVERSED QUESTION MARK
 /*<!reversed>                                                      */ DEADTRANS( L'"'	,0x1D19	,0x201F	,0x0000), // '"' ➔ "‟" U+201F DOUBLE HIGH-REVERSED-9 QUOTATION MARK
-/*<!reversed>                                                      */ DEADTRANS( 0x20AC	,0x1D19	,0x201F	,0x0000), // '€' ➔ "‟" U+201F DOUBLE HIGH-REVERSED-9 QUOTATION MARK
+/*<!reversed>                                                      */ DEADTRANS( 0x20AC	,0x1D19	,0x201F	,0x0000), // "€" ➔ "‟" U+201F DOUBLE HIGH-REVERSED-9 QUOTATION MARK
 /*<!reversed>                                                      */ DEADTRANS( L';'	,0x1D19	,0x204F	,0x0000), // ";" ➔ "⁏" U+204F REVERSED SEMICOLON
 /*<!reversed>                                                      */ DEADTRANS( L'~'	,0x1D19	,0x223D	,0x0000), // "~" ➔ "∽" U+223D REVERSED TILDE
 /*<!reversed>                                                      */ DEADTRANS( L'0'	,0x1D19	,0x2216	,0x0000), // "0" ➔ "∖" U+2216 SET MINUS
@@ -9325,6 +9356,7 @@
 /*<!reversed>                                                      */ DEADTRANS( L'R'	,0x1D19	,0x1D19	,0x0000), // "R" ➔ "ᴙ" U+1D19 LATIN LETTER SMALL CAPITAL REVERSED R
 /*<!reversed>                                                      */ DEADTRANS( L'S'	,0x1D19	,0x01AA	,0x0000), // "S" ➔ "ƪ" U+01AA LATIN LETTER REVERSED ESH LOOP
 /*<!reversed>                                                      */ DEADTRANS( L's'	,0x1D19	,0x0285	,0x0000), // "s" ➔ "ʅ" U+0285 LATIN SMALL LETTER SQUAT REVERSED ESH
+/*<!reversed>                                                      */ DEADTRANS( 0x2064	,0x1D19	,0xD837	,0x0000), // "⁤" ➔ "*" U+D837 idem for AZERTY CDS "⁤" (D05_4)
 /*<!reversed>                                                      */ DEADTRANS( L'U'	,0x1D19	,0xDF7E	,0x0000), // High surrogate: D837; "U" ➔ "𝽾" U+1DF7E LATIN CAPITAL LETTER REVERSED U
 /*<!reversed>                                                      */ DEADTRANS( L'u'	,0x1D19	,0xDF7F	,0x0000), // High surrogate: D837; "u" ➔ "𝽿" U+1DF7F LATIN SMALL LETTER REVERSED U
 /*<!reversed>                                                      */ DEADTRANS( L'V'	,0x1D19	,0xA73E	,0x0000), // "V" ➔ "Ꜿ" U+A73E LATIN CAPITAL LETTER REVERSED C WITH DOT
@@ -9338,16 +9370,17 @@
 /*<!reversed>                                                      */ DEADTRANS( 0x202F	,0x1D19	,0x02BD	,0x0000), // " " ➔ "ʽ" U+02BD MODIFIER LETTER REVERSED COMMA
 /*<!reversed>                                                      */ DEADTRANS( L' '	,0x1D19	,0x0314	,0x0000), // " " ➔ "̔" U+0314 COMBINING REVERSED COMMA ABOVE
 /*<!reversed>                                                      */ DEADTRANS( 0x200B	,0x1D19	,0x0314	,0x0000), // "​" ➔ "̔" U+0314 COMBINING REVERSED COMMA ABOVE
+/*<!stroke>                                                        */ DEADTRANS( 0x00E5	,0x00F8	,0xD83E	,0x0000), // "å" ➔ "*" U+D83E idem for AZERTY CDS "å" (B02_4)
 /*<!stroke><!acute>                                                */ DEADTRANS( L'O'	,0x01FF	,0x01FE	,0x0000), // "O" ➔ "Ǿ" U+01FE LATIN CAPITAL LETTER O WITH STROKE AND ACUTE
 /*<!stroke><!acute>                                                */ DEADTRANS( L'o'	,0x01FF	,0x01FF	,0x0000), // "o" ➔ "ǿ" U+01FF LATIN SMALL LETTER O WITH STROKE AND ACUTE
 /*<!stroke><!bar>                                                  */ DEADTRANS( L'K'	,0xA744	,0xA744	,0x0000), // "K" ➔ "Ꝅ" U+A744 LATIN CAPITAL LETTER K WITH STROKE AND DIAGONAL STROKE
 /*<!stroke><!bar>                                                  */ DEADTRANS( L'k'	,0xA744	,0xA745	,0x0000), // "k" ➔ "ꝅ" U+A745 LATIN SMALL LETTER K WITH STROKE AND DIAGONAL STROKE
 /*<!stroke><!group><!group><!group><!group>                        */ DEADTRANS( L'"'	,0xA7DC	,0x2204	,0x0000), // '"' ➔ "∄" U+2204 THERE DOES NOT EXIST
-/*<!stroke><!group><!group><!group><!group>                        */ DEADTRANS( 0x20AC	,0xA7DC	,0x2204	,0x0000), // '€' ➔ "∄" U+2204 THERE DOES NOT EXIST
+/*<!stroke><!group><!group><!group><!group>                        */ DEADTRANS( 0x20AC	,0xA7DC	,0x2204	,0x0000), // "€" ➔ "∄" U+2204 THERE DOES NOT EXIST
 /*<!stroke><!group><!group><!group><!group>                        */ DEADTRANS( L'o'	,0xA7DC	,0xAB3E	,0x0000), // "o" ➔ "ꬾ" U+AB3E LATIN SMALL LETTER BLACKLETTER O WITH STROKE
 /*<!stroke><!group><!group><!group>                                */ DEADTRANS( L'\''	,0x1E9C	,0x2285	,0x0000), // "'" ➔ "⊅" U+2285 NOT A SUPERSET OF
 /*<!stroke><!group><!group><!group>                                */ DEADTRANS( L'"'	,0x1E9C	,0x220C	,0x0000), // '"' ➔ "∌" U+220C DOES NOT CONTAIN AS MEMBER
-/*<!stroke><!group><!group><!group>                                */ DEADTRANS( 0x20AC	,0x1E9C	,0x220C	,0x0000), // '€' ➔ "∌" U+220C DOES NOT CONTAIN AS MEMBER
+/*<!stroke><!group><!group><!group>                                */ DEADTRANS( 0x20AC	,0x1E9C	,0x220C	,0x0000), // "€" ➔ "∌" U+220C DOES NOT CONTAIN AS MEMBER
 /*<!stroke><!group><!group><!group>                                */ DEADTRANS( L'~'	,0x1E9C	,0x2246	,0x0000), // "~" ➔ "≆" U+2246 APPROXIMATELY BUT NOT ACTUALLY EQUAL TO
 /*<!stroke><!group><!group><!group>                                */ DEADTRANS( L'l'	,0x1E9C	,0x019B	,0x0000), // "l" ➔ "ƛ" U+019B LATIN SMALL LETTER LAMBDA WITH STROKE
 /*<!stroke><!group><!group><!group>                                */ DEADTRANS( L'L'	,0x1E9C	,0xA7DC	,0x0000), // "L" ➔ "Ƛ" U+A7DC LATIN CAPITAL LETTER LAMBDA WITH STROKE
@@ -9359,7 +9392,7 @@
 /*<!stroke><!group><!group>                                        */ DEADTRANS( L'>'	,0xAB3F	,0x2271	,0x0000), // ">" ➔ "≱" U+2271 NEITHER GREATER-THAN NOR EQUAL TO
 /*<!stroke><!group><!group>                                        */ DEADTRANS( L'<'	,0xAB3F	,0x2270	,0x0000), // "<" ➔ "≰" U+2270 NEITHER LESS-THAN NOR EQUAL TO
 /*<!stroke><!group><!group>                                        */ DEADTRANS( L'"'	,0xAB3F	,0x2209	,0x0000), // '"' ➔ "∉" U+2209 NOT AN ELEMENT OF
-/*<!stroke><!group><!group>                                        */ DEADTRANS( 0x20AC	,0xAB3F	,0x2209	,0x0000), // '€' ➔ "∉" U+2209 NOT AN ELEMENT OF
+/*<!stroke><!group><!group>                                        */ DEADTRANS( 0x20AC	,0xAB3F	,0x2209	,0x0000), // "€" ➔ "∉" U+2209 NOT AN ELEMENT OF
 /*<!stroke><!group><!group>                                        */ DEADTRANS( L'~'	,0xAB3F	,0x2247	,0x0000), // "~" ➔ "≇" U+2247 NEITHER APPROXIMATELY NOR ACTUALLY EQUAL TO
 /*<!stroke><!group><!group>                                        */ DEADTRANS( L'l'	,0xAB3F	,0x019B	,0x0000), // "l" ➔ "ƛ" U+019B LATIN SMALL LETTER LAMBDA WITH STROKE
 /*<!stroke><!group><!group>                                        */ DEADTRANS( L'L'	,0xAB3F	,0xA7DC	,0x0000), // "L" ➔ "Ƛ" U+A7DC LATIN CAPITAL LETTER LAMBDA WITH STROKE
@@ -9371,7 +9404,7 @@
 /*<!stroke><!group>                                                */ DEADTRANS( L'>'	,0x019B	,0x2271	,0x0000), // ">" ➔ "≱" U+2271 NEITHER GREATER-THAN NOR EQUAL TO
 /*<!stroke><!group>                                                */ DEADTRANS( L'<'	,0x019B	,0x2270	,0x0000), // "<" ➔ "≰" U+2270 NEITHER LESS-THAN NOR EQUAL TO
 /*<!stroke><!group>                                                */ DEADTRANS( L'"'	,0x019B	,0x220C	,0x0000), // '"' ➔ "∌" U+220C DOES NOT CONTAIN AS MEMBER
-/*<!stroke><!group>                                                */ DEADTRANS( 0x20AC	,0x019B	,0x220C	,0x0000), // '€' ➔ "∌" U+220C DOES NOT CONTAIN AS MEMBER
+/*<!stroke><!group>                                                */ DEADTRANS( 0x20AC	,0x019B	,0x220C	,0x0000), // "€" ➔ "∌" U+220C DOES NOT CONTAIN AS MEMBER
 /*<!stroke><!group>                                                */ DEADTRANS( L'~'	,0x019B	,0x2244	,0x0000), // "~" ➔ "≄" U+2244 NOT ASYMPTOTICALLY EQUAL TO
 /*<!stroke><!group><1>                                             */ DEADTRANS( L'|'	,0x2270	,0x2224	,0x0000), // "|" ➔ "∤" U+2224 DOES NOT DIVIDE
 /*<!stroke><!group><1>                                             */ DEADTRANS( L'o'	,0x2270	,0xAB3E	,0x0000), // "o" ➔ "ꬾ" U+AB3E LATIN SMALL LETTER BLACKLETTER O WITH STROKE
@@ -9379,14 +9412,14 @@
 /*<!stroke><!group><2>                                             */ DEADTRANS( L'o'	,0x2271	,0xAB3E	,0x0000), // "o" ➔ "ꬾ" U+AB3E LATIN SMALL LETTER BLACKLETTER O WITH STROKE
 /*<!stroke><!group><3>                                             */ DEADTRANS( L'\''	,0x1E9C	,0x2285	,0x0000), // "'" ➔ "⊅" U+2285 NOT A SUPERSET OF
 /*<!stroke><!group><3>                                             */ DEADTRANS( L'"'	,0x1E9C	,0x220C	,0x0000), // '"' ➔ "∌" U+220C DOES NOT CONTAIN AS MEMBER
-/*<!stroke><!group><3>                                             */ DEADTRANS( 0x20AC	,0x1E9C	,0x220C	,0x0000), // '€' ➔ "∌" U+220C DOES NOT CONTAIN AS MEMBER
+/*<!stroke><!group><3>                                             */ DEADTRANS( 0x20AC	,0x1E9C	,0x220C	,0x0000), // "€" ➔ "∌" U+220C DOES NOT CONTAIN AS MEMBER
 /*<!stroke><!group><3>                                             */ DEADTRANS( L'~'	,0x1E9C	,0x2246	,0x0000), // "~" ➔ "≆" U+2246 APPROXIMATELY BUT NOT ACTUALLY EQUAL TO
 /*<!stroke><!group><3>                                             */ DEADTRANS( L'l'	,0x1E9C	,0x019B	,0x0000), // "l" ➔ "ƛ" U+019B LATIN SMALL LETTER LAMBDA WITH STROKE
 /*<!stroke><!group><3>                                             */ DEADTRANS( L'L'	,0x1E9C	,0xA7DC	,0x0000), // "L" ➔ "Ƛ" U+A7DC LATIN CAPITAL LETTER LAMBDA WITH STROKE
 /*<!stroke><!group><3>                                             */ DEADTRANS( L'o'	,0x1E9C	,0xAB3F	,0x0000), // "o" ➔ "ꬿ" U+AB3F LATIN SMALL LETTER OPEN O WITH STROKE
 /*<!stroke><!group><3>                                             */ DEADTRANS( L's'	,0x1E9C	,0x1E9C	,0x0000), // "s" ➔ "ẜ" U+1E9C LATIN SMALL LETTER LONG S WITH DIAGONAL STROKE
 /*<!stroke><!group><4>                                             */ DEADTRANS( L'"'	,0xA7DC	,0x2204	,0x0000), // '"' ➔ "∄" U+2204 THERE DOES NOT EXIST
-/*<!stroke><!group><4>                                             */ DEADTRANS( 0x20AC	,0xA7DC	,0x2204	,0x0000), // '€' ➔ "∄" U+2204 THERE DOES NOT EXIST
+/*<!stroke><!group><4>                                             */ DEADTRANS( 0x20AC	,0xA7DC	,0x2204	,0x0000), // "€" ➔ "∄" U+2204 THERE DOES NOT EXIST
 /*<!stroke><!group><4>                                             */ DEADTRANS( L'o'	,0xA7DC	,0xAB3E	,0x0000), // "o" ➔ "ꬾ" U+AB3E LATIN SMALL LETTER BLACKLETTER O WITH STROKE
 /*<!stroke><!group><5>                                             */ DEADTRANS( L'o'	,0x2262	,0xAB3E	,0x0000), // "o" ➔ "ꬾ" U+AB3E LATIN SMALL LETTER BLACKLETTER O WITH STROKE
 /*<!stroke><!group>                                                */ DEADTRANS( L'c'	,0x019B	,0xDF90	,0x0000), // High surrogate: D837; "c" ➔ "𝾐" U+1DF90 LATIN SMALL LETTER C WITH LOW SLASH
@@ -9433,7 +9466,7 @@
 /*<!stroke>                                                        */ DEADTRANS( L'>'	,0x00F8	,0x226F	,0x0000), // ">" ➔ "≯" U+226F NOT GREATER-THAN
 /*<!stroke>                                                        */ DEADTRANS( L'<'	,0x00F8	,0x226E	,0x0000), // "<" ➔ "≮" U+226E NOT LESS-THAN
 /*<!stroke>                                                        */ DEADTRANS( L'"'	,0x00F8	,0x2204	,0x0000), // '"' ➔ "∄" U+2204 THERE DOES NOT EXIST
-/*<!stroke>                                                        */ DEADTRANS( 0x20AC	,0x00F8	,0x2204	,0x0000), // '€' ➔ "∄" U+2204 THERE DOES NOT EXIST
+/*<!stroke>                                                        */ DEADTRANS( 0x20AC	,0x00F8	,0x2204	,0x0000), // "€" ➔ "∄" U+2204 THERE DOES NOT EXIST
 /*<!stroke>                                                        */ DEADTRANS( L'~'	,0x00F8	,0x2241	,0x0000), // "~" ➔ "≁" U+2241 NOT TILDE
 /*<!stroke>                                                        */ DEADTRANS( L'0'	,0x00F8	,0x2215	,0x0000), // "0" ➔ "∕" U+2215 DIVISION SLASH
 /*<!stroke>                                                        */ DEADTRANS( L'1'	,0x00F8	,0x29F8	,0x0000), // "1" ➔ "⧸" U+29F8 BIG SOLIDUS
@@ -9491,6 +9524,7 @@
 /*<!stroke>                                                        */ DEADTRANS( 0x202F	,0x00F8	,0x2215	,0x0000), // " " ➔ "∕" U+2215 DIVISION SLASH
 /*<!stroke>                                                        */ DEADTRANS( L' '	,0x00F8	,0x0338	,0x0000), // " " ➔ "̸" U+0338 COMBINING LONG SOLIDUS OVERLAY
 /*<!stroke>                                                        */ DEADTRANS( 0x200B	,0x00F8	,0x0338	,0x0000), // "​" ➔ "̸" U+0338 COMBINING LONG SOLIDUS OVERLAY
+/*<!subscript>                                                     */ DEADTRANS( 0x1E57	,0x2193	,0xD837	,0x0000), // "ṗ" ➔ "*" U+D837 idem for AZERTY CDS "ṗ" (D08_3)
 /*<!subscript><!bar>                                               */ DEADTRANS( 0x2191	,0x1D7B	,0x1DA7	,0x0000), // "↑" ➔ "ᶧ" U+1DA7 MODIFIER LETTER SMALL CAPITAL I WITH STROKE
 /*<!subscript><!bar>                                               */ DEADTRANS( L'B'	,0x1D7B	,0x1D03	,0x0000), // "B" ➔ "ᴃ" U+1D03 LATIN LETTER SMALL CAPITAL BARRED B
 /*<!subscript><!bar>                                               */ DEADTRANS( L'E'	,0x1D7B	,0xDF43	,0x0000), // High surrogate: D837; "E" ➔ "𝽃" U+1DF43 LATIN LETTER SMALL CAPITAL BARRED E
@@ -9580,7 +9614,7 @@
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'.'	,0x2017	,0x1ABA	,0x0000), // "." ➔ "᪺" U+1ABA COMBINING STRONG CENTRALIZATION STROKE BELOW
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'+'	,0x2017	,0x031F	,0x0000), // "+" ➔ "̟" U+031F COMBINING PLUS SIGN BELOW
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'"'	,0x2017	,0x0348	,0x0000), // '"' ➔ "͈" U+0348 COMBINING DOUBLE VERTICAL LINE BELOW
-/*<!subscript><!subscript>                                         */ DEADTRANS( 0x20AC	,0x2017	,0x0348	,0x0000), // '€' ➔ "͈" U+0348 COMBINING DOUBLE VERTICAL LINE BELOW
+/*<!subscript><!subscript>                                         */ DEADTRANS( 0x20AC	,0x2017	,0x0348	,0x0000), // "€" ➔ "͈" U+0348 COMBINING DOUBLE VERTICAL LINE BELOW
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'/'	,0x2017	,0x1AB9	,0x0000), // "/" ➔ "᪹" U+1AB9 COMBINING LIGHT CENTRALIZATION STROKE BELOW
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'_'	,0x2017	,0x0332	,0x0000), // "_" ➔ "̲" U+0332 COMBINING LOW LINE
 /*<!subscript><!subscript>                                         */ DEADTRANS( L'1'	,0x2017	,0x1ABD	,0x0000), // "1" ➔ "᪽" U+1ABD COMBINING PARENTHESES BELOW
@@ -9689,6 +9723,7 @@
 /*<!subscript>                                                     */ DEADTRANS( L'd'	,0x2193	,0x2204	,0x0000), // "d" ➔ "∄" U+2204 THERE DOES NOT EXIST
 /*<!subscript>                                                     */ DEADTRANS( L'E'	,0x2193	,0x1D07	,0x0000), // "E" ➔ "ᴇ" U+1D07 LATIN LETTER SMALL CAPITAL E
 /*<!subscript>                                                     */ DEADTRANS( L'e'	,0x2193	,0x2091	,0x0000), // "e" ➔ "ₑ" U+2091 LATIN SUBSCRIPT SMALL LETTER E
+/*<!subscript>                                                     */ DEADTRANS( 0x2026	,0x2193	,0xD837	,0x0000), // "…" ➔ "*" U+D837 idem for AZERTY CDS "…" (D06_3)
 /*<!subscript>                                                     */ DEADTRANS( L'f'	,0x2193	,0x2204	,0x0000), // "f" ➔ "∄" U+2204 THERE DOES NOT EXIST
 /*<!subscript>                                                     */ DEADTRANS( L'F'	,0x2193	,0xA730	,0x0000), // "F" ➔ "ꜰ" U+A730 LATIN LETTER SMALL CAPITAL F
 /*<!subscript>                                                     */ DEADTRANS( L'G'	,0x2193	,0x0262	,0x0000), // "G" ➔ "ɢ" U+0262 LATIN LETTER SMALL CAPITAL G
@@ -10129,7 +10164,7 @@
 /*<!superscript><!superscript>                                     */ DEADTRANS( L'.'	,0xFE4C	,0x0307	,0x0000), // "." ➔ "̇" U+0307 COMBINING DOT ABOVE
 /*<!superscript><!superscript>                                     */ DEADTRANS( L'+'	,0xFE4C	,0x1AC8	,0x0000), // "+" ➔ "᫈" U+1AC8 COMBINING PLUS SIGN ABOVE
 /*<!superscript><!superscript>                                     */ DEADTRANS( L'"'	,0xFE4C	,0x030E	,0x0000), // '"' ➔ "̎" U+030E COMBINING DOUBLE VERTICAL LINE ABOVE: Marshallese
-/*<!superscript><!superscript>                                     */ DEADTRANS( 0x20AC	,0xFE4C	,0x030E	,0x0000), // '€' ➔ "̎" U+030E COMBINING DOUBLE VERTICAL LINE ABOVE: Marshallese
+/*<!superscript><!superscript>                                     */ DEADTRANS( 0x20AC	,0xFE4C	,0x030E	,0x0000), // "€" ➔ "̎" U+030E COMBINING DOUBLE VERTICAL LINE ABOVE: Marshallese
 /*<!superscript><!superscript>                                     */ DEADTRANS( L';'	,0xFE4C	,0x0315	,0x0000), // ";" ➔ "̕" U+0315 COMBINING COMMA ABOVE RIGHT
 /*<!superscript><!superscript>                                     */ DEADTRANS( L'/'	,0xFE4C	,0x1DED	,0x0000), // "/" ➔ "ᷭ" U+1DED COMBINING LATIN SMALL LETTER O WITH LIGHT CENTRALIZATION STROKE
 /*<!superscript><!superscript>                                     */ DEADTRANS( L'_'	,0xFE4C	,0x0305	,0x0000), // "_" ➔ "̅" U+0305 COMBINING OVERLINE
@@ -10276,7 +10311,7 @@
 /*<!superscript>                                                   */ DEADTRANS( L'.'	,0x2191	,0x00B7	,0x0000), // "." ➔ "·" U+00B7 MIDDLE DOT
 /*<!superscript>                                                   */ DEADTRANS( L'+'	,0x2191	,0x207A	,0x0000), // "+" ➔ "⁺" U+207A SUPERSCRIPT PLUS SIGN
 /*<!superscript>                                                   */ DEADTRANS( L'"'	,0x2191	,0x02EE	,0x0000), // '"' ➔ "ˮ" U+02EE MODIFIER LETTER DOUBLE APOSTROPHE
-/*<!superscript>                                                   */ DEADTRANS( 0x20AC	,0x2191	,0x02EE	,0x0000), // '€' ➔ "ˮ" U+02EE MODIFIER LETTER DOUBLE APOSTROPHE
+/*<!superscript>                                                   */ DEADTRANS( 0x20AC	,0x2191	,0x02EE	,0x0000), // "€" ➔ "ˮ" U+02EE MODIFIER LETTER DOUBLE APOSTROPHE
 /*<!superscript>                                                   */ DEADTRANS( L'/'	,0x2191	,0x2044	,0x0000), // "/" ➔ "⁄" U+2044 FRACTION SLASH
 /*<!superscript>                                                   */ DEADTRANS( L'~'	,0x2191	,0xFE4B	,0x0000), // "~" ➔ "﹋" U+FE4B WAVY OVERLINE
 /*<!superscript>                                                   */ DEADTRANS( L'_'	,0x2191	,0x203E	,0x0000), // "_" ➔ "‾" U+203E OVERLINE
@@ -10331,6 +10366,7 @@
 /*<!superscript>                                                   */ DEADTRANS( L'S'	,0x2191	,0xA7F1	,0x0000), // "S" ➔ "꟱" U+A7F1 MODIFIER LETTER CAPITAL S
 /*<!superscript>                                                   */ DEADTRANS( L'T'	,0x2191	,0x1D40	,0x0000), // "T" ➔ "ᵀ" U+1D40 MODIFIER LETTER CAPITAL T
 /*<!superscript>                                                   */ DEADTRANS( L't'	,0x2191	,0x1D57	,0x0000), // "t" ➔ "ᵗ" U+1D57 MODIFIER LETTER SMALL T
+/*<!superscript>                                                   */ DEADTRANS( 0x2027	,0x2191	,0xD801	,0x0000), // "‧" ➔ "*" U+D801 idem for AZERTY CDS "‧" (D02_3)
 /*<!superscript>                                                   */ DEADTRANS( L'U'	,0x2191	,0x1D41	,0x0000), // "U" ➔ "ᵁ" U+1D41 MODIFIER LETTER CAPITAL U
 /*<!superscript>                                                   */ DEADTRANS( L'u'	,0x2191	,0x1D58	,0x0000), // "u" ➔ "ᵘ" U+1D58 MODIFIER LETTER SMALL U
 /*<!superscript>                                                   */ DEADTRANS( L'v'	,0x2191	,0x1D5B	,0x0000), // "v" ➔ "ᵛ" U+1D5B MODIFIER LETTER SMALL V
@@ -10498,7 +10534,7 @@
 /*<!tilde>                                                         */ DEADTRANS( L')'	,0x00F5	,0xFEFF	,0x0000), // ")" ➔ "﻿" U+FEFF BYTE ORDER MARK, in legacy usage ZERO WIDTH NO-BREAK SPACE
 /*<!tilde>                                                         */ DEADTRANS( L'+'	,0x00F5	,0x2A24	,0x0000), // "+" ➔ "⨤" U+2A24 PLUS SIGN WITH TILDE ABOVE
 /*<!tilde>                                                         */ DEADTRANS( L'"'	,0x00F5	,0xFE0F	,0x0000), // '"' ➔ "️" U+FE0F VARIATION SELECTOR-16, emoji style
-/*<!tilde>                                                         */ DEADTRANS( 0x20AC	,0x00F5	,0xFE0F	,0x0000), // '€' ➔ "️" U+FE0F VARIATION SELECTOR-16, emoji style
+/*<!tilde>                                                         */ DEADTRANS( 0x20AC	,0x00F5	,0xFE0F	,0x0000), // "€" ➔ "️" U+FE0F VARIATION SELECTOR-16, emoji style
 /*<!tilde>                                                         */ DEADTRANS( L'~'	,0x00F5	,0xFE0E	,0x0000), // "~" ➔ "︎" U+FE0E VARIATION SELECTOR-15, text style
 /*<!tilde>                                                         */ DEADTRANS( L'_'	,0x00F5	,0x2053	,0x0000), // "_" ➔ "⁓" U+2053 SWUNG DASH
 /*<!tilde>                                                         */ DEADTRANS( L'0'	,0x00F5	,0x02D5	,0x0000), // "0" ➔ "˕" U+02D5 MODIFIER LETTER DOWN TACK
@@ -10519,6 +10555,7 @@
 /*<!tilde>                                                         */ DEADTRANS( L'd'	,0x00F5	,0x1D6D	,0x0000), // "d" ➔ "ᵭ" U+1D6D LATIN SMALL LETTER D WITH MIDDLE TILDE
 /*<!tilde>                                                         */ DEADTRANS( L'E'	,0x00F5	,0x1EBC	,0x0000), // "E" ➔ "Ẽ" U+1EBC LATIN CAPITAL LETTER E WITH TILDE
 /*<!tilde>                                                         */ DEADTRANS( L'e'	,0x00F5	,0x1EBD	,0x0000), // "e" ➔ "ẽ" U+1EBD LATIN SMALL LETTER E WITH TILDE
+/*<!tilde>                                                         */ DEADTRANS( 0x2026	,0x00F5	,0xD837	,0x0000), // "…" ➔ "*" U+D837 idem for AZERTY CDS "…" (D06_3)
 /*<!tilde>                                                         */ DEADTRANS( 0x2013	,0x00F5	,0x2053	,0x0000), // "–" ➔ "⁓" U+2053 SWUNG DASH
 /*<!tilde>                                                         */ DEADTRANS( L'f'	,0x00F5	,0x1D6E	,0x0000), // "f" ➔ "ᵮ" U+1D6E LATIN SMALL LETTER F WITH MIDDLE TILDE
 /*<!tilde>                                                         */ DEADTRANS( L'G'	,0x00F5	,0xFE22	,0x0000), // "G" ➔ "︢" U+FE22 COMBINING DOUBLE TILDE LEFT HALF
@@ -10841,6 +10878,7 @@
 /*<!turned>                                                        */ DEADTRANS( L'T'	,0x0250	,0xA7B1	,0x0000), // "T" ➔ "Ʇ" U+A7B1 LATIN CAPITAL LETTER TURNED T
 /*<!turned>                                                        */ DEADTRANS( L'U'	,0x0250	,0xA4F5	,0x0000), // "U" ➔ "ꓵ" U+A4F5 LISU LETTER UE
 /*<!turned>                                                        */ DEADTRANS( L'u'	,0x0250	,0xAB51	,0x0000), // "u" ➔ "ꭑ" U+AB51 LATIN SMALL LETTER TURNED UI
+/*<!turned>                                                        */ DEADTRANS( 0xFE0E	,0x0250	,0xD807	,0x0000), // "︎" ➔ "*" U+D807 idem for AZERTY CDS "︎" (D01_4)
 /*<!turned>                                                        */ DEADTRANS( L'V'	,0x0250	,0x0245	,0x0000), // "V" ➔ "Ʌ" U+0245 LATIN CAPITAL LETTER TURNED V
 /*<!turned>                                                        */ DEADTRANS( L'v'	,0x0250	,0x028C	,0x0000), // "v" ➔ "ʌ" U+028C LATIN SMALL LETTER TURNED V
 /*<!turned>                                                        */ DEADTRANS( L'X'	,0x0250	,0xA4EB	,0x0000), // "X" ➔ "ꓫ" U+A4EB LISU LETTER SHA
